@@ -49,6 +49,8 @@ class VideoEncoder:
             "-r", str(self.fps),
             "-i", "-",
             "-c:v", "libx264",
+            "-bf", "0",
+            "-video_track_timescale", str(self.fps * 1000),
             "-threads", str(self.threads),
             "-preset", "fast",
             "-pix_fmt", "yuv420p",

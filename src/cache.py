@@ -52,7 +52,9 @@ def engine_fingerprint():
         "templates.py",
         "encoder.py",
         "cache.py",
-        "compiler.py"
+        "compiler.py",
+        "timeline.py",
+        "transitions.py"
     ]
 
     fonts = {

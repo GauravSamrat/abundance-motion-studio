@@ -9,6 +9,11 @@ from tempfile import TemporaryDirectory
 from PIL import Image
 
 from templates import TEMPLATES
+from timeline import (
+    plan_timeline,
+    render_segment,
+    segment_fingerprint
+)
 from validator import validate_project
 from encoder import VideoEncoder, probe_video
 
@@ -26,6 +31,15 @@ class ProjectCompiler:
         self.summary = validate_project(
             self.project
         )
+
+        self.timeline = plan_timeline(self.project)
+
+        self.summary.update({
+            "frames": self.timeline["frames"],
+            "duration": self.timeline["duration"],
+            "overlap_frames": self.timeline["overlap_frames"],
+            "segments": len(self.timeline["segments"])
+        })
 
         self.settings = self.project["project"]
 
@@ -168,27 +182,11 @@ class ProjectCompiler:
             try:
                 video.start()
 
-                for scene in self.project["scenes"]:
+                for segment in self.timeline["segments"]:
 
-                    print("Rendering:", scene["id"])
-
-                    renderer = TEMPLATES[
-                        scene["template"]
-                    ]
-
-                    frames = round(
-                        scene["duration"]
-                        * self.settings["fps"]
-                    )
-
-                    for frame in range(frames):
-
-                        t = frame / self.settings["fps"]
-
-                        image = renderer(
-                            scene, t, self.ctx
-                        )
-
+                    for image in render_segment(
+                        self.project, segment, self.ctx
+                    ):
                         video.write(image)
 
                 report = video.finish()
@@ -260,16 +258,24 @@ class ProjectCompiler:
 
             temp = Path(temp)
 
-            for index, scene in enumerate(
-                self.project["scenes"]
+            for index, segment in enumerate(
+                self.timeline["segments"]
             ):
 
-                frames = round(
-                    scene["duration"] * fps
+                scene_index = segment.get(
+                    "scene",
+                    segment.get("from_scene")
                 )
 
-                key = cache.fingerprint(
-                    scene, self.ctx, fps
+                scene = self.project["scenes"][scene_index]
+
+                frames = segment["frames"]
+
+                key = segment_fingerprint(
+                    cache,
+                    self.project,
+                    segment,
+                    self.ctx
                 )
 
                 clip = cache.lookup(
@@ -301,21 +307,15 @@ class ProjectCompiler:
                         threads=2
                     )
 
-                    renderer = TEMPLATES[
-                        scene["template"]
-                    ]
-
                     try:
 
                         video.start()
 
-                        for frame in range(frames):
-
-                            image = renderer(
-                                scene,
-                                frame/fps,
-                                self.ctx
-                            )
+                        for image in render_segment(
+                            self.project,
+                            segment,
+                            self.ctx
+                        ):
 
                             video.write(image)
 
@@ -348,6 +348,7 @@ class ProjectCompiler:
 
                 details.append({
                     "scene": scene["id"],
+                    "segment": segment["type"],
                     "status": status,
                     "frames": frames,
                     "fingerprint": key
@@ -357,11 +358,29 @@ class ProjectCompiler:
 
             manifest = temp / "concat.txt"
 
+
+            lines = ["ffconcat version 1.0"]
+            cumulative_frames = 0
+
+            for name, detail in zip(clips, details):
+
+                start_us = round(
+                    cumulative_frames * 1000000 / fps
+                )
+
+                cumulative_frames += detail["frames"]
+
+                end_us = round(
+                    cumulative_frames * 1000000 / fps
+                )
+
+                duration = (end_us - start_us) / 1000000
+
+                lines.append(f"file '{name}'")
+                lines.append(f"duration {duration:.6f}")
+
             manifest.write_text(
-                "\n".join(
-                    f"file '{name}'"
-                    for name in clips
-                ) + "\n",
+                "\n".join(lines) + "\n",
                 encoding="utf-8"
             )
 
@@ -374,6 +393,7 @@ class ProjectCompiler:
                 "-safe", "1",
                 "-i", str(manifest),
                 "-c", "copy",
+                "-video_track_timescale", str(fps * 1000),
                 "-movflags", "+faststart",
                 str(temporary)
             ], check=True)

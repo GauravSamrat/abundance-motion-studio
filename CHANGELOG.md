@@ -1,4 +1,15 @@
-# Changelog
+# Changelog\n
+## v0.3.0 - Cinematic Transitions
+
+- Six cinematic transition effects
+- Non-linear timeline planning
+- Frame-based scene overlap
+- Dependency-aware segment caching
+- Frame-accurate video assembly
+- Cinematic showcase project
+- Permanent transition regression tests
+
+
 
 ## v0.2.0 - Intelligent Caching
 

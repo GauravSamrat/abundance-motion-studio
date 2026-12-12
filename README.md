@@ -103,3 +103,14 @@ Measured benchmark: 6.36x speedup on the
 18-second Creative Showcase project.
 
 See CHANGELOG.md for release details.
+
+    
+## Cinematic Transitions - v0.3.0
+
+Render the cinematic showcase:
+
+    python src/engine.py render projects/cinematic_showcase.json
+
+Transitions are defined inside each outgoing scene.
+Overlapping frames reduce the total video duration.
+Scene bodies and transitions are cached independently.

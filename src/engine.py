@@ -8,7 +8,7 @@ from templates import TEMPLATES
 from cache import SceneCache
 
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
