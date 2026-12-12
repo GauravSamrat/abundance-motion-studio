@@ -1,5 +1,34 @@
 # Changelog
 
+## v0.5.0-foundation - proposed, unreleased
+
+### Added
+
+- Rebuildable valley, river, forest, village, atmosphere and Fox environment
+  from source, with deterministic inputs and dependency-aware output caching.
+- Automatic registration and verification of source character assets and
+  generated environments.
+- Isolated-workspace setup guidance, regression tests and a bounded
+  Mage-and-Fox preview.
+- The v0.4.1 optional local Kokoro-82M INT8 English and Hindi narration,
+  voice selection, sentence segmentation, pauses, narration caching and
+  optional audio processing.
+
+### Verification
+
+- 58 tests passed and one optional Kokoro test was skipped in the standard
+  test run.
+- Two clean world builds matched on their source build key, canonical scene
+  data and GLB output. Blender `.blend` serialization was not byte-identical.
+
+### Remaining limitations
+
+- The NumPy fallback is supported only for Linux with Blender Python 3.12;
+  prefer a Blender build with NumPy bundled.
+- Windows, GPU rendering, other Blender versions and full animation rendering
+  are not verified. The checkpoint preview is bounded, not a finished film.
+- The Bodhloom sample references local generated media that is not included.
+
 ## v0.4.0 - Audio & Narration Engine
 
 - Added optional USS audio tracks for WAV files, sine tones and offline

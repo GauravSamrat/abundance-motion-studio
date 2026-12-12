@@ -1,0 +1,8 @@
+{
+    "renderer": "hyperframes",
+    "composition": "renderers/hyperframes/templates/bodhloom",
+    "visual": "output/bodhloom-ad.mp4",
+    "soundtrack": "output/bodhloom_soundtrack.wav",
+    "output": "output/bodhloom-unified.mp4",
+    "fps": 24
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<title>Bodhloom Cinematic Ad</title>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+
+<style>
+
+/* Brand colors ek jagah rakho, taaki design badalna easy ho. */
+:root {
+    --background: #1b1d1e;
+    --foreground: #e8e3d8;
+    --accent: #bda377;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    font-family: Arial, sans-serif;
+}
+
+#stage {
+    position: relative;
+    width: 720px;
+    height: 1280px;
+    overflow: hidden;
+    color: var(--foreground);
+    background: radial-gradient(
+        ellipse at 50% 40%,
+        #39382f,
+        #1b1d1e 65%
+    );
+}
+
+/* Har scene poori screen cover karega. */
+.scene {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 55px;
+    opacity: 0;
+}
+
+h1 {
+    font-size: 76px;
+    margin: 0;
+    letter-spacing: -2px;
+}
+
+p {
+    font-size: 28px;
+    color: var(--accent);
+    line-height: 1.5;
+}
+
+/* Circular outlines se depth aur movement milegi. */
+.ring {
+    position: absolute;
+    top: 380px;
+    left: 50%;
+    width: 360px;
+    height: 360px;
+    margin-left: -180px;
+    border: 1px solid #bda37744;
+    border-radius: 50%;
+}
+
+#ring2 {
+    width: 440px;
+    height: 440px;
+    margin-left: -220px;
+    top: 340px;
+}
+
+.word {
+    display: block;
+    font-size: 96px;
+    font-weight: bold;
+}
+
+#brand {
+    letter-spacing: 8px;
+}
+
+#footer {
+    position: absolute;
+    bottom: 80px;
+    width: 100%;
+    text-align: center;
+    font-size: 17px;
+    letter-spacing: 9px;
+    color: var(--accent);
+}
+
+.particle {
+    position: absolute;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="stage"
+     data-composition-id="main"
+     data-start="0"
+     data-width="720"
+     data-height="1280"
+     data-duration="8">
+
+    <div id="particles"></div>
+
+    <div class="ring" id="ring1"></div>
+    <div class="ring" id="ring2"></div>
+
+    <section class="scene" id="intro">
+        <h1>Knowledge begins</h1>
+        <p>with curiosity.</p>
+    </section>
+
+    <section class="scene" id="message">
+        <span class="word">READ.</span>
+        <span class="word">REFLECT.</span>
+        <span class="word">EVOLVE.</span>
+    </section>
+
+    <section class="scene" id="outro">
+        <h1 id="brand">BODHLOOM</h1>
+        <p>A space for your mind.</p>
+    </section>
+
+    <div id="footer">ABUNDANCE</div>
+
+</div>
+
+<script>
+
+// Fixed calculation se particles har render mein same rahenge.
+for (let i = 0; i < 45; i++) {
+
+    const particle = document.createElement("div");
+
+    particle.className = "particle";
+
+    const size = 2 + i % 4;
+
+    Object.assign(particle.style, {
+        width: size + "px",
+        height: size + "px",
+        left: ((i * 137) % 720) + "px",
+        top: ((i * 197) % 1280) + "px",
+        opacity: 0.15 + (i % 5) * 0.08
+    });
+
+    document.querySelector("#particles")
+        .appendChild(particle);
+}
+
+// Paused timeline se renderer kisi bhi frame par seek kar sakta hai.
+const tl = gsap.timeline({ paused: true });
+
+// Background particles aur rings ko cinematic movement do.
+tl.to(".particle", {
+    y: -100,
+    duration: 8,
+    ease: "none"
+}, 0);
+
+tl.to(".ring", {
+    scale: 1.5,
+    opacity: 0.25,
+    duration: 8,
+    ease: "none"
+}, 0);
+
+// Scene 1: Opening hook.
+tl.fromTo("#intro",
+    { opacity: 0, y: 45 },
+    { opacity: 1, y: 0, duration: 0.8 },
+    0
+);
+
+tl.to("#intro", {
+    opacity: 0,
+    scale: 1.08,
+    duration: 0.4
+}, 2.1);
+
+// Scene 2: Words ek-ek karke reveal honge.
+tl.set("#message", { opacity: 1 }, 2.5);
+
+tl.from(".word", {
+    opacity: 0,
+    y: 65,
+    duration: 0.45,
+    stagger: 0.45,
+    ease: "power3.out"
+}, 2.5);
+
+tl.to("#message", {
+    opacity: 0,
+    duration: 0.4
+}, 5.1);
+
+// Scene 3: Final brand reveal.
+tl.fromTo("#outro",
+    { opacity: 0, scale: 0.88 },
+    { opacity: 1, scale: 1, duration: 0.8 },
+    5.5
+);
+
+// Timeline ID aur composition ID same hone chahiye.
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+
+</script>
+
+</body>
+</html>

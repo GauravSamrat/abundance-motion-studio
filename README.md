@@ -1,9 +1,13 @@
 # Abundance Motion Studio
 
-Version 0.4.0 — Audio & Narration Engine
+Runtime version 0.4.1. Proposed checkpoint: v0.5.0-foundation (unreleased).
 
 A local-first, lightweight computational filmmaking
 and motion graphics engine.
+See the [foundation setup and verification report](STABILIZATION.md) for tested environments and preview instructions.
+See the [creative compiler and resource benchmarks](CREATIVE.md) for the editable valley project and incremental rendering proof.
+See the [character catalog, viewer and encounter proof](CHARACTERS.md) for the current character workflow.
+
 
 ## Philosophy
 
@@ -29,13 +33,19 @@ and motion graphics engine.
 - Command line interface
 - Cached scenes and transitions
 - Audio timeline with offline narration and automatic music ducking
+- Source-reconstructed 3D valley, river, forest, village and atmosphere
+- Verified character assets, generated environment registration and bounded previews
 
 ## Requirements
 
 - Python
 - Pillow
 - FFmpeg and FFprobe on PATH
-- Optional eSpeak NG (espeak-ng on PATH) for text narration
+- eSpeak NG on PATH for default text narration, or [optional Kokoro CPU setup](VOICE.md)
+- Blender 4.0.2 with the glTF 2.0 add-on and NumPy in Blender's Python, only
+  for rebuilding the 3D world. Prefer a Blender distribution with NumPy bundled.
+  The documented fallback is Linux- and Blender-Python-3.12-specific; see
+  [STABILIZATION.md](STABILIZATION.md).
 
 ## Installation
 
@@ -69,6 +79,10 @@ Developed under Abundance.
 Scene caching is enabled by default.
 
 ```bash
+
+The standard Python install supports the 2D/audio engine. The procedural world
+builder additionally requires Blender on `PATH`; its focused setup and
+clean-workspace instructions are in [STABILIZATION.md](STABILIZATION.md).bash
 python src/engine.py render projects/creative_showcase.json
 ```
 
@@ -135,7 +149,8 @@ place this object under `audio`, alongside `project`, `brand` and `scenes`.
 ```
 
 - Each track uses one source. All roles accept a WAV path relative to
-  the project file. WAV input must be 48 kHz, 16-bit mono PCM.
+  the project file. Music and effects require 48 kHz, 16-bit mono PCM WAV.
+  Narration also accepts other WAV formats and MP3 through FFmpeg.
 - Music and effects also accept a sine tone. Defaults are 440 Hz, 1 second,
   volume 0.3 (range 0–1) and a 0.05 second fade at each end.
 - Narration accepts text in `english` (default), `hindi` or `bengali`.
@@ -152,3 +167,17 @@ place this object under `audio`, alongside `project`, `brand` and `scenes`.
 - Cached renders rebuild the soundtrack and reuse unchanged visual segments.
   FFmpeg copies video and encodes mono AAC. FFprobe checks exact video
   duration and frame count, allowing one AAC frame of audio duration drift.
+
+## Natural Voice and Audio Quality - v0.4.1
+
+[Voice setup, examples, licenses and CPU measurements](VOICE.md)
+
+The default provider remains eSpeak NG. Set `"provider": "kokoro"` on a
+narration track for optional neural English or Hindi speech. Recorded
+narration needs neither speech provider. Cached renders reuse generated
+speech when timing, gain or voice processing changes.
+
+The proposed foundation checkpoint has not been released or tagged. The
+`projects/bodhloom_universal.json` example references `output/bodhloom-ad.mp4`
+and `output/bodhloom_soundtrack.wav`; those local media files are not included,
+so that example is not independently reproducible from a clean checkout.

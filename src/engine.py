@@ -10,7 +10,7 @@ from templates import TEMPLATES
 from cache import SceneCache
 
 
-VERSION = "0.4.0"
+VERSION = "0.4.1"
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
@@ -68,6 +68,8 @@ def main():
         help="Maximum scene cache size in MB"
     )
 
+    parser.add_argument("--profile", choices=("draft", "final"), default="draft",
+                        help="Cycles quality for creative shots")
     args = parser.parse_args()
 
     if args.cache_limit_mb < 0:
@@ -105,7 +107,7 @@ def main():
     if not args.project:
         parser.error("Project path is required")
 
-    studio = ProjectCompiler(args.project)
+    studio = ProjectCompiler(args.project, profile=args.profile)
 
     if args.command == "validate":
 
@@ -127,7 +129,7 @@ def main():
 
         path = Path(args.output) / "preview.png"
 
-        studio.preview(path)
+        studio.preview(path, args.cache_dir)
 
         print("Preview saved:", path)
 

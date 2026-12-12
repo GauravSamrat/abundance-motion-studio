@@ -163,9 +163,11 @@ def segment_fingerprint(cache, project, segment, ctx):
 
         scene.pop("transition", None)
 
-        return cache.fingerprint(
-            scene, ctx, fps
-        )
+        context = dict(ctx)
+        if "plates" in context:
+            plates = context.pop("plates")
+            context["sample_keys"] = plates.keys(scene)
+        return cache.fingerprint(scene, context, fps)
 
     if segment["type"] == "scene":
 

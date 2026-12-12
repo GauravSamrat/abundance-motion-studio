@@ -30,7 +30,26 @@ def progress(scene, t):
 # 1. CINEMATIC TITLE
 # =====================================
 
+def shot_title(scene, t, ctx):
+    w, h = ctx["width"], ctx["height"]
+    fraction = progress(scene, t)
+    image = ctx["plates"].load(scene, fraction, ctx.get("preview", False))
+    image = image.resize((w, h), Image.Resampling.LANCZOS)
+    fg, accent = colors(ctx)
+    reveal = fade(fraction, 0, .35)
+    panel = Image.new("RGBA", image.size)
+    draw = ImageDraw.Draw(panel)
+    draw.rectangle((0, h*.76, w, h), fill=(10, 21, 29, 218))
+    draw.rectangle((0, h*.76, w*fraction, h*.77), fill=accent)
+    image = g.composite(image, panel)
+    return g.text(image, scene["title"], w/2, h*(.93-.05*reveal),
+                  size=h*.075, color=fg, opacity=reveal)
+
+
 def cinematic_title(scene, t, ctx):
+    if "shot" in scene:
+        return shot_title(scene, t, ctx)
+
 
     w, h = ctx["width"], ctx["height"]
     fg, accent = colors(ctx)

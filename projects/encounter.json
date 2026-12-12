@@ -1,0 +1,59 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Trail encounter",
+    "width": 640,
+    "height": 360,
+    "fps": 1,
+    "output": "encounter.mp4"
+  },
+  "brand": {
+    "background": "#101729",
+    "foreground": "#F5EEDD",
+    "accent": "#7CE4CA"
+  },
+  "creative": {
+    "version": 1,
+    "entities": [
+      {
+        "id": "valley",
+        "kind": "environment",
+        "asset": "valley-walk"
+      },
+      {
+        "id": "traveler",
+        "kind": "character",
+        "asset": "mage"
+      },
+      {
+        "id": "tracker",
+        "kind": "camera",
+        "binding": "encounter"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "dawn",
+      "template": "cinematic_title",
+      "duration": 1,
+      "title": "TRAIL ENCOUNTER",
+      "shot": {
+        "id": "approach",
+        "environment": "valley",
+        "camera": "tracker",
+        "state": {
+          "character": "traveler",
+          "visible": true
+        },
+        "action": {
+          "id": "first-steps",
+          "type": "idle",
+          "frames": [
+            10
+          ]
+        }
+      }
+    }
+  ]
+}

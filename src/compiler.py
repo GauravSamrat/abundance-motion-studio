@@ -22,7 +22,9 @@ from encoder import VideoEncoder, probe_video
 
 class ProjectCompiler:
 
-    def __init__(self, project_path):
+    def __init__(self, project_path, profile="draft"):
+
+        self.profile = profile
 
         self.path = Path(project_path)
 
@@ -52,6 +54,14 @@ class ProjectCompiler:
         }
 
 
+    def _prepare_plates(self, directory):
+        if "creative" in self.project:
+            from plate_adapter import Plates
+            plates = Plates(self.project, self.profile, Path(directory) / "plates")
+            self.ctx["plates"] = plates
+            return {"plates": plates.report}
+        return {}
+
     def info(self):
 
         return {
@@ -65,7 +75,8 @@ class ProjectCompiler:
         }
 
 
-    def preview(self, output=None):
+    def preview(self, output=None, cache_dir=None):
+        self._prepare_plates(cache_dir or Path(__file__).resolve().parents[1] / "cache/scenes")
 
         scenes = self.project["scenes"]
 
@@ -92,7 +103,7 @@ class ProjectCompiler:
             image = renderer(
                 scene,
                 scene["duration"] * 0.95,
-                self.ctx
+                dict(self.ctx, preview=True)
             )
 
             image = image.convert("RGB").resize(
@@ -159,7 +170,7 @@ class ProjectCompiler:
         return checks
 
 
-    def _publish(self, temporary, final):
+    def _publish(self, temporary, final, voice_cache=None):
         report = {"verification": self.verify(temporary)}
         if "audio" in self.project:
             from audio_timeline import render_audio
@@ -168,7 +179,7 @@ class ProjectCompiler:
             # Transition overlap ke baad bachi hui duration hi use karo.
             wav = temporary.with_suffix(".wav")
             render_audio(self.project["audio"], self.path.parent,
-                         self.timeline["duration"], wav)
+                         self.timeline["duration"], wav, voice_cache)
             report["audio"] = mux_audio(temporary, wav, final)
         else:
             pending = final.with_name(f"{final.stem}.{uuid.uuid4().hex}.pending.mp4")
@@ -192,6 +203,7 @@ class ProjectCompiler:
 
         with TemporaryDirectory(prefix="ams_") as temp:
 
+            plate_report = self._prepare_plates(temp)
             temporary = Path(temp) / final.name
 
             video = VideoEncoder(
@@ -219,6 +231,7 @@ class ProjectCompiler:
                 raise
 
             report.update(self._publish(temporary, final))
+            report.update(plate_report)
 
         report["size_kb"] = round(final.stat().st_size / 1024, 2)
         report["render_seconds"] = round(time.perf_counter() - started, 2)
@@ -250,6 +263,7 @@ class ProjectCompiler:
             parents=True, exist_ok=True
         )
 
+        plate_report = self._prepare_plates(cache_dir)
         cache = SceneCache(cache_dir)
 
         final = output_dir / self.settings["output"]
@@ -410,7 +424,7 @@ class ProjectCompiler:
                 str(temporary)
             ], check=True)
 
-            publication = self._publish(temporary, final)
+            publication = self._publish(temporary, final, Path(cache_dir) / "narration")
 
         report = {
             "status": "PASS",
@@ -423,6 +437,7 @@ class ProjectCompiler:
                 time.perf_counter()-started, 2
             ),
             **publication,
+            **plate_report,
             "cache": cache.info(),
             "scenes": details
         }

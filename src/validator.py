@@ -32,6 +32,10 @@ def validate_project(project, directory=Path(".")):
     if project.get("uss_version") != "0.1":
         errors.append("Unsupported USS version")
 
+    if "creative" in project:
+        from creative import validate_creative
+        validate_creative(project)
+
     settings = project.get("project", {})
     brand = project.get("brand", {})
     scenes = project.get("scenes", [])
@@ -103,6 +107,9 @@ def validate_project(project, directory=Path(".")):
         if not isinstance(scene, dict):
             errors.append(f"{prefix}: invalid object")
             continue
+
+        if "shot" in scene and "creative" not in project:
+            errors.append(f"{prefix}: shot requires creative extension")
 
         scene_id = scene.get("id")
 

@@ -1,0 +1,7 @@
+# Optional CPU speech environment, tested with Python 3.12.
+-r requirements.txt
+kokoro-onnx==0.4.9
+onnxruntime==1.32.0
+numpy==2.5.5
+espeakng-loader==0.2.4
+phonemizer-fork==3.3.2

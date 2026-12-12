@@ -3,7 +3,8 @@ from tempfile import TemporaryDirectory
 
 from audio import (SAMPLE_RATE, duck_music, finite, generate_tone, load_wav,
                    mix_float, mix_tracks, save_wav, validate_ducking, validate_tone)
-from narration import generate_narration, validate_narration
+from narration import OPTIONS, generate_narration, validate_narration
+from voice_audio import decode_voice, validate_processing
 
 
 def validate_audio(audio, directory):
@@ -32,7 +33,19 @@ def validate_audio(audio, directory):
 
         # Har track ka sirf ek source hona chahiye.
         fields = track.keys() - {"role", "gain", "start"}
-        if fields == {"wav"}:
+        if track["role"] == "narration":
+            validate_processing(track.get("processing", {}))
+            fields.discard("processing")
+        if track["role"] == "narration" and fields in ({"wav"}, {"mp3"}):
+            kind = next(iter(fields))
+            name = track[kind]
+            if not isinstance(name, str) or not name.lower().endswith("." + kind):
+                raise ValueError("Invalid narration filename")
+            path = directory / name
+            if not path.is_file():
+                raise ValueError(f"Missing narration: {path}")
+            decode_voice(path, duration=0.1)
+        elif fields == {"wav"}:
             name = track["wav"]
             if not isinstance(name, str) or not name.lower().endswith(".wav"):
                 raise ValueError("Expected a WAV filename")
@@ -47,13 +60,13 @@ def validate_audio(audio, directory):
                 raise ValueError("Invalid tone settings")
             validate_tone(**tone)
         elif (track["role"] == "narration" and "text" in fields
-              and fields <= {"text", "language", "speed", "pitch"}):
+              and fields <= OPTIONS | {"text"}):
             validate_narration(**{key: track[key] for key in fields})
         else:
             raise ValueError("Invalid audio source or unexpected track field")
 
 
-def render_audio(audio, directory, duration, output):
+def render_audio(audio, directory, duration, output, cache_dir=None):
     with TemporaryDirectory(prefix="ams_voice_") as temp:
         voice = Path(temp) / "voice.wav"
 
@@ -66,15 +79,20 @@ def render_audio(audio, directory, duration, output):
                     continue
                 if "tone" in track:
                     samples = generate_tone(**track["tone"])
-                else:
-                    if "wav" in track:
-                        path = directory / track["wav"]
-                    else:
-                        options = {k: track[k] for k in ("language", "speed", "pitch")
-                                   if k in track}
-                        generate_narration(track["text"], voice, **options)
+                elif track["role"] == "narration":
+                    if "text" in track:
+                        options = {k: track[k] for k in OPTIONS if k in track}
+                        generate_narration(track["text"], voice, cache_dir=cache_dir, **options)
                         path = voice
-                    samples = load_wav(path, max_samples=round(duration * SAMPLE_RATE))
+                    else:
+                        path = directory / (track.get("wav") or track["mp3"])
+                    if "text" in track and not track.get("processing"):
+                        samples = load_wav(path, max_samples=round(duration * SAMPLE_RATE))
+                    else:
+                        samples = decode_voice(path, track.get("processing"), duration)
+                else:
+                    samples = load_wav(directory / track["wav"],
+                                       max_samples=round(duration * SAMPLE_RATE))
                 yield {"samples": samples, "start": start, "gain": gain}
 
         roles = {track["role"] for track in audio["tracks"]}
