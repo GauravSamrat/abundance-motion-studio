@@ -1,4 +1,4 @@
-
+import os
 import shutil
 import subprocess
 import tempfile
@@ -15,9 +15,8 @@ LANGUAGES = {
 }
 
 
-def generate_narration(
+def validate_narration(
     text,
-    output,
     language="english",
     speed=150,
     pitch=50
@@ -30,7 +29,7 @@ def generate_narration(
     if len(text) > 10000:
         raise ValueError("Narration text is too long")
 
-    if language not in LANGUAGES:
+    if not isinstance(language, str) or language not in LANGUAGES:
         raise ValueError("Unsupported language")
 
     if type(speed) is not int or not 80 <= speed <= 250:
@@ -38,6 +37,10 @@ def generate_narration(
 
     if type(pitch) is not int or not 0 <= pitch <= 99:
         raise ValueError("Invalid pitch")
+
+
+def generate_narration(text, output, language="english", speed=150, pitch=50):
+    validate_narration(text, language, speed, pitch)
 
     # External programs available hain ya nahi?
     for tool in ["espeak-ng", "ffmpeg"]:
@@ -69,7 +72,7 @@ def generate_narration(
             "-b", "1",
             "-f", str(script),
             "-w", str(raw)
-        ], check=True, timeout=120)
+        ], check=True, timeout=120, env={**os.environ, "XDG_CONFIG_HOME": str(temp)})
 
         # Audio mixer ko fixed format chahiye.
         # FFmpeg narration ko compatible WAV mein convert karega.

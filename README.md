@@ -1,6 +1,6 @@
 # Abundance Motion Studio
 
-Version 0.1.0 — Foundation
+Version 0.4.0 — Audio & Narration Engine
 
 A local-first, lightweight computational filmmaking
 and motion graphics engine.
@@ -27,12 +27,15 @@ and motion graphics engine.
 - Contact sheet previews
 - Video metadata verification
 - Command line interface
+- Cached scenes and transitions
+- Audio timeline with offline narration and automatic music ducking
 
 ## Requirements
 
 - Python
 - Pillow
 - FFmpeg and FFprobe on PATH
+- Optional eSpeak NG (espeak-ng on PATH) for text narration
 
 ## Installation
 
@@ -57,12 +60,6 @@ Render a video:
     python src/engine.py render projects/creative_showcase.json
 
 ## Development Status
-
-Early working prototype.
-
-Advanced caching, audio, subtitles, multilingual
-layout, transitions, security hardening and visual
-editing are planned, not yet implemented.
 
 Developed under Abundance.
 
@@ -114,3 +111,44 @@ Render the cinematic showcase:
 Transitions are defined inside each outgoing scene.
 Overlapping frames reduce the total video duration.
 Scene bodies and transitions are cached independently.
+
+## Audio & Narration Engine - v0.4.0
+
+Render the original Orbit breathing timer promo with eSpeak NG installed.
+
+    python src/engine.py validate projects/audio_showcase.json
+    python src/engine.py render projects/audio_showcase.json
+
+The MP4 and verification report go to `output/`. Omit the top-level
+`audio` field for silent video. To add sound to a USS 0.1 project,
+place this object under `audio`, alongside `project`, `brand` and `scenes`.
+
+```json
+{
+  "tracks": [
+    {"role": "music", "wav": "assets/music.wav", "gain": 0.45},
+    {"role": "narration", "start": 0.5, "text": "नमस्ते", "language": "hindi", "speed": 145, "pitch": 48},
+    {"role": "sfx", "start": 2, "tone": {"frequency": 660, "duration": 0.3, "volume": 0.2, "fade": 0.05}}
+  ],
+  "ducking": {"duck_gain": 0.25, "threshold": 0.015, "attack": 0.08, "release": 0.35}
+}
+```
+
+- Each track uses one source. All roles accept a WAV path relative to
+  the project file. WAV input must be 48 kHz, 16-bit mono PCM.
+- Music and effects also accept a sine tone. Defaults are 440 Hz, 1 second,
+  volume 0.3 (range 0–1) and a 0.05 second fade at each end.
+- Narration accepts text in `english` (default), `hindi` or `bengali`.
+  Speed ranges from 80–250 words per minute (default 150) and pitch
+  from 0–99 (default 50). Use a recorded WAV to bypass speech synthesis.
+- Start times are seconds from the beginning of the final video, including
+  scene overlaps. Start defaults to 0 and gain to 1 (range 0–2).
+  The mixer pads gaps with silence, trims excess and scales peaks to fit PCM.
+  Audio projects support up to 300 seconds after overlaps.
+- Ducking defaults to the values above. Every 20 ms the mixer checks
+  narration RMS against the threshold relative to full scale. Music fades
+  toward the duck gain during speech and recovers during pauses. Attack and
+  release are time constants in seconds. Set `"ducking": false` to disable.
+- Cached renders rebuild the soundtrack and reuse unchanged visual segments.
+  FFmpeg copies video and encodes mono AAC. FFprobe checks exact video
+  duration and frame count, allowing one AAC frame of audio duration drift.

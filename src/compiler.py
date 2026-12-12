@@ -2,6 +2,8 @@
 import json
 import math
 import shutil
+import uuid
+import time
 
 from pathlib import Path
 from fractions import Fraction
@@ -29,10 +31,10 @@ class ProjectCompiler:
         )
 
         self.summary = validate_project(
-            self.project
+            self.project, self.path.parent
         )
 
-        self.timeline = plan_timeline(self.project)
+        self.timeline = plan_timeline(self.project, self.path.parent)
 
         self.summary.update({
             "frames": self.timeline["frames"],
@@ -157,7 +159,28 @@ class ProjectCompiler:
         return checks
 
 
+    def _publish(self, temporary, final):
+        report = {"verification": self.verify(temporary)}
+        if "audio" in self.project:
+            from audio_timeline import render_audio
+            from muxer import mux_audio
+
+            # Transition overlap ke baad bachi hui duration hi use karo.
+            wav = temporary.with_suffix(".wav")
+            render_audio(self.project["audio"], self.path.parent,
+                         self.timeline["duration"], wav)
+            report["audio"] = mux_audio(temporary, wav, final)
+        else:
+            pending = final.with_name(f"{final.stem}.{uuid.uuid4().hex}.pending.mp4")
+            try:
+                shutil.copy2(temporary, pending)
+                pending.replace(final)
+            finally:
+                pending.unlink(missing_ok=True)
+        return report
+
     def render(self, output_dir):
+        started = time.perf_counter()
 
         output_dir = Path(output_dir)
 
@@ -195,20 +218,11 @@ class ProjectCompiler:
                 video.cancel()
                 raise
 
-            checks = self.verify(temporary)
+            report.update(self._publish(temporary, final))
 
-            pending = final.with_name(
-                final.stem + ".pending.mp4"
-            )
-
-            try:
-                shutil.copy2(temporary, pending)
-                pending.replace(final)
-            finally:
-                pending.unlink(missing_ok=True)
-
+        report["size_kb"] = round(final.stat().st_size / 1024, 2)
+        report["render_seconds"] = round(time.perf_counter() - started, 2)
         report["output"] = str(final)
-        report["verification"] = checks
         report["status"] = "PASS"
 
         report_path = final.with_suffix(".report.json")
@@ -223,8 +237,6 @@ class ProjectCompiler:
 
     def render_cached(self, output_dir, cache_dir):
 
-        import time
-        import uuid
         import subprocess
 
         from cache import SceneCache
@@ -398,22 +410,7 @@ class ProjectCompiler:
                 str(temporary)
             ], check=True)
 
-            checks = self.verify(temporary)
-
-            pending = final.with_name(
-                final.stem
-                + "." + uuid.uuid4().hex
-                + ".pending.mp4"
-            )
-
-            try:
-
-                shutil.copy2(temporary, pending)
-                pending.replace(final)
-
-            finally:
-
-                pending.unlink(missing_ok=True)
+            publication = self._publish(temporary, final)
 
         report = {
             "status": "PASS",
@@ -425,7 +422,7 @@ class ProjectCompiler:
             "render_seconds": round(
                 time.perf_counter()-started, 2
             ),
-            "verification": checks,
+            **publication,
             "cache": cache.info(),
             "scenes": details
         }

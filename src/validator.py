@@ -22,7 +22,7 @@ def is_number(value):
     )
 
 
-def validate_project(project):
+def validate_project(project, directory=Path(".")):
 
     errors = []
 
@@ -202,6 +202,11 @@ def validate_project(project):
             "Project validation failed:\n"
             + "\n".join(errors)
         )
+
+    if "audio" in project:
+        from audio_timeline import validate_audio
+
+        validate_audio(project["audio"], Path(directory))
 
     return {
         "valid": True,

@@ -1,0 +1,41 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Orbit | A breathing timer",
+    "width": 640, "height": 360, "fps": 24,
+    "output": "orbit.mp4"
+  },
+  "brand": {
+    "background": "#101729", "foreground": "#F5EEDD", "accent": "#7CE4CA"
+  },
+  "scenes": [
+    {
+      "id": "dawn", "template": "cinematic_title", "duration": 3.5,
+      "title": "ORBIT", "subtitle": "A breathing timer",
+      "transition": {"type": "dissolve", "duration": 0.5}
+    },
+    {
+      "id": "breath", "template": "kinetic_text", "duration": 4.5,
+      "words": ["INHALE", "EXHALE"],
+      "transition": {"type": "fade_black", "duration": 0.5}
+    },
+    {
+      "id": "close", "template": "cinematic_title", "duration": 3,
+      "title": "Find your rhythm", "subtitle": "ORBIT   /   One breath at a time"
+    }
+  ],
+  "audio": {
+    "ducking": {"duck_gain": 0.32, "attack": 0.045, "release": 0.4},
+    "tracks": [
+      {"role": "music", "tone": {"frequency": 146.83, "duration": 10, "volume": 0.065, "fade": 1}},
+      {"role": "music", "start": 0.5, "tone": {"frequency": 220, "duration": 9.5, "volume": 0.045, "fade": 1}},
+      {"role": "music", "start": 2.5, "tone": {"frequency": 293.66, "duration": 3, "volume": 0.045, "fade": 1}},
+      {"role": "music", "start": 5, "tone": {"frequency": 329.63, "duration": 2.5, "volume": 0.045, "fade": 1}},
+      {"role": "music", "start": 7, "tone": {"frequency": 369.99, "duration": 3, "volume": 0.045, "fade": 1}},
+      {"role": "narration", "start": 0.65, "text": "Take a moment with Orbit.", "speed": 140, "pitch": 40},
+      {"role": "sfx", "start": 3.25, "tone": {"frequency": 880, "duration": 0.65, "volume": 0.07, "fade": 0.3}},
+      {"role": "sfx", "start": 5.25, "tone": {"frequency": 587.33, "duration": 0.8, "volume": 0.07, "fade": 0.38}},
+      {"role": "narration", "start": 7.6, "text": "Find your rhythm.", "speed": 130, "pitch": 40}
+    ]
+  }
+}

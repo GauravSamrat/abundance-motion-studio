@@ -5,9 +5,9 @@ from transitions import TRANSITIONS
 from validator import validate_project
 
 
-def plan_timeline(project):
+def plan_timeline(project, directory="."):
 
-    validate_project(project)
+    validate_project(project, directory)
 
     scenes = project["scenes"]
     fps = project["project"]["fps"]
@@ -92,6 +92,8 @@ def plan_timeline(project):
             })
 
     total = sum(s["frames"] for s in segments)
+    if "audio" in project and total > 300 * fps:
+        raise ValueError("Audio timeline exceeds 300 seconds")
 
     return {
         "segments": segments,

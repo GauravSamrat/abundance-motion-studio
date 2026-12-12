@@ -1,5 +1,7 @@
 
 import argparse
+import subprocess
+import sys
 import json
 
 from pathlib import Path
@@ -8,7 +10,7 @@ from templates import TEMPLATES
 from cache import SceneCache
 
 
-VERSION = "0.3.0"
+VERSION = "0.4.0"
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
@@ -173,4 +175,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (ValueError, RuntimeError, OSError, subprocess.SubprocessError) as exc:
+        sys.exit(f"AMS error: {exc}")

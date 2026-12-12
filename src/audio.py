@@ -12,7 +12,11 @@ from pathlib import Path
 SAMPLE_RATE = 48000
 
 
-def generate_tone(
+def finite(value):
+    return type(value) in (int, float) and -sys.float_info.max <= value <= sys.float_info.max
+
+
+def validate_tone(
     frequency=440,
     duration=1,
     volume=0.3,
@@ -20,16 +24,16 @@ def generate_tone(
 ):
 
     # Galat inputs ko pehle hi reject karna zaroori hai.
-    if not 0 < frequency < SAMPLE_RATE / 2:
+    if not finite(frequency) or not 0 < frequency < SAMPLE_RATE / 2:
         raise ValueError("Invalid frequency")
 
-    if not 0 < duration <= 300:
+    if not finite(duration) or not 0 < duration <= 300:
         raise ValueError("Invalid duration")
 
-    if not 0 <= volume <= 1:
+    if not finite(volume) or not 0 <= volume <= 1:
         raise ValueError("Invalid volume")
 
-    if fade < 0:
+    if not finite(fade) or fade < 0:
         raise ValueError("Invalid fade")
 
     # Total samples = duration multiplied by sample rate.
@@ -38,9 +42,15 @@ def generate_tone(
     if count < 1:
         raise ValueError("Duration too short")
 
+    return count
+
+
+def generate_tone(frequency=440, duration=1, volume=0.3, fade=0.05):
+    count = validate_tone(frequency, duration, volume, fade)
+
     # Fade ko sound ki aadhi duration se zyada nahi hone denge.
     fade_samples = min(
-        round(fade * SAMPLE_RATE),
+        round(min(fade, duration) * SAMPLE_RATE),
         count // 2
     )
 
@@ -109,26 +119,27 @@ def save_wav(samples, output):
     }
 
 
-def load_wav(path):
+def load_wav(path, max_samples=None):
 
     # WAV file se existing audio samples read karo.
     # Abhi sirf mono, 16-bit, 48000 Hz audio support karenge.
 
-    with wave.open(str(path), "rb") as audio:
+    samples = array("h")
+    try:
+        with wave.open(str(path), "rb") as audio:
+            if (audio.getnchannels() != 1 or audio.getsampwidth() != 2
+                    or audio.getframerate() != SAMPLE_RATE
+                    or audio.getcomptype() != "NONE"):
+                raise ValueError("Expected 48 kHz mono 16-bit PCM WAV")
 
-        if (
-            audio.getnchannels() != 1
-            or audio.getsampwidth() != 2
-            or audio.getframerate() != SAMPLE_RATE
-            or audio.getcomptype() != "NONE"
-        ):
-            raise ValueError("Unsupported WAV format")
-
-        samples = array("h")
-
-        samples.frombytes(
-            audio.readframes(audio.getnframes())
-        )
+            count = audio.getnframes()
+            if max_samples is not None:
+                count = min(count, max_samples)
+            samples.frombytes(audio.readframes(count))
+            if len(samples) != count:
+                raise ValueError("Truncated WAV")
+    except (EOFError, wave.Error) as exc:
+        raise ValueError(f"Invalid WAV: {path}") from exc
 
     # Computer ka byte order alag ho sakta hai.
     if sys.byteorder != "little":
@@ -137,12 +148,12 @@ def load_wav(path):
     return samples
 
 
-def mix_tracks(tracks, duration):
+def mix_float(tracks, duration):
 
     # Final soundtrack ki length pehle decide karenge.
     # Duration ko limit karna RAM usage control karta hai.
 
-    if not 0 < duration <= 300:
+    if not finite(duration) or not 0 < duration <= 300:
         raise ValueError("Invalid mix duration")
 
     count = round(duration * SAMPLE_RATE)
@@ -163,11 +174,14 @@ def mix_tracks(tracks, duration):
         # Start batata hai audio kab shuru hogi.
         # Gain batata hai audio kitni loud hogi.
 
-        if not math.isfinite(start) or start < 0:
+        if not finite(start) or start < 0:
             raise ValueError("Invalid track start")
 
-        if not math.isfinite(gain) or not 0 <= gain <= 2:
+        if not finite(gain) or not 0 <= gain <= 2:
             raise ValueError("Invalid gain")
+
+        if start >= duration:
+            continue
 
         offset = round(start * SAMPLE_RATE)
 
@@ -179,6 +193,12 @@ def mix_tracks(tracks, duration):
 
             # Same time par chal rahi waves ko add karo.
             mixed[offset + i] += samples[i] * gain
+
+    return mixed
+
+
+def mix_tracks(tracks, duration):
+    mixed = mix_float(tracks, duration)
 
     # Multiple loud sounds add hone se clipping ho sakti hai.
     # Peak check karke zarurat padne par volume kam karenge.
@@ -200,31 +220,36 @@ def mix_tracks(tracks, duration):
     )
 
 
-def duck_music(
-    music,
-    narration,
+def validate_ducking(
     duck_gain=0.25,
     threshold=0.015,
     attack=0.08,
     release=0.35
 ):
     # Invalid settings ko reject karo.
-    if not 0 <= duck_gain <= 1:
+    if not finite(duck_gain) or not 0 <= duck_gain <= 1:
         raise ValueError("Invalid duck gain")
 
-    if not 0 < threshold <= 1:
+    if not finite(threshold) or not 0 < threshold <= 1:
         raise ValueError("Invalid threshold")
 
     if not all(
-        math.isfinite(v) and v > 0
+        finite(v) and v > 0
         for v in [attack, release]
     ):
         raise ValueError("Invalid attack or release")
 
+
+def duck_music(music, narration, duck_gain=0.25, threshold=0.015,
+               attack=0.08, release=0.35):
+    validate_ducking(duck_gain, threshold, attack, release)
+
     # Har 20 milliseconds mein speech ki energy check karo.
     block_size = round(SAMPLE_RATE * 0.02)
 
-    result = array("h")
+    # Float mix ko final output tak round nahi karna hai.
+    floating = getattr(music, "typecode", None) == "f"
+    result = array("f" if floating else "h")
     current_gain = 1.0
 
     for start in range(0, len(music), block_size):
@@ -262,7 +287,8 @@ def duck_music(
                 next_gain - current_gain
             ) * p
 
-            result.append(round(music[start + i] * gain))
+            sample = music[start + i] * gain
+            result.append(sample if floating else round(sample))
 
         current_gain = next_gain
 

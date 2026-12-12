@@ -1,8 +1,6 @@
 
 import subprocess
-import shutil
 import tempfile
-import uuid
 
 from pathlib import Path
 from fractions import Fraction
@@ -53,7 +51,7 @@ def mux_audio(video_path, audio_path, output):
 
     output.parent.mkdir(parents=True, exist_ok=True)
 
-    with tempfile.TemporaryDirectory() as temp:
+    with tempfile.TemporaryDirectory(dir=output.parent) as temp:
 
         temporary = Path(temp) / "final.mp4"
 
@@ -123,13 +121,14 @@ def mux_audio(video_path, audio_path, output):
                 == Fraction(original["avg_frame_rate"])
             ),
             "audio_codec": audio["codec_name"] == "aac",
+            "mono": audio["channels"] == 1,
             "sample_rate": int(audio["sample_rate"]) == SAMPLE_RATE,
 
             # AAC encoding mein minor timing difference
-            # possible hai. Maximum 50 ms tolerance rakho.
+            # possible hai. Ek AAC frame tak ka farq chalega.
             "audio_sync": abs(
                 float(audio_duration - duration)
-            ) <= 0.05,
+            ) <= 1024 / SAMPLE_RATE,
 
             "audio_start": abs(
                 float(audio["start_time"])
@@ -139,17 +138,8 @@ def mux_audio(video_path, audio_path, output):
         if not all(checks.values()):
             raise RuntimeError(f"Verification failed: {checks}")
 
-        # Pehle pending file banao.
-        # Successful copy ke baad hi final output replace karo.
-        pending = output.with_name(
-            output.stem + "." + uuid.uuid4().hex + ".pending.mp4"
-        )
-
-        try:
-            shutil.copy2(temporary, pending)
-            pending.replace(output)
-        finally:
-            pending.unlink(missing_ok=True)
+        # Same filesystem par verified file atomically publish karo.
+        temporary.replace(output)
 
     return {
         "status": "PASS",

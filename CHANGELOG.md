@@ -1,4 +1,13 @@
-# Changelog\n
+# Changelog
+
+## v0.4.0 - Audio & Narration Engine
+
+- Added optional USS audio tracks for WAV files, sine tones and offline
+  English, Hindi and Bengali narration through eSpeak NG.
+- Added timed mixing, peak protection and automatic narration ducking.
+- Integrated verified AAC muxing with cached and full rendering.
+- Added the Orbit showcase and audio unit and integration tests.
+
 ## v0.3.0 - Cinematic Transitions
 
 - Six cinematic transition effects
