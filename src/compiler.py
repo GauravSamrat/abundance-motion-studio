@@ -221,3 +221,198 @@ class ProjectCompiler:
         )
 
         return report
+
+
+    def render_cached(self, output_dir, cache_dir):
+
+        import time
+        import uuid
+        import subprocess
+
+        from cache import SceneCache
+        from templates import load_image
+
+        started = time.perf_counter()
+
+        output_dir = Path(output_dir)
+
+        output_dir.mkdir(
+            parents=True, exist_ok=True
+        )
+
+        cache = SceneCache(cache_dir)
+
+        final = output_dir / self.settings["output"]
+
+        hits = 0
+        misses = 0
+        clips = []
+        details = []
+
+        fps = self.settings["fps"]
+        width = self.ctx["width"]
+        height = self.ctx["height"]
+
+        # Avoid stale images after an asset changes
+        load_image.cache_clear()
+
+        with TemporaryDirectory(prefix="ams_cache_") as temp:
+
+            temp = Path(temp)
+
+            for index, scene in enumerate(
+                self.project["scenes"]
+            ):
+
+                frames = round(
+                    scene["duration"] * fps
+                )
+
+                key = cache.fingerprint(
+                    scene, self.ctx, fps
+                )
+
+                clip = cache.lookup(
+                    key, width, height,
+                    fps, frames
+                )
+
+                if clip is not None:
+
+                    print("CACHE HIT:", scene["id"])
+                    hits += 1
+                    status = "HIT"
+
+                else:
+
+                    print("CACHE MISS:", scene["id"])
+                    misses += 1
+                    status = "MISS"
+
+                    scene_output = (
+                        temp / f"render_{index}.mp4"
+                    )
+
+                    video = VideoEncoder(
+                        scene_output,
+                        width=width,
+                        height=height,
+                        fps=fps,
+                        threads=2
+                    )
+
+                    renderer = TEMPLATES[
+                        scene["template"]
+                    ]
+
+                    try:
+
+                        video.start()
+
+                        for frame in range(frames):
+
+                            image = renderer(
+                                scene,
+                                frame/fps,
+                                self.ctx
+                            )
+
+                            video.write(image)
+
+                        video.finish()
+
+                    except BaseException:
+
+                        video.cancel()
+                        raise
+
+                    if not cache.valid_clip(
+                        scene_output,
+                        width, height,
+                        fps, frames
+                    ):
+                        raise RuntimeError(
+                            "Invalid scene render"
+                        )
+
+                    clip = cache.store(
+                        key, scene_output
+                    )
+
+                # Copy to temporary local storage
+                local_clip = temp / f"scene_{index:04d}.mp4"
+
+                shutil.copy2(clip, local_clip)
+
+                clips.append(local_clip.name)
+
+                details.append({
+                    "scene": scene["id"],
+                    "status": status,
+                    "frames": frames,
+                    "fingerprint": key
+                })
+
+            # FFmpeg concat manifest
+
+            manifest = temp / "concat.txt"
+
+            manifest.write_text(
+                "\n".join(
+                    f"file '{name}'"
+                    for name in clips
+                ) + "\n",
+                encoding="utf-8"
+            )
+
+            temporary = temp / "assembled.mp4"
+
+            subprocess.run([
+                "ffmpeg", "-y",
+                "-loglevel", "error",
+                "-f", "concat",
+                "-safe", "1",
+                "-i", str(manifest),
+                "-c", "copy",
+                "-movflags", "+faststart",
+                str(temporary)
+            ], check=True)
+
+            checks = self.verify(temporary)
+
+            pending = final.with_name(
+                final.stem
+                + "." + uuid.uuid4().hex
+                + ".pending.mp4"
+            )
+
+            try:
+
+                shutil.copy2(temporary, pending)
+                pending.replace(final)
+
+            finally:
+
+                pending.unlink(missing_ok=True)
+
+        report = {
+            "status": "PASS",
+            "output": str(final),
+            "frames": self.summary["frames"],
+            "duration": self.summary["duration"],
+            "cache_hits": hits,
+            "cache_misses": misses,
+            "render_seconds": round(
+                time.perf_counter()-started, 2
+            ),
+            "verification": checks,
+            "cache": cache.info(),
+            "scenes": details
+        }
+
+        final.with_suffix(".report.json").write_text(
+            json.dumps(report, indent=4),
+            encoding="utf-8"
+        )
+
+        return report

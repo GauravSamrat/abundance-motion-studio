@@ -1,0 +1,60 @@
+# Changelog
+
+## v0.2.0 - Intelligent Caching
+
+Released: 2026-12-12
+
+### Added
+
+- SHA-256 scene fingerprinting
+- Incremental scene rendering
+- Persistent scene cache
+- Asset content fingerprinting
+- Engine and environment fingerprinting
+- Cached clip checksum verification
+- Corrupted cache recovery
+- FFmpeg stream-copy assembly
+- Configurable cache storage limit
+- Manual and automatic cache cleanup
+- Permanent regression test suite
+- CLI version command
+- Full rendering fallback
+
+### Benchmark
+
+Test project:
+- Resolution: 640x360
+- Frame rate: 24 FPS
+- Scenes: 6
+- Frames: 432
+- Duration: 18 seconds
+
+| Metric | Result |
+|---|---|
+| Cold cache | 9.03 seconds |
+| Warm cache | 1.42 seconds |
+| Speedup | 6.36x |
+| Time saved | 84.27% |
+| Cache hit rate | 100% |
+| Cache storage | 0.098 MB |
+
+Results are specific to the tested project and runtime.
+
+### Current Limitations
+
+- Sequential CPU rendering
+- Oldest-file-first cache eviction
+- Cache limit enforced after successful CLI rendering
+- No concurrent cache locking
+- No audio or scene transitions yet
+
+## v0.1.0 - Foundation
+
+- Python rendering engine
+- Pillow graphics engine
+- FFmpeg video encoder
+- Six animation templates
+- JSON project specification
+- Project validation
+- Preview generation
+- MP4 export and verification

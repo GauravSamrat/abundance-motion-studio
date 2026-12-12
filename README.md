@@ -65,3 +65,41 @@ layout, transitions, security hardening and visual
 editing are planned, not yet implemented.
 
 Developed under Abundance.
+
+
+## Intelligent Caching - v0.2.0
+
+Scene caching is enabled by default.
+
+```bash
+python src/engine.py render projects/creative_showcase.json
+```
+
+Render without cache:
+
+```bash
+python src/engine.py render projects/creative_showcase.json --no-cache
+```
+
+Inspect cache:
+
+```bash
+python src/engine.py cache-info
+```
+
+Clean cache:
+
+```bash
+python src/engine.py cache-prune --cache-limit-mb 100
+```
+
+Run regression tests:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Measured benchmark: 6.36x speedup on the
+18-second Creative Showcase project.
+
+See CHANGELOG.md for release details.

@@ -5,12 +5,24 @@ import json
 from pathlib import Path
 from compiler import ProjectCompiler
 from templates import TEMPLATES
+from cache import SceneCache
+
+
+VERSION = "0.2.0"
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
 
 
 def main():
 
     parser = argparse.ArgumentParser(
-        description="Abundance Motion Studio v0.1"
+        description=f"Abundance Motion Studio v{VERSION}"
+    )
+
+    parser.add_argument(
+        "--version",
+        action="version",
+        version=f"Abundance Motion Studio {VERSION}"
     )
 
     parser.add_argument(
@@ -20,25 +32,71 @@ def main():
             "info",
             "preview",
             "render",
-            "templates"
+            "templates",
+            "cache-info",
+            "cache-prune"
         ]
     )
 
     parser.add_argument(
-        "project", nargs="?"
+        "project",
+        nargs="?"
     )
 
     parser.add_argument(
         "--output",
-        default="output"
+        default=str(ROOT_DIR / "output")
+    )
+
+    parser.add_argument(
+        "--cache-dir",
+        default=str(ROOT_DIR / "cache" / "scenes")
+    )
+
+    parser.add_argument(
+        "--no-cache",
+        action="store_true",
+        help="Render the entire project without cache"
+    )
+
+    parser.add_argument(
+        "--cache-limit-mb",
+        type=int,
+        default=500,
+        help="Maximum scene cache size in MB"
     )
 
     args = parser.parse_args()
+
+    if args.cache_limit_mb < 0:
+        parser.error("Cache limit cannot be negative")
 
     if args.command == "templates":
 
         for name in TEMPLATES:
             print(name)
+
+        return
+
+    if args.command == "cache-prune":
+
+        cache = SceneCache(args.cache_dir)
+
+        print(json.dumps(
+            cache.prune(args.cache_limit_mb),
+            indent=4
+        ))
+
+        return
+
+    if args.command == "cache-info":
+
+        cache = SceneCache(args.cache_dir)
+
+        print(json.dumps(
+            cache.info(),
+            indent=4
+        ))
 
         return
 
@@ -48,12 +106,19 @@ def main():
     studio = ProjectCompiler(args.project)
 
     if args.command == "validate":
+
         print("Project valid")
-        print(studio.summary)
+
+        print(json.dumps(
+            studio.summary,
+            indent=4
+        ))
 
     elif args.command == "info":
+
         print(json.dumps(
-            studio.info(), indent=4
+            studio.info(),
+            indent=4
         ))
 
     elif args.command == "preview":
@@ -66,9 +131,45 @@ def main():
 
     elif args.command == "render":
 
-        report = studio.render(args.output)
+        if args.no_cache:
 
-        print(json.dumps(report, indent=4))
+            print("MODE: Full rendering")
+
+            report = studio.render(
+                args.output
+            )
+
+        else:
+
+            print("MODE: Intelligent caching")
+
+            report = studio.render_cached(
+                args.output,
+                args.cache_dir
+            )
+
+            cache = SceneCache(args.cache_dir)
+
+            report["cache_cleanup"] = cache.prune(
+                args.cache_limit_mb
+            )
+
+            report["cache"] = cache.info()
+
+            report_path = (
+                Path(args.output)
+                / studio.settings["output"]
+            ).with_suffix(".report.json")
+
+            report_path.write_text(
+                json.dumps(report, indent=4),
+                encoding="utf-8"
+            )
+
+        print(json.dumps(
+            report,
+            indent=4
+        ))
 
 
 if __name__ == "__main__":
