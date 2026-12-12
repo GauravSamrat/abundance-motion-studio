@@ -68,6 +68,69 @@ class CreativeTests(unittest.TestCase):
         self.assertEqual(original["close"], changed["close"])
         self.assertNotEqual(changed, self.plan("final"))
 
+
+    def test_cinematic_controls_change_only_the_dependent_plate(self):
+        from cinematic import CAMERAS
+
+        original = self.plan()
+        self.shot["lighting"] = "sunset"
+        lit = self.plan()
+        self.assertNotEqual(original["dawn"]["samples"], lit["dawn"]["samples"])
+        self.assertEqual(original["close"], lit["close"])
+        camera = next(entity for entity in self.story["creative"]["entities"]
+                      if entity["id"] == self.shot["camera"])
+        for preset in CAMERAS.keys() - {"over-the-shoulder"}:
+            with self.subTest(preset=preset), patch.dict(camera, {"preset": preset, "aperture": 5.6}):
+                plan = propose(self.story)["shots"]
+                self.assertEqual(plan["dawn"]["framing"]["preset"], preset)
+                self.assertNotEqual(plan["dawn"]["samples"], lit["dawn"]["samples"])
+
+        with patch.dict(camera, {"preset": "slow-push-in"}):
+            frames = self.shot["action"]["frames"]
+            first = self.plan()["dawn"]["samples"]
+            self.shot["action"]["frames"] = frames[:-1]
+            second = self.plan()["dawn"]["samples"]
+            self.assertNotEqual(first[0]["key"], second[0]["key"])
+            self.assertNotEqual(first[1]["key"], second[1]["key"])
+
+    def test_cinematic_quality_controls_and_validation(self):
+        self.story["creative"]["quality"] = {"size": [720, 400], "seconds": 120}
+        planned = propose(self.story, "cinematic")
+        self.assertEqual(planned["options"]["size"], [720, 400])
+        self.assertGreater(planned["options"]["samples"], 32)
+        self.story["creative"]["quality"]["seconds"] = 180
+        self.assertEqual(planned["shots"], propose(self.story, "cinematic")["shots"])
+        self.story["creative"]["quality"]["samples"] = 48
+        self.assertNotEqual(planned["shots"], propose(self.story, "cinematic")["shots"])
+        with patch.dict(self.story["creative"]["quality"], {"adaptive": "false"}), self.assertRaises(ValueError):
+            propose(self.story)
+        camera = next(entity for entity in self.story["creative"]["entities"]
+                      if entity["id"] == self.shot["camera"])
+        for controls in ({"target": "actor"}, {"preset": "medium", "target": "pair"},
+                         {"preset": "medium", "aperture": float("nan")}, {"preset": "unknown"}):
+            with self.subTest(controls=controls), patch.dict(camera, controls), self.assertRaises(ValueError):
+                propose(self.story)
+
+    def test_elevation_rekeys_and_balanced_preserves_explicit_overrides(self):
+        self.shot["lighting"] = "trail-sunset"
+        camera = next(entity for entity in self.story["creative"]["entities"]
+                      if entity["id"] == self.shot["camera"])
+        camera.update(preset="medium", azimuth=126, elevation=3)
+        low = propose(self.story, "balanced")
+        self.assertEqual(low["shots"]["dawn"]["framing"]["elevation"], 3)
+        self.assertTrue(low["options"]["guided_denoise"])
+        self.assertEqual(low["options"]["size"], [640, 360])
+        self.assertEqual(low["options"]["seconds"], 60)
+        with patch.dict(camera, {"elevation": 9}):
+            high = propose(self.story, "balanced")
+            self.assertNotEqual(low["shots"]["dawn"]["samples"], high["shots"]["dawn"]["samples"])
+        with patch.dict(camera, {"elevation": -6}), self.assertRaises(ValueError):
+            propose(self.story)
+        self.story["creative"]["quality"] = {"samples": 32, "threshold": .055, "denoise": False}
+        override = propose(self.story, "balanced")["options"]
+        self.assertEqual((override["samples"], override["threshold"], override["denoise"]),
+                         (32, .055, False))
+
     def test_hardware_limits(self):
         low = profile("draft", 1280, 720, (1, 0))
         self.assertEqual((low["threads"], low["size"]), (1, [320, 180]))
@@ -97,6 +160,7 @@ class CreativeTests(unittest.TestCase):
                 Image.new("RGB", job["size"], "orange").save(item["output"])
             return {}
         execute.side_effect = draw
+        self.story["creative"].setdefault("quality", {})["device"] = "cpu"
         with tempfile.TemporaryDirectory() as directory:
             first = Plates(self.story, "draft", directory)
             first.load(self.scene, 0)

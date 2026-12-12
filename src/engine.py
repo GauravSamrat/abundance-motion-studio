@@ -5,6 +5,7 @@ import sys
 import json
 
 from pathlib import Path
+from cinematic import PROFILES
 from compiler import ProjectCompiler
 from templates import TEMPLATES
 from cache import SceneCache
@@ -68,7 +69,7 @@ def main():
         help="Maximum scene cache size in MB"
     )
 
-    parser.add_argument("--profile", choices=("draft", "final"), default="draft",
+    parser.add_argument("--profile", choices=PROFILES, default="draft",
                         help="Cycles quality for creative shots")
     args = parser.parse_args()
 

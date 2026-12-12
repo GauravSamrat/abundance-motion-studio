@@ -8,7 +8,7 @@ import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from compiler import ProjectCompiler
-from plate_adapter import ROOT, Plates, execute
+from plate_adapter import ROOT, Plates, execute, profile
 from inspect_asset import inspect_binary
 from PIL import Image, ImageFilter
 
@@ -27,7 +27,7 @@ if __name__ == "__main__":
     sample, = entry["samples"]
     image = directory / "encounter.png"
     glb = directory / "encounter.glb"
-    job = dict(plates.options, actor=entry["actor"], camera=entry["camera"],
+    job = dict(profile("final", 480, 270), actor=entry["actor"], camera=entry["camera"],
                items=[dict(sample, output=str(image))], export=str(glb))
     job.update(size=[480, 270], samples=12)
     if args.verify:

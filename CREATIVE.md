@@ -28,7 +28,7 @@ For isolated verification, copy the tracked source, project data and `assets/` i
 * Cache a PNG by baked scene digest, frame, camera binding, visibility, renderer identity and resolved profile. Validate PNG content against its sidecar on disk and regenerate a corrupt entry. The existing clip fingerprint adds the ordered plate keys to the scene, timing, graphics and brand inputs. A title edit changes only its clip and adjoining transitions. A narration edit can reuse all clips. A cache hit can still perform a Blender version check and hash the blend. Neither operation renders frames.
 * --cache-limit-mb covers the existing MP4 cache only. The new plates and speech subdirectories have separate lifetimes and currently no automatic eviction. For this proof the combined cache was 1.2 MiB, including 680 KiB allocated to plates. Keep project-specific cache directories. The current adapter assumes one writer per project and a self-contained packed scene. Rebuild the scene when an upstream character or generator changes. External linked dependencies are not automatically tracked.
 
-## Measured results
+## v0.5 measured results
 
 The CPU Codespace exposed two CPUs and 7.8 GiB RAM. The suite passed 52 tests with no skips in 22.503 s. All local evidence below is ignored by Git.
 
@@ -53,9 +53,9 @@ Reproduce with `WORLD_DIR=$(python -c 'import json; print("output/worlds/" + jso
 | FFmpeg hqdn3d spatial pass on fixed PNG | 0.116 | 0.116 | 0.069 | 53.57 | 37140 | 22.27 |
 | Pillow 3×3 median pass on fixed PNG | 0.027 | 0.027 | 0.027 | 21.63 | 26124 | 23.94 |
 
-Compare adaptive to the first fixed render, and persistent to the second fixed render. Their decoded pixels were identical on this fixture. One pair is insufficient to justify enabling persistent data globally. Neither setting is enabled by default. Filter rows measure postprocessing only, including PNG I/O. Linux RSS is the largest child for subprocesses, or the Python worker for the median filter. These are not simultaneous memory totals. OpenImageDenoise is absent from this build and was not benchmarked. The median pass improved this local metric but can soften edges, so it is confined to drafts.
+Compare adaptive to the first fixed render, and persistent to the second fixed render. Their decoded pixels were identical on this fixture. One pair is insufficient to justify enabling persistent data globally. Neither setting is enabled by default. Filter rows measure postprocessing only, including PNG I/O. Linux RSS is the largest child for subprocesses, or the Python worker for the median filter. These are not simultaneous memory totals. OpenImageDenoise is absent from this build and was not benchmarked. The median pass improved this local metric and softened edges. v0.5 used it for Draft.
 
-### Profile policy and limits
+### v0.5 profile policy and limits
 
 The CPU adapter considers affinity, cgroup v2 quota, host memory and cgroup memory limits. Unknown RAM, at most two CPUs or less than 10 GiB selects conservative settings. Draft caps the long edge at 320 pixels, uses 4 samples, two threads at most and a median pass. Final uses requested dimensions, 16 samples and no filter. Both retain project output dimensions and the requested frame list. Larger hosts are configured for a 640-pixel draft cap, 8/32 samples and up to four threads. Those larger-host settings, Windows and GPU workers remain unmeasured policies.
 
@@ -71,4 +71,4 @@ The [GSAP Standard License](https://gsap.com/community/standard-license/) permit
 
 The generated manifest records exact output hashes and the source inputs for the build. Scene files use Blender-relative render paths, so the generated registration does not depend on the checkout's absolute path. Existing manually produced `output/valley-*` folders remain untouched and are not used by the build.
 
-Next milestone: measure several representative camera angles before changing the draft policy. Keep final jobs bounded until the worker can split them by measured cost.
+For current controls, defaults and a new benchmark, see [Cinematic Quality Foundation](CINEMATIC.md).

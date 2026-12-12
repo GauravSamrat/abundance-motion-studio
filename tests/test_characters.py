@@ -72,6 +72,8 @@ class CharacterTests(unittest.TestCase):
 
             fox = story("valley_story.json")
             mage = story("encounter.json")
+            for project in (fox, mage):
+                project["creative"].setdefault("quality", {})["device"] = "cpu"
             self.assertEqual(count(fox), 3)
             self.assertEqual(count(mage), 1)
             fox["scenes"][0]["title"] = "Different"

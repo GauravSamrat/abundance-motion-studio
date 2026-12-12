@@ -7,6 +7,8 @@ and motion graphics engine.
 See the [foundation setup and verification report](STABILIZATION.md) for tested environments and preview instructions.
 See the [creative compiler and resource benchmarks](CREATIVE.md) for the editable valley project and incremental rendering proof.
 See the [character catalog, viewer and encounter proof](CHARACTERS.md) for the current character workflow.
+See [Cinematic Quality Foundation](CINEMATIC.md) for camera, lighting and quality controls and the Mage and Fox stills.
+See [Portable GPU Rendering](GPU_RENDERING.md) for device selection and the notebook benchmark.
 
 
 ## Philosophy

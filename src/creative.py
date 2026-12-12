@@ -4,6 +4,7 @@ import re
 from cache import hash_data, hash_file
 
 from characters import ROOT, catalog, resolve_actor
+from cinematic import LIGHTING, MOTION_CAMERAS, validate_camera, validate_quality
 
 
 def fields(obj, required, optional=()):
@@ -18,7 +19,8 @@ def validate_creative(project):
     fields(project["project"], ("width", "height", "fps", "output"), ("name",))
     fields(project["brand"], ("background", "foreground", "accent"))
     extension = project["creative"]
-    fields(extension, ("version", "entities"))
+    fields(extension, ("version", "entities"), ("quality",))
+    validate_quality(extension.get("quality", {}))
     if type(extension["version"]) is not int or extension["version"] != 1:
         raise ValueError("Unsupported creative version")
     assets = catalog()
@@ -35,11 +37,12 @@ def validate_creative(project):
         raise ValueError("Expected entity and scene lists")
     entities = {}
     for entity in extension["entities"]:
-        fields(entity, ("id", "kind"), ("asset", "binding"))
+        fields(entity, ("id", "kind"), ("asset", "binding", "preset", "target", "aperture", "azimuth", "elevation"))
         register(entity["id"])
         kind = entity["kind"]
         if kind == "camera":
-            fields(entity, ("id", "kind", "binding"))
+            fields(entity, ("id", "kind", "binding"), ("preset", "target", "aperture", "azimuth", "elevation"))
+            validate_camera(entity)
             if not isinstance(entity["binding"], str):
                 raise ValueError("Unknown camera")
         else:
@@ -63,7 +66,9 @@ def validate_creative(project):
         if "transition" in scene:
             fields(scene["transition"], ("type", "duration"))
         shot = scene["shot"]
-        fields(shot, ("id", "environment", "camera", "state", "action"))
+        fields(shot, ("id", "environment", "camera", "state", "action"), ("lighting",))
+        if "lighting" in shot and shot["lighting"] not in LIGHTING:
+            raise ValueError("Unknown lighting preset")
         register(shot["id"])
         environment = assets[resolve(shot["environment"], "environment")["asset"]]
         state = shot["state"]
@@ -76,8 +81,14 @@ def validate_creative(project):
         fields(action, ("id", "type", "frames"))
         register(action["id"])
         frames = action["frames"]
-        _, (first, last) = resolve_actor(assets, environment, actor["asset"],
-                                         action["type"], camera["binding"])
+        binding, (first, last) = resolve_actor(assets, environment, actor["asset"],
+                                               action["type"], camera["binding"])
+        targets_companion = (camera.get("target") in ("pair", "companion")
+                             or camera.get("preset") == "over-the-shoulder")
+        if targets_companion and not binding.get("companion"):
+            raise ValueError("Camera requires an approved companion")
+        if camera.get("preset") == "over-the-shoulder" and "target" in camera:
+            raise ValueError("Over-the-shoulder looks from the actor toward the companion")
         if (not isinstance(frames, list) or not 1 <= len(frames) <= last - first + 1
                 or any(type(f) is not int or not first <= f <= last for f in frames)
                 or frames != sorted(set(frames))):
@@ -96,27 +107,44 @@ def compile_shots(project, settings, renderer):
     assets = catalog()
     entities = {e["id"]: e for e in project["creative"]["entities"]}
     plan = {}
+    pixel_settings = {key: value for key, value in settings.items() if key != "seconds"}
     for scene in project["scenes"]:
         shot = scene["shot"]
         asset_id = entities[shot["environment"]]["asset"]
         asset = assets[asset_id]
-        camera = entities[shot["camera"]]["binding"]
+        camera_entity = entities[shot["camera"]]
+        camera = camera_entity["binding"]
+        controls = {key: camera_entity[key] for key in ("preset", "target", "aperture", "azimuth", "elevation")
+                    if key in camera_entity}
+        look = {}
+        if controls:
+            look["framing"] = controls
+        if "lighting" in shot:
+            look["lighting"] = shot["lighting"]
+        frames = shot["action"]["frames"]
+        motion_frames = frames if controls.get("preset") in MOTION_CAMERAS else []
         actor_id = entities[shot["state"]["character"]]["asset"]
         actor, _ = resolve_actor(assets, asset, actor_id, shot["action"]["type"], camera)
         identity = renderer
         if isinstance(renderer, dict):
-            identity = [renderer["common"], renderer.get(actor["mode"])]
+            identity = [renderer["common"], renderer.get(actor["mode"]),
+                        *(renderer.get(key) for key in look)]
+        scene_digest = asset.get("sha256", asset.get("recipe_sha256"))
+        if not scene_digest:
+            raise ValueError("Environment has no registered source fingerprint")
         samples = []
-        for frame in shot["action"]["frames"]:
+        for frame in frames:
             item = dict(frame=frame, visible=shot["state"]["visible"])
-            scene_digest = asset.get("sha256", asset.get("recipe_sha256"))
-            if not scene_digest:
-                raise ValueError("Environment has no registered source fingerprint")
-            key = hash_data([2, identity, scene_digest, camera, actor, settings, item])
+            if controls.get("preset") == "slow-push-in":
+                item["progress"] = (frame - frames[0]) / max(1, frames[-1] - frames[0])
+            key = hash_data([3, identity, scene_digest, camera, actor, pixel_settings, look,
+                             motion_frames, item])
             samples.append(dict(key=key, **item))
+        if motion_frames:
+            look["motion_frames"] = motion_frames
         plan[scene["id"]] = dict(asset=asset_id, sha256=scene_digest,
                                  shot=shot["id"], camera=camera, action=shot["action"]["id"],
-                                 character=shot["state"]["character"], actor=actor, samples=samples)
+                                 character=shot["state"]["character"], actor=actor, samples=samples, **look)
     return plan
 
 

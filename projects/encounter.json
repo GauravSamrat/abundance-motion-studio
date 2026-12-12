@@ -28,7 +28,11 @@
       {
         "id": "tracker",
         "kind": "camera",
-        "binding": "encounter"
+        "binding": "encounter",
+        "preset": "medium",
+        "target": "pair",
+        "azimuth": 126,
+        "elevation": 3
       }
     ]
   },
@@ -42,6 +46,7 @@
         "id": "approach",
         "environment": "valley",
         "camera": "tracker",
+        "lighting": "trail-sunset",
         "state": {
           "character": "traveler",
           "visible": true
@@ -50,7 +55,7 @@
           "id": "first-steps",
           "type": "idle",
           "frames": [
-            10
+            12
           ]
         }
       }
