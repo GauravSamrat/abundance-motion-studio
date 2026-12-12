@@ -1,0 +1,67 @@
+# Abundance Motion Studio
+
+Version 0.1.0 — Foundation
+
+A local-first, lightweight computational filmmaking
+and motion graphics engine.
+
+## Philosophy
+
+- Intent-first creation
+- Declarative video specifications
+- Reusable creative templates
+- Deterministic frame rendering
+- Minimal hardware requirements
+- No mandatory paid AI APIs
+- Cloud and local execution
+
+## Current Features
+
+- Animation mathematics
+- 2D graphics engine
+- Direct frame streaming
+- FFmpeg MP4 encoding
+- Six creative templates
+- USS 0.1 JSON project format
+- Project validation
+- Contact sheet previews
+- Video metadata verification
+- Command line interface
+
+## Requirements
+
+- Python
+- Pillow
+- FFmpeg and FFprobe on PATH
+
+## Installation
+
+pip install -r requirements.txt
+
+## Usage
+
+List templates:
+
+    python src/engine.py templates
+
+Validate a project:
+
+    python src/engine.py validate projects/creative_showcase.json
+
+Preview a project:
+
+    python src/engine.py preview projects/creative_showcase.json
+
+Render a video:
+
+    python src/engine.py render projects/creative_showcase.json
+
+## Development Status
+
+Early working prototype.
+
+Advanced caching, audio, subtitles, multilingual
+layout, transitions, security hardening and visual
+editing are planned, not yet implemented.
+
+Developed under Abundance.
