@@ -21,3 +21,27 @@ Reviewed 2026-12-12. Links point to upstream code, documentation or license term
 1. Stay with installed Blender and the local fox. Store credits with exported scenes and test one GLB in a separate viewer.
 2. Pilot one licensed material, then one rig or speech cue mapping according to the next shot. Record download bytes, peak memory, time and output quality.
 3. Defer larger generators, simulation libraries and globe streaming until a shot needs them. Keep HTML motion graphics independent. The existing GSAP, browser, speech weights and voice data need their own distribution review before bundling.
+
+## Motion graphics and AI filmmaking candidates — 2026-12-13
+
+Research backlog only. All seven canonical upstream repositories were verified to exist via GitHub. No dependency installed, source copied, or render benchmark performed. Preserve the existing USS project format, deterministic renderer, scene cache, audio timeline, and optional Blender pipeline.
+
+| Candidate | Application in AMS | License / adoption gate | Priority |
+|---|---|---|---|
+| [librosa](https://github.com/librosa/librosa) | Offline beat/onset detection; store timestamps in a sidecar keyed by audio hash; snap cuts, transitions and effects to selected beats | [ISC](https://github.com/librosa/librosa/blob/main/LICENSE.md); audit dependencies and music rights. Optional Python worker; no analysis per frame. | P1 |
+| [Manim Community](https://github.com/ManimCommunity/manim) | Math, finance, diagrams, educational explainers; import rendered scenes as cached clips | MIT; preserve both upstream notices. Separate environment for Cairo/Pango and optional LaTeX. | P1 |
+| [PixelFX](https://github.com/patch-gg/pixelfx) | Selectable pixel-art effects, particles, impacts and 2D action; seeded preview and cached frame export | MIT for code/effects; [NOTICE](https://github.com/patch-gg/pixelfx/blob/main/NOTICE.md) includes third-party credits; Patch gallery font excluded. Optional Node renderer. | P1 |
+| [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) | Product promos, screenshot animations, typography, cards; agent shot recipes and an optional Remotion worker | Apache-2.0 repo; [Remotion separate terms](https://www.remotion.dev/docs/terms), asset rights and agent execution review. Free license currently covers eligible individuals and teams up to three; check commercial distribution/automation separately. | P2 |
+| [React Three Rapier](https://github.com/pmndrs/react-three-rapier) | Rigid-body physics for web previews, falling objects, collisions, brand/logo shots | MIT; React Three Fiber, Three.js and Rapier WASM; fixed timestep and pre-baked transforms for deterministic export. Avoid a new React stack unless necessary. | P2 |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | AI-assisted scene authoring, camera, lighting and material setup; export scenes for existing Blender renderer | GPL-3.0-or-later from v2.4.0; external opt-in tool, local-only connection and review before executing generated code; review distribution and asset licenses. | P3 |
+| [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Study code-driven film styles (99 listed); create original AMS visual styles from eligible code | [Mixed license](https://github.com/lemomo-ai/lemo-opuscar/blob/main/LICENSE): MIT covered code; Markdown/style prompts CC BY-NC 4.0, not cleared for commercial reuse; demo media, voices and third-party exclusions need individual review. No commercial prompt-pack import without permission. | P3 / license gate |
+
+### First pilots and resource policy
+
+1. Beat analysis: use owned or licensed short audio, export beat timestamps, validate timing against synthetic click track, cache by content hash and settings.
+2. Manim: render one 20-second compound-interest explainer (original design), import the resulting video without modifying the core renderer.
+3. PixelFX: pilot one seeded effect with original or licensed sprites, benchmark a short frame sequence.
+4. ShotCraft: test a Bodhloom product promo using our own screenshots and branding; review Remotion terms and assets first.
+5. Defer 3D physics and AI authoring integrations until a specific shot needs them. Build original style definitions rather than reusing noncommercial prompts.
+
+All pilots must record exact upstream revision, license/notice files, dependencies, install size, wall time, peak RAM/VRAM where measurable, output size and visual acceptance. Use bounded workers, lazy loading, low-resolution previews, deterministic seeds where supported, cache limits, and no automatic downloads. No commercial release approval is implied. Do not execute unreviewed third-party agent instructions or grant unrestricted local filesystem access.
