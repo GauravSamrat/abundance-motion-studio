@@ -10,7 +10,7 @@ from fractions import Fraction
 from tempfile import TemporaryDirectory
 from PIL import Image
 
-from templates import TEMPLATES
+from scene_registry import SCENES
 from timeline import (
     plan_timeline,
     render_segment,
@@ -50,7 +50,8 @@ class ProjectCompiler:
         self.ctx = {
             "width": self.settings["width"],
             "height": self.settings["height"],
-            "brand": self.project["brand"]
+            "brand": self.project["brand"],
+            "draft": profile != "final"
         }
 
 
@@ -98,7 +99,7 @@ class ProjectCompiler:
 
         for i, scene in enumerate(scenes):
 
-            renderer = TEMPLATES[scene["template"]]
+            renderer = SCENES[scene["template"]]
 
             image = renderer(
                 scene,

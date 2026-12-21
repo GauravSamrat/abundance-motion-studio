@@ -54,7 +54,13 @@ def engine_fingerprint():
         "cache.py",
         "compiler.py",
         "timeline.py",
-        "transitions.py"
+        "transitions.py",
+        "scene_registry.py",
+        "scenes/__init__.py",
+        "scenes/atom.py",
+        "scenes/atom_renderer.py",
+        "scenes/text_flow.py",
+        "scenes/atom_vertical.py"
     ]
 
     fonts = {
@@ -104,6 +110,29 @@ class SceneCache:
 
         if image:
             assets["image"] = hash_file(image)
+
+        if scene.get("template") == "text_flow":
+            images = [
+                element["path"]
+                for element in scene.get("elements", [])
+                if isinstance(element, dict)
+                and element.get("kind") == "image"
+                and isinstance(element.get("path"), str)
+            ]
+            images.extend(
+                member["avatar"]
+                for element in scene.get("elements", [])
+                if isinstance(element, dict)
+                and element.get("kind") == "cast"
+                for member in element.get("members", [])
+                if isinstance(member, dict)
+                and isinstance(member.get("avatar"), str)
+            )
+            if images:
+                assets["images"] = [
+                    (path, hash_file(path) if Path(path).is_file() else None)
+                    for path in images
+                ]
 
         return hash_data({
             "cache_version": 1,

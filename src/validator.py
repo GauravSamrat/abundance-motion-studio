@@ -10,7 +10,10 @@ REQUIRED_FIELDS = {
     "comparison": ["before", "after"],
     "kinetic_text": ["words"],
     "bar_chart": ["data"],
-    "product_showcase": ["title"]
+    "product_showcase": ["title"],
+    "atom_model": ["title"],
+    "atom_visual": ["title"],
+    "text_flow": ["elements"],
 }
 
 
@@ -198,6 +201,87 @@ def validate_project(project, directory=Path(".")):
                 or not Path(path).is_file()
             ):
                 errors.append(f"{prefix}: image not found")
+
+        if template == "atom_visual":
+            for field in (
+                "protons", "neutrons", "electrons",
+                "cloud_points", "dust_particles"
+            ):
+                source = scene.get(field)
+                if (
+                    field in scene
+                    and (type(source) is not int or source < 0)
+                ):
+                    errors.append(f"{prefix}: invalid {field}")
+
+            if "seed" in scene and type(scene["seed"]) is not int:
+                errors.append(f"{prefix}: invalid seed")
+
+            if (
+                "show_labels" in scene
+                and not isinstance(scene["show_labels"], bool)
+            ):
+                errors.append(f"{prefix}: invalid show_labels")
+
+            for field in ("element", "disclaimer"):
+                if field in scene and not isinstance(scene[field], str):
+                    errors.append(f"{prefix}: {field} must be text")
+
+        if template == "text_flow":
+            elements = scene.get("elements")
+            if not isinstance(elements, list) or not elements:
+                errors.append(f"{prefix}: invalid elements")
+            else:
+                for index, element in enumerate(elements):
+                    if not isinstance(element, dict):
+                        errors.append(f"{prefix}: invalid element {index + 1}")
+                        continue
+                    kind = element.get("kind", "text")
+                    if kind not in ("text", "image", "chips", "rule", "cast", "dialogue"):
+                        errors.append(f"{prefix}: unknown element kind {kind}")
+                    if kind == "image":
+                        path_text = element.get("path")
+                        if not isinstance(path_text, str) or not path_text:
+                            errors.append(f"{prefix}: image element missing path")
+                        else:
+                            candidates = (
+                                Path(path_text),
+                                directory / path_text,
+                                directory.parent / path_text,
+                            )
+                            if not any(candidate.is_file() for candidate in candidates):
+                                errors.append(f"{prefix}: image not found: {path_text}")
+                    if kind == "cast":
+                        members = element.get("members")
+                        if not isinstance(members, list) or not members:
+                            errors.append(f"{prefix}: cast element missing members")
+                        else:
+                            for member in members:
+                                if (not isinstance(member, dict)
+                                        or not isinstance(member.get("name"), str)
+                                        or not isinstance(member.get("avatar"), str)):
+                                    errors.append(f"{prefix}: invalid cast member")
+                                    continue
+                                avatar = member["avatar"]
+                                candidates = (Path(avatar), directory / avatar,
+                                              directory.parent / avatar)
+                                if not any(candidate.is_file() for candidate in candidates):
+                                    errors.append(f"{prefix}: avatar not found: {avatar}")
+                    if kind == "dialogue":
+                        lines = element.get("lines")
+                        if not isinstance(lines, list) or not lines:
+                            errors.append(f"{prefix}: dialogue element missing lines")
+                        else:
+                            for line in lines:
+                                if (not isinstance(line, dict)
+                                        or not isinstance(line.get("speaker"), str)
+                                        or not isinstance(line.get("text"), str)):
+                                    errors.append(f"{prefix}: invalid dialogue line")
+                                    continue
+                                start = line.get("start")
+                                end = line.get("end")
+                                if not is_number(start) or not is_number(end) or start < 0 or end <= start:
+                                    errors.append(f"{prefix}: invalid dialogue timing")
 
     # Limit expensive accidental renders
 

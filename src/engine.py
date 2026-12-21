@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 from cinematic import PROFILES
 from compiler import ProjectCompiler
-from templates import TEMPLATES
+from scene_registry import SCENES
 from cache import SceneCache
 
 
@@ -78,7 +78,7 @@ def main():
 
     if args.command == "templates":
 
-        for name in TEMPLATES:
+        for name in SCENES:
             print(name)
 
         return

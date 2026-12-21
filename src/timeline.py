@@ -106,7 +106,7 @@ def plan_timeline(project, directory="."):
 
 def render_segment(project, segment, ctx):
 
-    from templates import TEMPLATES
+    from scene_registry import SCENES
     from transitions import apply_transition
 
     scenes = project["scenes"]
@@ -116,7 +116,7 @@ def render_segment(project, segment, ctx):
 
         scene = scenes[segment["scene"]]
 
-        renderer = TEMPLATES[scene["template"]]
+        renderer = SCENES[scene["template"]]
 
         for i in range(segment["frames"]):
 
@@ -129,8 +129,8 @@ def render_segment(project, segment, ctx):
         a = scenes[segment["from_scene"]]
         b = scenes[segment["to_scene"]]
 
-        render_a = TEMPLATES[a["template"]]
-        render_b = TEMPLATES[b["template"]]
+        render_a = SCENES[a["template"]]
+        render_b = SCENES[b["template"]]
 
         count = segment["frames"]
 

@@ -1,4 +1,5 @@
 
+import math
 import graphics as g
 from animation import fade, clamp, lerp, ease_out
 from PIL import Image, ImageDraw
@@ -370,6 +371,143 @@ def product_showcase(scene, t, ctx):
 
 
 # =====================================
+# 7. SCIENTIFIC ATOM MODEL
+# =====================================
+
+def atom_model(scene, t, ctx):
+    w, h = ctx["width"], ctx["height"]
+    fg, accent = colors(ctx)
+
+    image = background(ctx)
+    draw = ImageDraw.Draw(image)
+
+    cx, cy = w * 0.50, h * 0.53
+
+    # Subtle background grid
+    for x in range(0, w, 40):
+        draw.line((x, 0, x, h), fill="#242729", width=1)
+
+    for y in range(0, h, 40):
+        draw.line((0, y, w, y), fill="#242729", width=1)
+
+    p = fade(progress(scene, t), 0.05, 0.45)
+
+    # Animated electron probability cloud.
+    # This is a conceptual visualization, not an electron orbit.
+    cloud_rx = w * 0.29
+    cloud_ry = h * 0.32
+
+    for i in range(64):
+        angle = i * 2.399963 + t * 0.12
+        radius = math.sqrt((i + 0.5) / 64)
+
+        x = cx + math.cos(angle) * cloud_rx * radius
+        y = cy + math.sin(angle) * cloud_ry * radius
+
+        opacity = 0.12 + 0.38 * (1 - radius)
+        dot_size = 1.5 + 2.0 * (1 - radius)
+
+        image = g.circle(
+            image, x, y, dot_size,
+            "#55B9F5", opacity * p
+        )
+
+    # Nucleus: conceptual cluster of protons and neutrons.
+    nucleons = [
+        (-0.45, -0.15, "p"), (0.00, -0.45, "n"),
+        (0.45, -0.15, "p"), (-0.35, 0.30, "n"),
+        (0.15, 0.35, "p"), (0.00, 0.00, "n"),
+        (-0.50, 0.10, "p"), (0.48, 0.30, "n"),
+        (0.00, 0.65, "p")
+    ]
+
+    nr = h * 0.034
+
+    for dx, dy, kind in nucleons:
+        color = "#D9AD62" if kind == "p" else "#55B9F5"
+
+        image = g.circle(
+            image,
+            cx + dx * nr * 2,
+            cy + dy * nr * 2,
+            nr,
+            color,
+            p
+        )
+
+    # Main title
+    image = g.text(
+        image, scene["title"],
+        w * 0.5, h * 0.085,
+        size=h * 0.065,
+        color=fg,
+        opacity=p
+    )
+
+    # Cloud label
+    image = g.text(
+        image, "ELECTRON PROBABILITY CLOUD",
+        w * 0.5, h * 0.19,
+        size=h * 0.032,
+        color="#55B9F5",
+        opacity=p
+    )
+
+    # Nucleus label
+    image = g.line(
+        image,
+        cx + nr * 2, cy + nr * 2,
+        w * 0.75, h * 0.73,
+        "#BDA377", 2
+    )
+
+    image = g.text(
+        image, "NUCLEUS",
+        w * 0.81, h * 0.73,
+        size=h * 0.038,
+        color=accent,
+        opacity=p,
+        max_width=w * 0.28
+    )
+
+    # Particle legend
+    image = g.circle(
+        image, w * 0.25, h * 0.84,
+        h * 0.018, "#D9AD62", p
+    )
+    image = g.text(
+        image, "PROTON (+)",
+        w * 0.36, h * 0.84,
+        size=h * 0.034,
+        color=fg,
+        opacity=p
+    )
+
+    image = g.circle(
+        image, w * 0.57, h * 0.84,
+        h * 0.018, "#55B9F5", p
+    )
+    image = g.text(
+        image, "NEUTRON (0)",
+        w * 0.70, h * 0.84,
+        size=h * 0.034,
+        color=fg,
+        opacity=p
+    )
+
+    image = g.text(
+        image, "SIMPLIFIED CONCEPTUAL MODEL • NOT TO SCALE",
+        w * 0.5, h * 0.95,
+        size=h * 0.023,
+        color="#92999C",
+        opacity=p
+    )
+
+    return image
+
+
+
+# =====================================
 # TEMPLATE REGISTRY
 # =====================================
 
@@ -379,5 +517,6 @@ TEMPLATES = {
     "comparison": comparison,
     "kinetic_text": kinetic_text,
     "bar_chart": bar_chart,
-    "product_showcase": product_showcase
+    "product_showcase": product_showcase,
+    "atom_model": atom_model,
 }
