@@ -20,11 +20,15 @@ _FONT_CANDIDATES = {
     True: (
         "C:/Windows/Fonts/segoeuib.ttf",
         "C:/Windows/Fonts/arialbd.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+        "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     ),
     False: (
         "C:/Windows/Fonts/segoeui.ttf",
         "C:/Windows/Fonts/arial.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
     ),
 }
@@ -796,6 +800,162 @@ def _draw_dialogue_element(image, element, t, scene_duration, palette, scale, ox
                 cursor_x += font.getlength(word) + space
 
 
+
+def _safe_alpha_composite(image, sprite, x, y):
+    sx, sy = max(0, -x), max(0, -y)
+    dx, dy = max(0, x), max(0, y)
+    w = min(sprite.width - sx, image.width - dx)
+    h = min(sprite.height - sy, image.height - dy)
+    if w > 0 and h > 0:
+        image.alpha_composite(sprite, (dx, dy), (sx, sy, sx + w, sy + h))
+
+
+@lru_cache(maxsize=64)
+def _flow_geometry(points: tuple, closed: bool):
+    segments = []
+    total = 0.0
+    count = len(points)
+    limit = count if closed else count - 1
+    for index in range(limit):
+        x0, y0, w0 = points[index]
+        x1, y1, w1 = points[(index + 1) % count]
+        dx, dy = x1 - x0, y1 - y0
+        length = math.hypot(dx, dy)
+        if length <= 1e-6:
+            continue
+        weight = max(0.02, (float(w0) + float(w1)) * 0.5)
+        span = length / weight
+        segments.append((x0, y0, dx, dy, length, span, total))
+        total += span
+    return tuple(segments), total
+
+
+def _flow_sample(geometry, u):
+    segments, total = geometry
+    if not segments or total <= 0.0:
+        return None
+    u = u % total
+    for x0, y0, dx, dy, length, span, start in segments:
+        if u <= start + span or start + span >= total:
+            frac = max(0.0, min(1.0, (u - start) / span if span > 0 else 0.0))
+            return x0 + dx * frac, y0 + dy * frac, dx / length, dy / length
+    x0, y0, dx, dy, length, span, start = segments[-1]
+    return x0 + dx, y0 + dy, dx / length, dy / length
+
+
+def _flow_hidden(x, y, rects):
+    for rx0, ry0, rx1, ry1 in rects:
+        if rx0 <= x <= rx1 and ry0 <= y <= ry1:
+            return True
+    return False
+
+
+def _draw_flow_element(image, element, t, scene_duration, palette, scale, ox, oy):
+    alpha_base = _element_alpha(element, t, scene_duration)
+    if alpha_base <= 0.002:
+        return
+    appear = _opacity_start(element, t, float(element.get("in", 0.45)))
+    if appear <= 0.002:
+        return
+    occluders = []
+    for rect_item in element.get("occluders", []):
+        if isinstance(rect_item, (list, tuple)) and len(rect_item) == 4:
+            occluders.append(tuple(float(v) for v in rect_item))
+    default_speed = float(element.get("speed", 120.0))
+    default_size = float(element.get("size", 8.0))
+    default_trail = float(element.get("trail", 0.16))
+    for path_index, path in enumerate(element.get("paths", [])):
+        if not isinstance(path, dict):
+            continue
+        raw_points = []
+        for point in path.get("points", []):
+            if not isinstance(point, (list, tuple)) or len(point) < 2:
+                continue
+            weight = float(point[2]) if len(point) > 2 else 1.0
+            raw_points.append((float(point[0]), float(point[1]), weight))
+        if len(raw_points) < 2:
+            continue
+        closed = bool(path.get("closed", False))
+        geometry = _flow_geometry(tuple(raw_points), closed)
+        total = geometry[1]
+        if not geometry[0] or total <= 0.0:
+            continue
+        color = _color(path.get("color", element.get("color", "blue")), palette)
+        speed = max(1.0, float(path.get("speed", default_speed)))
+        reverse = bool(path.get("reverse", False))
+        direction = -1.0 if reverse else 1.0
+        count = max(1, int(path.get("count", 10)))
+        size = max(1.0, float(path.get("size", default_size)))
+        trail = max(0.0, float(path.get("trail", default_trail)))
+        wobble = float(path.get("wobble", 0.0))
+        wobble_speed = float(path.get("wobble_speed", 1.6))
+        phase = float(path.get("phase", 0.0))
+        edge = max(0.0, float(path.get("edge_fade", 0.06)))
+        halo = _orb_sprite(max(2, round(size * 2.4 * scale)), color)
+        trail_steps = 4 if trail > 0.0 else 0
+        for i in range(count):
+            u0 = ((phase + i / count) * total + direction * speed * t) % total
+            edge_alpha = 1.0
+            if not closed and edge > 0.0:
+                span = total * edge
+                edge_alpha = _smooth(u0 / span) * _smooth((total - u0) / span)
+                if edge_alpha <= 0.01:
+                    continue
+            sample = _flow_sample(geometry, u0)
+            if sample is None:
+                continue
+            x, y, tx, ty = sample
+            wob = wobble * math.sin(t * wobble_speed + i * 1.73 + path_index * 2.1)
+            if wobble:
+                x += -ty * wob
+                y += tx * wob
+            if _flow_hidden(x, y, occluders):
+                continue
+            twinkle = 0.82 + 0.18 * math.sin(t * 3.4 + i * 1.9 + path_index)
+            fade = alpha_base * appear * edge_alpha
+            a = fade * twinkle
+            px, py = ox + x * scale, oy + y * scale
+            halo_use = halo
+            if fade < 0.995:
+                halo_use = halo.copy()
+                halo_use.putalpha(halo.getchannel("A").point(
+                    lambda value: round(value * fade)))
+            _safe_alpha_composite(image, halo_use,
+                                  round(px - halo_use.width / 2),
+                                  round(py - halo_use.height / 2))
+            draw = ImageDraw.Draw(image, "RGBA")
+            if trail_steps:
+                for j in range(trail_steps, 0, -1):
+                    back = direction * speed * trail * (j / trail_steps)
+                    ub = u0 - back
+                    if closed:
+                        ub %= total
+                    elif ub < 0.0 or ub > total:
+                        continue
+                    psample = _flow_sample(geometry, ub)
+                    if psample is None:
+                        continue
+                    sx, sy, stx, sty = psample
+                    if wobble:
+                        sx += -sty * wob
+                        sy += stx * wob
+                    if _flow_hidden(sx, sy, occluders):
+                        continue
+                    fall = 1.0 - j / (trail_steps + 1)
+                    tr = max(1.0, size * (1.12 - 0.52 * j / trail_steps) * scale)
+                    spx, spy = ox + sx * scale, oy + sy * scale
+                    draw.ellipse((spx - tr, spy - tr, spx + tr, spy + tr),
+                                 fill=(*color, round(105 * a * fall)))
+            core = max(1.0, size * scale * (0.92 + 0.08 * twinkle))
+            draw.ellipse((px - core, py - core, px + core, py + core),
+                         fill=(*color, round(238 * a)))
+            hl = max(1.0, core * 0.38)
+            hx = px - core * 0.32
+            hy = py - core * 0.32
+            draw.ellipse((hx - hl, hy - hl, hx + hl, hy + hl),
+                         fill=(242, 250, 255, round(235 * a)))
+
+
 def render(scene: Mapping[str, Any], t: float, ctx: Mapping[str, Any]) -> Image.Image:
     width, height = int(ctx["width"]), int(ctx["height"])
     if width < 1 or height < 1:
@@ -823,6 +983,8 @@ def render(scene: Mapping[str, Any], t: float, ctx: Mapping[str, Any]) -> Image.
             _draw_chips_element(base, element, t, duration, ctx, scale, ox, oy, palette)
         elif kind == "rule":
             _draw_rule_element(base, element, t, duration, scale, ox, oy, palette)
+        elif kind == "flow":
+            _draw_flow_element(base, element, t, duration, palette, scale, ox, oy)
         elif kind == "cast":
             _draw_cast_element(base, element, t, duration, scene, scale, ox, oy, palette)
         elif kind == "dialogue":

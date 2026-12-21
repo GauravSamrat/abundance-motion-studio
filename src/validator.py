@@ -237,7 +237,7 @@ def validate_project(project, directory=Path(".")):
                         errors.append(f"{prefix}: invalid element {index + 1}")
                         continue
                     kind = element.get("kind", "text")
-                    if kind not in ("text", "image", "chips", "rule", "cast", "dialogue"):
+                    if kind not in ("text", "image", "chips", "rule", "cast", "dialogue", "flow"):
                         errors.append(f"{prefix}: unknown element kind {kind}")
                     if kind == "image":
                         path_text = element.get("path")
@@ -251,6 +251,23 @@ def validate_project(project, directory=Path(".")):
                             )
                             if not any(candidate.is_file() for candidate in candidates):
                                 errors.append(f"{prefix}: image not found: {path_text}")
+                    if kind == "flow":
+                        paths = element.get("paths")
+                        if not isinstance(paths, list) or not paths:
+                            errors.append(f"{prefix}: flow element missing paths")
+                        else:
+                            for path_item in paths:
+                                points = path_item.get("points") if isinstance(path_item, dict) else None
+                                if not isinstance(points, list) or len(points) < 2:
+                                    errors.append(f"{prefix}: invalid flow path")
+                                    continue
+                                for point in points:
+                                    if (not isinstance(point, (list, tuple))
+                                            or len(point) < 2
+                                            or not is_number(point[0])
+                                            or not is_number(point[1])):
+                                        errors.append(f"{prefix}: invalid flow point")
+                                        break
                     if kind == "cast":
                         members = element.get("members")
                         if not isinstance(members, list) or not members:
