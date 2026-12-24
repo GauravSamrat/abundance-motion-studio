@@ -1,16 +1,33 @@
-"""Original flat/editorial assets for the Wireless Charging Short (Aangan Science).
+"""Original modern "FLUXPOP" assets for the Wireless Charging Short (Hindi).
 
-All art is drawn procedurally with Pillow in logical pixels and rendered at 2x
-then downsampled, so every plate stays light and original. Scene 1 keys:
+Everything is drawn procedurally with Pillow in logical pixels at 2x and
+downsampled, so every plate stays light and original (no stock, no AI video,
+no emoji fonts). Theme: the GenZ futuristic reboot of the old Aangan look -
+glossy tech symbols, gradient editorial plates, gold coils, electric-blue
+field loops, navy / peacock / parrot-green / peach / yellow backgrounds.
+Inspired by the clean editorial energy of Episode 2 (Ohm's Law) but with its
+own palette and motif (concentric field rings). No desi props.
 
-    bg_takht, phone, phone_charge, pad, postcard, chip_charging, pulse_ring,
-    kicker_chitthi, kicker_kaise
+Keys (output into assets/images/wireless/):
+
+    backgrounds  bg_hero bg_plug bg_coil bg_field bg_layers bg_myth
+                 bg_convert bg_align bg_vote
+    S1  phone phone_charge pad paper_slip chip_charging pulse_ring
+    S2  plug spark_dot
+    S3  coil_glow coil_copper ac_wave strip_qikhz
+    S4  field_rings field_loops pad_top
+    S5  layer_back layer_battery layer_coil layer_frame layer_screen
+    S6  card_wifi card_bluetooth card_air cross card_field
+    S7  chip_circuit battery_capsule battery_full wave_dc arrow_right
+    S8  phone_coil_top phone_coil_tilt heat_waves chip_heat
+    S9  cooktop_card chip_vote1 chip_vote2
+    text kicker (Devanagari kickers) subtitles (per-line cards) sub_pill
 
 Run:
     python scripts/make_wireless_assets.py                # all keys
-    python scripts/make_wireless_assets.py bg_takht phone # subset
+    python scripts/make_wireless_assets.py bg_hero phone  # subset
 
-The two Devanagari kickers are shaped once on Windows GDI+ (Nirmala UI) and
+Devanagari kickers/subtitles are shaped once on Windows GDI+ (Nirmala UI) and
 saved as transparent PNGs; the Colab renderer only composites those PNGs, so
 no runtime Indic shaping is needed.
 """
@@ -19,13 +36,13 @@ from __future__ import annotations
 import json
 import math
 import os
-import random
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -41,35 +58,42 @@ poly = ep2.poly
 line = ep2.line
 arc = ep2.arc
 
-# Aangan palette
-CREAM = (255, 243, 214)
-CREAM_DEEP = (247, 224, 186)
-INK = (31, 42, 68)
-INK_SOFT = (70, 86, 112)
-RUST = (180, 71, 42)
-RUST_DEEP = (132, 48, 28)
-WOOD = (156, 91, 46)
-WOOD_DARK = (110, 59, 27)
-WOOD_LIGHT = (191, 118, 67)
-MAT = (248, 230, 190)
-MARIGOLD = (242, 159, 5)
-MARIGOLD_LIGHT = (255, 208, 84)
-LEAF = (30, 122, 76)
-BLUE = (35, 64, 142)
-BLUE_DEEP = (22, 42, 98)
-BLUE_LIGHT = (54, 92, 190)
-COPPER = (180, 71, 42)
-COPPER_LIGHT = (226, 128, 72)
-MINT = (30, 155, 107)
+# FLUXPOP palette (Peacock Volt)
 WHITE = (255, 255, 255)
-SOFT = (255, 248, 231)
+ICE = (245, 250, 255)
+NAVY = (11, 31, 75)          # 0B1F4B
+NAVY_DEEP = (7, 20, 48)
+INK = NAVY
+BLUE = (23, 105, 255)        # 1769FF
+BLUE_DEEP = (14, 64, 180)
+BLUE_LIGHT = (92, 150, 255)
+CYAN = (57, 223, 255)        # 39DFFF
+GOLD = (255, 200, 61)        # FFC83D
+GOLD_LIGHT = (255, 224, 120)
+GOLD_DEEP = (222, 148, 18)
+COPPER = (255, 186, 70)
+COPPER_DEEP = (156, 86, 30)
+COPPER_LIGHT = (255, 232, 160)
+TEAL = (8, 126, 139)         # 087E8B
+TEAL_DEEP = (6, 86, 100)
+MAROON = (107, 36, 52)       # 6B2434
+PARROT = (126, 217, 87)      # 7ED957
+PARROT_LIGHT = (201, 245, 176)
+PEACH = (255, 225, 210)      # FFE1D2
+PEACH_LIGHT = (255, 248, 243)
+YELLOW = (255, 244, 184)     # FFF4B8
+HEAT = (244, 81, 61)         # F4513D
+HEAT_DEEP = (214, 58, 40)
+HEAT_LIGHT = (255, 159, 28)
+MINT = (157, 240, 215)
+SOFT = (226, 238, 255)
 
 
 def rgba(c, a=255):
     return (c[0], c[1], c[2], int(a))
 
 
-def new_image(w=1080, h=1920):
+def new_image(w=1080, h=1080):
     return Image.new("RGBA", (round(sc(w)), round(sc(h))), (0, 0, 0, 0))
 
 
@@ -87,1124 +111,292 @@ def layer(canvas: Image.Image, fn, blur: float = 0.0):
     lay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
     fn(ImageDraw.Draw(lay))
     if blur:
-        lay = lay.filter(ImageFilter.GaussianBlur(sc(blur)))
+        # premultiplied blur avoids dark fringes around bright glows
+        prem = lay.convert("RGBa").filter(ImageFilter.GaussianBlur(sc(blur)))
+        lay = prem.convert("RGBA")
     canvas.alpha_composite(lay)
 
 
-def linear_bg(w: int, h: int, top: tuple[int, int, int], bottom: tuple[int, int, int]):
-    img = Image.new("RGBA", (round(sc(w)), round(sc(h))), rgba(top))
-    d = ImageDraw.Draw(img)
-    for y in range(img.height):
-        f = y / max(1, img.height - 1)
-        col = tuple(round(top[i] + (bottom[i] - top[i]) * f) for i in range(3))
-        d.line([(0, y), (img.width, y)], fill=rgba(col))
-    return img
+def grad_bg(top, bottom):
+    """Full logical 1080x1920 vertical gradient (2x raster, fast + smooth)."""
+    w, h = round(sc(1080)), round(sc(1920))
+    ys = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None, None]
+    t = np.array(top, dtype=np.float32)
+    b = np.array(bottom, dtype=np.float32)
+    col = np.clip(t * (1.0 - ys) + b * ys, 0, 255).astype(np.uint8)
+    return Image.fromarray(np.repeat(col, w, axis=1), "RGB").convert("RGBA")
 
 
-def marigold(draw, cx, cy, r, color=MARIGOLD, centre=MARIGOLD_LIGHT, petals=7):
-    # outer ruffled petals
-    for i in range(petals):
-        a = 2 * math.pi * i / petals + 0.35
-        px = cx + math.cos(a) * r * 0.56
-        py = cy + math.sin(a) * r * 0.56
-        ell(draw, px, py, r * 0.55, r * 0.55, fill=rgba(color))
-    ell(draw, cx, cy, r * 0.82, r * 0.82, fill=rgba(color))
-    ell(draw, cx, cy, r * 0.56, r * 0.56, fill=rgba(tuple(min(255, c + 18) for c in color)))
-    ell(draw, cx - r * 0.18, cy - r * 0.18, r * 0.34, r * 0.34, fill=rgba(centre))
-
-
-# ---------------------------------------------------------------- Scene 1: BG
-def make_bg_takht():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, CREAM, CREAM_DEEP)
-
-    # warm floor band under the wall
-    layer(img, lambda d: rrect(d, -5, 440, 1085, 1925, 0, fill=rgba((244, 216, 172, 255))))
-
-    # sandstone tile joints + rangoli rings on the floor
-    def floor_lines(d):
-        for y in range(620, 2000, 170):
-            line(d, [(0, y), (1080, y)], rgba((150, 102, 60), 26), 2.0)
-        for x in range(-80, 1200, 220):
-            line(d, [(x, 440), (x - 120, 1920)], rgba((150, 102, 60), 20), 2.0)
-        # rangoli halo peeking out below the takht
-        cx, cy = 540, 1805
-        for r, col, w in [(255, (180, 71, 42, 48), 9), (212, (242, 159, 5, 62), 7),
-                          (172, (30, 122, 76, 42), 6), (132, (180, 71, 42, 38), 5)]:
-            ell(d, cx, cy, r * 1.18, r * 0.72, outline=col, width=w)
-        for i in range(18):
-            a = 2 * math.pi * i / 18
-            ell(d, cx + math.cos(a) * 288, cy + math.sin(a) * 174, 8, 8,
-                fill=rgba((180, 71, 42), 70))
-    layer(img, floor_lines)
-
-    # ---- takht shadow + frame
-    layer(img, lambda d: rrect(d, 66, 530, 1024, 1550, 48, fill=rgba((80, 45, 18), 110)), blur=22)
-
-    d = ImageDraw.Draw(img)
-    rrect(d, 48, 500, 1032, 1528, 48, fill=rgba(WOOD), outline=rgba(WOOD_DARK), width=5)
-    rrect(d, 62, 514, 1018, 1514, 39, fill=rgba(WOOD_LIGHT), outline=rgba(WOOD_DARK), width=2.5)
-    rrect(d, 86, 538, 994, 1490, 30, fill=rgba(MAT), outline=rgba((183, 138, 82)), width=2.5)
-
-    # brass tacks on frame corners
-    for cx, cy in [(74, 526), (1006, 526), (74, 1502), (1006, 1502)]:
-        ell(d, cx, cy, 7.5, 7.5, fill=rgba(MARIGOLD), outline=rgba(WOOD_DARK), width=1.8)
-        ell(d, cx - 2, cy - 2, 2.2, 2.2, fill=rgba((255, 236, 170)))
-
-    # woven mat: crosshatch clipped to the rounded mat shape
-    mat_layer = new_image(W, H)
-    md = ImageDraw.Draw(mat_layer)
-    for y in range(556, 1480, 25):
-        line(md, [(98, y), (982, y)], rgba((155, 112, 60), 40), 1.4)
-    for x in range(110, 985, 25):
-        line(md, [(x, 548), (x, 1482)], rgba((155, 112, 60), 28), 1.2)
-    # a few darker warp strands for texture
-    for x in range(128, 985, 100):
-        line(md, [(x, 548), (x, 1482)], rgba((120, 82, 42), 38), 2.2)
-    mask = Image.new("L", img.size, 0)
+def grad_rrect(canvas, x0, y0, x1, y1, radius, top, bottom, outline=None,
+               width=0, horizontal=False):
+    """Gradient-filled rounded rectangle in logical coordinates."""
+    xa, ya, xb, yb = round(sc(x0)), round(sc(y0)), round(sc(x1)), round(sc(y1))
+    w, h = max(1, xb - xa), max(1, yb - ya)
+    t = np.array(top, dtype=np.float32)
+    b = np.array(bottom, dtype=np.float32)
+    if horizontal:
+        f = np.linspace(0.0, 1.0, w, dtype=np.float32)[None, :, None]
+        col = np.clip(t * (1.0 - f) + b * f, 0, 255).astype(np.uint8)
+        arr = np.repeat(col, h, axis=0)
+    else:
+        f = np.linspace(0.0, 1.0, h, dtype=np.float32)[:, None, None]
+        col = np.clip(t * (1.0 - f) + b * f, 0, 255).astype(np.uint8)
+        arr = np.repeat(col, w, axis=1)
+    tile = Image.fromarray(arr, "RGB").convert("RGBA")
+    mask = Image.new("L", (w, h), 0)
     ImageDraw.Draw(mask).rounded_rectangle(
-        (round(sc(86)), round(sc(538)), round(sc(994)), round(sc(1490))),
-        radius=round(sc(30)), fill=255)
-    mat_layer.putalpha(ImageChops.multiply(mat_layer.getchannel("A"), mask))
-    img.alpha_composite(mat_layer)
-
-    # marigold garland along the takht head
-    d = ImageDraw.Draw(img)
-    pts = []
-    for i in range(64):
-        u = i / 63
-        x = 82 + (998 - 82) * u
-        y = 514 + math.sin(math.pi * u) * 30
-        pts.append((x, y))
-    line(d, pts, rgba(LEAF, 210), 4.5)
-    for i, (x, y) in enumerate(pts[1:-1:2]):
-        if i % 5 == 4:
-            ell(d, x + 9, y + 12, 16, 8, fill=rgba(LEAF))
-            ell(d, x - 10, y + 11, 15, 7, fill=rgba((46, 145, 92)))
-        r = 13 if i % 2 == 0 else 11.5
-        col = MARIGOLD if i % 3 else (245, 136, 20)
-        marigold(d, x, y, r, color=col, centre=MARIGOLD_LIGHT if i % 2 else (255, 226, 138))
-
-    # small diya on the top-right corner of the takht
-    ell(d, 922, 606, 54, 54, fill=rgba((255, 205, 92), 90))
-    poly(d, [(884, 584), (956, 584), (944, 606), (896, 606)], rgba((172, 82, 39)))
-    ell(d, 920, 584, 36, 11, fill=rgba((205, 108, 55)))
-    ell(d, 920, 578, 29, 8, fill=rgba((124, 57, 29)))
-    poly(d, [(920, 540), (908, 570), (920, 582), (932, 570)], rgba(MARIGOLD))
-    poly(d, [(920, 555), (914, 571), (920, 579), (926, 571)], rgba((255, 240, 176)))
-
-    # loose marigolds and leaves on the mat corners
-    marigold(d, 150, 1424, 16, MARIGOLD, MARIGOLD_LIGHT)
-    marigold(d, 186, 1452, 12, (245, 136, 20), MARIGOLD_LIGHT)
-    ell(d, 128, 1452, 20, 9, fill=rgba(LEAF))
-    marigold(d, 918, 1410, 14, MARIGOLD, MARIGOLD_LIGHT)
-    ell(d, 946, 1432, 18, 8, fill=rgba(LEAF))
-
-    # subtle paper speckles
-    rng = random.Random(31)
-    def speckles(sd):
-        for _ in range(2400):
-            x = rng.uniform(0, W)
-            y = rng.uniform(0, H)
-            r = rng.uniform(0.6, 1.7)
-            col = (120, 82, 42, int(rng.uniform(8, 20))) if rng.random() < 0.55 else (255, 255, 255, int(rng.uniform(16, 40)))
-            ell(sd, x, y, r, r, fill=col)
-    layer(img, speckles)
-
-    save_image(img, "bg_takht.png", (1296, 2304), rgb=True)
+        (0, 0, w - 1, h - 1), radius=max(1, round(sc(radius))), fill=255)
+    tile.putalpha(mask)
+    canvas.alpha_composite(tile, (xa, ya))
+    if outline is not None and width:
+        rrect(ImageDraw.Draw(canvas), x0, y0, x1, y1, radius, outline=rgba(outline), width=width)
 
 
-# ------------------------------------------------------------- Scene 1: phone
-def _phone_base():
-    W, H = 520, 1000
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 16, 22, 512, 996, 82, fill=rgba((28, 20, 12), 95)), blur=15)
-    d = ImageDraw.Draw(img)
-    # side button
-    rrect(d, 512, 262, 522, 370, 5, fill=rgba((18, 28, 54)))
-    # body
-    rrect(d, 8, 8, 512, 992, 78, fill=rgba(INK), outline=rgba((12, 19, 38)), width=6)
-    rrect(d, 19, 19, 501, 981, 68, outline=rgba((82, 101, 144)), width=3)
-    # screen
-    rrect(d, 34, 34, 486, 966, 58, fill=rgba(SOFT), outline=rgba((218, 198, 162)), width=2.5)
-    # soft inner screen tint at top
-    layer(img, lambda dd: rrect(dd, 46, 46, 474, 260, 48, fill=rgba((255, 236, 193), 110)), blur=18)
-    # notch
-    rrect(d, 206, 52, 314, 84, 16, fill=rgba(INK))
-    ell(d, 286, 68, 4.5, 4.5, fill=rgba((44, 62, 100)))
-    # pale charging halo behind the battery
-    d = ImageDraw.Draw(img)
-    rrect(d, 148, 226, 372, 404, 54, fill=rgba((255, 227, 211)), outline=rgba((234, 190, 160)), width=2.5)
-    # battery shell
-    rrect(d, 170, 252, 350, 382, 28, fill=rgba(SOFT), outline=rgba(INK), width=11)
-    rrect(d, 354, 296, 372, 338, 8, fill=rgba(INK))
-    # low battery sliver
-    rrect(d, 188, 270, 226, 364, 11, fill=rgba((217, 92, 69)))
-    # small low-power ticks
-    line(d, [(260, 300), (260, 326)], rgba(INK_SOFT), 6)
-    ell(d, 260, 344, 5, 5, fill=rgba(INK_SOFT))
-    # bottom nav pill
-    rrect(d, 226, 916, 294, 926, 5, fill=rgba((206, 186, 150)))
-    return img
+def soft_glow(img, cx, cy, rx, ry, color, alpha=120, blur=50):
+    layer(img, lambda d: ell(d, cx, cy, rx, ry, fill=rgba(color, alpha)), blur=blur)
 
 
-def make_phone():
-    save_image(_phone_base(), "phone.png", (520, 1000))
+def dots(d, step=84, r=3.0, color=CYAN, alpha=26, y0=60, y1=1900, x0=30, x1=1050, dx=0.0):
+    rows = int((y1 - y0) / step) + 1
+    cols = int((x1 - x0) / step) + 1
+    for j in range(rows):
+        off = dx + (step * 0.5 if j % 2 else 0.0)
+        for i in range(cols):
+            x = x0 + i * step + off
+            if x > x1:
+                continue
+            ell(d, x, y0 + j * step, r, r, fill=rgba(color, alpha))
 
 
-def make_phone_charge():
-    W, H = 520, 1000
-    img = new_image(W, H)
-    # green glow around the battery area
-    layer(img, lambda d: rrect(d, 154, 232, 366, 398, 50, fill=rgba(MINT, 120)), blur=26)
-    d = ImageDraw.Draw(img)
-    # full battery fill inside the same shell coords as phone.png
-    rrect(d, 188, 270, 336, 364, 12, fill=rgba(MINT))
-    rrect(d, 196, 278, 328, 298, 8, fill=rgba((78, 196, 148)))
-    # charging bolt
-    poly(d, [(274, 276), (236, 324), (258, 324), (244, 360), (290, 306), (266, 306)],
-         rgba((255, 250, 224)))
-    save_image(img, "phone_charge.png", (520, 1000))
+def star4(d, x, y, r, fill):
+    k = r * 0.26
+    poly(d, [(x, y - r), (x + k, y - k), (x + r, y), (x + k, y + k),
+             (x, y + r), (x - k, y + k), (x - r, y), (x - k, y - k)], fill)
 
 
-# --------------------------------------------------------------- Scene 1: pad
-def make_pad():
-    W, H = 620, 360
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 34, 34, 588, 360, 86, fill=rgba((50, 32, 14), 95)), blur=18)
-    d = ImageDraw.Draw(img)
-    # cable curling out to the right
-    cable = [(446, 232), (508, 262), (548, 300), (596, 306)]
-    line(d, cable, rgba(BLUE_DEEP), 22)
-    line(d, cable, rgba(BLUE), 13)
-    line(d, [(578, 298), (604, 304)], rgba((214, 222, 242)), 12)
-    # round pad
-    cx, cy, r = 288, 172, 166
-    ell(d, cx, cy + 4, r + 5, r + 5, fill=rgba(BLUE_DEEP))
-    ell(d, cx, cy, r, r, fill=rgba(BLUE), outline=rgba(BLUE_DEEP), width=5)
-    ell(d, cx, cy, r - 18, r - 18, fill=rgba(BLUE_LIGHT), outline=rgba((78, 116, 212)), width=3)
-    # charging zone
-    ell(d, cx, cy, 112, 112, fill=rgba(CREAM), outline=rgba(MARIGOLD), width=7)
-    ell(d, cx, cy, 94, 94, outline=rgba((224, 190, 138)), width=2)
-    # copper coil spiral (two turns with leads)
-    pts = []
-    turns = 2.65
-    for i in range(150):
-        u = i / 149
-        ang = -math.pi * 0.5 + u * turns * 2 * math.pi
-        rad = 18 + (84 - 18) * u
-        pts.append((cx + math.cos(ang) * rad, cy + math.sin(ang) * rad))
-    line(d, pts, rgba(COPPER), 9)
-    line(d, pts, rgba(COPPER_LIGHT), 4.5)
-    # coil pads / leads
-    ell(d, cx - 8, cy, 13, 13, fill=rgba(COPPER))
-    ell(d, cx - 8, cy, 6, 6, fill=rgba(MARIGOLD_LIGHT))
-    # status LED on the rim
-    ell(d, cx + 116, cy + 112, 11, 11, fill=rgba(MARIGOLD), outline=rgba(RUST_DEEP), width=2.5)
-    ell(d, cx + 113, cy + 109, 3.5, 3.5, fill=rgba((255, 248, 224)))
-    save_image(img, "pad.png", (620, 360))
-
-
-# --------------------------------------------------------- Scene 1: postcard
-def make_postcard():
-    W, H = 700, 440
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 22, 26, 690, 432, 26, fill=rgba((55, 32, 14), 105)), blur=16)
-    d = ImageDraw.Draw(img)
-    rrect(d, 8, 8, 692, 424, 24, fill=rgba((255, 250, 238)), outline=rgba(RUST), width=6)
-    rrect(d, 27, 27, 673, 405, 13, outline=rgba((220, 178, 126)), width=2.8)
-    # divider
-    line(d, [(438, 48), (438, 386)], rgba((210, 172, 122)), 3)
-
-    # left: postcard heading + note lines + question stamp
-    d.text((round(sc(54)), round(sc(52))), "POST CARD", font=ep2.font(33, True), fill=rgba(RUST))
-    ell(d, 214, 196, 64, 64, fill=rgba((255, 227, 211)), outline=rgba(RUST), width=4)
-    bb = d.textbbox((0, 0), "?", font=ep2.font(86, True))
-    tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    d.text((round(sc(214) - tw / 2 - bb[0]), round(sc(196) - th / 2 - bb[1])),
-           "?", font=ep2.font(86, True), fill=rgba(RUST))
-    for i, yy in enumerate((292, 322, 352)):
-        line(d, [(66, yy), (390 - i * 28, yy)], rgba((151, 119, 86), 135), 4.5)
-
-    # right: marigold postage stamp + cancellation lines
-    rrect(d, 524, 52, 646, 178, 8, fill=rgba((255, 224, 138)), outline=rgba(RUST), width=3.5)
-    rrect(d, 535, 63, 635, 167, 5, outline=rgba((255, 250, 238)), width=3)
-    marigold(d, 585, 112, 28, MARIGOLD, MARIGOLD_LIGHT)
-    # cancellation wavy lines
-    for k in range(4):
-        pts = [(452 + i * 3, 158 + k * 14 + math.sin(i * 0.9 + k) * 4) for i in range(0, 19)]
-        line(d, pts, rgba((111, 81, 56), 115), 2.5)
-    # address lines
-    for yy in (238, 284, 330, 376):
-        line(d, [(468, yy), (646, yy)], rgba((151, 119, 86), 120), 3.5)
-
-    # little washi tape at the top edge
-    poly(d, [(58, 8), (158, 8), (148, 30), (68, 30)], rgba((255, 224, 138), 235))
-    poly(d, [(520, 8), (618, 8), (608, 30), (530, 30)], rgba((255, 224, 138), 235))
-
-    save_image(img, "postcard.png", (700, 440))
-
-
-# --------------------------------------------------- Scene 1: charging chip
-def make_chip_charging():
-    W, H = 560, 110
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 16, 22, 552, 106, 46, fill=rgba((70, 42, 18), 90)), blur=10)
-    d = ImageDraw.Draw(img)
-    rrect(d, 8, 8, 552, 98, 45, fill=rgba((255, 252, 243)), outline=rgba((214, 190, 150)), width=3)
-    ell(d, 68, 53, 19, 19, fill=rgba((232, 247, 239)))
-    ell(d, 68, 53, 12, 12, fill=rgba(MINT))
-    ell(d, 64, 49, 4, 4, fill=rgba((160, 228, 198)))
-    d.text((round(sc(112)), round(sc(53))), "CHARGING", font=ep2.font(53, True),
-           fill=rgba(INK), anchor="lm")
-    save_image(img, "chip_charging.png", (560, 110))
-
-
-# ---------------------------------------------------- Scene 1: pulse rings
-def make_pulse_ring():
-    W, H = 900, 900
-    img = new_image(W, H)
-    cx = cy = 450
-
-    def draw(d):
-        ell(d, cx, cy, 392, 392, outline=rgba(MARIGOLD, 95), width=8)
-        ell(d, cx, cy, 348, 348, outline=rgba(MINT, 170), width=13)
-        ell(d, cx, cy, 316, 316, outline=rgba(MINT, 95), width=5)
-    layer(img, draw, blur=7)
-    draw(ImageDraw.Draw(img))
-    save_image(img, "pulse_ring.png", (900, 900))
-
-
-# =========================================================== scenes 2-9 assets
-# ---------------------------------------------------------------- helpers
-def spiral(cx, cy, r0, r1, turns, n=300, wob=0.0, start=-math.pi / 2):
+def spiral(cx, cy, r0, r1, turns, n=300, start=-math.pi / 2):
     pts = []
     for i in range(n):
         u = i / (n - 1)
         ang = start + u * turns * 2 * math.pi
-        rad = r0 + (r1 - r0) * u + (wob * math.sin(u * 37.0) if wob else 0.0)
+        rad = r0 + (r1 - r0) * u
         pts.append((cx + math.cos(ang) * rad, cy + math.sin(ang) * rad))
     return pts
 
 
-def wavy(x0, y0, x1, y1, amp, waves, n=48):
+def wavy(x, y0, y1, amp, waves, n=48):
     pts = []
     for i in range(n):
         u = i / (n - 1)
-        x = x0 + (x1 - x0) * u + math.sin(u * waves * 2 * math.pi) * amp * (1 - 0.3 * u)
         y = y0 + (y1 - y0) * u
-        pts.append((x, y))
+        pts.append((x + math.sin(u * waves * 2 * math.pi) * amp * (0.55 + 0.45 * math.sin(math.pi * u)), y))
     return pts
 
 
-def soft_shadow(img, x0, y0, x1, y1, radius=30, blur=12, alpha=80, color=(60, 40, 20)):
-    layer(img, lambda d: rrect(d, x0, y0, x1, y1, radius, fill=rgba(color, alpha)), blur=blur)
+def save_bg(img, name):
+    save_image(img, name, (1296, 2304), rgb=True)
 
 
-# --------------------------------------------------------- S2: socket wall
-def make_bg_socket_wall():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (234, 244, 244), (219, 235, 234))
-    rng = random.Random(71)
-    # chuna lime-wash patches
-    lay = new_image(W, H)
-    d = ImageDraw.Draw(lay)
-    for _ in range(70):
-        x, y = rng.uniform(0, W), rng.uniform(0, 1300)
-        rx, ry = rng.uniform(60, 180), rng.uniform(18, 50)
-        d.ellipse((sc(x - rx), sc(y - ry), sc(x + rx), sc(y + ry)),
-                  fill=(255, 255, 255, rng.randint(10, 26)))
-    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(sc(8))))
-    # floor
-    layer(img, lambda d: rrect(d, -5, 1336, 1085, 1925, 0, fill=rgba((244, 226, 203, 255))))
+def _gloss(img, x0, y0, x1, y1, radius, alpha=44):
+    layer(img, lambda d: rrect(d, x0, y0, x1, y1, radius, fill=rgba(WHITE, alpha)), blur=5)
 
-    def floor(d):
-        for y in range(1420, 1960, 140):
-            line(d, [(0, y), (1080, y)], rgba((150, 115, 80), 26), 2.2)
-        for x in range(-100, 1200, 200):
-            line(d, [(x, 1336), (x - 140, 1920)], rgba((150, 115, 80), 20), 2.2)
-        rrect(d, -5, 1300, 1085, 1338, 0, fill=rgba((255, 250, 240, 235)))
-        line(d, [(0, 1338), (1080, 1338)], rgba((120, 95, 70), 70), 2.5)
-        for r, col, w in [(300, (180, 71, 42, 34), 9), (250, (242, 159, 5, 38), 7),
-                          (200, (30, 122, 76, 30), 6)]:
-            ell(d, 540, 1810, r * 1.15, r * 0.62, outline=col, width=w)
-    layer(img, floor)
-    # soft board shadows
-    layer(img, lambda d: rrect(d, 102, 568, 378, 880, 32, fill=rgba((40, 60, 100), 60)), blur=14)
-    layer(img, lambda d: rrect(d, 796, 586, 1018, 736, 24, fill=rgba((40, 60, 100), 45)), blur=10)
+
+# ============================================================ backgrounds
+def make_bg_hero():
+    """S1 - dark navy -> electric blue, thin gold rings + cyan dot grid."""
+    img = grad_bg(NAVY, (18, 60, 140))
+    soft_glow(img, 540, 820, 430, 430, (30, 96, 230), 120, 70)
+    layer(img, lambda d: [ell(d, 540, 845, r, r, outline=rgba(GOLD, a), width=w)
+                          for r, a, w in ((250, 64, 3.4), (335, 52, 3.0), (430, 42, 2.8),
+                                          (535, 32, 2.6), (640, 24, 2.4))])
+    layer(img, lambda d: dots(d, step=86, r=3.0, color=CYAN, alpha=26, y0=70))
+    layer(img, lambda d: [star4(d, x, y, s, rgba(GOLD_LIGHT, a)) for x, y, s, a in
+                          ((112, 600, 16, 200), (952, 470, 12, 170), (928, 1330, 20, 190),
+                           (128, 1430, 12, 150), (860, 1010, 9, 130), (186, 1050, 8, 110))], blur=0.6)
+    layer(img, lambda d: rrect(d, -5, 1500, 1085, 1925, 0, fill=rgba((7, 20, 52), 160)), blur=40)
+    save_bg(img, "bg_hero.png")
+
+
+def make_bg_plug():
+    """S2 - light peach -> white editorial wash, dot grid, wall plate + wire."""
+    img = grad_bg(PEACH, PEACH_LIGHT)
+    soft_glow(img, 600, 1200, 400, 300, WHITE, 180, 60)
+    layer(img, lambda d: [ell(d, 900, 410, r, r, outline=rgba(WHITE, a), width=w)
+                          for r, a, w in ((220, 190, 9), (315, 140, 8), (410, 100, 7))])
+    layer(img, lambda d: dots(d, step=88, r=3.0, color=MAROON, alpha=22, y0=480))
+    layer(img, lambda d: [line(d, [(28, y), (28 + (34 if i % 5 == 0 else 18), y)], rgba(NAVY, 36), 2.4)
+                          for i, y in enumerate(range(560, 1500, 36))])
+    # wall plate (the plug lands at 181, 743)
+    layer(img, lambda d: rrect(d, 104, 606, 294, 892, 46, fill=rgba(NAVY, 50)), blur=18)
+    grad_rrect(img, 92, 584, 282, 872, 42, (255, 255, 255), (224, 236, 255), outline=NAVY, width=4.5)
     d = ImageDraw.Draw(img)
-    # main switchboard
-    rrect(d, 92, 548, 368, 860, 30, fill=rgba((255, 250, 238)), outline=rgba(INK), width=5)
-    rrect(d, 104, 560, 356, 848, 22, outline=rgba((196, 178, 150)), width=2.5)
-    ell(d, 198, 692, 72, 72, fill=rgba((243, 232, 212)), outline=rgba((176, 146, 105)), width=4)
-    ell(d, 178, 668, 8, 8, fill=rgba(INK))
-    ell(d, 218, 668, 8, 8, fill=rgba(INK))
-    rrect(d, 188, 704, 208, 734, 6, fill=rgba(INK))
-    rrect(d, 272, 622, 326, 702, 14, fill=rgba(WHITE), outline=rgba((176, 146, 105)), width=4)
-    rrect(d, 282, 650, 316, 664, 5, fill=rgba((230, 222, 208)))
-    ell(d, 299, 684, 6, 6, fill=rgba(MARIGOLD))
-    # second decorative board
-    rrect(d, 786, 566, 1008, 720, 24, fill=rgba((255, 250, 238)), outline=rgba(INK), width=5)
-    for bx in (835, 915):
-        rrect(d, bx, 596, bx + 52, 656, 12, fill=rgba(WHITE), outline=rgba((176, 146, 105)), width=4)
-        rrect(d, bx + 8, 606, bx + 44, 622, 5, fill=rgba((230, 222, 208)))
-        ell(d, bx + 26, 644, 5, 5, fill=rgba(MARIGOLD))
-    rrect(d, 978, 606, 990, 680, 6, fill=rgba((200, 188, 170)))
-    # wire from socket to pad side
-    wire = [(198, 770), (198, 960), (250, 1080), (350, 1160), (470, 1206), (560, 1212)]
-    line(d, wire, rgba(BLUE_DEEP), 18)
-    line(d, wire, rgba(BLUE), 11)
-    layer(img, lambda dd: line(dd, wire, rgba((130, 160, 235), 160), 3))
-    d = ImageDraw.Draw(img)
-    rrect(d, 178, 764, 218, 790, 10, fill=rgba((220, 226, 236)), outline=rgba(BLUE_DEEP), width=3)
-    # marigold corner
-    marigold(d, 70, 70, 22, MARIGOLD, MARIGOLD_LIGHT)
-    marigold(d, 112, 44, 15, (245, 136, 20), MARIGOLD_LIGHT)
-    ell(d, 40, 60, 26, 11, fill=rgba(LEAF))
-    ell(d, 96, 104, 24, 10, fill=rgba(LEAF))
-    # speckles
-    rng2 = random.Random(9)
-
-    def speck(sd):
-        for _ in range(1600):
-            x, y = rng2.uniform(0, W), rng2.uniform(0, H)
-            r = rng2.uniform(0.6, 1.6)
-            col = (255, 255, 255, rng2.randint(14, 34)) if rng2.random() < 0.6 else (110, 90, 70, rng2.randint(6, 16))
-            sd.ellipse((sc(x - r), sc(y - r), sc(x + r), sc(y + r)), fill=col)
-    layer(img, speck)
-    save_image(img, "bg_socket_wall.png", (1296, 2304), rgb=True)
+    ell(d, 187, 714, 62, 62, fill=rgba((234, 243, 255)), outline=rgba(NAVY), width=4)
+    ell(d, 166, 698, 8.5, 8.5, fill=rgba(NAVY))
+    ell(d, 208, 698, 8.5, 8.5, fill=rgba(NAVY))
+    rrect(d, 177, 732, 197, 760, 6, fill=rgba(NAVY))
+    rrect(d, 208, 820, 252, 848, 12, fill=rgba(GOLD), outline=rgba(NAVY), width=3)
+    # wire from the socket to the pad (hidden under the pad disc at the end)
+    wire = [(187, 800), (187, 900), (187, 990), (206, 1060), (250, 1128), (320, 1174),
+            (400, 1194), (480, 1200), (548, 1202)]
+    line(d, wire, rgba(NAVY_DEEP), 21)
+    line(d, wire, rgba(BLUE), 13)
+    line(d, wire, rgba((130, 180, 255), 190), 3.5)
+    rrect(d, 171, 796, 203, 824, 10, fill=rgba((226, 236, 255)), outline=rgba(NAVY), width=3.5)
+    layer(img, lambda dd: [star4(dd, x, y, s, rgba(GOLD_DEEP, a)) for x, y, s, a in
+                           ((950, 640, 16, 190), (120, 1250, 13, 160), (890, 300, 11, 150))], blur=0.6)
+    layer(img, lambda dd: rrect(dd, -5, -5, 1085, 470, 0, fill=rgba((255, 250, 246), 175)), blur=36)
+    save_bg(img, "bg_plug.png")
 
 
-def make_plug():
-    W, H = 220, 300
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 44, 96, 176, 286, 38, fill=rgba((40, 30, 20), 80)), blur=12)
-    d = ImageDraw.Draw(img)
-    # pins
-    for px in (78, 124):
-        rrect(d, px, 22, px + 18, 86, 7, fill=rgba((214, 220, 232)), outline=rgba((90, 100, 120)), width=3.5)
-        rrect(d, px + 4, 28, px + 9, 78, 3, fill=rgba((250, 252, 255)))
-    # cable
-    cable = [(110, 262), (110, 292)]
-    line(d, cable, rgba(BLUE_DEEP), 24)
-    line(d, cable, rgba(BLUE), 15)
-    # body
-    rrect(d, 46, 84, 174, 266, 36, fill=rgba((255, 247, 230)), outline=rgba(INK), width=5.5)
-    rrect(d, 46, 92, 174, 150, 24, fill=rgba(BLUE))
-    rrect(d, 60, 160, 160, 172, 5, fill=rgba((214, 190, 150)))
-    rrect(d, 60, 184, 132, 194, 5, fill=rgba((226, 210, 180)))
-    ell(d, 110, 228, 13, 13, fill=rgba(MARIGOLD), outline=rgba(RUST), width=2.5)
-    save_image(img, "plug.png", (220, 300))
+def make_bg_coil():
+    """S3 - light yellow -> white, large faint rings + radial tick dots."""
+    img = grad_bg(YELLOW, WHITE)
+    soft_glow(img, 240, 230, 340, 260, (255, 214, 120), 150, 60)
+    def rings(d):
+        for r, a, w in ((250, 52, 9), (350, 46, 8), (455, 38, 7), (565, 30, 6), (685, 22, 5)):
+            ell(d, 540, 885, r, r, outline=rgba(GOLD_DEEP, a), width=w)
+        for r, a in ((300, 62), (398, 52), (508, 42)):
+            ell(d, 540, 885, r, r, outline=rgba(BLUE, a), width=4)
+    layer(img, rings)
+    def tick_dots(d):
+        for i in range(36):
+            a = 2 * math.pi * i / 36
+            big = i % 3 == 0
+            r = 614 if big else 630
+            ell(d, 540 + math.cos(a) * r, 885 + math.sin(a) * r, 6 if big else 3.4, 6 if big else 3.4,
+                fill=rgba(GOLD_DEEP if big else GOLD, 160))
+    layer(img, tick_dots)
+    layer(img, lambda d: dots(d, step=94, r=2.6, color=NAVY, alpha=16, y0=50))
+    save_bg(img, "bg_coil.png")
 
 
-def make_spark_dot():
-    W = H = 96
-    img = new_image(W, H)
-    layer(img, lambda d: ell(d, 48, 48, 44, 44, fill=rgba(MARIGOLD, 150)), blur=10)
-    layer(img, lambda d: ell(d, 48, 48, 24, 24, fill=rgba((255, 236, 160), 235)), blur=4)
-    d = ImageDraw.Draw(img)
-    ell(d, 48, 48, 13, 13, fill=rgba((255, 250, 225)))
-    save_image(img, "spark_dot.png", (96, 96))
+def make_bg_field():
+    """S4 - dark peacock teal -> navy, radial rays + concentric arcs."""
+    img = grad_bg((6, 95, 107), NAVY)
+    soft_glow(img, 540, 1010, 450, 360, (24, 150, 210), 115, 70)
+    def rays(d):
+        for i in range(36):
+            a = 2 * math.pi * i / 36
+            r0, r1 = 340, 940
+            line(d, [(540 + math.cos(a) * r0, 1010 + math.sin(a) * r0),
+                     (540 + math.cos(a) * r1, 1010 + math.sin(a) * r1)],
+                 rgba(CYAN, 30 if i % 2 else 44), 2.2)
+    layer(img, rays)
+    layer(img, lambda d: [ell(d, 540, 1020, r, r, outline=rgba(CYAN, a), width=w)
+                          for r, a, w in ((300, 84, 3.6), (420, 66, 3.2), (545, 52, 3.0),
+                                          (675, 40, 2.6), (805, 30, 2.4))])
+    layer(img, lambda d: dots(d, step=98, r=2.6, color=WHITE, alpha=22, y0=70))
+    layer(img, lambda d: [star4(d, x, y, s, rgba(GOLD_LIGHT, a)) for x, y, s, a in
+                          ((110, 560, 13, 190), (955, 610, 15, 190), (930, 1430, 12, 170),
+                           (140, 1370, 10, 150), (820, 330, 9, 140))], blur=0.6)
+    save_bg(img, "bg_field.png")
 
 
-# ------------------------------------------------------ S3: halwai paper
-def make_bg_halwai_paper():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (251, 239, 217), (246, 226, 196))
-    # wooden counter
-    layer(img, lambda d: rrect(d, -5, 470, 1085, 1925, 0, fill=rgba((205, 142, 87, 255))))
-    def wood(d):
-        for y in range(470, 1930):
-            pass
-    # simple plank bands
-    for i, y in enumerate(range(470, 1920, 148)):
-        col = (198, 134, 80) if i % 2 else (210, 148, 92)
-        layer(img, lambda d, y=y, col=col: rrect(d, -5, y, 1085, y + 148, 0, fill=rgba(col, 255)))
-        layer(img, lambda d, y=y: line(d, [(0, y), (1080, y)], rgba((110, 62, 28), 90), 4))
-    rng = random.Random(52)
-    def grain(sd):
-        for _ in range(90):
-            y = rng.uniform(480, 1900); x = rng.uniform(-50, 900); ln = rng.uniform(120, 380)
-            line(sd, [(x, y), (x + ln, y + rng.uniform(-6, 6))], rgba((120, 70, 34), rng.randint(16, 34)), rng.uniform(1.5, 3))
-    layer(img, grain)
-    # halwai paper sheet
-    soft_shadow(img, 56, 600, 1034, 1510, radius=22, blur=18, alpha=95, color=(60, 34, 12))
-    d = ImageDraw.Draw(img)
-    rrect(d, 44, 586, 1036, 1488, 20, fill=rgba((255, 243, 220)), outline=rgba((226, 200, 158)), width=3.5)
-    # creases + faint syrup stains
-    layer(img, lambda dd: line(dd, [(44, 900), (1036, 906)], rgba((190, 155, 105), 60), 3))
-    layer(img, lambda dd: line(dd, [(560, 586), (566, 1488)], rgba((190, 155, 105), 50), 3))
-    layer(img, lambda dd: ell(dd, 250, 1280, 150, 80, fill=rgba((242, 159, 5), 20)), blur=22)
-    layer(img, lambda dd: ell(dd, 840, 720, 110, 66, fill=rgba((242, 159, 5), 16)), blur=22)
-    layer(img, lambda dd: ell(dd, 620, 1180, 70, 40, fill=rgba((242, 159, 5), 22)), blur=16)
-    # corner marigold / leaf sprigs on the counter
-    d = ImageDraw.Draw(img)
-    marigold(d, 92, 1470, 24, MARIGOLD, MARIGOLD_LIGHT)
-    marigold(d, 134, 1508, 16, (245, 136, 20), MARIGOLD_LIGHT)
-    ell(d, 70, 1432, 30, 12, fill=rgba(LEAF))
-    ell(d, 150, 1462, 26, 11, fill=rgba((46, 145, 92)))
-    save_image(img, "bg_halwai_paper.png", (1296, 2304), rgb=True)
+def make_bg_layers():
+    """S5 - ice blue -> white, isometric blueprint lines + dot grid."""
+    img = grad_bg((228, 240, 255), WHITE)
+    soft_glow(img, 540, 850, 430, 370, (170, 205, 255), 140, 70)
+    def iso(d):
+        m = 0.577
+        for b in range(-120, 1525, 112):
+            x0, x1 = max(0.0, (500 - b) / m), min(1080.0, (1520 - b) / m)
+            if x1 > x0:
+                line(d, [(x0, b + m * x0), (x1, b + m * x1)], rgba(BLUE, 28), 2.2)
+        for b in range(500, 2145, 112):
+            x0, x1 = max(0.0, (b - 1520) / m), min(1080.0, (b - 500) / m)
+            if x1 > x0:
+                line(d, [(x0, b - m * x0), (x1, b - m * x1)], rgba(BLUE, 24), 2.2)
+    layer(img, iso)
+    layer(img, lambda d: dots(d, step=92, r=2.8, color=BLUE, alpha=24, y0=70))
+    layer(img, lambda d: rrect(d, -5, -5, 1085, 430, 0, fill=rgba((246, 250, 255), 175)), blur=36)
+    save_bg(img, "bg_layers.png")
 
 
-def make_jalebi():
-    W = H = 600
-    img = new_image(W, H)
-    cx = cy = 300
-    layer(img, lambda d: ell(d, cx, cy + 22, 188, 174, fill=rgba((110, 50, 12), 95)), blur=16)
-    pts = spiral(cx, cy, 26, 206, 5.4, 320, wob=9)
-    layer(img, lambda d: line(d, pts, rgba((170, 72, 20)), 60), blur=3)
-    d = ImageDraw.Draw(img)
-    line(d, pts, rgba((226, 116, 30)), 46)
-    pts2 = spiral(cx - 4, cy - 4, 26, 202, 5.4, 320, wob=9)
-    line(d, pts2, rgba((244, 152, 44)), 25)
-    pts3 = spiral(cx - 7, cy - 7, 26, 200, 5.4, 320, wob=9)[:230]
-    line(d, pts3, rgba((255, 204, 108)), 9)
-    save_image(img, "jalebi.png", (600, 600))
+def make_bg_myth():
+    """S6 - light parrot green -> pale, diagonal band + soft circles."""
+    img = grad_bg(PARROT_LIGHT, (244, 255, 239))
+    layer(img, lambda d: poly(d, [(-40, 1280), (1120, 520), (1120, 770), (-40, 1540)], rgba(PARROT, 100)), blur=2)
+    layer(img, lambda d: poly(d, [(-40, 1580), (1120, 860), (1120, 898), (-40, 1622)], rgba(WHITE, 190)), blur=1.5)
+    layer(img, lambda d: poly(d, [(640, -20), (1120, -20), (1120, 190), (870, 190)], rgba(PARROT, 120)))
+    soft_glow(img, 170, 320, 260, 200, WHITE, 130, 60)
+    layer(img, lambda d: [ell(d, 900, 290, r, r, outline=rgba(WHITE, a), width=w)
+                          for r, a, w in ((150, 130, 7), (235, 105, 6), (320, 85, 5))])
+    layer(img, lambda d: dots(d, step=90, r=3.0, color=(18, 110, 70), alpha=28, y0=80))
+    layer(img, lambda d: rrect(d, -5, -5, 1085, 460, 0, fill=rgba((232, 255, 220), 160)), blur=36)
+    save_bg(img, "bg_myth.png")
 
 
-def make_coil_copper():
-    W = H = 600
-    img = new_image(W, H)
-    cx, cy = 300, 292
-    layer(img, lambda d: ell(d, cx, cy, 232, 232, fill=rgba(MARIGOLD, 58)), blur=28)
-    layer(img, lambda d: ell(d, cx, cy + 20, 170, 170, fill=rgba((70, 30, 12), 85)), blur=14)
-    pts = spiral(cx, cy, 44, 234, 4.6, 320)
-    a, b = pts[0], pts[-1]
-    d = ImageDraw.Draw(img)
-    # contact pads + leads
-    ell(d, 96, 500, 20, 20, fill=rgba((226, 128, 72)), outline=rgba((110, 45, 22)), width=4)
-    ell(d, 160, 520, 20, 20, fill=rgba((226, 128, 72)), outline=rgba((110, 45, 22)), width=4)
-    for lead in ([a, (74, 430), (96, 500)], [b, (188, 502), (160, 520)]):
-        line(d, lead, rgba((110, 45, 22)), 20)
-        line(d, lead, rgba((196, 92, 50)), 12)
-        line(d, lead, rgba((236, 150, 96)), 4)
-    line(d, pts, rgba((110, 45, 22)), 22)
-    line(d, pts, rgba((180, 71, 42)), 15)
-    line(d, pts, rgba((232, 140, 86)), 5)
-    save_image(img, "coil_copper.png", (600, 600))
+def make_bg_convert():
+    """S7 - electric blue -> deep blue, gold circuit traces + dot grid."""
+    img = grad_bg(BLUE, (13, 64, 176))
+    soft_glow(img, 540, 900, 470, 320, (120, 180, 255), 105, 70)
+    layer(img, lambda d: dots(d, step=86, r=3.0, color=WHITE, alpha=24, y0=70))
+    def traces(d):
+        paths = [
+            [(40, 520), (170, 520), (210, 560), (360, 560)],
+            [(1040, 520), (900, 520), (860, 480), (700, 480)],
+            [(30, 1220), (150, 1220), (190, 1180), (330, 1180)],
+            [(1050, 1320), (920, 1320), (880, 1360), (740, 1360)],
+            [(60, 1500), (220, 1500), (260, 1460), (520, 1460)],
+            [(1040, 1660), (840, 1660), (800, 1700), (600, 1700)],
+            [(40, 760), (110, 760), (150, 800), (150, 900)],
+            [(1040, 980), (960, 980), (930, 950), (930, 860)],
+        ]
+        for p in paths:
+            line(d, p, rgba(GOLD, 130), 3.6)
+            ell(d, p[0][0], p[0][1], 8, 8, fill=rgba(GOLD, 230))
+            ell(d, p[-1][0], p[-1][1], 8, 8, outline=rgba(GOLD_LIGHT, 240), width=3)
+        rrect(d, 868, 1668, 1010, 1810, 22, outline=rgba(WHITE, 70), width=3.5)
+        for k in range(4):
+            x = 892 + k * 28
+            line(d, [(x, 1650), (x, 1668)], rgba(WHITE, 70), 3.5)
+            line(d, [(x, 1810), (x, 1828)], rgba(WHITE, 70), 3.5)
+    layer(img, traces)
+    layer(img, lambda d: rrect(d, -5, -5, 1085, 470, 0, fill=rgba((16, 72, 190), 130)), blur=36)
+    save_bg(img, "bg_convert.png")
 
 
-def make_ac_wave():
-    W, H = 360, 140
-    img = new_image(W, H)
-    pts = [(24 + i * (312 / 59), 70 - math.sin(i / 59 * 2.5 * 2 * math.pi) * 36) for i in range(60)]
-    layer(img, lambda d: line(d, pts, rgba((120, 155, 235), 120), 18), blur=5)
-    d = ImageDraw.Draw(img)
-    line(d, pts, rgba(BLUE), 12)
-    line(d, [(p[0] - 1, p[1] - 2) for p in pts], rgba((130, 160, 235)), 3)
-    # arrowheads both ends (AC alternates)
-    poly(d, [(10, 70), (34, 52), (34, 88)], rgba(BLUE))
-    poly(d, [(350, 70), (326, 52), (326, 88)], rgba(BLUE))
-    save_image(img, "ac_wave.png", (360, 140))
-
-
-def make_wave_dc():
-    W, H = 360, 140
-    img = new_image(W, H)
-    layer(img, lambda d: line(d, [(22, 70), (300, 70)], rgba((120, 220, 180), 130), 18), blur=5)
-    d = ImageDraw.Draw(img)
-    line(d, [(22, 70), (296, 70)], rgba(MINT), 13)
-    line(d, [(24, 67), (290, 67)], rgba((120, 224, 182)), 3.5)
-    poly(d, [(344, 70), (296, 40), (296, 100)], rgba(MINT))
-    save_image(img, "wave_dc.png", (360, 140))
-
-
-def make_arrow_right():
-    W, H = 200, 120
-    img = new_image(W, H)
-    d = ImageDraw.Draw(img)
-    layer(img, lambda dd: poly(dd, [(14, 46), (124, 46), (124, 12), (192, 60), (124, 108), (124, 74), (14, 74)],
-                               rgba((90, 30, 14), 80)), blur=6)
-    d = ImageDraw.Draw(img)
-    poly(d, [(10, 44), (120, 44), (120, 10), (190, 60), (120, 110), (120, 76), (10, 76)], rgba(RUST))
-    layer(img, lambda dd: line(dd, [(22, 50), (116, 50)], rgba((236, 150, 96), 170), 5))
-    save_image(img, "arrow_right.png", (200, 120))
-
-
-# ------------------------------------------------------------- S7: matka shelf
-def make_bg_matka_shelf():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (255, 240, 210), (246, 221, 180))
-    rng = random.Random(88)
-    lay = new_image(W, H)
-    d = ImageDraw.Draw(lay)
-    for _ in range(60):
-        x, y = rng.uniform(0, W), rng.uniform(0, 1300)
-        rx, ry = rng.uniform(70, 200), rng.uniform(22, 60)
-        d.ellipse((sc(x - rx), sc(y - ry), sc(x + rx), sc(y + ry)), fill=(255, 255, 255, rng.randint(10, 24)))
-    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(sc(8))))
-    # wooden shelf + lower table
-    d = ImageDraw.Draw(img)
-    rrect(d, -5, 1318, 1085, 1392, 0, fill=rgba(WOOD), outline=rgba(WOOD_DARK), width=4)
-    rrect(d, -5, 1352, 1085, 1366, 0, fill=rgba(WOOD_LIGHT))
-    layer(img, lambda dd: rrect(dd, -5, 1392, 1085, 1930, 0, fill=rgba((236, 205, 160, 255))))
-    d = ImageDraw.Draw(img)
-    for y in range(1480, 1940, 150):
-        layer(img, lambda dd, y=y: line(dd, [(0, y), (1080, y)], rgba((150, 110, 70), 26), 2.2))
-    # side matkas on shelf (low contrast props)
-    def pot(dd, cx, base, w, h, col):
-        ell(dd, cx, base - h * 0.42, w * 0.5, h * 0.44, fill=rgba(col), outline=rgba((110, 58, 30)), width=4)
-        rrect(dd, cx - w * 0.24, base - h * 0.98, cx + w * 0.24, base - h * 0.62, w * 0.12, fill=rgba(tuple(max(0, c - 22) for c in col)), outline=rgba((110, 58, 30)), width=4)
-        rrect(dd, cx - w * 0.30, base - h * 1.06, cx + w * 0.30, base - h * 0.92, w * 0.08, fill=rgba(tuple(min(255, c + 18) for c in col)), outline=rgba((110, 58, 30)), width=4)
-    layer(img, lambda dd: pot(dd, 92, 1318, 150, 210, (214, 140, 88)))
-    layer(img, lambda dd: pot(dd, 996, 1318, 132, 178, (198, 124, 78)))
-    layer(img, lambda dd: pot(dd, 962, 1318, 84, 112, (230, 172, 110)))
-    # hanging brass ladle? keep clean; add marigold corner
-    d = ImageDraw.Draw(img)
-    marigold(d, 990, 82, 24, MARIGOLD, MARIGOLD_LIGHT)
-    marigold(d, 944, 52, 16, (245, 136, 20), MARIGOLD_LIGHT)
-    ell(d, 1016, 118, 28, 12, fill=rgba(LEAF))
-    # speckles
-    rng2 = random.Random(19)
-    def speck(sd):
-        for _ in range(1300):
-            x, y = rng2.uniform(0, W), rng2.uniform(0, H)
-            r = rng2.uniform(0.6, 1.6)
-            sd.ellipse((sc(x - r), sc(y - r), sc(x + r), sc(y + r)),
-                       fill=(255, 255, 255, rng2.randint(14, 30)) if rng2.random() < 0.6 else (120, 80, 40, rng2.randint(6, 16)))
-    layer(img, speck)
-    save_image(img, "bg_matka_shelf.png", (1296, 2304), rgb=True)
-
-
-def make_battery_matka():
-    W, H = 300, 420
-    base = new_image(W, H)
-    layer(base, lambda d: ell(d, 150, 386, 118, 26, fill=rgba((70, 40, 16), 80)), blur=10)
-    d = ImageDraw.Draw(base)
-    # body
-    ell(d, 150, 252, 128, 150, fill=rgba((214, 138, 78)), outline=rgba((110, 58, 30)), width=6)
-    rrect(d, 104, 96, 196, 206, 26, fill=rgba((214, 138, 78)), outline=rgba((110, 58, 30)), width=6)
-    layer(base, lambda dd: ell(dd, 96, 252, 28, 78, fill=rgba((236, 170, 108), 150)), blur=8)
-    d = ImageDraw.Draw(base)
-    # rim
-    rrect(d, 88, 40, 212, 96, 24, fill=rgba((196, 118, 64)), outline=rgba((110, 58, 30)), width=6)
-    rrect(d, 104, 52, 196, 70, 10, fill=rgba((232, 160, 98)))
-    # battery window
-    rrect(d, 66, 186, 234, 368, 34, fill=rgba((255, 243, 214)), outline=rgba(INK), width=8)
-    rrect(d, 78, 198, 222, 356, 24, outline=rgba((205, 180, 138)), width=2.5)
-    # + / - marks
-    line(d, [(88, 220), (112, 220)], rgba(INK), 7)
-    line(d, [(100, 208), (100, 232)], rgba(INK), 7)
-    line(d, [(190, 220), (214, 220)], rgba(INK), 7)
-    # empty charge slots
-    for i in range(3):
-        y = 244 + i * 36
-        rrect(d, 84, y, 216, y + 28, 10, fill=rgba((234, 220, 194)), outline=rgba((196, 176, 140)), width=2.5)
-    save_image(base, "battery_matka.png", (300, 420))
-
-    full = new_image(W, H)
-    layer(full, lambda dd: rrect(dd, 60, 236, 240, 372, 30, fill=rgba(MINT, 120)), blur=18)
-    d = ImageDraw.Draw(full)
-    for i in range(3):
-        y = 244 + i * 36
-        rrect(d, 84, y, 216, y + 28, 10, fill=rgba(MINT))
-        rrect(d, 92, y + 4, 208, y + 11, 5, fill=rgba((88, 208, 158)))
-    poly(d, [(156, 262), (122, 310), (146, 310), (134, 344), (176, 292), (152, 292)], rgba((255, 250, 224)))
-    save_image(full, "battery_full.png", (300, 420))
-
-
-# ------------------------------------------------------------ S8: carrom
-def make_bg_carrom():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (255, 243, 220), (248, 226, 194))
-    # floor tiles at very bottom
-    layer(img, lambda d: rrect(d, -5, 1440, 1085, 1930, 0, fill=rgba((237, 213, 178, 255))))
-    # carrom board
-    layer(img, lambda d: rrect(d, 84, 552, 1026, 1448, 40, fill=rgba((60, 34, 14), 95)), blur=22)
-    d = ImageDraw.Draw(img)
-    rrect(d, 60, 520, 1020, 1420, 38, fill=rgba((185, 119, 69)), outline=rgba((112, 62, 28)), width=8)
-    rrect(d, 78, 538, 1002, 1402, 28, fill=rgba((204, 140, 88)), outline=rgba((112, 62, 28)), width=3)
-    rrect(d, 108, 568, 972, 1372, 18, fill=rgba((250, 232, 190)), outline=rgba((170, 126, 78)), width=4)
-    # grain on the playing surface
-    rng = random.Random(41)
-    def grain(sd):
-        for _ in range(70):
-            y = rng.uniform(590, 1360); x = rng.uniform(110, 820); ln = rng.uniform(80, 240)
-            line(sd, [(x, y), (x + ln, y + rng.uniform(-4, 4))], rgba((180, 140, 90), rng.randint(10, 24)), rng.uniform(1.5, 2.6))
-    layer(img, grain)
-    # pockets
-    def pockets(dd):
-        for px, py in [(152, 610), (928, 610), (152, 1330), (928, 1330)]:
-            ell(dd, px, py, 48, 48, fill=rgba((70, 40, 20)), outline=rgba((112, 62, 28)), width=5)
-            ell(dd, px, py, 36, 36, fill=rgba((44, 24, 12)), outline=rgba((160, 105, 62)), width=3)
-    layer(img, pockets)
-    # board markings (faint so sprites read on top)
-    def marks(dd):
-        cx, cy = 540, 972
-        ell(dd, cx, cy, 118, 118, outline=rgba(RUST, 110), width=6)
-        ell(dd, cx, cy, 154, 154, outline=rgba(RUST, 70), width=4)
-        ell(dd, cx, cy, 34, 34, outline=rgba(RUST, 110), width=5)
-        for sx in (-1, 1):
-            for sy in (-1, 1):
-                x0, y0 = cx + sx * 160, cy + sy * 160
-                line(dd, [(x0, y0), (x0 + sx * 130, y0 + sy * 70)], rgba((112, 62, 28), 80), 5)
-                poly(dd, [(x0 + sx * 150, y0 + sy * 78), (x0 + sx * 116, y0 + sy * 78), (x0 + sx * 142, y0 + sy * 58)], rgba((112, 62, 28), 80))
-        # base lines
-        for y in (1208, 1244):
-            line(dd, [(250, y), (830, y)], rgba((112, 62, 28), 85), 5)
-        for y in (700, 664):
-            line(dd, [(250, y), (830, y)], rgba((112, 62, 28), 70), 4)
-        for x in (250, 830):
-            line(dd, [(x, 640), (x, 730)], rgba((112, 62, 28), 70), 4)
-            line(dd, [(x, 1215), (x, 1300)], rgba((112, 62, 28), 85), 4)
-    layer(img, marks)
-    # small marigold at the board's top-left corner
-    d = ImageDraw.Draw(img)
-    marigold(d, 92, 548, 20, MARIGOLD, MARIGOLD_LIGHT)
-    marigold(d, 56, 580, 13, (245, 136, 20), MARIGOLD_LIGHT)
-    save_image(img, "bg_carrom.png", (1296, 2304), rgb=True)
-
-
-def make_pad_top():
-    W = H = 320
-    img = new_image(W, H)
-    cx = cy = 160
-    layer(img, lambda d: ell(d, cx, cy + 8, 146, 142, fill=rgba((50, 32, 14), 90)), blur=12)
-    d = ImageDraw.Draw(img)
-    ell(d, cx, cy, 150, 150, fill=rgba(BLUE_DEEP))
-    ell(d, cx, cy, 144, 144, fill=rgba(BLUE), outline=rgba(BLUE_DEEP), width=4)
-    ell(d, cx, cy, 126, 126, fill=rgba(BLUE_LIGHT), outline=rgba((78, 116, 212)), width=3)
-    ell(d, cx, cy, 102, 102, fill=rgba(CREAM), outline=rgba(MARIGOLD), width=7)
-    ell(d, cx, cy, 86, 86, outline=rgba((224, 190, 138)), width=2)
-    pts = spiral(cx, cy, 20, 76, 3.2, 200)
-    line(d, pts, rgba((110, 45, 22)), 14)
-    line(d, pts, rgba(COPPER), 9)
-    line(d, pts, rgba(COPPER_LIGHT), 3.5)
-    ell(d, cx + 110, cy + 104, 11, 11, fill=rgba(MARIGOLD), outline=rgba(RUST_DEEP), width=2.5)
-    ell(d, cx + 107, cy + 101, 3.5, 3.5, fill=rgba((255, 248, 224)))
-    save_image(img, "pad_top.png", (320, 320))
-
-
-def make_phone_coil_top():
-    W = H = 340
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 18, 28, 332, 340, 58, fill=rgba((30, 20, 10), 95)), blur=14)
-    d = ImageDraw.Draw(img)
-    rrect(d, 8, 8, 332, 332, 58, fill=rgba(INK), outline=rgba((12, 19, 38)), width=6)
-    rrect(d, 18, 18, 322, 322, 50, fill=rgba((255, 247, 228)), outline=rgba((218, 198, 162)), width=2.5)
-    cx = cy = 170
-    ell(d, cx, cy, 118, 118, fill=rgba((255, 236, 205)), outline=rgba(MARIGOLD), width=6)
-    pts = spiral(cx, cy, 22, 94, 3.6, 240)
-    line(d, pts, rgba((110, 45, 22)), 16)
-    line(d, pts, rgba(COPPER), 10)
-    line(d, pts, rgba(COPPER_LIGHT), 4)
-    rrect(d, 128, 26, 212, 44, 9, fill=rgba(INK))
-    save_image(img, "phone_coil_top.png", (340, 340))
-
-
-def make_phone_coil_tilt():
-    """Pre-rotated copy of phone_coil_top for the misaligned (tilted) beat."""
-    import io
-    W = H = 520
-    src = Image.new("RGBA", (round(sc(340)), round(sc(340))), (0, 0, 0, 0))
-    # reuse the straight sprite by drawing the same shapes via make_phone_coil_top
-    layer(src, lambda d: rrect(d, 18, 28, 332, 340, 58, fill=rgba((30, 20, 10), 95)), blur=14)
-    d = ImageDraw.Draw(src)
-    rrect(d, 8, 8, 332, 332, 58, fill=rgba(INK), outline=rgba((12, 19, 38)), width=6)
-    rrect(d, 18, 18, 322, 322, 50, fill=rgba((255, 247, 228)), outline=rgba((218, 198, 162)), width=2.5)
-    cx = cy = 170
-    ell(d, cx, cy, 118, 118, fill=rgba((255, 236, 205)), outline=rgba(MARIGOLD), width=6)
-    pts = spiral(cx, cy, 22, 94, 3.6, 240)
-    line(d, pts, rgba((110, 45, 22)), 16)
-    line(d, pts, rgba(COPPER), 10)
-    line(d, pts, rgba(COPPER_LIGHT), 4)
-    rrect(d, 128, 26, 212, 44, 9, fill=rgba(INK))
-    rot = src.rotate(-15, resample=Image.Resampling.BICUBIC, expand=True)
-    out = new_image(W, H)
-    out.alpha_composite(rot, (round((sc(W) - rot.width) / 2), round((sc(H) - rot.height) / 2)))
-    save_image(out, "phone_coil_tilt.png", (W, H))
-
-
-def make_heat_waves():
-    W, H = 320, 240
-    img = new_image(W, H)
-    def draw(dd, width_mul=1.0, alpha=255):
-        for i, (x, col) in enumerate([(92, MARIGOLD), (160, RUST), (228, MARIGOLD)]):
-            pts = wavy(x, 218, x, 22, 15, 2.2, 46)
-            line(dd, pts, rgba(col, alpha), 15 * width_mul)
-            line(dd, [(p[0] - 2, p[1]) for p in pts[:30]], rgba((255, 232, 170), alpha), 4 * width_mul)
-    layer(img, lambda d: draw(d, 1.5, 150), blur=9)
-    draw(ImageDraw.Draw(img))
-    save_image(img, "heat_waves.png", (320, 240))
-
-
-# ---------------------------------------------- S5: tiffin shelf + layers
-def make_bg_tiffin_shelf():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (247, 231, 206), (235, 208, 168))
-    # calm shelf backdrop
-    layer(img, lambda d: rrect(d, -5, 520, 1085, 560, 0, fill=rgba(WOOD)), blur=0)
-    layer(img, lambda d: line(d, [(0, 562), (1080, 562)], rgba(WOOD_DARK), 5))
-    layer(img, lambda d: rrect(d, -5, 1372, 1085, 1420, 0, fill=rgba(WOOD)), blur=0)
-    layer(img, lambda d: line(d, [(0, 1374), (1080, 1374)], rgba(WOOD_DARK), 5))
-    layer(img, lambda d: rrect(d, -5, 1420, 1085, 1930, 0, fill=rgba((205, 160, 110, 255))))
-    # soft tiffin stacks at far edges (behind focal layers)
-    def tiffin_stack(dd, cx, base, tiers, w):
-        h = w * 0.34
-        y = base
-        for i in range(tiers):
-            rrect(dd, cx - w / 2, y - h, cx + w / 2, y, h * 0.34, fill=rgba((232, 236, 238)), outline=rgba((120, 130, 140)), width=4)
-            rrect(dd, cx - w / 2 + 8, y - h + 8, cx + w / 2 - 8, y - h + 20, 6, fill=rgba((250, 252, 254)))
-            rrect(dd, cx - w / 2 + 6, y - 8, cx + w / 2 - 6, y, 8, fill=rgba((182, 190, 198)), outline=rgba((120, 130, 140)), width=3)
-            y -= h + 2
-        ell(dd, cx, y - 8, 22, 14, outline=rgba((120, 130, 140)), width=6)
-    layer(img, lambda d: tiffin_stack(d, 104, 1330, 3, 150), blur=0.7)
-    layer(img, lambda d: tiffin_stack(d, 996, 520, 2, 132), blur=0.7)
-    # a spice jar / cloth on right shelf, low contrast
-    layer(img, lambda d: tiffin_stack(d, 984, 1330, 2, 132), blur=0.7)
-    # warm sun wash at top for headline
-    layer(img, lambda d: rrect(d, -5, -5, 1085, 470, 0, fill=rgba((250, 236, 212), 120)), blur=26)
-    # speckles
-    rng = random.Random(33)
-    def speck(sd):
-        for _ in range(1200):
-            x, y = rng.uniform(0, W), rng.uniform(0, H)
-            r = rng.uniform(0.6, 1.6)
-            sd.ellipse((sc(x - r), sc(y - r), sc(x + r), sc(y + r)),
-                       fill=(255, 255, 255, rng.randint(14, 32)) if rng.random() < 0.6 else (120, 80, 40, rng.randint(6, 16)))
-    layer(img, speck)
-    save_image(img, "bg_tiffin_shelf.png", (1296, 2304), rgb=True)
-
-
-def _slab_shell(d, top_col, outline=INK, lip=None):
-    W, H = 600, 150
-    lip = lip or tuple(max(0, c - 34) for c in top_col[:3])
-    rrect(d, 6, 10, 594, 146, 42, fill=rgba(lip), outline=rgba(outline), width=5)
-    rrect(d, 6, 4, 594, 132, 42, fill=rgba(top_col), outline=rgba(outline), width=5)
-
-
-def make_layer_back():
-    W, H = 600, 150
-    img = new_image(W, H)
-    d = ImageDraw.Draw(img)
-    _slab_shell(d, (35, 64, 142))
-    rrect(d, 20, 16, 580, 64, 24, fill=rgba((54, 92, 190)))
-    rrect(d, 470, 30, 556, 110, 22, fill=rgba((24, 44, 100)), outline=rgba((84, 108, 170)), width=3)
-    ell(d, 498, 58, 12, 12, fill=rgba(INK), outline=rgba((84, 108, 170)), width=2.5)
-    ell(d, 532, 58, 12, 12, fill=rgba(INK), outline=rgba((84, 108, 170)), width=2.5)
-    ell(d, 514, 88, 7, 7, fill=rgba(MARIGOLD))
-    save_image(img, "layer_back.png", (600, 150))
-
-
-def make_layer_battery():
-    W, H = 600, 150
-    img = new_image(W, H)
-    d = ImageDraw.Draw(img)
-    _slab_shell(d, (255, 247, 230))
-    # battery cell
-    rrect(d, 54, 40, 392, 112, 22, fill=rgba((233, 247, 239)), outline=rgba(INK), width=6)
-    rrect(d, 392, 62, 414, 90, 7, fill=rgba(INK))
-    for i, x0 in enumerate((74, 138, 202, 266)):
-        rrect(d, x0, 52, x0 + 52, 100, 10, fill=rgba(MINT))
-        rrect(d, x0 + 6, 57, x0 + 46, 65, 5, fill=rgba((96, 212, 164)))
-    poly(d, [(340, 48), (306, 82), (326, 82), (314, 108), (352, 72), (332, 72)], rgba(RUST))
-    # charge management chips right
-    rrect(d, 448, 44, 520, 108, 14, fill=rgba(INK))
-    for k in range(4):
-        layer_x = 460 + k * 14
-        line(d, [(layer_x, 44), (layer_x, 30)], rgba(INK), 5)
-        line(d, [(layer_x, 108), (layer_x, 122)], rgba(INK), 5)
-    ell(d, 484, 70, 9, 9, fill=rgba(MARIGOLD))
-    line(d, [(432, 62), (446, 62), (446, 92), (432, 92)], rgba(INK), 4)
-    save_image(img, "layer_battery.png", (600, 150))
-
-
-def make_layer_coil():
-    W, H = 600, 150
-    img = new_image(W, H)
-    d = ImageDraw.Draw(img)
-    _slab_shell(d, (255, 247, 230))
-    # glowing coil bay
-    layer(img, lambda dd: ell(dd, 300, 68, 78, 46, fill=rgba(MARIGOLD, 110)), blur=12)
-    d = ImageDraw.Draw(img)
-    ell(d, 300, 68, 86, 50, fill=rgba((255, 236, 205)), outline=rgba(MARIGOLD), width=5)
-    pts = spiral(300, 68, 14, 66, 3.4, 220)
-    line(d, pts, rgba((110, 45, 22)), 13)
-    line(d, pts, rgba(COPPER), 8)
-    line(d, pts, rgba(COPPER_LIGHT), 3.2)
-    rrect(d, 42, 44, 196, 100, 16, fill=rgba((255, 236, 205)), outline=rgba((218, 198, 162)), width=3)
-    rrect(d, 404, 44, 558, 100, 16, fill=rgba((255, 236, 205)), outline=rgba((218, 198, 162)), width=3)
-    for x in (70, 100, 130, 160, 430, 460, 490, 520):
-        ell(d, x, 72, 6, 6, fill=rgba(MARIGOLD))
-    save_image(img, "layer_coil.png", (600, 150))
-
-
-def make_layer_frame():
-    W, H = 600, 150
-    img = new_image(W, H)
-    d = ImageDraw.Draw(img)
-    rrect(d, 6, 10, 594, 146, 42, fill=rgba((18, 28, 54)), outline=rgba(INK), width=5)
-    rrect(d, 6, 4, 594, 132, 42, fill=rgba((43, 58, 94)), outline=rgba(INK), width=5)
-    rrect(d, 22, 16, 578, 120, 30, fill=rgba((84, 104, 150)), outline=rgba((24, 36, 66)), width=4)
-    rrect(d, 34, 26, 566, 110, 22, fill=rgba((20, 30, 56)))
-    rrect(d, 286, 18, 314, 30, 6, fill=rgba(INK))
-    save_image(img, "layer_frame.png", (600, 150))
-
-
-def make_layer_screen():
-    W, H = 600, 150
-    img = new_image(W, H)
-    d = ImageDraw.Draw(img)
-    _slab_shell(d, (255, 247, 230))
-    rrect(d, 24, 14, 576, 120, 28, fill=rgba((255, 243, 214)), outline=rgba((218, 198, 162)), width=3)
-    rrect(d, 50, 36, 128, 48, 6, fill=rgba((70, 86, 112)))
-    rrect(d, 50, 58, 106, 66, 4, fill=rgba((180, 164, 136)))
-    rrect(d, 452, 34, 552, 62, 12, fill=rgba((233, 247, 239)), outline=rgba(INK), width=3)
-    rrect(d, 458, 39, 512, 57, 7, fill=rgba(MINT))
-    rrect(d, 535, 42, 548, 54, 4, fill=rgba(INK))
-    rrect(d, 268, 104, 332, 113, 4, fill=rgba((206, 186, 150)))
-    for i, x in enumerate((180, 228, 276)):
-        ell(d, x, 52, 12, 12, fill=rgba([(242, 159, 5), (180, 71, 42), (30, 122, 76)][i]))
-    ell(d, 308, 52, 10, 10, fill=rgba((56, 100, 190)))
-    save_image(img, "layer_screen.png", (600, 150))
-
-
-# -------------------------------------------- S4: rangoli + field loops
-def make_bg_rangoli():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (255, 229, 212), (248, 208, 186))
-    rng = random.Random(64)
-    lay = new_image(W, H)
-    d = ImageDraw.Draw(lay)
-    for _ in range(70):
-        x, y = rng.uniform(0, W), rng.uniform(0, H)
-        rx, ry = rng.uniform(60, 170), rng.uniform(20, 52)
-        d.ellipse((sc(x - rx), sc(y - ry), sc(x + rx), sc(y + ry)), fill=(255, 255, 255, rng.randint(12, 30)))
-    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(sc(10))))
-    # floor tile joints
-    def tiles(dd):
-        for y in range(430, 1960, 150):
-            line(dd, [(0, y), (1080, y)], rgba((176, 112, 86), 26), 2.2)
-        for x in range(-100, 1220, 190):
-            line(dd, [(x, 0), (x - 120, 1920)], rgba((176, 112, 86), 20), 2.2)
-    layer(img, tiles)
-    # soft top wash for headline
-    layer(img, lambda dd: rrect(dd, -5, -5, 1085, 480, 0, fill=rgba((255, 238, 224), 150)), blur=30)
-    # corner rangoli arcs
-    def corners(dd):
-        for cx, cy, sx, sy, col in [(0, 1920, 1, -1, RUST), (0, 1920, 1, -1, MARIGOLD), (0, 1920, 1, -1, LEAF),
-                                    (1080, 0, -1, 1, LEAF), (1080, 0, -1, 1, RUST)]:
-            pass
-        for k, (r, col, w) in enumerate([(250, (255, 255, 255, 190), 14), (200, (30, 122, 76, 140), 10),
-                                          (150, (242, 159, 5, 150), 9), (100, (180, 71, 42, 130), 7)]):
-            ell(dd, -20, 1940, r, r, outline=col, width=w)
-            ell(dd, 1100, -20, r * 0.8, r * 0.8, outline=col, width=w)
-    layer(img, corners)
-    # petals around bottom corner rangoli
-    d = ImageDraw.Draw(img)
-    for i in range(7):
-        a = -math.pi / 2 + (i + 0.5) * (math.pi / 2) / 7
-        ell(d, 20 + math.cos(a) * 252, 1940 + math.sin(a) * 252, 13, 13, fill=rgba((255, 255, 255), 230))
-    marigold(d, 986, 138, 30, MARIGOLD, MARIGOLD_LIGHT)
-    marigold(d, 1032, 98, 19, (245, 136, 20), MARIGOLD_LIGHT)
-    ell(d, 962, 172, 34, 13, fill=rgba(LEAF))
-    rng2 = random.Random(14)
-    def speck(sd):
-        for _ in range(1400):
-            x, y = rng2.uniform(0, W), rng2.uniform(0, H)
-            r = rng2.uniform(0.6, 1.6)
-            sd.ellipse((sc(x - r), sc(y - r), sc(x + r), sc(y + r)),
-                       fill=(255, 255, 255, rng2.randint(16, 36)) if rng2.random() < 0.6 else (140, 80, 50, rng2.randint(6, 16)))
-    layer(img, speck)
-    save_image(img, "bg_rangoli.png", (1296, 2304), rgb=True)
-
-
-def make_rangoli_rings():
-    W = H = 900
-    img = new_image(W, H)
-    cx = cy = 450
-
-    def rings(dd):
-        ell(dd, cx, cy, 428, 428, outline=rgba((255, 255, 255), 235), width=16)
-        ell(dd, cx, cy, 384, 384, outline=rgba(LEAF), width=11)
-        ell(dd, cx, cy, 300, 300, outline=rgba(MARIGOLD), width=13)
-        ell(dd, cx, cy, 244, 244, outline=rgba(RUST), width=7)
-        ell(dd, cx, cy, 196, 196, outline=rgba((255, 255, 255), 240), width=9)
+def make_bg_align():
+    """S8 - white -> peach, blue/gold target rings + crosshair grid."""
+    img = grad_bg(WHITE, PEACH)
+    soft_glow(img, 540, 950, 430, 360, (190, 215, 255), 120, 70)
+    def target(d):
+        for r, col, a, w in ((150, BLUE, 86, 8), (290, BLUE, 62, 7), (430, BLUE, 46, 6), (570, BLUE, 34, 5)):
+            ell(d, 540, 950, r, r, outline=rgba(col, a), width=w)
+        for r, a in ((220, 54), (360, 42), (500, 32)):
+            ell(d, 540, 950, r, r, outline=rgba(GOLD, a), width=4)
+        line(d, [(16, 950), (1064, 950)], rgba(BLUE, 50), 3)
+        line(d, [(540, 430), (540, 1470)], rgba(BLUE, 50), 3)
+        line(d, [(16, 950), (74, 950)], rgba(NAVY, 140), 6)
+        line(d, [(1006, 950), (1064, 950)], rgba(NAVY, 140), 6)
         for i in range(24):
             a = 2 * math.pi * i / 24
-            r = 342
-            col = [MINT, MARIGOLD, (255, 255, 255)][i % 3]
-            ell(dd, cx + math.cos(a) * r, cy + math.sin(a) * r, 16, 16, fill=rgba(col), outline=rgba((255, 255, 255), 230), width=3)
-        for i in range(28):
-            a = 2 * math.pi * (i + 0.5) / 28
-            ell(dd, cx + math.cos(a) * 416, cy + math.sin(a) * 416, 7, 7, fill=rgba((255, 255, 255), 240))
-        for i in range(16):
-            a = 2 * math.pi * (i + 0.5) / 16
-            ell(dd, cx + math.cos(a) * 268, cy + math.sin(a) * 268, 11, 11, fill=rgba((255, 255, 255), 235))
-            ell(dd, cx + math.cos(a) * 222, cy + math.sin(a) * 222, 8, 8, fill=rgba(MARIGOLD))
-    layer(img, lambda d: rings(d), blur=0.5)
-    save_image(img, "rangoli_rings.png", (900, 900))
+            rr = 570 if i % 2 else 556
+            ell(d, 540 + math.cos(a) * rr, 950 + math.sin(a) * rr, 5.5 if i % 2 == 0 else 3.4,
+                5.5 if i % 2 == 0 else 3.4, fill=rgba(BLUE, 120))
+    layer(img, target)
+    layer(img, lambda d: dots(d, step=96, r=2.8, color=BLUE, alpha=20, y0=60))
+    layer(img, lambda d: [star4(d, x, y, s, rgba(BLUE, a)) for x, y, s, a in
+                          ((110, 580, 13, 80), (950, 640, 15, 80), (920, 1400, 12, 70))], blur=0.6)
+    save_bg(img, "bg_align.png")
 
 
-def make_field_loops():
-    W, H = 760, 520
-    img = new_image(W, H)
-    cx, cy = 380, 260
-    specs = [(340, 218, 10), (252, 158, 9), (160, 96, 8)]
-
-    def glow(dd):
-        for rx, ry, w in specs:
-            ell(dd, cx, cy, rx, ry, outline=rgba((150, 190, 245), 200), width=w + 12)
-    layer(img, glow, blur=14)
-    layer(img, lambda dd: ell(dd, cx, cy, 66, 40, fill=rgba(MARIGOLD, 190)), blur=16)
-
-    def loops(dd):
-        for rx, ry, w in specs:
-            ell(dd, cx, cy, rx, ry, outline=rgba(BLUE_DEEP), width=w + 4)
-            ell(dd, cx, cy, rx, ry, outline=rgba((58, 104, 208)), width=w - 2)
-            # arrowheads at right (down) and left (up)
-            poly(dd, [(cx + rx - 17, cy - 26), (cx + rx + 17, cy - 26), (cx + rx, cy + 4)], rgba(BLUE_DEEP))
-            poly(dd, [(cx - rx - 17, cy + 26), (cx - rx + 17, cy + 26), (cx - rx, cy - 4)], rgba(BLUE_DEEP))
-    layer(img, loops)
-    save_image(img, "field_loops.png", (760, 520))
+def make_bg_vote():
+    """S9 - dark peacock teal -> navy, gold rings (S1's sibling for the loop)."""
+    img = grad_bg(TEAL, NAVY)
+    soft_glow(img, 540, 830, 430, 430, (20, 150, 190), 130, 70)
+    layer(img, lambda d: [ell(d, 540, 845, r, r, outline=rgba(GOLD, a), width=w)
+                          for r, a, w in ((250, 66, 3.4), (335, 54, 3.0), (430, 44, 2.8),
+                                          (535, 34, 2.6), (640, 26, 2.4))])
+    layer(img, lambda d: dots(d, step=86, r=3.0, color=WHITE, alpha=24, y0=70))
+    layer(img, lambda d: [star4(d, x, y, s, rgba(GOLD_LIGHT, a)) for x, y, s, a in
+                          ((120, 600, 16, 200), (950, 500, 12, 170), (935, 1330, 20, 180),
+                           (130, 1430, 12, 150), (840, 1010, 9, 120))], blur=0.6)
+    layer(img, lambda d: rrect(d, -5, 1480, 1085, 1925, 0, fill=rgba((8, 24, 58), 170)), blur=40)
+    save_bg(img, "bg_vote.png")
 
 
-# ------------------------------------------------------------ S6: painted wall
-def make_bg_painted_wall():
-    W, H = 1080, 1920
-    img = linear_bg(W, H, (234, 244, 244), (217, 234, 234))
-    rng = random.Random(27)
-    lay = new_image(W, H)
-    d = ImageDraw.Draw(lay)
-    for _ in range(70):
-        x, y = rng.uniform(0, W), rng.uniform(0, 1400)
-        rx, ry = rng.uniform(70, 190), rng.uniform(20, 50)
-        d.ellipse((sc(x - rx), sc(y - ry), sc(x + rx), sc(y + ry)), fill=(255, 255, 255, rng.randint(10, 26)))
-    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(sc(9))))
-    # top calm wash for headline
-    layer(img, lambda dd: rrect(dd, -5, -5, 1085, 470, 0, fill=rgba((244, 250, 248), 130)), blur=28)
-    # floor
-    layer(img, lambda dd: rrect(dd, -5, 1424, 1085, 1930, 0, fill=rgba((236, 216, 190, 255))))
-    # painted border bands
-    def borders(dd):
-        for side in (0, 1):
-            x0 = 0 if side == 0 else 1044
-            rrect(dd, x0, 0, x0 + 36, 1424, 0, fill=rgba(BLUE, 230))
-            rrect(dd, x0 + 36, 0, x0 + 46, 1424, 0, fill=rgba(MARIGOLD, 220))
-        for i, y in enumerate(range(470, 1420, 86)):
-            for x0 in (48, 1014):
-                col = [RUST, MARIGOLD, LEAF, BLUE][i % 4]
-                poly(dd, [(x0, y), (x0 + 18, y + 26), (x0, y + 52)], rgba(col, 210))
-                poly(dd, [(x0 + 22, y), (x0 + 4, y + 26), (x0 + 22, y + 52)], rgba(col, 210))
-        # bottom border band
-        rrect(dd, -5, 1392, 1085, 1424, 0, fill=rgba(BLUE, 230))
-        for i, x in enumerate(range(-20, 1100, 70)):
-            col = [MARIGOLD, (255, 255, 255), RUST, LEAF][i % 4]
-            poly(dd, [(x, 1424), (x + 35, 1372), (x + 70, 1424)], rgba(col, 220))
-        # skirting
-        rrect(dd, -5, 1424, 1085, 1448, 0, fill=rgba((255, 250, 240), 240))
-    layer(img, borders)
-    # hanging painted floral motif top-right (light)
-    def motif(dd):
-        cx, cy = 940, 110
-        for i in range(8):
-            a = 2 * math.pi * i / 8
-            ell(dd, cx + math.cos(a) * 34, cy + math.sin(a) * 34, 17, 17, fill=rgba(MARIGOLD, 200))
-        ell(dd, cx, cy, 18, 18, fill=rgba(RUST, 220))
-        for i in range(8):
-            a = 2 * math.pi * (i + 0.5) / 8
-            ell(dd, cx + math.cos(a) * 62, cy + math.sin(a) * 62, 7, 7, fill=rgba(LEAF, 200))
-    layer(img, motif)
-    # floor lines + speckles
-    layer(img, lambda dd: [line(dd, [(0, y), (1080, y)], rgba((150, 115, 80), 22), 2.2) for y in range(1520, 1930, 140)])
-    rng2 = random.Random(12)
-    def speck(sd):
-        for _ in range(1300):
-            x, y = rng2.uniform(0, W), rng2.uniform(0, H)
-            r = rng2.uniform(0.6, 1.5)
-            sd.ellipse((sc(x - r), sc(y - r), sc(x + r), sc(y + r)),
-                       fill=(255, 255, 255, rng2.randint(14, 30)) if rng2.random() < 0.6 else (110, 90, 70, rng2.randint(6, 14)))
-    layer(img, speck)
-    save_image(img, "bg_painted_wall.png", (1296, 2304), rgb=True)
-
-
-def make_circuit_dabba():
-    W, H = 400, 360
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 34, 142, 376, 356, 44, fill=rgba((50, 30, 14), 90)), blur=14)
-    d = ImageDraw.Draw(img)
-    # tiffin tiers
-    rrect(d, 30, 92, 370, 342, 34, fill=rgba((232, 236, 238)), outline=rgba((60, 72, 88)), width=6)
-    rrect(d, 30, 46, 370, 132, 34, fill=rgba((214, 222, 228)), outline=rgba((60, 72, 88)), width=6)
-    rrect(d, 44, 58, 356, 84, 14, fill=rgba((244, 248, 250)))
-    arc(d, 200, 48, 78, 44, 180, 360, rgba((60, 72, 88)), 8)
-    rrect(d, 30, 152, 370, 342, 34, fill=rgba((248, 243, 230)), outline=rgba((60, 72, 88)), width=6)
-    # PCB
-    rrect(d, 58, 174, 342, 318, 20, fill=rgba(LEAF), outline=rgba((14, 78, 48)), width=4)
-    # traces
-    trace_col = rgba((255, 224, 138))
-    for pts in ([(84, 206), (128, 206), (128, 236), (170, 236)], [(84, 284), (128, 284), (128, 258), (170, 258)],
-                [(232, 238), (270, 238), (270, 206), (314, 206)], [(232, 258), (286, 258), (286, 290), (314, 290)]):
-        line(d, pts, trace_col, 5)
-    for x, y in ((84, 206), (84, 284), (314, 206), (314, 290)):
-        ell(d, x, y, 7, 7, fill=trace_col)
-    # chip
-    rrect(d, 170, 220, 232, 276, 10, fill=rgba(INK), outline=rgba((8, 14, 28)), width=3)
-    for k in range(4):
-        xx = 180 + k * 14
-        line(d, [(xx, 212), (xx, 220)], trace_col, 4)
-        line(d, [(xx, 276), (xx, 284)], trace_col, 4)
-    # little coil symbol left & lightning right
-    pts = spiral(110, 246, 8, 34, 2.6, 90)
-    line(d, pts, rgba((255, 224, 138)), 5)
-    ell(d, 300, 250, 26, 26, fill=rgba(MARIGOLD))
-    poly(d, [(302, 228), (282, 256), (298, 256), (290, 274), (312, 244), (296, 244)], rgba(INK))
-    save_image(img, "circuit_dabba.png", (400, 360))
-
-
-# ------------------------------------------------ S9: chulha card + vote chips
-def make_chulha_card():
-    W, H = 640, 360
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 16, 24, 632, 356, 38, fill=rgba((60, 34, 14), 95)), blur=16)
-    d = ImageDraw.Draw(img)
-    rrect(d, 8, 8, 632, 344, 36, fill=rgba((255, 250, 238)), outline=rgba(RUST), width=5)
-    rrect(d, 22, 22, 618, 330, 26, outline=rgba((224, 196, 154)), width=2.5)
-    # induction stove body
-    rrect(d, 46, 96, 350, 310, 34, fill=rgba(INK), outline=rgba((10, 16, 30)), width=5)
-    rrect(d, 64, 112, 332, 292, 24, fill=rgba((32, 46, 80)))
-    layer(img, lambda dd: ell(dd, 198, 196, 102, 58, outline=rgba(MARIGOLD, 210), width=15), blur=9)
-    d = ImageDraw.Draw(img)
-    ell(d, 198, 196, 100, 56, outline=rgba(MARIGOLD), width=11)
-    ell(d, 198, 196, 78, 42, outline=rgba((255, 224, 138)), width=8)
-    ell(d, 198, 196, 52, 27, outline=rgba(RUST), width=7)
-    ell(d, 92, 272, 8, 8, fill=rgba(MINT))
-    ell(d, 122, 272, 8, 8, fill=rgba((120, 150, 225)))
-    rrect(d, 150, 264, 226, 280, 8, fill=rgba((110, 132, 180)))
-    # pot on the stove
-    ell(d, 198, 164, 64, 48, fill=rgba((212, 134, 78)), outline=rgba((110, 58, 30)), width=5)
-    rrect(d, 170, 104, 226, 136, 14, fill=rgba((212, 134, 78)), outline=rgba((110, 58, 30)), width=5)
-    rrect(d, 158, 90, 238, 110, 12, fill=rgba((190, 112, 60)), outline=rgba((110, 58, 30)), width=5)
-    rrect(d, 176, 70, 220, 92, 10, fill=rgba((244, 248, 250)), outline=rgba((140, 150, 160)), width=4)
-    # steam
-    for sx in (160, 198, 236):
-        pts = wavy(sx, 62, sx, 22, 9, 1.5, 26)
-        layer(img, lambda dd, pts=pts: line(dd, pts, rgba(MARIGOLD, 190), 8), blur=2)
-    # right text: INDUCT(ION) + बिना आग!
-    d = ImageDraw.Draw(img)
-    ptext(d, 486, 152, "INDUCTION", 33, BLUE_DEEP)
-    paste_gdi(img, "बिना आग!", 486, 222, 50, "#B4472A")
-    for i, x in enumerate((408, 470, 532, 594)):
-        ell(d, x - 40, 280, 7, 7, fill=rgba([MARIGOLD, MINT, RUST, BLUE][i]))
-    save_image(img, "chulha_card.png", (round(W * 2), round(H * 2)))
-
-
-def make_heat_chip():
-    W, H = 280, 100
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 12, 16, W - 10, H - 4, 46, fill=rgba((60, 34, 14), 80)), blur=9)
-    d = ImageDraw.Draw(img)
-    rrect(d, 6, 6, W - 8, H - 10, 44, fill=rgba((255, 243, 214)), outline=rgba(RUST), width=4.5)
-    for sx in (52, 66, 80):
-        pts = wavy(sx, 66, sx, 26, 5, 1.2, 22)
-        line(d, pts, rgba(RUST), 6.5)
-    ptext(d, 180, 45, "HEAT", 42, RUST)
-    save_image(img, "chip_heat.png", (round(W * 2), round(H * 2)))
-
-
-# ------------------------------------------------ Devanagari baked kickers
-from PIL import ImageFont  # noqa: E402
-
+# ============================================================ fonts (Latin)
 FONT_DIR = ROOT / "assets" / "fonts"
 
 
@@ -1217,127 +409,434 @@ def ptext(draw, x, y, s, size, fill, bold=True, anchor="mm"):
     draw.text((sc(x), sc(y)), s, font=pfont(size, bold), fill=fill, anchor=anchor)
 
 
-def render_gdi(text: str, pixel_size: float = 110, color: str = "#1F2A44",
-               weight: str = "bold", family: str = "Nirmala UI",
-               line_height: float = 1.28) -> Image.Image:
-    """Shape Devanagari + Latin on Windows GDI+ and return a trimmed RGBA image."""
-    with tempfile.TemporaryDirectory(prefix="ams_wireless_gdi_") as td:
-        out = Path(td) / "t.png"
-        spec = {
-            "text": text, "pixel_size": pixel_size, "line_height": line_height,
-            "color": color, "align": "center", "weight": weight,
-            "font_family": family, "out_png": str(out),
-            "out_json": str(Path(td) / "m.json"),
-        }
-        spec_path = Path(td) / "spec.json"
-        spec_path.write_text(json.dumps(spec, ensure_ascii=False), encoding="utf-8")
-        res = subprocess.run(
-            ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass",
-             "-File", str(GDI_PS1), "-SpecFile", str(spec_path)],
-            capture_output=True, text=True, encoding="utf-8", errors="replace",
-        )
-        if res.returncode != 0 or not out.is_file():
-            raise RuntimeError(f"GDI text render failed: {res.stderr or res.stdout}")
-        im = Image.open(out).convert("RGBA")
-    bbox = im.getchannel("A").getbbox()
-    if bbox:
-        pad = 2
-        im = im.crop((max(0, bbox[0] - pad), max(0, bbox[1] - pad),
-                      min(im.width, bbox[2] + pad), min(im.height, bbox[3] + pad)))
-    return im
-
-
-def gdi_text(text: str, out_png: Path, pixel_size: float = 128,
-             color: str = "#B4472A", weight: str = "bold",
-             family: str = "Nirmala UI", line_height: float = 1.12) -> None:
-    im = render_gdi(text, pixel_size, color, weight, family, line_height)
-    out_png.parent.mkdir(parents=True, exist_ok=True)
-    im.save(out_png, optimize=True)
-    print(f"saved: {out_png.relative_to(ROOT)} {im.size} (GDI shaped)", flush=True)
-
-
-def paste_gdi(canvas: Image.Image, text: str, cx: float, cy: float, px: float,
-              color: str, weight: str = "bold", family: str = "Nirmala UI",
-              line_height: float = 1.22) -> None:
-    """Composite a GDI-shaped line centred at logical (cx, cy) on a 2x canvas."""
-    im = render_gdi(text, round(px * sc(1)), color, weight, family, line_height)
-    canvas.alpha_composite(im, (round(sc(cx) - im.width / 2), round(sc(cy) - im.height / 2)))
-
-
-# --------------------------------------------------------------- baked text
-KICKERS = {
-    "kicker_chitthi": ("बीच में चिट्ठी!", 128, "#B4472A"),
-    "kicker_kaise": ("पर कैसे?", 128, "#B4472A"),
-    "kicker_2coil": ("बस 2 COIL!", 118, "#B4472A"),
-    "kicker_plug_pad": ("PLUG, PAD", 120, "#B4472A"),
-    "kicker_jalebi_coil": ("जलेबी जैसी COIL", 118, "#1F2A44"),
-    "kicker_dikhta_nahi": ("दिखता नहीं, होता है", 112, "#1F2A44"),
-    "kicker_phone_coil": ("phone में भी COIL", 116, "#B4472A"),
-    "kicker_battery_dc": ("BATTERY को DC चाहिए", 104, "#B4472A"),
-    "kicker_tedha_dheema": ("टेढ़ा रखा = धीमा", 116, "#1F2A44"),
-    "kicker_next_chulha": ("NEXT: INDUCTION चूल्हा", 108, "#1F2A44"),
-}
-
-SUB_LINES = {
-    "s1_1": "बीच में चिट्ठी, फिर भी charge?\nबस 2 coil!",
-    "s2_1": "जादू नहीं! ये pad plug में लगा है।",
-    "s2_2": "बिजली free नहीं—पर बिना तार\nपहुँचती कैसे?",
-    "s3_1": "Pad के अंदर जलेबी जैसी\ncopper coil है,",
-    "s3_2": "जिसमें AC current बहुत तेज़\nदिशा बदलता है।",
-    "s4_1": "बदलता current, coil के आसपास\nबदलता magnetic field बनाता है।",
-    "s4_2": "दिखता नहीं, पर होता है।",
-    "s5_1": "Phone के अंदर भी एक coil है।",
-    "s5_2": "बदलता field उसमें\ncurrent पैदा करता है।",
-    "s5_3": "यही induction!",
-    "s6_1": "Wi-Fi है?",
-    "s6_2": "ना! Wi-Fi नहीं, Bluetooth नहीं,\nहवा में बिजली भी नहीं।",
-    "s6_3": "Magnetic field है।",
-    "s7_1": "Coil में AC, battery को DC—\nphone का circuit बदल देता है।",
-    "s7_2": "पर गलती से धीमा क्यों?",
-    "s8_1": "दोनों coil आमने-सामने रखो।",
-    "s8_2": "टेढ़ा रखा तो charging\nधीमी या बंद।",
-    "s8_3": "थोड़ी गर्मी भी निकलती है।",
-    "s9_1": "दो coil, एक magnetic field, बस!",
-    "s9_2": "आप कौन सा charger? तार वाला एक,\nबिना तार दो!",
-    "s9_3": "अगला: induction चूल्हा!",
-}
-
-
-def make_kicker():
-    for key, (text, px, color) in KICKERS.items():
-        gdi_text(text, OUT / f"{key}.png", px, color)
-
-
-def make_subtitles():
-    for key, text in SUB_LINES.items():
-        gdi_text(text, OUT / f"sub_{key}.png", 58, "#1F2A44", line_height=1.34)
-
-
-def make_sub_pill():
-    W, H = 1000, 206
+# ============================================================ S1 assets
+def _phone_base():
+    W, H = 520, 1000
     img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 10, 14, W - 8, H - 8, 46, fill=rgba((40, 26, 10), 85)), blur=13)
+    layer(img, lambda d: rrect(d, 18, 26, 508, 998, 84, fill=rgba((3, 10, 30), 150)), blur=16)
     d = ImageDraw.Draw(img)
-    rrect(d, 4, 4, W - 6, H - 18, 44, fill=rgba((255, 250, 238, 243)),
-          outline=rgba((180, 71, 42, 105)), width=3.5)
-    save_image(img, "sub_pill.png", (round(W * 2), round(H * 2)))
-
-
-def make_strip_qikhz():
-    W, H = 760, 96
-    img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 12, 14, W - 2, H - 2, 40, fill=rgba((50, 32, 14), 75)), blur=9)
+    rrect(d, 512, 262, 524, 372, 6, fill=rgba(BLUE))            # side button
+    rrect(d, 6, 6, 514, 994, 80, fill=rgba((4, 12, 34)))        # dark bezel
+    grad_rrect(img, 14, 14, 506, 986, 72, (30, 56, 124), (8, 18, 46), outline=(104, 140, 230), width=3)
+    grad_rrect(img, 34, 34, 486, 966, 58, (34, 112, 255), (10, 34, 116), outline=(120, 164, 255), width=2.5)
+    layer(img, lambda dd: rrect(dd, 50, 50, 470, 300, 46, fill=rgba(WHITE, 34)), blur=22)
     d = ImageDraw.Draw(img)
-    rrect(d, 4, 4, W - 6, H - 12, 40, fill=rgba((255, 253, 246, 242)),
-          outline=rgba((35, 64, 142, 150)), width=3.5)
-    paste_gdi(img, "100–205 kHz  ·  CLASSIC Qi", 380, 43, 44, "#23408E")
-    save_image(img, "strip_qikhz.png", (round(W * 2), round(H * 2)))
+    rrect(d, 206, 52, 314, 86, 17, fill=rgba(NAVY_DEEP))
+    ell(d, 286, 69, 5, 5, fill=rgba((74, 104, 180)))
+    # glass battery widget backdrop
+    rrect(d, 140, 214, 380, 420, 58, fill=rgba(WHITE, 22), outline=rgba(WHITE, 60), width=2.5)
+    # battery shell (almost empty)
+    rrect(d, 170, 252, 350, 382, 28, fill=rgba((18, 48, 120), 150), outline=rgba(WHITE), width=10)
+    rrect(d, 354, 296, 372, 338, 8, fill=rgba(WHITE))
+    rrect(d, 188, 270, 234, 364, 11, fill=rgba(HEAT))
+    rrect(d, 195, 277, 205, 357, 5, fill=rgba((255, 160, 140)))
+    ell(d, 292, 306, 5, 5, fill=rgba(WHITE, 190))
+    rrect(d, 288, 320, 296, 350, 4, fill=rgba(WHITE, 190))
+    rrect(d, 226, 918, 294, 928, 5, fill=rgba(WHITE, 150))
+    return img
 
 
-# -------------------------------------------------------------- scene cards
-def _card_base(W, H, fill=(255, 253, 246, 246), outline=(214, 196, 164), radius=28):
+def make_phone():
+    save_image(_phone_base(), "phone.png", (520, 1000))
+
+
+def make_phone_charge():
+    img = new_image(520, 1000)
+    layer(img, lambda d: rrect(d, 150, 228, 372, 402, 54, fill=rgba(PARROT, 130)), blur=26)
+    d = ImageDraw.Draw(img)
+    rrect(d, 188, 270, 338, 364, 12, fill=rgba(PARROT))
+    rrect(d, 196, 277, 332, 298, 8, fill=rgba((196, 248, 150)))
+    rrect(d, 196, 340, 332, 356, 8, fill=rgba((104, 200, 80)))
+    poly(d, [(278, 276), (240, 324), (262, 324), (248, 360), (294, 306), (270, 306)], rgba((255, 250, 220)))
+    save_image(img, "phone_charge.png", (520, 1000))
+
+
+def make_pad():
+    """Glossy navy charging puck with a cyan light ring + gold coil."""
+    img = new_image(620, 360)
+    cx, cy = 288, 172
+    layer(img, lambda d: ell(d, cx + 4, cy + 26, 172, 158, fill=rgba((3, 10, 30), 140)), blur=18)
+    cable = [(430, 196), (496, 236), (540, 286), (602, 304)]
+    layer(img, lambda d: line(d, cable, rgba(NAVY_DEEP), 26))
+    layer(img, lambda d: line(d, cable, rgba(BLUE), 15))
+    layer(img, lambda d: line(d, [(p[0] - 1, p[1] - 3) for p in cable], rgba((140, 190, 255), 200), 4))
+    d = ImageDraw.Draw(img)
+    ell(d, cx, cy + 5, 166, 166, fill=rgba(NAVY_DEEP))
+    ell(d, cx, cy, 164, 164, fill=rgba((16, 38, 92)), outline=rgba((90, 130, 220)), width=4)
+    ell(d, cx, cy, 150, 150, fill=rgba((22, 52, 120)))
+    layer(img, lambda dd: arc(dd, cx, cy, 148, 148, 200, 272, rgba((150, 190, 255), 200), 6), blur=1.2)
+    layer(img, lambda dd: ell(dd, cx, cy, 131, 131, outline=rgba(CYAN, 215), width=16), blur=9)
+    d = ImageDraw.Draw(img)
+    ell(d, cx, cy, 131, 131, outline=rgba(CYAN), width=8)
+    ell(d, cx, cy, 120, 120, fill=rgba((8, 22, 56)), outline=rgba((50, 96, 190)), width=2.5)
+    cpts = spiral(cx, cy, 16, 86, 3.4, 240)
+    line(d, cpts, rgba(COPPER_DEEP), 13)
+    line(d, cpts, rgba(COPPER), 8)
+    line(d, cpts, rgba(COPPER_LIGHT), 3)
+    ell(d, cx, cy, 10, 10, fill=rgba(GOLD), outline=rgba(COPPER_DEEP), width=2)
+    layer(img, lambda dd: ell(dd, cx + 110, cy + 112, 16, 16, fill=rgba(GOLD, 200)), blur=7)
+    d = ImageDraw.Draw(img)
+    ell(d, cx + 110, cy + 112, 11, 11, fill=rgba(GOLD), outline=rgba(WHITE), width=2.5)
+    ell(d, cx + 107, cy + 109, 3.2, 3.2, fill=rgba(WHITE))
+    save_image(img, "pad.png", (620, 360))
+
+
+def make_paper_slip():
+    """Clean white paper slip for the air gap (no postcard, no stamps)."""
+    img = new_image(700, 440)
+    layer(img, lambda d: rrect(d, 22, 30, 686, 432, 30, fill=rgba((4, 12, 34), 120)), blur=16)
+    grad_rrect(img, 10, 10, 690, 418, 26, (255, 255, 255), (228, 238, 252), outline=(196, 212, 240), width=3)
+    layer(img, lambda d: poly(d, [(16, 14), (300, 14), (150, 414), (16, 414)], rgba(WHITE, 95)), blur=14)
+    d = ImageDraw.Draw(img)
+    poly(d, [(604, 10), (690, 96), (604, 96)], rgba((214, 226, 246)))
+    line(d, [(604, 14), (604, 96)], rgba((176, 194, 226)), 3)
+    line(d, [(604, 96), (686, 96)], rgba((176, 194, 226)), 3)
+    rrect(d, 52, 74, 250, 104, 15, fill=rgba(GOLD), outline=rgba(GOLD_DEEP), width=2.5)
+    line(d, [(52, 168), (560, 168)], rgba((178, 196, 228)), 18)
+    line(d, [(52, 232), (630, 232)], rgba((178, 196, 228)), 18)
+    line(d, [(52, 296), (470, 296)], rgba((204, 218, 240)), 18)
+    ell(d, 86, 350, 15, 15, fill=rgba(BLUE))
+    ell(d, 82, 346, 5, 5, fill=rgba(WHITE, 200))
+    line(d, [(116, 350), (380, 350)], rgba((204, 218, 240)), 18)
+    save_image(img, "paper_slip.png", (700, 440))
+
+
+def make_chip_charging():
+    img = new_image(560, 110)
+    layer(img, lambda d: rrect(d, 14, 20, 548, 106, 46, fill=rgba((2, 10, 30), 130)), blur=10)
+    grad_rrect(img, 8, 8, 552, 96, 45, (255, 255, 255), (222, 236, 255), outline=GOLD, width=4.5)
+    d = ImageDraw.Draw(img)
+    ell(d, 64, 52, 21, 21, fill=rgba(PARROT))
+    ell(d, 58, 46, 6, 6, fill=rgba((232, 255, 210)))
+    d.text((round(sc(102)), round(sc(53))), "CHARGING", font=pfont(52), fill=rgba(NAVY), anchor="lm")
+    poly(d, [(512, 24), (482, 56), (501, 56), (490, 82), (524, 48), (505, 48), (516, 24)], rgba(GOLD_DEEP))
+    save_image(img, "chip_charging.png", (560, 110))
+
+
+def make_pulse_ring():
+    img = new_image(900, 900)
+    cx = cy = 450
+    layer(img, lambda d: ell(d, cx, cy, 350, 350, outline=rgba(GOLD, 220), width=20), blur=12)
+    d = ImageDraw.Draw(img)
+    ell(d, cx, cy, 350, 350, outline=rgba(GOLD_LIGHT), width=12)
+    ell(d, cx, cy, 322, 322, outline=rgba(CYAN, 210), width=5)
+    ell(d, cx, cy, 392, 392, outline=rgba(GOLD, 80), width=4)
+    save_image(img, "pulse_ring.png", (900, 900))
+
+
+# ============================================================ S2 assets
+def make_plug():
+    """Chunky white adapter with gold pins + cable stub."""
+    img = new_image(220, 300)
+    for x0, x1, y0, y1 in ((70, 88, 26, 104), (132, 150, 26, 104), (101, 119, 10, 104)):
+        grad_rrect(img, x0, y0, x1, y1, 7, (255, 236, 160), (212, 148, 28), outline=GOLD_DEEP, width=3)
+    d = ImageDraw.Draw(img)
+    line(d, [(110, 256), (110, 302)], rgba(NAVY_DEEP), 28)
+    line(d, [(110, 256), (110, 302)], rgba(BLUE), 17)
+    line(d, [(110, 258), (110, 300)], rgba((140, 190, 255)), 4)
+    layer(img, lambda dd: rrect(dd, 46, 98, 186, 284, 44, fill=rgba((4, 14, 40), 100)), blur=10)
+    grad_rrect(img, 40, 92, 180, 270, 42, (255, 255, 255), (212, 228, 255), outline=NAVY, width=6)
+    layer(img, lambda dd: rrect(dd, 54, 102, 166, 146, 18, fill=rgba(WHITE, 180)), blur=4)
+    d = ImageDraw.Draw(img)
+    rrect(d, 54, 168, 166, 184, 8, fill=rgba(BLUE))
+    grad_rrect(img, 86, 204, 134, 244, 14, (255, 224, 130), (255, 190, 50), outline=GOLD_DEEP, width=2.5)
+    save_image(img, "plug.png", (220, 300))
+
+
+def make_spark_dot():
+    img = new_image(96, 96)
+    layer(img, lambda d: ell(d, 48, 48, 42, 42, fill=rgba(GOLD, 170)), blur=10)
+    layer(img, lambda d: ell(d, 48, 48, 24, 24, fill=rgba((255, 240, 180), 235)), blur=4)
+    d = ImageDraw.Draw(img)
+    ell(d, 48, 48, 13, 13, fill=rgba((255, 252, 235)))
+    save_image(img, "spark_dot.png", (96, 96))
+
+
+# ============================================================ S3 assets
+def _coil_art(glow: bool, name: str):
+    """Gold-copper technical spiral (no food look) with two terminal pads."""
+    img = new_image(600, 600)
+    cx, cy = 300, 276
+    layer(img, lambda d: ell(d, cx, cy, 220, 220, fill=rgba(GOLD, 76 if glow else 50)), blur=30)
+    if glow:
+        layer(img, lambda d: line(d, spiral(cx, cy, 46, 222, 4.5, 340), rgba(GOLD_LIGHT, 200), 54), blur=16)
+    layer(img, lambda d: ell(d, cx, cy + 22, 166, 166, fill=rgba((8, 20, 50), 125)), blur=14)
+    d = ImageDraw.Draw(img)
+    for px, py, ex, ey in ((110, 530, 148, 438), (490, 530, 452, 438)):
+        lead = [(px, py - 16), (px, py - 54), (ex, ey)]
+        line(d, lead, rgba(COPPER_DEEP), 24)
+        line(d, lead, rgba(COPPER), 14)
+        line(d, [(p[0] - 2, p[1] - 3) for p in lead], rgba(COPPER_LIGHT), 4)
+        ell(d, px, py, 23, 23, fill=rgba(GOLD), outline=rgba(COPPER_DEEP), width=4)
+        ell(d, px - 6, py - 6, 6, 6, fill=rgba((255, 246, 214)))
+    pts = spiral(cx, cy, 46, 222, 4.5, 340)
+    line(d, pts, rgba(COPPER_DEEP), 30)
+    line(d, pts, rgba(COPPER), 20)
+    line(d, pts, rgba(COPPER_LIGHT), 7)
+    hl = spiral(cx - 3, cy - 4, 48, 220, 4.5, 340)
+    layer(img, lambda dd: line(dd, hl[:110], rgba(WHITE, 215 if glow else 160), 4.5), blur=1.0)
+    ell(d, cx, cy, 15, 15, fill=rgba(GOLD), outline=rgba(COPPER_DEEP), width=3.5)
+    save_image(img, name, (600, 600))
+
+
+def make_coil_glow():
+    _coil_art(True, "coil_glow.png")
+
+
+def make_coil_copper():
+    _coil_art(False, "coil_copper.png")
+
+
+def make_ac_wave():
+    img = new_image(360, 140)
+    pts = [(24 + i * (312 / 79), 70 - math.sin(i / 79 * 2.5 * 2 * math.pi) * 34) for i in range(80)]
+    layer(img, lambda d: line(d, pts, rgba(CYAN, 160), 26), blur=6)
+    d = ImageDraw.Draw(img)
+    line(d, [(p[0], p[1]) for p in pts], rgba(WHITE), 20)
+    line(d, pts, rgba(BLUE), 12)
+    line(d, [(p[0] - 1, p[1] - 2) for p in pts], rgba(CYAN), 3.5)
+    poly(d, [(4, 70), (38, 44), (38, 96)], rgba(WHITE))
+    poly(d, [(17, 70), (38, 53), (38, 87)], rgba(BLUE))
+    poly(d, [(356, 70), (322, 44), (322, 96)], rgba(WHITE))
+    poly(d, [(343, 70), (322, 53), (322, 87)], rgba(BLUE))
+    save_image(img, "ac_wave.png", (360, 140))
+
+
+def make_wave_dc():
+    img = new_image(360, 140)
+    layer(img, lambda d: line(d, [(24, 70), (298, 70)], rgba(GOLD, 170), 26), blur=6)
+    d = ImageDraw.Draw(img)
+    line(d, [(24, 70), (298, 70)], rgba(WHITE), 21)
+    line(d, [(24, 70), (298, 70)], rgba(GOLD), 13)
+    line(d, [(28, 67), (292, 67)], rgba(GOLD_LIGHT), 3.5)
+    poly(d, [(354, 70), (300, 38), (300, 102)], rgba(WHITE))
+    poly(d, [(345, 70), (306, 47), (306, 93)], rgba(GOLD))
+    ell(d, 24, 70, 12, 12, fill=rgba(GOLD), outline=rgba(WHITE), width=4)
+    save_image(img, "wave_dc.png", (360, 140))
+
+
+def make_arrow_right():
+    img = new_image(200, 120)
+    layer(img, lambda d: poly(d, [(16, 48), (122, 48), (122, 16), (190, 60), (122, 104), (122, 72), (16, 72)],
+                              rgba(NAVY, 110)), blur=7)
+    d = ImageDraw.Draw(img)
+    poly(d, [(10, 42), (116, 42), (116, 8), (192, 60), (116, 112), (116, 78), (10, 78)], rgba(WHITE))
+    poly(d, [(24, 49), (124, 49), (124, 22), (174, 60), (124, 98), (124, 71), (24, 71)], rgba(GOLD))
+    layer(img, lambda dd: line(dd, [(34, 55), (118, 55)], rgba((255, 246, 200), 210), 4))
+    save_image(img, "arrow_right.png", (200, 120))
+
+
+# ============================================================ S4 assets
+def make_pad_top():
+    img = new_image(320, 320)
+    cx = cy = 160
+    layer(img, lambda d: ell(d, cx, cy + 9, 146, 142, fill=rgba((3, 10, 30), 130)), blur=12)
+    d = ImageDraw.Draw(img)
+    ell(d, cx, cy, 150, 150, fill=rgba(NAVY_DEEP), outline=rgba((90, 130, 220)), width=4)
+    ell(d, cx, cy, 140, 140, fill=rgba((18, 42, 100)))
+    layer(img, lambda dd: arc(dd, cx, cy, 134, 134, 198, 262, rgba((150, 190, 255), 200), 5), blur=1.2)
+    layer(img, lambda dd: ell(dd, cx, cy, 117, 117, outline=rgba(CYAN, 220), width=14), blur=8)
+    d = ImageDraw.Draw(img)
+    ell(d, cx, cy, 117, 117, outline=rgba(CYAN), width=7)
+    ell(d, cx, cy, 106, 106, fill=rgba((8, 22, 56)), outline=rgba((60, 110, 200)), width=2.5)
+    pts = spiral(cx, cy, 14, 88, 4.2, 260)
+    line(d, pts, rgba(COPPER_DEEP), 15)
+    line(d, pts, rgba(COPPER), 9.5)
+    line(d, pts, rgba(COPPER_LIGHT), 3.5)
+    ell(d, cx, cy, 12, 12, fill=rgba(GOLD), outline=rgba(COPPER_DEEP), width=3)
+    layer(img, lambda dd: ell(dd, cx + 100, cy + 100, 15, 15, fill=rgba(GOLD, 210)), blur=6)
+    d = ImageDraw.Draw(img)
+    ell(d, cx + 100, cy + 100, 10, 10, fill=rgba(GOLD), outline=rgba(WHITE), width=2.5)
+    save_image(img, "pad_top.png", (320, 320))
+
+
+def make_field_rings():
+    """Neon concentric rings (the 'field halo' behind the pad in S4)."""
+    img = new_image(900, 900)
+    cx = cy = 450
+    layer(img, lambda d: [ell(d, cx, cy, r, r, outline=rgba(col, a), width=w) for r, col, a, w in
+                          ((358, GOLD, 210, 22), (296, CYAN, 200, 18), (228, GOLD_LIGHT, 170, 16),
+                           (168, CYAN, 170, 14))], blur=12)
+    d = ImageDraw.Draw(img)
+    for r, col, a, w in ((430, CYAN, 190, 7), (358, GOLD, 255, 11), (296, CYAN, 230, 6),
+                         (228, GOLD_LIGHT, 210, 5), (168, CYAN, 190, 4)):
+        ell(d, cx, cy, r, r, outline=rgba(col, a), width=w)
+    for i in range(30):
+        a = 2 * math.pi * i / 30
+        big = i % 5 == 0
+        ell(d, cx + math.cos(a) * 406, cy + math.sin(a) * 406, 7 if big else 3.6, 7 if big else 3.6,
+            fill=rgba(GOLD_LIGHT if big else CYAN, 220))
+    save_image(img, "field_rings.png", (900, 900))
+
+
+def make_field_loops():
+    """Smooth glowing blue loops with gold core + circulating arrowheads."""
+    img = new_image(760, 520)
+    cx, cy = 380, 260
+    specs = [(340, 218, 10.5), (252, 158, 9), (160, 96, 8)]
+    layer(img, lambda d: [ell(d, cx, cy, rx, ry, outline=rgba(CYAN, 210), width=w + 14) for rx, ry, w in specs], blur=14)
+    layer(img, lambda d: ell(d, cx, cy, 70, 44, fill=rgba(GOLD, 215)), blur=16)
+    def loops(d):
+        for rx, ry, w in specs:
+            ell(d, cx, cy, rx, ry, outline=rgba((10, 44, 130), 255), width=w + 5)
+            ell(d, cx, cy, rx, ry, outline=rgba(BLUE, 255), width=w)
+            ell(d, cx, cy, rx, ry, outline=rgba(CYAN, 235), width=max(2.5, w - 6.0))
+            poly(d, [(cx + rx - 17, cy - 26), (cx + rx + 17, cy - 26), (cx + rx, cy + 6)], rgba(CYAN))
+            poly(d, [(cx - rx - 17, cy + 26), (cx - rx + 17, cy + 26), (cx - rx, cy - 6)], rgba(CYAN))
+    layer(img, loops)
+    save_image(img, "field_loops.png", (760, 520))
+
+
+# ============================================================ S5 assets
+def make_layer_back():
+    """Frosted-glass back cover with camera island (bottom of the stack)."""
+    img = new_image(600, 150)
+    rrect(ImageDraw.Draw(img), 6, 10, 594, 146, 42, fill=rgba((6, 18, 48)), outline=rgba((4, 12, 34)), width=5)
+    grad_rrect(img, 6, 4, 594, 132, 42, (36, 78, 192), (12, 36, 96), outline=(150, 190, 255), width=5)
+    layer(img, lambda dd: line(dd, [(46, 17), (420, 17)], rgba(WHITE, 140), 4), blur=1.2)
+    grad_rrect(img, 462, 26, 560, 114, 24, (20, 40, 92), (8, 20, 48), outline=(110, 150, 230), width=3)
+    d = ImageDraw.Draw(img)
+    for lx, ly in ((492, 52), (530, 52), (492, 88)):
+        ell(d, lx, ly, 13, 13, fill=rgba((8, 18, 42)), outline=rgba((110, 150, 230)), width=3)
+        ell(d, lx - 4, ly - 4, 4, 4, fill=rgba((140, 190, 255)))
+    ell(d, 530, 88, 7, 7, fill=rgba(GOLD))
+    save_image(img, "layer_back.png", (600, 150))
+
+
+def make_layer_battery():
+    """Frosted-glass battery layer: capsule cells + charge chip + gold bolt."""
+    img = new_image(600, 150)
+    rrect(ImageDraw.Draw(img), 6, 10, 594, 146, 42, fill=rgba((150, 176, 222)), outline=rgba((70, 96, 150)), width=5)
+    grad_rrect(img, 6, 4, 594, 132, 42, (255, 255, 255), (216, 232, 255), outline=(90, 120, 180), width=5)
+    rrect(ImageDraw.Draw(img), 46, 40, 392, 114, 24, fill=rgba((222, 236, 255)), outline=rgba(NAVY), width=6)
+    rrect(ImageDraw.Draw(img), 392, 62, 416, 92, 8, fill=rgba(NAVY))
+    for x0 in (66, 160, 254):
+        grad_rrect(img, x0, 52, x0 + 84, 102, 14, (164, 240, 114), PARROT, outline=(84, 170, 60), width=2.5)
+        layer(img, lambda dd, x0=x0: rrect(dd, x0 + 8, 58, x0 + 76, 68, 5, fill=rgba(WHITE, 150)))
+    d = ImageDraw.Draw(img)
+    poly(d, [(372, 48), (340, 78), (358, 78), (346, 106), (384, 72), (364, 72), (376, 48)], rgba(GOLD_DEEP))
+    grad_rrect(img, 446, 44, 528, 108, 16, (34, 60, 130), (10, 24, 60), outline=(120, 150, 230), width=3)
+    d = ImageDraw.Draw(img)
+    for k in range(4):
+        x = 462 + k * 16
+        line(d, [(x, 44), (x, 30)], rgba(GOLD), 5)
+        line(d, [(x, 108), (x, 122)], rgba(GOLD), 5)
+    layer(img, lambda dd: ell(dd, 487, 76, 12, 12, fill=rgba(CYAN, 220)), blur=5)
+    d = ImageDraw.Draw(img)
+    ell(d, 487, 76, 6, 6, fill=rgba(CYAN))
+    rrect(d, 424, 64, 438, 88, 5, fill=rgba((150, 176, 226)))
+    save_image(img, "layer_battery.png", (600, 150))
+
+
+def make_layer_coil():
+    """Frosted-glass receiver-coil layer with glowing gold spiral bay."""
+    img = new_image(600, 150)
+    rrect(ImageDraw.Draw(img), 6, 10, 594, 146, 42, fill=rgba((150, 176, 222)), outline=rgba((70, 96, 150)), width=5)
+    grad_rrect(img, 6, 4, 594, 132, 42, (255, 255, 255), (216, 232, 255), outline=(90, 120, 180), width=5)
+    layer(img, lambda dd: ell(dd, 300, 72, 98, 54, fill=rgba(GOLD, 200)), blur=12)
+    for x0, x1 in ((40, 196), (404, 560)):
+        grad_rrect(img, x0, 42, x1, 102, 18, (240, 246, 255), (206, 224, 255), outline=(150, 176, 226), width=2.5)
+        for k in range(4):
+            ell(ImageDraw.Draw(img), x0 + 24 + k * 36, 72, 6.5, 6.5, fill=rgba(GOLD))
+    d = ImageDraw.Draw(img)
+    ell(d, 300, 72, 86, 50, fill=rgba((8, 22, 56)), outline=rgba(GOLD), width=5)
+    pts = spiral(300, 72, 14, 68, 3.4, 220)
+    line(d, pts, rgba(COPPER_DEEP), 12)
+    line(d, pts, rgba(COPPER), 7.5)
+    line(d, pts, rgba(COPPER_LIGHT), 3)
+    save_image(img, "layer_coil.png", (600, 150))
+
+
+def make_layer_frame():
+    """Mid-frame chassis (dark metal with gold side keys)."""
+    img = new_image(600, 150)
+    rrect(ImageDraw.Draw(img), 6, 10, 594, 146, 42, fill=rgba((8, 20, 50)), outline=rgba((4, 12, 34)), width=5)
+    grad_rrect(img, 6, 4, 594, 132, 42, (54, 84, 158), (16, 34, 80), outline=(140, 176, 250), width=5)
+    layer(img, lambda dd: line(dd, [(46, 17), (420, 17)], rgba(WHITE, 140), 4), blur=1.2)
+    grad_rrect(img, 24, 18, 576, 118, 28, (26, 48, 104), (8, 20, 48), outline=(90, 120, 200), width=3)
+    d = ImageDraw.Draw(img)
+    rrect(d, 284, 12, 316, 28, 6, fill=rgba(NAVY_DEEP))
+    for x0 in (14, 578):
+        rrect(d, x0, 52, x0 + 8, 88, 4, fill=rgba(GOLD))
+    ell(d, 300, 68, 9, 9, fill=rgba((60, 90, 160)))
+    save_image(img, "layer_frame.png", (600, 150))
+
+
+def make_layer_screen():
+    """Top-most frosted display layer with blue screen + status glyphs."""
+    img = new_image(600, 150)
+    rrect(ImageDraw.Draw(img), 6, 10, 594, 146, 42, fill=rgba((150, 176, 222)), outline=rgba((70, 96, 150)), width=5)
+    grad_rrect(img, 6, 4, 594, 132, 42, (255, 255, 255), (218, 232, 255), outline=(100, 128, 186), width=5)
+    grad_rrect(img, 24, 16, 576, 120, 28, (38, 116, 255), (12, 42, 124), outline=(140, 180, 255), width=3)
+    layer(img, lambda dd: rrect(dd, 36, 22, 560, 70, 22, fill=rgba(WHITE, 34)), blur=8)
+    d = ImageDraw.Draw(img)
+    rrect(d, 50, 36, 124, 50, 7, fill=rgba(WHITE, 225))
+    for x, col in ((168, GOLD), (208, PARROT), (248, WHITE), (288, HEAT_LIGHT)):
+        rrect(d, x, 36, x + 28, 64, 9, fill=rgba(col))
+    rrect(d, 452, 34, 548, 64, 12, fill=rgba((12, 34, 92), 160), outline=rgba(WHITE), width=3)
+    rrect(d, 457, 39, 512, 59, 7, fill=rgba(PARROT))
+    rrect(d, 550, 42, 561, 56, 4, fill=rgba(WHITE))
+    rrect(d, 268, 100, 332, 110, 5, fill=rgba(WHITE, 170))
+    rrect(d, 50, 78, 190, 88, 5, fill=rgba(WHITE, 120))
+    rrect(d, 50, 96, 140, 104, 4, fill=rgba(WHITE, 70))
+    save_image(img, "layer_screen.png", (600, 150))
+
+
+# ============================================================ S8 assets
+def _phone_coil_src():
+    """Top-down phone back with the gold receiver coil; returns 2x 340 canvas."""
+    img = new_image(340, 340)
+    layer(img, lambda d: rrect(d, 16, 24, 328, 336, 60, fill=rgba((3, 10, 30), 130)), blur=14)
+    grad_rrect(img, 8, 8, 332, 332, 60, (30, 58, 130), (8, 20, 50), outline=(120, 156, 240), width=4.5)
+    d = ImageDraw.Draw(img)
+    rrect(d, 22, 22, 318, 318, 48, outline=rgba((70, 108, 200), 160), width=2.5)
+    cx = cy = 176
+    ell(d, cx, cy, 112, 112, fill=rgba((8, 22, 56)), outline=rgba(BLUE), width=5)
+    ell(d, cx, cy, 100, 100, outline=rgba(CYAN, 70), width=4)
+    pts = spiral(cx, cy, 18, 94, 4.2, 280)
+    line(d, pts, rgba(COPPER_DEEP), 16)
+    line(d, pts, rgba(COPPER), 10.5)
+    line(d, pts, rgba(COPPER_LIGHT), 3.8)
+    ell(d, cx, cy, 12, 12, fill=rgba(GOLD), outline=rgba(COPPER_DEEP), width=3)
+    grad_rrect(img, 28, 28, 100, 100, 24, (22, 40, 90), (8, 18, 44), outline=(110, 140, 215), width=2.5)
+    d = ImageDraw.Draw(img)
+    for lx, ly in ((48, 48), (80, 48), (48, 80)):
+        ell(d, lx, ly, 11, 11, fill=rgba((10, 20, 44)), outline=rgba((80, 110, 190)), width=2.5)
+        ell(d, lx - 3, ly - 3, 3.5, 3.5, fill=rgba((120, 170, 255)))
+    ell(d, 80, 80, 6, 6, fill=rgba(GOLD))
+    return img
+
+
+def make_phone_coil_top():
+    save_image(_phone_coil_src(), "phone_coil_top.png", (340, 340))
+
+
+def make_phone_coil_tilt():
+    """Pre-rotated (-15 deg) copy of the phone-coil sprite for the misaligned beat."""
+    src = _phone_coil_src()
+    rot = src.rotate(-15, resample=Image.Resampling.BICUBIC, expand=True)
+    out = new_image(520, 520)
+    out.alpha_composite(rot, (round((sc(520) - rot.width) / 2), round((sc(520) - rot.height) / 2)))
+    save_image(out, "phone_coil_tilt.png", (520, 520))
+
+
+def make_heat_waves():
+    img = new_image(320, 240)
+    def draw(d, wm=1.0, a=255, core=False):
+        for x, col in ((92, HEAT_LIGHT), (160, HEAT), (228, HEAT_LIGHT)):
+            pts = wavy(x, 220, 26, 14, 2.2, 46)
+            line(d, pts, rgba(col, a), 15 * wm)
+            if core:
+                line(d, [(p[0] - 1, p[1]) for p in pts], rgba((255, 236, 214), 220), 4.5)
+    layer(img, lambda d: draw(d, 1.6, 150), blur=9)
+    draw(ImageDraw.Draw(img), 1.0, 255, True)
+    save_image(img, "heat_waves.png", (320, 240))
+
+
+# ============================================================ S6 assets
+def _card_base(W, H, fill=(255, 255, 255, 248), outline=(196, 212, 240), radius=30):
     img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 12, 18, W - 4, H - 2, radius, fill=rgba((60, 40, 20), 85)), blur=10)
+    layer(img, lambda d: rrect(d, 12, 18, W - 4, H - 2, radius, fill=rgba((8, 24, 60), 90)), blur=10)
     d = ImageDraw.Draw(img)
     rrect(d, 6, 6, W - 6, H - 10, radius, fill=rgba(fill), outline=rgba(outline), width=3.5)
     return img
@@ -1376,19 +875,19 @@ def make_card_air():
     img = _card_base(W, H)
     d = ImageDraw.Draw(img)
     bolt = [(174, 44), (116, 116), (150, 116), (134, 172), (200, 96), (162, 96), (184, 44)]
-    layer(img, lambda dd: poly(dd, [(p[0] + 4, p[1] + 6) for p in bolt], rgba((60, 40, 20), 70)), blur=5)
-    poly(d, bolt, rgba(MARIGOLD))
-    layer(img, lambda dd: poly(dd, [(p[0] - 5, p[1] - 3) for p in bolt], rgba((255, 214, 120), 180)), blur=3)
-    paste_gdi(img, "हवा में बिजली?", 155, 206, 38, "#1F2A44")
-    rrect(d, 38, H - 30, W - 38, H - 18, 6, fill=rgba(RUST))
+    layer(img, lambda dd: poly(dd, [(p[0] + 4, p[1] + 6) for p in bolt], rgba((8, 24, 60), 80)), blur=5)
+    poly(d, bolt, rgba(HEAT_LIGHT))
+    layer(img, lambda dd: poly(dd, [(p[0] - 5, p[1] - 3) for p in bolt], rgba((255, 214, 120), 190)), blur=3)
+    paste_gdi(img, "हवा में बिजली?", 155, 206, 38, "#18243B")
+    rrect(d, 38, H - 30, W - 38, H - 18, 6, fill=rgba(HEAT))
     save_image(img, "card_air.png", (round(W * 2), round(H * 2)))
 
 
 def make_cross():
     W = H = 200
     img = new_image(W, H)
-    layer(img, lambda d: [line(d, [(58, 58), (142, 142)], rgba((30, 20, 10), 110), 46),
-                          line(d, [(142, 58), (58, 142)], rgba((30, 20, 10), 110), 46)], blur=8)
+    layer(img, lambda d: [line(d, [(58, 58), (142, 142)], rgba((8, 20, 50), 120), 46),
+                          line(d, [(142, 58), (58, 142)], rgba((8, 20, 50), 120), 46)], blur=8)
     d = ImageDraw.Draw(img)
     segs = [[(56, 56), (144, 144)], [(144, 56), (56, 144)]]
     for seg in segs:
@@ -1396,93 +895,367 @@ def make_cross():
     for x, y in [(56, 56), (144, 144), (144, 56), (56, 144)]:
         ell(d, x, y, 23, 23, fill=rgba(WHITE))
     for seg in segs:
-        line(d, seg, rgba(RUST), 28)
+        line(d, seg, rgba(HEAT), 28)
     for x, y in [(56, 56), (144, 144), (144, 56), (56, 144)]:
-        ell(d, x, y, 14, 14, fill=rgba(RUST))
+        ell(d, x, y, 14, 14, fill=rgba(HEAT))
     save_image(img, "cross.png", (200, 200))
 
 
 def make_card_field():
     W, H = 760, 400
     img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 14, 22, W - 4, H - 2, 38, fill=rgba((14, 26, 62), 110)), blur=16)
+    layer(img, lambda d: rrect(d, 14, 22, W - 4, H - 2, 38, fill=rgba((8, 24, 60), 120)), blur=16)
+    grad_rrect(img, 6, 6, W - 6, H - 10, 36, (28, 116, 255), (10, 44, 132), outline=(57, 223, 255), width=5)
     d = ImageDraw.Draw(img)
-    rrect(d, 6, 6, W - 6, H - 10, 36, fill=rgba(BLUE), outline=rgba(BLUE_DEEP), width=5)
-    rrect(d, 22, 22, W - 22, H - 26, 26, outline=rgba((255, 255, 255, 55)), width=3)
-    # field icon in gold
+    rrect(d, 22, 22, W - 22, H - 26, 26, outline=rgba((255, 255, 255, 50)), width=3)
     cx, cy = 186, 156
-    layer(img, lambda dd: [ell(dd, cx, cy, rx, ry, outline=rgba((255, 208, 84), 190), width=20)
+    layer(img, lambda dd: [ell(dd, cx, cy, rx, ry, outline=rgba(CYAN, 200), width=20)
                            for rx, ry in ((104, 64), (76, 46), (48, 28))], blur=10)
     d = ImageDraw.Draw(img)
     for rx, ry, w in ((104, 64, 7), (76, 46, 6), (48, 28, 5)):
-        ell(d, cx, cy, rx, ry, outline=rgba((255, 224, 138)), width=w)
-    ell(d, cx, cy, 13, 13, fill=rgba(MARIGOLD_LIGHT), outline=rgba(RUST), width=3)
-    # headline words
-    ptext(d, 532, 100, "MAGNETIC", 62, WHITE)
-    ptext(d, 532, 180, "FIELD", 86, (255, 224, 138))
+        ell(d, cx, cy, rx, ry, outline=rgba(CYAN), width=w)
+    ell(d, cx, cy, 15, 15, fill=rgba(GOLD), outline=rgba(WHITE), width=3)
+    ptext(d, 532, 102, "MAGNETIC", 60, WHITE)
+    ptext(d, 532, 182, "FIELD", 88, GOLD)
     layer(img, lambda dd: line(dd, [(64, 282), (696, 282)], rgba((255, 255, 255), 70), 3))
-    paste_gdi(img, "दिखता नहीं, पर होता है", 380, 330, 46, "#FFE08A")
+    paste_gdi(img, "दिखता नहीं, पर असली है", 380, 330, 46, "#FFE08A")
     save_image(img, "card_field.png", (round(W * 2), round(H * 2)))
 
 
+# ============================================================ S7 assets
+def make_chip_circuit():
+    """Glossy navy chip module on a teal PCB tray with gold traces."""
+    W, H = 400, 360
+    img = new_image(W, H)
+    layer(img, lambda d: rrect(d, 28, 150, 380, 356, 44, fill=rgba((4, 14, 40), 120)), blur=14)
+    # PCB tray
+    grad_rrect(img, 26, 118, 374, 342, 36, (16, 60, 132), (8, 26, 70), outline=(90, 130, 220), width=5)
+    d = ImageDraw.Draw(img)
+    for pts in ([(62, 188), (108, 188), (108, 228), (142, 228)], [(62, 280), (108, 280), (108, 250), (142, 250)],
+                [(258, 228), (296, 228), (296, 190), (338, 190)], [(258, 250), (310, 250), (310, 288), (338, 288)]):
+        line(d, pts, rgba(GOLD, 210), 5.5)
+        ell(d, pts[0][0], pts[0][1], 8, 8, fill=rgba(GOLD))
+        ell(d, pts[-1][0], pts[-1][1], 8, 8, outline=rgba(GOLD_LIGHT), width=3)
+    # chip body
+    for k in range(5):
+        x = 168 + k * 16
+        line(d, [(x, 160), (x, 146)], rgba(GOLD), 5)
+        line(d, [(x, 300), (x, 314)], rgba(GOLD), 5)
+    grad_rrect(img, 146, 158, 258, 302, 18, (32, 46, 92), (10, 18, 42), outline=(130, 160, 240), width=4)
+    d = ImageDraw.Draw(img)
+    rrect(d, 160, 172, 244, 288, 12, outline=rgba((90, 120, 200), 150), width=2.5)
+    layer(img, lambda dd: ell(dd, 202, 230, 30, 30, fill=rgba(CYAN, 170)), blur=11)
+    d = ImageDraw.Draw(img)
+    ell(d, 202, 230, 19, 19, fill=rgba(CYAN), outline=rgba(WHITE), width=3)
+    poly(d, [(212, 184), (186, 224), (202, 224), (190, 256), (222, 212), (206, 212), (218, 184)], rgba(GOLD_LIGHT))
+    # corner status LEDs
+    for x, y, col in ((56, 146, PARROT), (344, 146, CYAN), (60, 318, GOLD)):
+        layer(img, lambda dd, x=x, y=y, col=col: ell(dd, x, y, 14, 14, fill=rgba(col, 200)), blur=6)
+        ell(ImageDraw.Draw(img), x, y, 8, 8, fill=rgba(col), outline=rgba(WHITE), width=2)
+    save_image(img, "chip_circuit.png", (400, 360))
+
+
+def _battery_shell(img, fill_frac: float, liquid_top, liquid_bottom):
+    """Vertical glossy battery capsule; fill_frac 0..1 fills from bottom."""
+    W, H = 300, 420
+    d = ImageDraw.Draw(img)
+    # cap
+    grad_rrect(img, 104, 14, 196, 56, 14, (255, 232, 160), (214, 150, 30), outline=GOLD_DEEP, width=4)
+    # body
+    grad_rrect(img, 46, 52, 254, 404, 44, (255, 255, 255), (214, 228, 250), outline=NAVY, width=8)
+    d = ImageDraw.Draw(img)
+    # inner well
+    rrect(d, 68, 74, 232, 382, 26, fill=rgba((16, 34, 74)), outline=rgba((90, 120, 190)), width=3.5)
+    # liquid
+    x0, x1 = 76, 224
+    y_top = 374 - (374 - 84) * fill_frac
+    tile = new_image(W, H)
+    # build gradient tile in the fill region only
+    gl = Image.new("RGBA", (round(sc(x1 - x0)), round(sc(374 - 84))), (0, 0, 0, 0))
+    gh = gl.height
+    ys = np.linspace(0, 1, gh, dtype=np.float32)[:, None, None]
+    a = np.array(liquid_top, dtype=np.float32)
+    b = np.array(liquid_bottom, dtype=np.float32)
+    col = np.clip(a * (1 - ys) + b * ys, 0, 255).astype(np.uint8)
+    arr = np.repeat(col, gl.width, axis=1)
+    gl = Image.fromarray(arr, "RGB").convert("RGBA")
+    yb = round(sc(374))
+    yt = round(sc(y_top))
+    tile.alpha_composite(gl.crop((0, 0, gl.width, max(1, yb - yt))), (round(sc(x0)), yt))
+    mask = Image.new("L", img.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle(
+        (round(sc(68)), round(sc(74)), round(sc(232)), round(sc(382))),
+        radius=round(sc(26)), fill=255)
+    tile.putalpha(Image.composite(tile.getchannel("A"), Image.new("L", img.size, 0), mask))
+    img.alpha_composite(tile)
+    d = ImageDraw.Draw(img)
+    if fill_frac > 0.02:
+        ell(d, 150, y_top, 74, 12, fill=rgba((*liquid_top, 235)))
+        layer(img, lambda dd: line(dd, [(90, 100), (90, 360)], rgba(WHITE, 90), 8), blur=2)
+    # gloss
+    layer(img, lambda dd: rrect(dd, 60, 68, 84, 340, 12, fill=rgba(WHITE, 46)), blur=4)
+
+
+def make_battery_capsule():
+    img = new_image(300, 420)
+    layer(img, lambda d: rrect(d, 44, 68, 262, 416, 46, fill=rgba((4, 14, 40), 110)), blur=16)
+    _battery_shell(img, 0.10, HEAT_LIGHT, HEAT)
+    save_image(img, "battery_capsule.png", (300, 420))
+
+
+def make_battery_full():
+    img = new_image(300, 420)
+    _battery_shell(img, 0.86, (196, 250, 130), PARROT)
+    d = ImageDraw.Draw(img)
+    layer(img, lambda dd: ell(dd, 150, 232, 62, 62, fill=rgba(GOLD, 190)), blur=18)
+    d = ImageDraw.Draw(img)
+    poly(d, [(162, 178), (112, 240), (142, 240), (126, 292), (184, 222), (154, 222), (172, 178)], rgba(WHITE))
+    poly(d, [(158, 190), (124, 234), (146, 234), (134, 274), (170, 224), (150, 224), (162, 190)], rgba(GOLD_LIGHT))
+    save_image(img, "battery_full.png", (300, 420))
+
+
+def make_heat_chip():
+    W, H = 280, 100
+    img = new_image(W, H)
+    layer(img, lambda d: rrect(d, 12, 16, W - 10, H - 4, 46, fill=rgba((90, 24, 14), 80)), blur=9)
+    d = ImageDraw.Draw(img)
+    rrect(d, 6, 6, W - 8, H - 10, 44, fill=rgba((255, 244, 236, 250)), outline=rgba(HEAT), width=4.5)
+    for i, sx in enumerate((46, 60, 74)):
+        pts = wavy(sx, 74, 22, 6, 1.25, 24)
+        line(d, pts, rgba(HEAT if i != 1 else HEAT_LIGHT), 7)
+    ptext(d, 180, 45, "HEAT", 42, HEAT)
+    save_image(img, "chip_heat.png", (round(W * 2), round(H * 2)))
+
+
+# ============================================================ S9 assets
+def make_chulha_card():
+    """Modern induction cooktop card (black glass hob + steel pan + steam)."""
+    W, H = 640, 360
+    img = new_image(W, H)
+    layer(img, lambda d: rrect(d, 16, 24, 632, 356, 38, fill=rgba((4, 14, 40), 120)), blur=16)
+    grad_rrect(img, 8, 8, 632, 344, 36, (255, 255, 255), (222, 236, 255), outline=TEAL, width=5)
+    rrect(ImageDraw.Draw(img), 22, 22, 618, 330, 26, outline=rgba((150, 180, 230)), width=2.5)
+    # cooktop body (black glass, perspective-free top view)
+    layer(img, lambda d: rrect(d, 46, 104, 352, 314, 34, fill=rgba((4, 14, 40), 120)), blur=12)
+    grad_rrect(img, 42, 94, 348, 306, 32, (26, 38, 74), (8, 14, 34), outline=(110, 140, 220), width=5)
+    d = ImageDraw.Draw(img)
+    rrect(d, 58, 110, 332, 290, 22, outline=rgba((70, 100, 180), 150), width=2.5)
+    # glowing induction ring
+    layer(img, lambda dd: ell(dd, 195, 202, 102, 62, outline=rgba(CYAN, 220), width=16), blur=9)
+    layer(img, lambda dd: ell(dd, 195, 202, 74, 44, outline=rgba(GOLD, 190), width=12), blur=7)
+    d = ImageDraw.Draw(img)
+    ell(d, 195, 202, 100, 60, outline=rgba(CYAN), width=10)
+    ell(d, 195, 202, 74, 44, outline=rgba(GOLD), width=8)
+    ell(d, 195, 202, 46, 28, outline=rgba(BLUE_LIGHT), width=6)
+    # touch controls
+    for x, col in ((84, PARROT), (112, CYAN)):
+        ell(d, x, 270, 7, 7, fill=rgba(col))
+    rrect(d, 138, 263, 214, 277, 7, fill=rgba((110, 136, 200)))
+    rrect(d, 238, 262, 302, 278, 8, fill=rgba((44, 66, 124)), outline=rgba(WHITE, 120), width=2)
+    # steel pan
+    layer(img, lambda dd: ell(dd, 195, 176, 76, 44, fill=rgba((4, 10, 28), 150)), blur=10)
+    grad_rrect(img, 64, 170, 326, 226, 26, (206, 220, 240), (104, 124, 160), outline=(24, 34, 66), width=5)
+    d = ImageDraw.Draw(img)
+    ell(d, 195, 170, 131, 36, fill=rgba((232, 240, 252)), outline=rgba((24, 34, 66)), width=5)
+    ell(d, 195, 172, 112, 26, fill=rgba((150, 170, 204)), outline=rgba((90, 110, 150)), width=3)
+    layer(img, lambda dd: ell(dd, 195, 168, 96, 17, fill=rgba((255, 150, 90), 170)), blur=7)
+    d = ImageDraw.Draw(img)
+    rrect(d, 318, 186, 364, 208, 10, fill=rgba((44, 58, 96)), outline=rgba((20, 30, 60)), width=4)
+    # steam
+    for sx in (150, 195, 240):
+        pts = wavy(sx, 138, 36, 9, 1.6, 26)
+        layer(img, lambda dd, pts=pts: line(dd, pts, rgba(CYAN, 200), 8), blur=2.5)
+        line(ImageDraw.Draw(img), pts, rgba(WHITE, 220), 4)
+    # right side text
+    d = ImageDraw.Draw(img)
+    ptext(d, 488, 136, "INDUCTION", 36, NAVY)
+    paste_gdi(img, "बिना आग!", 488, 212, 54, "#087E8B")
+    for i, x in enumerate((410, 472, 534, 596)):
+        col = [GOLD, CYAN, TEAL, PARROT][i]
+        ell(d, x - 36, 280, 8, 8, fill=rgba(col))
+    save_image(img, "chulha_card.png", (round(W * 2), round(H * 2)))
+
+
 def make_vote_chips():
-    for num, label, accent, name in [(1, "तार वाला", RUST, "chip_vote1.png"),
-                                     (2, "बिना तार", MINT, "chip_vote2.png")]:
+    for num, label, accent, fill, name in [(1, "तार वाला", GOLD, (255, 250, 236, 248), "chip_vote1.png"),
+                                           (2, "बिना तार वाला", CYAN, (236, 250, 255, 248), "chip_vote2.png")]:
         W, H = 460, 124
         img = new_image(W, H)
-        layer(img, lambda d: rrect(d, 10, 16, W - 6, H - 4, 60, fill=rgba((50, 30, 14), 85)), blur=10)
+        layer(img, lambda d: rrect(d, 10, 16, W - 6, H - 4, 60, fill=rgba((4, 14, 40), 110)), blur=10)
         d = ImageDraw.Draw(img)
-        rrect(d, 4, 4, W - 6, H - 12, 58, fill=rgba((255, 251, 239, 247)), outline=rgba(accent), width=5)
+        rrect(d, 4, 4, W - 6, H - 12, 58, fill=rgba(fill), outline=rgba(accent), width=5)
         ell(d, 64, 56, 42, 42, fill=rgba(accent), outline=rgba(WHITE), width=4)
-        ptext(d, 64, 55, str(num), 50, WHITE)
-        paste_gdi(img, label, 276, 56, 50, "#1F2A44")
+        ptext(d, 64, 55, str(num), 50, NAVY)
+        paste_gdi(img, label, 274, 56, 46, "#18243B")
         save_image(img, name, (round(W * 2), round(H * 2)))
 
 
+# ------------------------------------------------ Devanagari baked kickers
+def render_gdi(text: str, pixel_size: float = 110, color: str = "#18243B",
+               weight: str = "bold", family: str = "Nirmala UI",
+               line_height: float = 1.28) -> Image.Image:
+    """Shape Devanagari + Latin on Windows GDI+ and return a trimmed RGBA image."""
+    with tempfile.TemporaryDirectory(prefix="ams_wireless_gdi_") as td:
+        out = Path(td) / "t.png"
+        spec = {
+            "text": text, "pixel_size": pixel_size, "line_height": line_height,
+            "color": color, "align": "center", "weight": weight,
+            "font_family": family, "out_png": str(out),
+            "out_json": str(Path(td) / "m.json"),
+        }
+        spec_path = Path(td) / "spec.json"
+        spec_path.write_text(json.dumps(spec, ensure_ascii=False), encoding="utf-8")
+        res = subprocess.run(
+            ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass",
+             "-File", str(GDI_PS1), "-SpecFile", str(spec_path)],
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+        )
+        if res.returncode != 0 or not out.is_file():
+            raise RuntimeError(f"GDI text render failed: {res.stderr or res.stdout}")
+        im = Image.open(out).convert("RGBA")
+    bbox = im.getchannel("A").getbbox()
+    if bbox:
+        pad = 2
+        im = im.crop((max(0, bbox[0] - pad), max(0, bbox[1] - pad),
+                      min(im.width, bbox[2] + pad), min(im.height, bbox[3] + pad)))
+    return im
+
+
+def gdi_text(text: str, out_png: Path, pixel_size: float = 128,
+             color: str = "#18243B", weight: str = "bold",
+             family: str = "Nirmala UI", line_height: float = 1.12) -> None:
+    im = render_gdi(text, pixel_size, color, weight, family, line_height)
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    im.save(out_png, optimize=True)
+    print(f"saved: {out_png.relative_to(ROOT)} {im.size} (GDI shaped)", flush=True)
+
+
+def paste_gdi(canvas: Image.Image, text: str, cx: float, cy: float, px: float,
+              color: str, weight: str = "bold", family: str = "Nirmala UI",
+              line_height: float = 1.22) -> None:
+    """Composite a GDI-shaped line centred at logical (cx, cy) on a 2x canvas."""
+    im = render_gdi(text, round(px * sc(1)), color, weight, family, line_height)
+    canvas.alpha_composite(im, (round(sc(cx) - im.width / 2), round(sc(cy) - im.height / 2)))
+
+
+# --------------------------------------------------------------- baked text
+# Kicker colours: light plates use maroon/ink; dark plates use white / gold.
+KICKERS = {
+    "kicker_chitthi": ("HOW THOUGH?", 120, "#FFFFFF"),            # S1 dark
+    "kicker_2coil": ("WAIT, HOW?", 120, "#FFFFFF"),               # S9 dark (hero)
+    "kicker_plug_pad": ("POWER SOURCE", 112, "#6B2434"),           # S2 light
+    "kicker_jalebi_coil": ("COPPER COIL", 116, "#6B2434"),         # S3 light
+    "kicker_dikhta_nahi": ("INVISIBLE FIELD", 112, "#FFFFFF"),     # S4 dark
+    "kicker_phone_coil": ("SECOND COIL", 116, "#087E8B"),          # S5 light
+    "kicker_battery_dc": ("CONVERSION COMPLETE", 96, "#FFFFFF"),   # S7 dark
+    "kicker_tedha_dheema": ("ALIGN TO CHARGE", 104, "#6B2434"),    # S8 light
+    "kicker_next_chulha": ("NEXT: INDUCTION COOKTOP", 82, "#FFFFFF"),  # S9 dark
+}
+
+SUB_LINES = {
+    "s1_1": "Paper बीच में है।\nफिर भी phone charge?",
+    "s2_1": "Twist ये है, pad तो\nplug से connected है।",
+    "s2_2": "फिर phone तक power\nबिना wire कैसे पहुँचती है?",
+    "s3_1": "Pad में copper coil है।",
+    "s3_2": "इसमें AC current तेज़ी से\nदिशा बदलता रहता है।",
+    "s4_1": "Current बदलता है, तो आसपास\nmagnetic field भी बदलता है।",
+    "s4_2": "दिखता नहीं, पर यही\nअसली तरीका है।",
+    "s5_1": "Phone में दूसरी coil है।",
+    "s5_2": "बदलता magnetic field उसमें\nAC current बनाता है।",
+    "s5_3": "यही induction है!",
+    "s6_1": "एक myth clear करें।",
+    "s6_2": "Wi-Fi नहीं, Bluetooth नहीं।",
+    "s6_3": "बिजली हवा में नहीं उड़ रही।\nये magnetic field का काम है।",
+    "s7_1": "Coil में AC बनती है, पर\nbattery को DC चाहिए।",
+    "s7_2": "Phone का circuit AC को\nDC में बदल देता है।",
+    "s8_1": "Coils सही align हों,\nतो charging बेहतर होती है।",
+    "s8_2": "Phone खिसके, तो charging\nघट सकती है।",
+    "s8_3": "कुछ energy heat बनती है।",
+    "s9_1": "तो ये है induction!",
+    "s9_2": "आपका charger कौन सा है?\nतार वाला या बिना तार वाला?",
+    "s9_3": "तार वाला 1, बिना तार 2!\nNext: induction cooktop!",
+}
+
+
+def make_kicker():
+    for key, (text, px, color) in KICKERS.items():
+        gdi_text(text, OUT / f"{key}.png", px, color)
+
+
+def make_subtitles():
+    for key, text in SUB_LINES.items():
+        gdi_text(text, OUT / f"sub_{key}.png", 58, "#FFFFFF", line_height=1.34)
+
+
+def make_sub_pill():
+    W, H = 1000, 206
+    img = new_image(W, H)
+    layer(img, lambda d: rrect(d, 10, 14, W - 8, H - 8, 46, fill=rgba((4, 12, 34), 130)), blur=13)
+    d = ImageDraw.Draw(img)
+    rrect(d, 4, 4, W - 6, H - 18, 44, fill=rgba((11, 31, 75, 236)),
+          outline=rgba((57, 223, 255, 150)), width=3.5)
+    save_image(img, "sub_pill.png", (round(W * 2), round(H * 2)))
+
+
+def make_strip_qikhz():
+    W, H = 760, 96
+    img = new_image(W, H)
+    layer(img, lambda d: rrect(d, 12, 14, W - 2, H - 2, 40, fill=rgba((4, 12, 34), 110)), blur=9)
+    d = ImageDraw.Draw(img)
+    rrect(d, 4, 4, W - 6, H - 12, 40, fill=rgba((245, 250, 255, 242)),
+          outline=rgba((23, 105, 255, 170)), width=3.5)
+    paste_gdi(img, "100–205 kHz  ·  CLASSIC Qi", 380, 43, 44, "#1769FF")
+    save_image(img, "strip_qikhz.png", (round(W * 2), round(H * 2)))
+
+
 MAKERS = {
-    "bg_takht": make_bg_takht,
+    # backgrounds
+    "bg_hero": make_bg_hero,
+    "bg_plug": make_bg_plug,
+    "bg_coil": make_bg_coil,
+    "bg_field": make_bg_field,
+    "bg_layers": make_bg_layers,
+    "bg_myth": make_bg_myth,
+    "bg_convert": make_bg_convert,
+    "bg_align": make_bg_align,
+    "bg_vote": make_bg_vote,
+    # S1
     "phone": make_phone,
     "phone_charge": make_phone_charge,
     "pad": make_pad,
-    "postcard": make_postcard,
+    "paper_slip": make_paper_slip,
     "chip_charging": make_chip_charging,
     "pulse_ring": make_pulse_ring,
     # S2
-    "bg_socket_wall": make_bg_socket_wall,
     "plug": make_plug,
     "spark_dot": make_spark_dot,
     # S3
-    "bg_halwai_paper": make_bg_halwai_paper,
-    "jalebi": make_jalebi,
+    "coil_glow": make_coil_glow,
     "coil_copper": make_coil_copper,
     "ac_wave": make_ac_wave,
+    "wave_dc": make_wave_dc,
+    "arrow_right": make_arrow_right,
     # S4
-    "bg_rangoli": make_bg_rangoli,
-    "rangoli_rings": make_rangoli_rings,
+    "pad_top": make_pad_top,
+    "field_rings": make_field_rings,
     "field_loops": make_field_loops,
     # S5
-    "bg_tiffin_shelf": make_bg_tiffin_shelf,
     "layer_back": make_layer_back,
     "layer_battery": make_layer_battery,
     "layer_coil": make_layer_coil,
     "layer_frame": make_layer_frame,
     "layer_screen": make_layer_screen,
     # S6
-    "bg_painted_wall": make_bg_painted_wall,
     "card_wifi": make_card_wifi,
     "card_bluetooth": make_card_bluetooth,
     "card_air": make_card_air,
     "card_field": make_card_field,
     "cross": make_cross,
     # S7
-    "bg_matka_shelf": make_bg_matka_shelf,
-    "wire_dc": make_wave_dc,
-    "arrow_right": make_arrow_right,
-    "circuit_dabba": make_circuit_dabba,
-    "battery_matka": make_battery_matka,
+    "chip_circuit": make_chip_circuit,
+    "battery_capsule": make_battery_capsule,
+    "battery_full": make_battery_full,
     # S8
-    "bg_carrom": make_bg_carrom,
-    "pad_top": make_pad_top,
     "phone_coil_top": make_phone_coil_top,
     "phone_coil_tilt": make_phone_coil_tilt,
     "heat_waves": make_heat_waves,
@@ -1497,8 +1270,12 @@ MAKERS = {
     "strip_qikhz": make_strip_qikhz,
 }
 
-# `wire_dc` is the module-level maker name for make_wave_dc.
+# convenience aliases for regenerating subsets
 MAKERS["wire_dc"] = make_wave_dc
+MAKERS["battery"] = make_battery_capsule
+MAKERS["circuit"] = make_chip_circuit
+MAKERS["coil"] = make_coil_copper
+MAKERS["heat_chip"] = make_heat_chip
 
 
 def main(argv):

@@ -1,35 +1,35 @@
-Wireless Charging - Aangan Science (Hindi)
+Wireless Charging - FLUXPOP (Hindi)
 Single narrator: Kokoro hf_alpha
 Runtime: 60.00s | 1800 frames | 1080x1920 @ 30fps
 Narration: Hindi (Devanagari) + English technical terms
 
 SCENE 1 [0.00s - 3.00s] wireless-hook (ad_scene) speed=1.05
-  [0.13-2.89s] Kokoro hf_alpha: बीच में चिट्ठी, फिर भी charge? बस 2 coil!
+  [0.26-2.76s] Kokoro hf_alpha: Paper बीच में है। फिर भी phone charge?
 SCENE 2 [0.00s - 6.00s] wireless-plug (ad_scene) speed=1.05
-  [0.49-3.00s] Kokoro hf_alpha: जादू नहीं! ये pad plug में लगा है।
-  [3.25-5.49s] Kokoro hf_alpha: बिजली free नहीं—पर बिना तार पहुँचती कैसे?
+  [0.13-2.87s] Kokoro hf_alpha: Twist ये है, pad तो plug से connected है।
+  [3.12-5.85s] Kokoro hf_alpha: फिर phone तक power बिना wire कैसे पहुँचती है?
 SCENE 3 [0.00s - 7.00s] wireless-coil (ad_scene) speed=1.05
-  [0.78-3.27s] Kokoro hf_alpha: Pad के अंदर जलेबी जैसी copper coil है,
-  [3.73-6.22s] Kokoro hf_alpha: जिसमें AC current बहुत तेज़ दिशा बदलता है।
+  [1.06-2.78s] Kokoro hf_alpha: Pad में copper coil है।
+  [3.18-5.94s] Kokoro hf_alpha: इसमें AC current तेज़ी से दिशा बदलता रहता है।
 SCENE 4 [0.00s - 7.00s] wireless-field (ad_scene) speed=1.05
-  [0.98-4.00s] Kokoro hf_alpha: बदलता current, coil के आसपास बदलता magnetic field बनाता है।
-  [4.30-6.02s] Kokoro hf_alpha: दिखता नहीं, पर होता है।
+  [0.72-3.74s] Kokoro hf_alpha: Current बदलता है, तो आसपास magnetic field भी बदलता है।
+  [4.04-6.28s] Kokoro hf_alpha: दिखता नहीं, पर यही असली तरीका है।
 SCENE 5 [0.00s - 7.00s] wireless-layers (ad_scene) speed=1.05
-  [0.56-2.80s] Kokoro hf_alpha: Phone के अंदर भी एक coil है।
-  [3.02-5.26s] Kokoro hf_alpha: बदलता field उसमें current पैदा करता है।
-  [5.48-6.42s] Kokoro hf_alpha: यही induction!
+  [0.56-2.28s] Kokoro hf_alpha: Phone में दूसरी coil है।
+  [2.50-5.00s] Kokoro hf_alpha: बदलता magnetic field उसमें AC current बनाता है।
+  [5.22-6.42s] Kokoro hf_alpha: यही induction है!
 SCENE 6 [0.00s - 7.00s] wireless-myth (ad_scene) speed=1.05
-  [0.65-1.58s] Kokoro hf_alpha: Wi-Fi है?
-  [1.86-4.88s] Kokoro hf_alpha: ना! Wi-Fi नहीं, Bluetooth नहीं, हवा में बिजली भी नहीं।
-  [5.13-6.33s] Kokoro hf_alpha: Magnetic field है।
+  [0.13-1.53s] Kokoro hf_alpha: एक myth clear करें।
+  [1.81-3.21s] Kokoro hf_alpha: Wi-Fi नहीं, Bluetooth नहीं।
+  [3.46-6.85s] Kokoro hf_alpha: बिजली हवा में नहीं उड़ रही। ये magnetic field का काम है।
 SCENE 7 [0.00s - 7.00s] wireless-convert (ad_scene) speed=1.05
-  [0.81-4.09s] Kokoro hf_alpha: Coil में AC, battery को DC—phone का circuit बदल देता है।
-  [4.45-6.17s] Kokoro hf_alpha: पर गलती से धीमा क्यों?
+  [0.29-3.31s] Kokoro hf_alpha: Coil में AC बनती है, पर battery को DC चाहिए।
+  [3.67-6.68s] Kokoro hf_alpha: Phone का circuit AC को DC में बदल देता है।
 SCENE 8 [0.00s - 7.00s] wireless-align (ad_scene) speed=1.05
-  [0.65-2.11s] Kokoro hf_alpha: दोनों coil आमने-सामने रखो।
-  [2.25-4.49s] Kokoro hf_alpha: टेढ़ा रखा तो charging धीमी या बंद।
-  [4.61-6.33s] Kokoro hf_alpha: थोड़ी गर्मी भी निकलती है।
+  [0.13-2.78s] Kokoro hf_alpha: Coils सही align हों, तो charging बेहतर होती है।
+  [2.92-5.08s] Kokoro hf_alpha: Phone खिसके, तो charging घट सकती है।
+  [5.20-6.85s] Kokoro hf_alpha: कुछ energy heat बनती है।
 SCENE 9 [0.00s - 9.00s] wireless-vote (ad_scene) speed=1.05
-  [0.44-2.42s] Kokoro hf_alpha: दो coil, एक magnetic field, बस!
-  [3.17-6.20s] Kokoro hf_alpha: आप कौन सा charger? तार वाला एक, बिना तार दो!
-  [6.95-8.15s] Kokoro hf_alpha: अगला: induction चूल्हा!
+  [0.30-1.76s] Kokoro hf_alpha: तो ये है induction!
+  [2.00-5.29s] Kokoro hf_alpha: आपका charger कौन सा है, तार वाला या बिना तार वाला?
+  [5.53-8.29s] Kokoro hf_alpha: तार वाला 1, बिना तार 2! Next, induction cooktop!

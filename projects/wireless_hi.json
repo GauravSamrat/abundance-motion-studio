@@ -1,29 +1,29 @@
 {
   "uss_version": "0.1",
   "project": {
-    "name": "Wireless Charging | Aangan Science (Hindi)",
+    "name": "Wireless Charging | FLUXPOP (Hindi)",
     "width": 1080,
     "height": 1920,
     "fps": 30,
     "output": "wireless_hi.mp4"
   },
   "brand": {
-    "background": "#FFF3D6",
-    "foreground": "#1F2A44",
-    "accent": "#F29F05"
+    "background": "#0B1F4B",
+    "foreground": "#FFFFFF",
+    "accent": "#FFC83D"
   },
   "scenes": [
     {
       "id": "wireless-hook",
       "template": "ad_scene",
       "duration": 3.0,
-      "background": "#FFF3D6",
-      "background_bottom": "#F7E0BA",
+      "background": "#0B1F4B",
+      "background_bottom": "#123C8C",
       "seed": 1401,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_takht.png",
+          "path": "assets/images/wireless/bg_hero.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -278,7 +278,7 @@
         },
         {
           "kind": "photo",
-          "path": "assets/images/wireless/postcard.png",
+          "path": "assets/images/wireless/paper_slip.png",
           "x": -520,
           "y": 966.9,
           "width": 500,
@@ -343,7 +343,7 @@
           "x": 540,
           "y": 270,
           "size": 108,
-          "colour": "#1F2A44",
+          "colour": "#FFFFFF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -383,7 +383,7 @@
           "x": 540,
           "y": 384,
           "size": 108,
-          "colour": "#B4472A",
+          "colour": "#FFC83D",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -420,10 +420,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_chitthi.png",
-          "x": 372.5,
-          "y": 122.0,
-          "width": 335,
-          "height": 85.4,
+          "x": 260.0,
+          "y": 131.3,
+          "width": 560,
+          "height": 57.3,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -460,11 +460,11 @@
             "y": [
               [
                 0.38,
-                176.7
+                172
               ],
               [
                 0.58,
-                164.7
+                160
               ]
             ]
           }
@@ -472,10 +472,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_2coil.png",
-          "x": 354.0,
-          "y": 122.0,
-          "width": 372,
-          "height": 58.2,
+          "x": 325.0,
+          "y": 122.9,
+          "width": 430,
+          "height": 62.3,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -503,11 +503,11 @@
             "y": [
               [
                 2.02,
-                161.1
+                164
               ],
               [
                 2.2,
-                151.1
+                154
               ]
             ]
           }
@@ -604,10 +604,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s1_1.png",
-          "x": 174.5,
-          "y": 1529.5,
-          "width": 731.0,
-          "height": 145.0,
+          "x": 239.0,
+          "y": 1522.5,
+          "width": 602.0,
+          "height": 159.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -620,35 +620,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.09,
-          "end": 3.0,
+          "start": 0.22,
+          "end": 2.9,
           "keyframes": {
             "opacity": [
               [
-                0.09,
+                0.22,
                 0.0
               ],
               [
-                0.18,
+                0.31,
                 1.0
               ],
               [
-                2.92,
+                2.82,
                 1.0
               ],
               [
-                3.0,
+                2.9,
                 0.0
               ]
             ],
             "y": [
               [
-                0.09,
-                1539.5
+                0.22,
+                1532.5
               ],
               [
-                0.18,
-                1529.5
+                0.31,
+                1522.5
               ]
             ]
           }
@@ -663,13 +663,13 @@
       "id": "wireless-plug",
       "template": "ad_scene",
       "duration": 6.0,
-      "background": "#EAF4F4",
-      "background_bottom": "#DCEBE9",
+      "background": "#FFE1D2",
+      "background_bottom": "#FFF8F3",
       "seed": 1402,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_socket_wall.png",
+          "path": "assets/images/wireless/bg_plug.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -712,11 +712,11 @@
         },
         {
           "kind": "text",
-          "text": "NOT FREE.",
+          "text": "NOT MAGIC.",
           "x": 540,
-          "y": 270,
-          "size": 108,
-          "colour": "#1F2A44",
+          "y": 262,
+          "size": 104,
+          "colour": "#18243B",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -738,11 +738,11 @@
         },
         {
           "kind": "text",
-          "text": "PLUG, PAD.",
+          "text": "STILL PLUGGED.",
           "x": 540,
-          "y": 384,
-          "size": 108,
-          "colour": "#B4472A",
+          "y": 378,
+          "size": 92,
+          "colour": "#6B2434",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -761,6 +761,58 @@
             ]
           },
           "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_plug_pad.png",
+          "x": 320.0,
+          "y": 461.8,
+          "width": 440,
+          "height": 44.4,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.62,
+          "end": 2.62,
+          "keyframes": {
+            "opacity": [
+              [
+                0.62,
+                0.0
+              ],
+              [
+                0.82,
+                1.0
+              ],
+              [
+                2.42,
+                1.0
+              ],
+              [
+                2.62,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.62,
+                496
+              ],
+              [
+                0.82,
+                484
+              ]
+            ]
+          }
         },
         {
           "kind": "photo",
@@ -885,7 +937,6 @@
           "vignette": 0.0,
           "radius": 0.0,
           "start": 0.12,
-          "end": 1.0,
           "keyframes": {
             "x": [
               [
@@ -923,14 +974,6 @@
               [
                 0.22,
                 1.0
-              ],
-              [
-                0.93,
-                1.0
-              ],
-              [
-                1.0,
-                0.0
               ]
             ]
           }
@@ -1046,24 +1089,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.425,
-          "end": 5.655,
+          "start": 0.06,
+          "end": 6.0,
           "keyframes": {
             "opacity": [
               [
-                0.425,
+                0.06,
                 0.0
               ],
               [
-                0.525,
+                0.16,
                 1.0
               ],
               [
-                5.575,
+                5.92,
                 1.0
               ],
               [
-                5.655,
+                6.0,
                 0.0
               ]
             ]
@@ -1072,10 +1115,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s2_1.png",
-          "x": 141.0,
-          "y": 1503.0,
-          "width": 798.0,
-          "height": 84.0,
+          "x": 261.0,
+          "y": 1465.5,
+          "width": 558.0,
+          "height": 159.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -1088,35 +1131,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.455,
-          "end": 3.135,
+          "start": 0.09,
+          "end": 3.005,
           "keyframes": {
             "opacity": [
               [
-                0.455,
+                0.09,
                 0.0
               ],
               [
-                0.545,
+                0.18,
                 1.0
               ],
               [
-                3.055,
+                2.925,
                 1.0
               ],
               [
-                3.135,
+                3.005,
                 0.0
               ]
             ],
             "y": [
               [
-                0.455,
-                1513.0
+                0.09,
+                1475.5
               ],
               [
-                0.545,
-                1503.0
+                0.18,
+                1465.5
               ]
             ]
           }
@@ -1124,9 +1167,9 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s2_2.png",
-          "x": 157.5,
+          "x": 224.5,
           "y": 1466.5,
-          "width": 765.0,
+          "width": 631.0,
           "height": 157.0,
           "zoom": 1.0,
           "focal_x": 0.5,
@@ -1140,34 +1183,34 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.205,
-          "end": 5.625,
+          "start": 3.075,
+          "end": 5.99,
           "keyframes": {
             "opacity": [
               [
-                3.205,
+                3.075,
                 0.0
               ],
               [
-                3.295,
+                3.165,
                 1.0
               ],
               [
-                5.545,
+                5.91,
                 1.0
               ],
               [
-                5.625,
+                5.99,
                 0.0
               ]
             ],
             "y": [
               [
-                3.205,
+                3.075,
                 1476.5
               ],
               [
-                3.295,
+                3.165,
                 1466.5
               ]
             ]
@@ -1179,13 +1222,13 @@
       "id": "wireless-coil",
       "template": "ad_scene",
       "duration": 7.0,
-      "background": "#FBEFD9",
-      "background_bottom": "#F6E2C4",
+      "background": "#FFF4B8",
+      "background_bottom": "#FFFFFF",
       "seed": 1403,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_halwai_paper.png",
+          "path": "assets/images/wireless/bg_coil.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -1228,11 +1271,11 @@
         },
         {
           "kind": "text",
-          "text": "AC CURRENT",
+          "text": "AC INSIDE",
           "x": 540,
           "y": 256,
           "size": 104,
-          "colour": "#1F2A44",
+          "colour": "#18243B",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -1265,10 +1308,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_jalebi_coil.png",
-          "x": 220.0,
-          "y": 319.1,
-          "width": 640,
-          "height": 101.8,
+          "x": 230.0,
+          "y": 327.9,
+          "width": 620,
+          "height": 76.1,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -1281,33 +1324,33 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.695,
+          "start": 0.98,
           "keyframes": {
             "opacity": [
               [
-                0.695,
+                0.98,
                 0.0
               ],
               [
-                0.895,
+                1.18,
                 1.0
               ]
             ],
             "y": [
               [
-                0.695,
-                382
+                0.98,
+                378
               ],
               [
-                0.895,
-                370
+                1.18,
+                366
               ]
             ]
           }
         },
         {
           "kind": "photo",
-          "path": "assets/images/wireless/jalebi.png",
+          "path": "assets/images/wireless/coil_glow.png",
           "x": 260.0,
           "y": 588.0,
           "width": 560,
@@ -1340,15 +1383,15 @@
                 560.0
               ],
               [
-                2.625,
+                2.08,
                 556.0
               ],
               [
-                3.125,
+                2.58,
                 562.0
               ],
               [
-                3.515,
+                2.97,
                 660.0
               ]
             ],
@@ -1366,15 +1409,15 @@
                 560.0
               ],
               [
-                2.625,
+                2.08,
                 556.0
               ],
               [
-                3.125,
+                2.58,
                 562.0
               ],
               [
-                3.515,
+                2.97,
                 660.0
               ]
             ],
@@ -1392,15 +1435,15 @@
                 260.0
               ],
               [
-                2.625,
+                2.08,
                 262.0
               ],
               [
-                3.125,
+                2.58,
                 259.0
               ],
               [
-                3.515,
+                2.97,
                 210.0
               ]
             ],
@@ -1418,15 +1461,15 @@
                 588.0
               ],
               [
-                2.625,
+                2.08,
                 590.0
               ],
               [
-                3.125,
+                2.58,
                 587.0
               ],
               [
-                3.515,
+                2.97,
                 538.0
               ]
             ],
@@ -1440,11 +1483,11 @@
                 1.0
               ],
               [
-                3.155,
+                2.61,
                 1.0
               ],
               [
-                3.515,
+                2.97,
                 0.0
               ]
             ]
@@ -1469,103 +1512,103 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.175,
+          "start": 2.63,
           "keyframes": {
             "width": [
               [
-                3.175,
+                2.63,
                 400.0
               ],
               [
-                3.455,
+                2.91,
                 592.0
               ],
               [
-                3.675,
+                3.13,
                 554.0
               ],
               [
-                4.125,
+                3.58,
                 562.0
               ],
               [
-                4.575,
+                4.03,
                 552.0
               ]
             ],
             "height": [
               [
-                3.175,
+                2.63,
                 400.0
               ],
               [
-                3.455,
+                2.91,
                 592.0
               ],
               [
-                3.675,
+                3.13,
                 554.0
               ],
               [
-                4.125,
+                3.58,
                 562.0
               ],
               [
-                4.575,
+                4.03,
                 552.0
               ]
             ],
             "x": [
               [
-                3.175,
+                2.63,
                 340.0
               ],
               [
-                3.455,
+                2.91,
                 244.0
               ],
               [
-                3.675,
+                3.13,
                 263.0
               ],
               [
-                4.125,
+                3.58,
                 259.0
               ],
               [
-                4.575,
+                4.03,
                 264.0
               ]
             ],
             "y": [
               [
-                3.175,
+                2.63,
                 668.0
               ],
               [
-                3.455,
+                2.91,
                 572.0
               ],
               [
-                3.675,
+                3.13,
                 591.0
               ],
               [
-                4.125,
+                3.58,
                 587.0
               ],
               [
-                4.575,
+                4.03,
                 592.0
               ]
             ],
             "opacity": [
               [
-                3.175,
+                2.63,
                 0.0
               ],
               [
-                3.395,
+                2.85,
                 1.0
               ]
             ]
@@ -1590,111 +1633,119 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.725,
+          "start": 3.18,
           "keyframes": {
             "width": [
               [
-                3.725,
+                3.18,
                 270.0
               ],
               [
-                3.925,
+                3.38,
                 320.0
               ],
               [
-                4.165,
+                3.62,
                 300.0
               ]
             ],
             "height": [
               [
-                3.725,
+                3.18,
                 105.0
               ],
               [
-                3.925,
+                3.38,
                 124.4
               ],
               [
-                4.165,
+                3.62,
                 116.7
               ]
             ],
             "x": [
               [
-                3.725,
+                3.18,
                 405.0
               ],
               [
-                3.925,
+                3.38,
                 380.0
               ],
               [
-                4.165,
+                3.62,
                 390.0
               ]
             ],
             "y": [
               [
-                3.725,
+                3.18,
                 1159.5
               ],
               [
-                3.925,
+                3.38,
                 1149.8
               ],
               [
-                4.165,
+                3.62,
                 1153.7
               ]
             ],
             "opacity": [
               [
-                3.725,
+                3.18,
                 0.0
               ],
               [
-                3.825,
+                3.28,
                 1.0
               ],
               [
-                4.095,
+                3.55,
                 0.5
               ],
               [
-                4.365,
+                3.82,
                 1.0
               ],
               [
-                4.635,
+                4.09,
                 0.5
               ],
               [
-                4.905,
+                4.36,
                 1.0
               ],
               [
-                5.175,
+                4.63,
                 0.5
               ],
               [
-                5.445,
+                4.9,
                 1.0
               ],
               [
-                5.715,
+                5.17,
                 0.5
               ],
               [
-                5.985,
+                5.44,
                 1.0
               ],
               [
-                6.255,
+                5.71,
                 0.5
               ],
               [
-                6.525,
+                5.98,
+                1.0
+              ],
+              [
+                6.25,
+                0.5
+              ],
+              [
+                6.52,
                 1.0
               ],
               [
@@ -1723,15 +1774,15 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.025,
+          "start": 3.48,
           "keyframes": {
             "opacity": [
               [
-                4.025,
+                3.48,
                 0.0
               ],
               [
-                4.225,
+                3.68,
                 1.0
               ]
             ]
@@ -1756,24 +1807,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.705,
-          "end": 6.395,
+          "start": 0.99,
+          "end": 6.11,
           "keyframes": {
             "opacity": [
               [
-                0.705,
+                0.99,
                 0.0
               ],
               [
-                0.805,
+                1.09,
                 1.0
               ],
               [
-                6.315,
+                6.03,
                 1.0
               ],
               [
-                6.395,
+                6.11,
                 0.0
               ]
             ]
@@ -1782,10 +1833,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s3_1.png",
-          "x": 243.0,
-          "y": 1465.5,
-          "width": 594.0,
-          "height": 159.0,
+          "x": 265.0,
+          "y": 1504.5,
+          "width": 550.0,
+          "height": 81.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -1798,35 +1849,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.735,
-          "end": 3.415,
+          "start": 1.02,
+          "end": 2.92,
           "keyframes": {
             "opacity": [
               [
-                0.735,
+                1.02,
                 0.0
               ],
               [
-                0.825,
+                1.11,
                 1.0
               ],
               [
-                3.335,
+                2.84,
                 1.0
               ],
               [
-                3.415,
+                2.92,
                 0.0
               ]
             ],
             "y": [
               [
-                0.735,
-                1475.5
+                1.02,
+                1514.5
               ],
               [
-                0.825,
-                1465.5
+                1.11,
+                1504.5
               ]
             ]
           }
@@ -1834,9 +1885,9 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s3_2.png",
-          "x": 192.5,
+          "x": 231.5,
           "y": 1469.0,
-          "width": 695.0,
+          "width": 617.0,
           "height": 152.0,
           "zoom": 1.0,
           "focal_x": 0.5,
@@ -1850,34 +1901,34 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.685,
-          "end": 6.365,
+          "start": 3.14,
+          "end": 6.08,
           "keyframes": {
             "opacity": [
               [
-                3.685,
+                3.14,
                 0.0
               ],
               [
-                3.775,
+                3.23,
                 1.0
               ],
               [
-                6.285,
+                6.0,
                 1.0
               ],
               [
-                6.365,
+                6.08,
                 0.0
               ]
             ],
             "y": [
               [
-                3.685,
+                3.14,
                 1479.0
               ],
               [
-                3.775,
+                3.23,
                 1469.0
               ]
             ]
@@ -1893,13 +1944,13 @@
       "id": "wireless-field",
       "template": "ad_scene",
       "duration": 7.0,
-      "background": "#FFE5D4",
-      "background_bottom": "#F8D0BA",
+      "background": "#065F6B",
+      "background_bottom": "#0B1F4B",
       "seed": 1404,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_rangoli.png",
+          "path": "assets/images/wireless/bg_field.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -1946,7 +1997,7 @@
           "x": 540,
           "y": 230,
           "size": 98,
-          "colour": "#1F2A44",
+          "colour": "#FFFFFF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -1982,7 +2033,7 @@
           "x": 540,
           "y": 336,
           "size": 112,
-          "colour": "#23408E",
+          "colour": "#39DFFF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -2016,9 +2067,9 @@
           "kind": "photo",
           "path": "assets/images/wireless/kicker_dikhta_nahi.png",
           "x": 260.0,
-          "y": 388.7,
+          "y": 405.2,
           "width": 560,
-          "height": 86.5,
+          "height": 57.5,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -2031,33 +2082,33 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.22,
+          "start": 3.96,
           "keyframes": {
             "opacity": [
               [
-                4.22,
+                3.96,
                 0.0
               ],
               [
-                4.44,
+                4.18,
                 1.0
               ]
             ],
             "y": [
               [
-                4.22,
-                444
+                3.96,
+                446
               ],
               [
-                4.44,
-                432
+                4.18,
+                434
               ]
             ]
           }
         },
         {
           "kind": "photo",
-          "path": "assets/images/wireless/rangoli_rings.png",
+          "path": "assets/images/wireless/field_rings.png",
           "x": 230.0,
           "y": 720.0,
           "width": 620,
@@ -2737,24 +2788,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.91,
-          "end": 6.19,
+          "start": 0.65,
+          "end": 6.45,
           "keyframes": {
             "opacity": [
               [
-                0.91,
+                0.65,
                 0.0
               ],
               [
-                1.01,
+                0.75,
                 1.0
               ],
               [
-                6.11,
+                6.37,
                 1.0
               ],
               [
-                6.19,
+                6.45,
                 0.0
               ]
             ]
@@ -2763,10 +2814,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s4_1.png",
-          "x": 124.5,
-          "y": 1466.5,
-          "width": 831.0,
-          "height": 157.0,
+          "x": 154.0,
+          "y": 1465.5,
+          "width": 772.0,
+          "height": 159.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -2779,35 +2830,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.94,
-          "end": 4.14,
+          "start": 0.68,
+          "end": 3.88,
           "keyframes": {
             "opacity": [
               [
-                0.94,
+                0.68,
                 0.0
               ],
               [
-                1.03,
+                0.77,
                 1.0
               ],
               [
-                4.06,
+                3.8,
                 1.0
               ],
               [
-                4.14,
+                3.88,
                 0.0
               ]
             ],
             "y": [
               [
-                0.94,
-                1476.5
+                0.68,
+                1475.5
               ],
               [
-                1.03,
-                1466.5
+                0.77,
+                1465.5
               ]
             ]
           }
@@ -2815,10 +2866,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s4_2.png",
-          "x": 249.0,
-          "y": 1507.0,
-          "width": 582.0,
-          "height": 76.0,
+          "x": 293.5,
+          "y": 1469.5,
+          "width": 493.0,
+          "height": 151.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -2831,35 +2882,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.26,
-          "end": 6.16,
+          "start": 4.0,
+          "end": 6.42,
           "keyframes": {
             "opacity": [
               [
-                4.26,
+                4.0,
                 0.0
               ],
               [
-                4.35,
+                4.09,
                 1.0
               ],
               [
-                6.08,
+                6.34,
                 1.0
               ],
               [
-                6.16,
+                6.42,
                 0.0
               ]
             ],
             "y": [
               [
-                4.26,
-                1517.0
+                4.0,
+                1479.5
               ],
               [
-                4.35,
-                1507.0
+                4.09,
+                1469.5
               ]
             ]
           }
@@ -2874,13 +2925,13 @@
       "id": "wireless-layers",
       "template": "ad_scene",
       "duration": 7.0,
-      "background": "#F7E7CE",
-      "background_bottom": "#EBD0A8",
+      "background": "#E4F0FF",
+      "background_bottom": "#FFFFFF",
       "seed": 1405,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_tiffin_shelf.png",
+          "path": "assets/images/wireless/bg_layers.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -2924,10 +2975,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_phone_coil.png",
-          "x": 220.0,
-          "y": 245.8,
-          "width": 640,
-          "height": 108.4,
+          "x": 240.0,
+          "y": 264.3,
+          "width": 600,
+          "height": 71.4,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -2941,7 +2992,7 @@
           "vignette": 0.0,
           "radius": 0.0,
           "start": 0.12,
-          "end": 5.38,
+          "end": 5.12,
           "keyframes": {
             "opacity": [
               [
@@ -2953,11 +3004,11 @@
                 1.0
               ],
               [
-                5.2,
+                4.94,
                 1.0
               ],
               [
-                5.38,
+                5.12,
                 0.0
               ]
             ],
@@ -2979,7 +3030,7 @@
           "x": 540,
           "y": 296,
           "size": 124,
-          "colour": "#B4472A",
+          "colour": "#1769FF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -2988,25 +3039,25 @@
           "keyframes": {
             "opacity": [
               [
-                5.44,
+                5.18,
                 0.0
               ],
               [
-                5.58,
+                5.32,
                 1.0
               ]
             ],
             "size": [
               [
-                5.44,
+                5.18,
                 104
               ],
               [
-                5.6,
+                5.34,
                 136
               ],
               [
-                5.78,
+                5.52,
                 124
               ]
             ]
@@ -3180,23 +3231,23 @@
                 260.0
               ],
               [
-                2.96,
+                2.44,
                 260
               ],
               [
-                3.16,
+                2.64,
                 240
               ],
               [
-                3.38,
+                2.86,
                 255
               ],
               [
-                3.62,
+                3.1,
                 247
               ],
               [
-                3.88,
+                3.36,
                 255
               ]
             ],
@@ -3214,67 +3265,67 @@
                 780.0
               ],
               [
-                2.96,
+                2.44,
                 780
               ],
               [
-                3.16,
+                2.64,
                 775
               ],
               [
-                3.38,
+                2.86,
                 778.8
               ],
               [
-                3.62,
+                3.1,
                 776.8
               ],
               [
-                3.88,
+                3.36,
                 778.8
               ]
             ],
             "width": [
               [
-                2.96,
+                2.44,
                 560
               ],
               [
-                3.16,
+                2.64,
                 600
               ],
               [
-                3.38,
+                2.86,
                 570
               ],
               [
-                3.62,
+                3.1,
                 586
               ],
               [
-                3.88,
+                3.36,
                 570
               ]
             ],
             "height": [
               [
-                2.96,
+                2.44,
                 140
               ],
               [
-                3.16,
+                2.64,
                 150
               ],
               [
-                3.38,
+                2.86,
                 142.5
               ],
               [
-                3.62,
+                3.1,
                 146.5
               ],
               [
-                3.88,
+                3.36,
                 142.5
               ]
             ]
@@ -3421,223 +3472,243 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.97,
+          "start": 2.45,
           "keyframes": {
             "width": [
               [
-                2.97,
+                2.45,
                 430.0
               ],
               [
-                3.19,
+                2.67,
                 612.0
               ],
               [
-                3.51,
+                2.99,
                 560.0
               ],
               [
-                3.83,
+                3.31,
                 612.0
               ],
               [
-                4.15,
+                3.63,
                 560.0
               ],
               [
-                4.47,
+                3.95,
                 612.0
               ],
               [
-                4.79,
+                4.27,
                 560.0
               ],
               [
-                5.11,
+                4.59,
                 612.0
               ],
               [
-                5.43,
+                4.91,
                 560.0
               ],
               [
-                5.54,
+                5.23,
+                612.0
+              ],
+              [
+                5.28,
                 586.0
               ]
             ],
             "height": [
               [
-                2.97,
+                2.45,
                 294.2
               ],
               [
-                3.19,
+                2.67,
                 418.7
               ],
               [
-                3.51,
+                2.99,
                 383.2
               ],
               [
-                3.83,
+                3.31,
                 418.7
               ],
               [
-                4.15,
+                3.63,
                 383.2
               ],
               [
-                4.47,
+                3.95,
                 418.7
               ],
               [
-                4.79,
+                4.27,
                 383.2
               ],
               [
-                5.11,
+                4.59,
                 418.7
               ],
               [
-                5.43,
+                4.91,
                 383.2
               ],
               [
-                5.54,
+                5.23,
+                418.7
+              ],
+              [
+                5.28,
                 400.9
               ]
             ],
             "x": [
               [
-                2.97,
+                2.45,
                 325.0
               ],
               [
-                3.19,
+                2.67,
                 234.0
               ],
               [
-                3.51,
+                2.99,
                 260.0
               ],
               [
-                3.83,
+                3.31,
                 234.0
               ],
               [
-                4.15,
+                3.63,
                 260.0
               ],
               [
-                4.47,
+                3.95,
                 234.0
               ],
               [
-                4.79,
+                4.27,
                 260.0
               ],
               [
-                5.11,
+                4.59,
                 234.0
               ],
               [
-                5.43,
+                4.91,
                 260.0
               ],
               [
-                5.54,
+                5.23,
+                234.0
+              ],
+              [
+                5.28,
                 247.0
               ]
             ],
             "y": [
               [
-                2.97,
+                2.45,
                 702.9
               ],
               [
-                3.19,
+                2.67,
                 640.6
               ],
               [
-                3.51,
+                2.99,
                 658.4
               ],
               [
-                3.83,
+                3.31,
                 640.6
               ],
               [
-                4.15,
+                3.63,
                 658.4
               ],
               [
-                4.47,
+                3.95,
                 640.6
               ],
               [
-                4.79,
+                4.27,
                 658.4
               ],
               [
-                5.11,
+                4.59,
                 640.6
               ],
               [
-                5.43,
+                4.91,
                 658.4
               ],
               [
-                5.54,
+                5.23,
+                640.6
+              ],
+              [
+                5.28,
                 649.5
               ]
             ],
             "opacity": [
               [
-                2.97,
+                2.45,
                 0.0
               ],
               [
-                3.07,
+                2.55,
                 0.92
               ],
               [
-                3.39,
+                2.87,
                 0.62
               ],
               [
-                3.71,
+                3.19,
                 0.92
               ],
               [
-                4.03,
+                3.51,
                 0.62
               ],
               [
-                4.35,
+                3.83,
                 0.92
               ],
               [
-                4.67,
+                4.15,
                 0.62
               ],
               [
-                4.99,
+                4.47,
                 0.92
               ],
               [
-                5.31,
+                4.79,
                 0.62
               ],
               [
-                5.54,
+                5.11,
                 0.92
               ],
               [
-                5.56,
+                5.28,
+                0.92
+              ],
+              [
+                5.3,
                 0.9
               ],
               [
-                5.76,
+                5.5,
                 0.0
               ]
             ]
@@ -3662,64 +3733,64 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 5.5,
-          "end": 5.98,
+          "start": 5.24,
+          "end": 5.72,
           "keyframes": {
             "width": [
               [
-                5.5,
+                5.24,
                 380.0
               ],
               [
-                5.92,
+                5.66,
                 640.0
               ]
             ],
             "height": [
               [
-                5.5,
+                5.24,
                 380.0
               ],
               [
-                5.92,
+                5.66,
                 640.0
               ]
             ],
             "x": [
               [
-                5.5,
+                5.24,
                 350.0
               ],
               [
-                5.92,
+                5.66,
                 220.0
               ]
             ],
             "y": [
               [
-                5.5,
+                5.24,
                 660.0
               ],
               [
-                5.92,
+                5.66,
                 530.0
               ]
             ],
             "opacity": [
               [
-                5.5,
+                5.24,
                 0.0
               ],
               [
-                5.58,
+                5.32,
                 0.95
               ],
               [
-                5.72,
+                5.46,
                 0.5
               ],
               [
-                5.96,
+                5.7,
                 0.0
               ]
             ]
@@ -3770,10 +3841,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s5_1.png",
-          "x": 167.5,
-          "y": 1506.0,
-          "width": 745.0,
-          "height": 78.0,
+          "x": 258.0,
+          "y": 1503.0,
+          "width": 564.0,
+          "height": 84.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -3787,7 +3858,7 @@
           "vignette": 0.0,
           "radius": 0.0,
           "start": 0.52,
-          "end": 2.94,
+          "end": 2.42,
           "keyframes": {
             "opacity": [
               [
@@ -3799,22 +3870,22 @@
                 1.0
               ],
               [
-                2.86,
+                2.34,
                 1.0
               ],
               [
-                2.94,
+                2.42,
                 0.0
               ]
             ],
             "y": [
               [
                 0.52,
-                1516.0
+                1513.0
               ],
               [
                 0.61,
-                1506.0
+                1503.0
               ]
             ]
           }
@@ -3822,9 +3893,9 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s5_2.png",
-          "x": 271.5,
+          "x": 172.0,
           "y": 1469.0,
-          "width": 537.0,
+          "width": 736.0,
           "height": 152.0,
           "zoom": 1.0,
           "focal_x": 0.5,
@@ -3838,34 +3909,34 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.98,
-          "end": 5.4,
+          "start": 2.46,
+          "end": 5.14,
           "keyframes": {
             "opacity": [
               [
-                2.98,
+                2.46,
                 0.0
               ],
               [
-                3.07,
+                2.55,
                 1.0
               ],
               [
-                5.32,
+                5.06,
                 1.0
               ],
               [
-                5.4,
+                5.14,
                 0.0
               ]
             ],
             "y": [
               [
-                2.98,
+                2.46,
                 1479.0
               ],
               [
-                3.07,
+                2.55,
                 1469.0
               ]
             ]
@@ -3874,10 +3945,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s5_3.png",
-          "x": 345.0,
-          "y": 1508.5,
-          "width": 390.0,
-          "height": 73.0,
+          "x": 318.5,
+          "y": 1507.0,
+          "width": 443.0,
+          "height": 76.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -3890,16 +3961,16 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 5.44,
+          "start": 5.18,
           "end": 6.56,
           "keyframes": {
             "opacity": [
               [
-                5.44,
+                5.18,
                 0.0
               ],
               [
-                5.53,
+                5.27,
                 1.0
               ],
               [
@@ -3913,12 +3984,12 @@
             ],
             "y": [
               [
-                5.44,
-                1518.5
+                5.18,
+                1517.0
               ],
               [
-                5.53,
-                1508.5
+                5.27,
+                1507.0
               ]
             ]
           }
@@ -3933,13 +4004,13 @@
       "id": "wireless-myth",
       "template": "ad_scene",
       "duration": 7.0,
-      "background": "#EAF4F4",
-      "background_bottom": "#D9EAEA",
+      "background": "#C9F5B0",
+      "background_bottom": "#F4FFEF",
       "seed": 1406,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_painted_wall.png",
+          "path": "assets/images/wireless/bg_myth.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -3986,7 +4057,7 @@
           "x": 540,
           "y": 256,
           "size": 92,
-          "colour": "#1F2A44",
+          "colour": "#18243B",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -4035,79 +4106,79 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 1.945,
+          "start": 1.889,
           "keyframes": {
             "width": [
               [
-                1.945,
+                1.889,
                 170.0
               ],
               [
-                2.105,
+                2.049,
                 288.0
               ],
               [
-                2.225,
+                2.169,
                 270.0
               ]
             ],
             "height": [
               [
-                1.945,
+                1.889,
                 137.1
               ],
               [
-                2.105,
+                2.049,
                 232.3
               ],
               [
-                2.225,
+                2.169,
                 217.7
               ]
             ],
             "x": [
               [
-                1.945,
+                1.889,
                 105.0
               ],
               [
-                2.105,
+                2.049,
                 46.0
               ],
               [
-                2.225,
+                2.169,
                 55.0
               ]
             ],
             "y": [
               [
-                1.945,
+                1.889,
                 571.5
               ],
               [
-                2.105,
+                2.049,
                 523.9
               ],
               [
-                2.225,
+                2.169,
                 531.1
               ]
             ],
             "opacity": [
               [
-                1.945,
+                1.889,
                 0.0
               ],
               [
-                2.045,
+                1.989,
                 1.0
               ],
               [
-                5.075,
+                3.398,
                 1.0
               ],
               [
-                5.275,
+                3.598,
                 0.32
               ]
             ]
@@ -4132,79 +4203,79 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.145,
+          "start": 2.089,
           "keyframes": {
             "width": [
               [
-                2.145,
+                2.089,
                 70.0
               ],
               [
-                2.265,
+                2.209,
                 172.0
               ],
               [
-                2.385,
+                2.329,
                 150.0
               ]
             ],
             "height": [
               [
-                2.145,
+                2.089,
                 70.0
               ],
               [
-                2.265,
+                2.209,
                 172.0
               ],
               [
-                2.385,
+                2.329,
                 150.0
               ]
             ],
             "x": [
               [
-                2.145,
+                2.089,
                 155.0
               ],
               [
-                2.265,
+                2.209,
                 104.0
               ],
               [
-                2.385,
+                2.329,
                 115.0
               ]
             ],
             "y": [
               [
-                2.145,
+                2.089,
                 605.0
               ],
               [
-                2.265,
+                2.209,
                 554.0
               ],
               [
-                2.385,
+                2.329,
                 565.0
               ]
             ],
             "opacity": [
               [
-                2.145,
+                2.089,
                 0.0
               ],
               [
-                2.225,
+                2.169,
                 1.0
               ],
               [
-                5.075,
+                3.398,
                 1.0
               ],
               [
-                5.275,
+                3.598,
                 0.32
               ]
             ]
@@ -4229,79 +4300,79 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.851,
+          "start": 2.309,
           "keyframes": {
             "width": [
               [
-                2.851,
+                2.309,
                 170.0
               ],
               [
-                3.011,
+                2.469,
                 288.0
               ],
               [
-                3.131,
+                2.589,
                 270.0
               ]
             ],
             "height": [
               [
-                2.851,
+                2.309,
                 137.1
               ],
               [
-                3.011,
+                2.469,
                 232.3
               ],
               [
-                3.131,
+                2.589,
                 217.7
               ]
             ],
             "x": [
               [
-                2.851,
+                2.309,
                 455.0
               ],
               [
-                3.011,
+                2.469,
                 396.0
               ],
               [
-                3.131,
+                2.589,
                 405.0
               ]
             ],
             "y": [
               [
-                2.851,
+                2.309,
                 571.5
               ],
               [
-                3.011,
+                2.469,
                 523.9
               ],
               [
-                3.131,
+                2.589,
                 531.1
               ]
             ],
             "opacity": [
               [
-                2.851,
+                2.309,
                 0.0
               ],
               [
-                2.951,
+                2.409,
                 1.0
               ],
               [
-                5.075,
+                3.398,
                 1.0
               ],
               [
-                5.275,
+                3.598,
                 0.32
               ]
             ]
@@ -4326,79 +4397,79 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.051,
+          "start": 2.509,
           "keyframes": {
             "width": [
               [
-                3.051,
+                2.509,
                 70.0
               ],
               [
-                3.171,
+                2.629,
                 172.0
               ],
               [
-                3.291,
+                2.749,
                 150.0
               ]
             ],
             "height": [
               [
-                3.051,
+                2.509,
                 70.0
               ],
               [
-                3.171,
+                2.629,
                 172.0
               ],
               [
-                3.291,
+                2.749,
                 150.0
               ]
             ],
             "x": [
               [
-                3.051,
+                2.509,
                 505.0
               ],
               [
-                3.171,
+                2.629,
                 454.0
               ],
               [
-                3.291,
+                2.749,
                 465.0
               ]
             ],
             "y": [
               [
-                3.051,
+                2.509,
                 605.0
               ],
               [
-                3.171,
+                2.629,
                 554.0
               ],
               [
-                3.291,
+                2.749,
                 565.0
               ]
             ],
             "opacity": [
               [
-                3.051,
+                2.509,
                 0.0
               ],
               [
-                3.131,
+                2.589,
                 1.0
               ],
               [
-                5.075,
+                3.398,
                 1.0
               ],
               [
-                5.275,
+                3.598,
                 0.32
               ]
             ]
@@ -4423,79 +4494,79 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.697,
+          "start": 2.7,
           "keyframes": {
             "width": [
               [
-                3.697,
+                2.7,
                 170.0
               ],
               [
-                3.857,
+                2.86,
                 288.0
               ],
               [
-                3.977,
+                2.98,
                 270.0
               ]
             ],
             "height": [
               [
-                3.697,
+                2.7,
                 137.1
               ],
               [
-                3.857,
+                2.86,
                 232.3
               ],
               [
-                3.977,
+                2.98,
                 217.7
               ]
             ],
             "x": [
               [
-                3.697,
+                2.7,
                 805.0
               ],
               [
-                3.857,
+                2.86,
                 746.0
               ],
               [
-                3.977,
+                2.98,
                 755.0
               ]
             ],
             "y": [
               [
-                3.697,
+                2.7,
                 571.5
               ],
               [
-                3.857,
+                2.86,
                 523.9
               ],
               [
-                3.977,
+                2.98,
                 531.1
               ]
             ],
             "opacity": [
               [
-                3.697,
+                2.7,
                 0.0
               ],
               [
-                3.797,
+                2.8,
                 1.0
               ],
               [
-                5.075,
+                3.398,
                 1.0
               ],
               [
-                5.275,
+                3.598,
                 0.32
               ]
             ]
@@ -4520,79 +4591,79 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.897,
+          "start": 2.9,
           "keyframes": {
             "width": [
               [
-                3.897,
+                2.9,
                 70.0
               ],
               [
-                4.017,
+                3.02,
                 172.0
               ],
               [
-                4.137,
+                3.14,
                 150.0
               ]
             ],
             "height": [
               [
-                3.897,
+                2.9,
                 70.0
               ],
               [
-                4.017,
+                3.02,
                 172.0
               ],
               [
-                4.137,
+                3.14,
                 150.0
               ]
             ],
             "x": [
               [
-                3.897,
+                2.9,
                 855.0
               ],
               [
-                4.017,
+                3.02,
                 804.0
               ],
               [
-                4.137,
+                3.14,
                 815.0
               ]
             ],
             "y": [
               [
-                3.897,
+                2.9,
                 605.0
               ],
               [
-                4.017,
+                3.02,
                 554.0
               ],
               [
-                4.137,
+                3.14,
                 565.0
               ]
             ],
             "opacity": [
               [
-                3.897,
+                2.9,
                 0.0
               ],
               [
-                3.977,
+                2.98,
                 1.0
               ],
               [
-                5.075,
+                3.398,
                 1.0
               ],
               [
-                5.275,
+                3.598,
                 0.32
               ]
             ]
@@ -4617,103 +4688,103 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 5.115,
+          "start": 3.438,
           "keyframes": {
             "width": [
               [
-                5.115,
+                3.438,
                 600.0
               ],
               [
-                5.315,
+                3.638,
                 852.0
               ],
               [
-                5.495,
+                3.818,
                 800.0
               ],
               [
-                6.115,
+                4.438,
                 808.0
               ],
               [
-                6.715,
+                5.038,
                 800.0
               ]
             ],
             "height": [
               [
-                5.115,
+                3.438,
                 315.8
               ],
               [
-                5.315,
+                3.638,
                 448.4
               ],
               [
-                5.495,
+                3.818,
                 421.1
               ],
               [
-                6.115,
+                4.438,
                 425.3
               ],
               [
-                6.715,
+                5.038,
                 421.1
               ]
             ],
             "x": [
               [
-                5.115,
+                3.438,
                 240.0
               ],
               [
-                5.315,
+                3.638,
                 114.0
               ],
               [
-                5.495,
+                3.818,
                 140.0
               ],
               [
-                6.115,
+                4.438,
                 136.0
               ],
               [
-                6.715,
+                5.038,
                 140.0
               ]
             ],
             "y": [
               [
-                5.115,
+                3.438,
                 857.1
               ],
               [
-                5.315,
+                3.638,
                 790.8
               ],
               [
-                5.495,
+                3.818,
                 804.5
               ],
               [
-                6.115,
+                4.438,
                 802.4
               ],
               [
-                6.715,
+                5.038,
                 804.5
               ]
             ],
             "opacity": [
               [
-                5.115,
+                3.438,
                 0.0
               ],
               [
-                5.235,
+                3.558,
                 1.0
               ]
             ]
@@ -4738,24 +4809,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.575,
-          "end": 6.505,
+          "start": 0.06,
+          "end": 7.0,
           "keyframes": {
             "opacity": [
               [
-                0.575,
+                0.06,
                 0.0
               ],
               [
-                0.675,
+                0.16,
                 1.0
               ],
               [
-                6.425,
+                6.92,
                 1.0
               ],
               [
-                6.505,
+                7.0,
                 0.0
               ]
             ]
@@ -4764,10 +4835,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s6_1.png",
-          "x": 427.0,
-          "y": 1507.0,
-          "width": 226.0,
-          "height": 76.0,
+          "x": 280.5,
+          "y": 1505.5,
+          "width": 519.0,
+          "height": 79.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -4780,35 +4851,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.605,
-          "end": 1.725,
+          "start": 0.09,
+          "end": 1.669,
           "keyframes": {
             "opacity": [
               [
-                0.605,
+                0.09,
                 0.0
               ],
               [
-                0.695,
+                0.18,
                 1.0
               ],
               [
-                1.645,
+                1.589,
                 1.0
               ],
               [
-                1.725,
+                1.669,
                 0.0
               ]
             ],
             "y": [
               [
-                0.605,
-                1517.0
+                0.09,
+                1515.5
               ],
               [
-                0.695,
-                1507.0
+                0.18,
+                1505.5
               ]
             ]
           }
@@ -4816,10 +4887,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s6_2.png",
-          "x": 150.0,
-          "y": 1469.5,
-          "width": 780.0,
-          "height": 151.0,
+          "x": 193.0,
+          "y": 1508.5,
+          "width": 694.0,
+          "height": 73.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -4832,35 +4903,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 1.825,
-          "end": 5.025,
+          "start": 1.769,
+          "end": 3.348,
           "keyframes": {
             "opacity": [
               [
-                1.825,
+                1.769,
                 0.0
               ],
               [
-                1.915,
+                1.859,
                 1.0
               ],
               [
-                4.945,
+                3.268,
                 1.0
               ],
               [
-                5.025,
+                3.348,
                 0.0
               ]
             ],
             "y": [
               [
-                1.825,
-                1479.5
+                1.769,
+                1518.5
               ],
               [
-                1.915,
-                1469.5
+                1.859,
+                1508.5
               ]
             ]
           }
@@ -4868,10 +4939,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s6_3.png",
-          "x": 306.0,
-          "y": 1504.5,
-          "width": 468.0,
-          "height": 81.0,
+          "x": 169.5,
+          "y": 1466.5,
+          "width": 741.0,
+          "height": 157.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -4884,35 +4955,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 5.095,
-          "end": 6.475,
+          "start": 3.418,
+          "end": 6.99,
           "keyframes": {
             "opacity": [
               [
-                5.095,
+                3.418,
                 0.0
               ],
               [
-                5.185,
+                3.508,
                 1.0
               ],
               [
-                6.395,
+                6.91,
                 1.0
               ],
               [
-                6.475,
+                6.99,
                 0.0
               ]
             ],
             "y": [
               [
-                5.095,
-                1514.5
+                3.418,
+                1476.5
               ],
               [
-                5.185,
-                1504.5
+                3.508,
+                1466.5
               ]
             ]
           }
@@ -4923,13 +4994,13 @@
       "id": "wireless-convert",
       "template": "ad_scene",
       "duration": 7.0,
-      "background": "#FFF0D2",
-      "background_bottom": "#F6DDB4",
+      "background": "#1769FF",
+      "background_bottom": "#0E48B8",
       "seed": 1407,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_matka_shelf.png",
+          "path": "assets/images/wireless/bg_convert.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -4976,7 +5047,7 @@
           "x": 322,
           "y": 262,
           "size": 112,
-          "colour": "#23408E",
+          "colour": "#39DFFF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -5012,7 +5083,7 @@
           "x": 758,
           "y": 262,
           "size": 112,
-          "colour": "#B4472A",
+          "colour": "#FFC83D",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -5021,21 +5092,21 @@
           "keyframes": {
             "opacity": [
               [
-                2.295,
+                1.645,
                 0.0
               ],
               [
-                2.455,
+                1.805,
                 1.0
               ]
             ],
             "y": [
               [
-                2.295,
+                1.645,
                 278
               ],
               [
-                2.455,
+                1.805,
                 262
               ]
             ]
@@ -5061,71 +5132,71 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.215,
+          "start": 1.565,
           "keyframes": {
             "width": [
               [
-                2.215,
+                1.565,
                 70.0
               ],
               [
-                2.415,
+                1.765,
                 120.0
               ],
               [
-                2.575,
+                1.925,
                 110.0
               ]
             ],
             "height": [
               [
-                2.215,
+                1.565,
                 42.0
               ],
               [
-                2.415,
+                1.765,
                 72.0
               ],
               [
-                2.575,
+                1.925,
                 66.0
               ]
             ],
             "x": [
               [
-                2.215,
+                1.565,
                 505.0
               ],
               [
-                2.415,
+                1.765,
                 480.0
               ],
               [
-                2.575,
+                1.925,
                 485.0
               ]
             ],
             "y": [
               [
-                2.215,
+                1.565,
                 251.0
               ],
               [
-                2.415,
+                1.765,
                 236.0
               ],
               [
-                2.575,
+                1.925,
                 239.0
               ]
             ],
             "opacity": [
               [
-                2.215,
+                1.565,
                 0.0
               ],
               [
-                2.335,
+                1.685,
                 1.0
               ]
             ]
@@ -5134,10 +5205,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_battery_dc.png",
-          "x": 220.0,
-          "y": 343.9,
-          "width": 640,
-          "height": 80.2,
+          "x": 230.0,
+          "y": 365.7,
+          "width": 620,
+          "height": 40.5,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -5150,26 +5221,26 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.715,
+          "start": 0.195,
           "keyframes": {
             "opacity": [
               [
-                0.715,
+                0.195,
                 0.0
               ],
               [
-                0.915,
+                0.395,
                 1.0
               ]
             ],
             "y": [
               [
-                0.715,
-                396
+                0.195,
+                398
               ],
               [
-                0.915,
-                384
+                0.395,
+                386
               ]
             ]
           }
@@ -5282,151 +5353,159 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.755,
+          "start": 0.235,
           "keyframes": {
             "width": [
               [
-                0.755,
+                0.235,
                 220.0
               ],
               [
-                0.955,
+                0.435,
                 264.0
               ],
               [
-                1.115,
+                0.595,
                 260.0
               ]
             ],
             "height": [
               [
-                0.755,
+                0.235,
                 85.6
               ],
               [
-                0.955,
+                0.435,
                 102.7
               ],
               [
-                1.115,
+                0.595,
                 101.1
               ]
             ],
             "x": [
               [
-                0.755,
+                0.235,
                 62.0
               ],
               [
-                0.955,
+                0.435,
                 40.0
               ],
               [
-                1.115,
+                0.595,
                 42.0
               ]
             ],
             "y": [
               [
-                0.755,
+                0.235,
                 1035.2
               ],
               [
-                0.955,
+                0.435,
                 1026.7
               ],
               [
-                1.115,
+                0.595,
                 1027.5
               ]
             ],
             "opacity": [
               [
-                0.755,
+                0.235,
                 0.0
               ],
               [
-                0.855,
+                0.335,
                 1.0
               ],
               [
-                1.145,
+                0.625,
                 0.55
               ],
               [
-                1.435,
+                0.915,
                 1.0
               ],
               [
-                1.725,
+                1.205,
                 0.55
               ],
               [
-                2.015,
+                1.495,
                 1.0
               ],
               [
-                2.305,
+                1.785,
                 0.55
               ],
               [
-                2.595,
+                2.075,
                 1.0
               ],
               [
-                2.885,
+                2.365,
                 0.55
               ],
               [
-                3.175,
+                2.655,
                 1.0
               ],
               [
-                3.465,
+                2.945,
                 0.55
               ],
               [
-                3.755,
+                3.235,
                 1.0
               ],
               [
-                4.045,
+                3.525,
                 0.55
               ],
               [
-                4.335,
+                3.815,
                 1.0
               ],
               [
-                4.625,
+                4.105,
                 0.55
               ],
               [
-                4.915,
+                4.395,
                 1.0
               ],
               [
-                5.205,
+                4.685,
                 0.55
               ],
               [
-                5.495,
+                4.975,
                 1.0
               ],
               [
-                5.785,
+                5.265,
                 0.55
               ],
               [
-                6.075,
+                5.555,
                 1.0
               ],
               [
-                6.365,
+                5.845,
                 0.55
               ],
               [
-                6.655,
+                6.135,
+                1.0
+              ],
+              [
+                6.425,
+                0.55
+              ],
+              [
+                6.715,
                 1.0
               ],
               [
@@ -5471,15 +5550,15 @@
                 116.0
               ],
               [
-                2.435,
+                1.785,
                 116.0
               ],
               [
-                2.595,
+                1.945,
                 132.0
               ],
               [
-                2.815,
+                2.165,
                 116.0
               ]
             ],
@@ -5497,15 +5576,15 @@
                 69.6
               ],
               [
-                2.435,
+                1.785,
                 69.6
               ],
               [
-                2.595,
+                1.945,
                 79.2
               ],
               [
-                2.815,
+                2.165,
                 69.6
               ]
             ],
@@ -5523,15 +5602,15 @@
                 287.0
               ],
               [
-                2.435,
+                1.785,
                 287.0
               ],
               [
-                2.595,
+                1.945,
                 279.0
               ],
               [
-                2.815,
+                2.165,
                 287.0
               ]
             ],
@@ -5549,15 +5628,15 @@
                 845.2
               ],
               [
-                2.435,
+                1.785,
                 845.2
               ],
               [
-                2.595,
+                1.945,
                 840.4
               ],
               [
-                2.815,
+                2.165,
                 845.2
               ]
             ],
@@ -5608,15 +5687,15 @@
                 116.0
               ],
               [
-                2.435,
+                1.785,
                 116.0
               ],
               [
-                2.595,
+                1.945,
                 132.0
               ],
               [
-                2.815,
+                2.165,
                 116.0
               ]
             ],
@@ -5634,15 +5713,15 @@
                 69.6
               ],
               [
-                2.435,
+                1.785,
                 69.6
               ],
               [
-                2.595,
+                1.945,
                 79.2
               ],
               [
-                2.815,
+                2.165,
                 69.6
               ]
             ],
@@ -5660,15 +5739,15 @@
                 630.0
               ],
               [
-                2.435,
+                1.785,
                 630.0
               ],
               [
-                2.595,
+                1.945,
                 622.0
               ],
               [
-                2.815,
+                2.165,
                 630.0
               ]
             ],
@@ -5686,15 +5765,15 @@
                 845.2
               ],
               [
-                2.435,
+                1.785,
                 845.2
               ],
               [
-                2.595,
+                1.945,
                 840.4
               ],
               [
-                2.815,
+                2.165,
                 845.2
               ]
             ],
@@ -5712,7 +5791,7 @@
         },
         {
           "kind": "photo",
-          "path": "assets/images/wireless/circuit_dabba.png",
+          "path": "assets/images/wireless/chip_circuit.png",
           "x": 360.0,
           "y": 736.0,
           "width": 320,
@@ -5801,7 +5880,7 @@
         },
         {
           "kind": "photo",
-          "path": "assets/images/wireless/battery_matka.png",
+          "path": "assets/images/wireless/battery_capsule.png",
           "x": 760.0,
           "y": 704.0,
           "width": 240,
@@ -5907,24 +5986,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.395,
+          "start": 1.745,
           "keyframes": {
             "opacity": [
               [
-                2.395,
+                1.745,
                 0.0
               ],
               [
-                2.695,
+                2.045,
                 1.0
               ],
               [
-                4.445,
+                3.665,
                 1.0
               ],
               [
-                4.895,
-                0.55
+                4.115,
+                0.94
               ]
             ]
           }
@@ -5948,23 +6027,23 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.455,
+          "start": 1.805,
           "keyframes": {
             "opacity": [
               [
-                2.455,
+                1.805,
                 0.0
               ],
               [
-                2.655,
+                2.005,
                 0.95
               ],
               [
-                4.445,
+                3.665,
                 0.95
               ],
               [
-                4.895,
+                4.115,
                 0.5
               ]
             ]
@@ -5989,24 +6068,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.745,
-          "end": 6.335,
+          "start": 0.225,
+          "end": 6.855,
           "keyframes": {
             "opacity": [
               [
-                0.745,
+                0.225,
                 0.0
               ],
               [
-                0.845,
+                0.325,
                 1.0
               ],
               [
-                6.255,
+                6.775,
                 1.0
               ],
               [
-                6.335,
+                6.855,
                 0.0
               ]
             ]
@@ -6015,10 +6094,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s7_1.png",
-          "x": 159.0,
-          "y": 1466.5,
-          "width": 762.0,
-          "height": 157.0,
+          "x": 256.0,
+          "y": 1465.5,
+          "width": 568.0,
+          "height": 159.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -6031,35 +6110,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.775,
-          "end": 4.235,
+          "start": 0.255,
+          "end": 3.455,
           "keyframes": {
             "opacity": [
               [
-                0.775,
+                0.255,
                 0.0
               ],
               [
-                0.865,
+                0.345,
                 1.0
               ],
               [
-                4.155,
+                3.375,
                 1.0
               ],
               [
-                4.235,
+                3.455,
                 0.0
               ]
             ],
             "y": [
               [
-                0.775,
-                1476.5
+                0.255,
+                1475.5
               ],
               [
-                0.865,
-                1466.5
+                0.345,
+                1465.5
               ]
             ]
           }
@@ -6067,10 +6146,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s7_2.png",
-          "x": 261.5,
-          "y": 1511.5,
-          "width": 557.0,
-          "height": 67.0,
+          "x": 228.5,
+          "y": 1469.0,
+          "width": 623.0,
+          "height": 152.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -6083,35 +6162,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.405,
-          "end": 6.305,
+          "start": 3.625,
+          "end": 6.825,
           "keyframes": {
             "opacity": [
               [
-                4.405,
+                3.625,
                 0.0
               ],
               [
-                4.495,
+                3.715,
                 1.0
               ],
               [
-                6.225,
+                6.745,
                 1.0
               ],
               [
-                6.305,
+                6.825,
                 0.0
               ]
             ],
             "y": [
               [
-                4.405,
-                1521.5
+                3.625,
+                1479.0
               ],
               [
-                4.495,
-                1511.5
+                3.715,
+                1469.0
               ]
             ]
           }
@@ -6126,13 +6205,13 @@
       "id": "wireless-align",
       "template": "ad_scene",
       "duration": 7.0,
-      "background": "#FFF3DC",
-      "background_bottom": "#F8E2C2",
+      "background": "#FFFFFF",
+      "background_bottom": "#FFE1D2",
       "seed": 1408,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_carrom.png",
+          "path": "assets/images/wireless/bg_align.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -6179,7 +6258,7 @@
           "x": 540,
           "y": 256,
           "size": 104,
-          "colour": "#1F2A44",
+          "colour": "#18243B",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -6212,10 +6291,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_tedha_dheema.png",
-          "x": 240.0,
-          "y": 321.6,
-          "width": 600,
-          "height": 108.8,
+          "x": 250.0,
+          "y": 350.8,
+          "width": 580,
+          "height": 50.3,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -6228,25 +6307,25 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.37,
+          "start": 3.043,
           "keyframes": {
             "opacity": [
               [
-                2.37,
+                3.043,
                 0.0
               ],
               [
-                2.57,
+                3.243,
                 1.0
               ]
             ],
             "y": [
               [
-                2.37,
+                3.043,
                 388
               ],
               [
-                2.57,
+                3.243,
                 376
               ]
             ]
@@ -6299,35 +6378,43 @@
                 650.0
               ],
               [
-                2.45,
+                2.64,
+                612.0
+              ],
+              [
+                3.06,
+                650.0
+              ],
+              [
+                3.123,
                 631.0
               ],
               [
-                2.77,
+                3.443,
                 560.0
               ],
               [
-                3.33,
+                4.003,
                 590.0
               ],
               [
-                3.93,
+                4.603,
                 555.0
               ],
               [
-                4.53,
+                5.203,
                 590.0
               ],
               [
-                5.13,
+                5.803,
                 555.0
               ],
               [
-                5.73,
+                6.403,
                 590.0
               ],
               [
-                6.33,
+                7.003,
                 560.0
               ]
             ],
@@ -6357,35 +6444,43 @@
                 444.7
               ],
               [
-                2.45,
+                2.64,
+                418.7
+              ],
+              [
+                3.06,
+                444.7
+              ],
+              [
+                3.123,
                 431.7
               ],
               [
-                2.77,
+                3.443,
                 383.2
               ],
               [
-                3.33,
+                4.003,
                 403.7
               ],
               [
-                3.93,
+                4.603,
                 379.7
               ],
               [
-                4.53,
+                5.203,
                 403.7
               ],
               [
-                5.13,
+                5.803,
                 379.7
               ],
               [
-                5.73,
+                6.403,
                 403.7
               ],
               [
-                6.33,
+                7.003,
                 383.2
               ]
             ],
@@ -6415,35 +6510,43 @@
                 215.0
               ],
               [
-                2.45,
+                2.64,
+                234.0
+              ],
+              [
+                3.06,
+                215.0
+              ],
+              [
+                3.123,
                 224.5
               ],
               [
-                2.77,
+                3.443,
                 260.0
               ],
               [
-                3.33,
+                4.003,
                 245.0
               ],
               [
-                3.93,
+                4.603,
                 262.5
               ],
               [
-                4.53,
+                5.203,
                 245.0
               ],
               [
-                5.13,
+                5.803,
                 262.5
               ],
               [
-                5.73,
+                6.403,
                 245.0
               ],
               [
-                6.33,
+                7.003,
                 260.0
               ]
             ],
@@ -6473,35 +6576,43 @@
                 727.6
               ],
               [
-                2.45,
+                2.64,
+                740.6
+              ],
+              [
+                3.06,
+                727.6
+              ],
+              [
+                3.123,
                 734.1
               ],
               [
-                2.77,
+                3.443,
                 758.4
               ],
               [
-                3.33,
+                4.003,
                 748.1
               ],
               [
-                3.93,
+                4.603,
                 760.1
               ],
               [
-                4.53,
+                5.203,
                 748.1
               ],
               [
-                5.13,
+                5.803,
                 760.1
               ],
               [
-                5.73,
+                6.403,
                 748.1
               ],
               [
-                6.33,
+                7.003,
                 758.4
               ]
             ],
@@ -6531,47 +6642,51 @@
                 0.95
               ],
               [
-                2.41,
+                2.48,
+                0.66
+              ],
+              [
+                2.9,
                 0.95
               ],
               [
-                2.43,
+                3.083,
                 0.95
               ],
               [
-                2.77,
+                3.103,
+                0.95
+              ],
+              [
+                3.443,
                 0.24
               ],
               [
-                3.17,
+                3.843,
                 0.42
               ],
               [
-                3.67,
+                4.343,
                 0.24
               ],
               [
-                4.17,
+                4.843,
                 0.42
               ],
               [
-                4.67,
+                5.343,
                 0.24
               ],
               [
-                5.17,
+                5.843,
                 0.42
               ],
               [
-                5.67,
+                6.343,
                 0.24
               ],
               [
-                6.17,
-                0.42
-              ],
-              [
-                6.67,
+                6.843,
                 0.24
               ]
             ]
@@ -6701,11 +6816,11 @@
                 380.0
               ],
               [
-                2.41,
+                3.083,
                 380.0
               ],
               [
-                2.63,
+                3.303,
                 410.0
               ]
             ],
@@ -6723,11 +6838,11 @@
                 380.0
               ],
               [
-                2.41,
+                3.083,
                 380.0
               ],
               [
-                2.63,
+                3.303,
                 410.0
               ]
             ],
@@ -6745,11 +6860,11 @@
                 350.0
               ],
               [
-                2.41,
+                3.083,
                 350.0
               ],
               [
-                2.63,
+                3.303,
                 335.0
               ]
             ],
@@ -6767,11 +6882,11 @@
                 640.0
               ],
               [
-                2.41,
+                3.083,
                 640.0
               ],
               [
-                2.63,
+                3.303,
                 625.0
               ]
             ],
@@ -6785,11 +6900,11 @@
                 1.0
               ],
               [
-                2.45,
+                3.123,
                 1.0
               ],
               [
-                2.63,
+                3.303,
                 0.0
               ]
             ]
@@ -6814,103 +6929,103 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.47,
+          "start": 3.143,
           "keyframes": {
             "width": [
               [
-                2.47,
+                3.143,
                 370.0
               ],
               [
-                2.67,
+                3.343,
                 440.0
               ],
               [
-                2.85,
+                3.523,
                 420.0
               ],
               [
-                3.28,
+                3.953,
                 432.0
               ],
               [
-                3.73,
+                4.403,
                 420.0
               ]
             ],
             "height": [
               [
-                2.47,
+                3.143,
                 370.0
               ],
               [
-                2.67,
+                3.343,
                 440.0
               ],
               [
-                2.85,
+                3.523,
                 420.0
               ],
               [
-                3.28,
+                3.953,
                 432.0
               ],
               [
-                3.73,
+                4.403,
                 420.0
               ]
             ],
             "x": [
               [
-                2.47,
+                3.143,
                 491.0
               ],
               [
-                2.67,
+                3.343,
                 456.0
               ],
               [
-                2.85,
+                3.523,
                 466.0
               ],
               [
-                3.28,
+                3.953,
                 460.0
               ],
               [
-                3.73,
+                4.403,
                 466.0
               ]
             ],
             "y": [
               [
-                2.47,
+                3.143,
                 615.0
               ],
               [
-                2.67,
+                3.343,
                 580.0
               ],
               [
-                2.85,
+                3.523,
                 590.0
               ],
               [
-                3.28,
+                3.953,
                 584.0
               ],
               [
-                3.73,
+                4.403,
                 590.0
               ]
             ],
             "opacity": [
               [
-                2.47,
+                3.143,
                 0.0
               ],
               [
-                2.65,
+                3.323,
                 1.0
               ]
             ]
@@ -6935,175 +7050,167 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.59,
+          "start": 5.177,
           "keyframes": {
             "width": [
               [
-                4.59,
+                5.177,
                 150.0
               ],
               [
-                4.75,
+                5.337,
                 204.0
               ],
               [
-                5.09,
+                5.677,
                 190.0
               ],
               [
-                5.43,
+                6.017,
                 204.0
               ],
               [
-                5.77,
+                6.357,
                 190.0
               ],
               [
-                6.11,
+                6.697,
                 204.0
               ],
               [
-                6.45,
+                7.037,
                 190.0
               ],
               [
-                6.79,
+                7.377,
                 204.0
               ]
             ],
             "height": [
               [
-                4.59,
+                5.177,
                 112.5
               ],
               [
-                4.75,
+                5.337,
                 153.0
               ],
               [
-                5.09,
+                5.677,
                 142.5
               ],
               [
-                5.43,
+                6.017,
                 153.0
               ],
               [
-                5.77,
+                6.357,
                 142.5
               ],
               [
-                6.11,
+                6.697,
                 153.0
               ],
               [
-                6.45,
+                7.037,
                 142.5
               ],
               [
-                6.79,
+                7.377,
                 153.0
               ]
             ],
             "x": [
               [
-                4.59,
+                5.177,
                 737.0
               ],
               [
-                4.75,
+                5.337,
                 710.0
               ],
               [
-                5.09,
+                5.677,
                 717.0
               ],
               [
-                5.43,
+                6.017,
                 710.0
               ],
               [
-                5.77,
+                6.357,
                 717.0
               ],
               [
-                6.11,
+                6.697,
                 710.0
               ],
               [
-                6.45,
+                7.037,
                 717.0
               ],
               [
-                6.79,
+                7.377,
                 710.0
               ]
             ],
             "y": [
               [
-                4.59,
+                5.177,
                 939.8
               ],
               [
-                4.75,
+                5.337,
                 919.5
               ],
               [
-                5.09,
+                5.677,
                 924.8
               ],
               [
-                5.43,
+                6.017,
                 919.5
               ],
               [
-                5.77,
+                6.357,
                 924.8
               ],
               [
-                6.11,
+                6.697,
                 919.5
               ],
               [
-                6.45,
+                7.037,
                 924.8
               ],
               [
-                6.79,
+                7.377,
                 919.5
               ]
             ],
             "opacity": [
               [
-                4.59,
+                5.177,
                 0.0
               ],
               [
-                4.69,
+                5.277,
                 1.0
               ],
               [
-                5.03,
+                5.617,
                 0.72
               ],
               [
-                5.37,
+                5.957,
                 1.0
               ],
               [
-                5.71,
+                6.297,
                 0.72
               ],
               [
-                6.05,
-                1.0
-              ],
-              [
-                6.39,
-                0.72
-              ],
-              [
-                6.73,
+                6.637,
                 1.0
               ],
               [
@@ -7132,71 +7239,71 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.66,
+          "start": 5.247,
           "keyframes": {
             "width": [
               [
-                4.66,
+                5.247,
                 200.0
               ],
               [
-                4.84,
+                5.427,
                 320.0
               ],
               [
-                5.0,
+                5.587,
                 300.0
               ]
             ],
             "height": [
               [
-                4.66,
+                5.247,
                 71.4
               ],
               [
-                4.84,
+                5.427,
                 114.3
               ],
               [
-                5.0,
+                5.587,
                 107.1
               ]
             ],
             "x": [
               [
-                4.66,
+                5.247,
                 440.0
               ],
               [
-                4.84,
+                5.427,
                 380.0
               ],
               [
-                5.0,
+                5.587,
                 390.0
               ]
             ],
             "y": [
               [
-                4.66,
+                5.247,
                 1256.3
               ],
               [
-                4.84,
+                5.427,
                 1234.8
               ],
               [
-                5.0,
+                5.587,
                 1238.5
               ]
             ],
             "opacity": [
               [
-                4.66,
+                5.247,
                 0.0
               ],
               [
-                4.76,
+                5.347,
                 1.0
               ]
             ]
@@ -7221,24 +7328,24 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.58,
-          "end": 6.5,
+          "start": 0.06,
+          "end": 7.0,
           "keyframes": {
             "opacity": [
               [
-                0.58,
+                0.06,
                 0.0
               ],
               [
-                0.68,
+                0.16,
                 1.0
               ],
               [
-                6.42,
+                6.92,
                 1.0
               ],
               [
-                6.5,
+                7.0,
                 0.0
               ]
             ]
@@ -7247,10 +7354,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s8_1.png",
-          "x": 186.5,
-          "y": 1508.5,
-          "width": 707.0,
-          "height": 73.0,
+          "x": 201.5,
+          "y": 1466.5,
+          "width": 677.0,
+          "height": 157.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -7263,35 +7370,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.61,
-          "end": 2.25,
+          "start": 0.09,
+          "end": 2.923,
           "keyframes": {
             "opacity": [
               [
-                0.61,
+                0.09,
                 0.0
               ],
               [
-                0.7,
+                0.18,
                 1.0
               ],
               [
-                2.17,
+                2.843,
                 1.0
               ],
               [
-                2.25,
+                2.923,
                 0.0
               ]
             ],
             "y": [
               [
-                0.61,
-                1518.5
+                0.09,
+                1476.5
               ],
               [
-                0.7,
-                1508.5
+                0.18,
+                1466.5
               ]
             ]
           }
@@ -7299,10 +7406,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s8_2.png",
-          "x": 269.5,
-          "y": 1469.5,
-          "width": 541.0,
-          "height": 151.0,
+          "x": 190.0,
+          "y": 1469.0,
+          "width": 700.0,
+          "height": 152.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -7315,35 +7422,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 2.21,
-          "end": 4.63,
+          "start": 2.883,
+          "end": 5.217,
           "keyframes": {
             "opacity": [
               [
-                2.21,
+                2.883,
                 0.0
               ],
               [
-                2.3,
+                2.973,
                 1.0
               ],
               [
-                4.55,
+                5.137,
                 1.0
               ],
               [
-                4.63,
+                5.217,
                 0.0
               ]
             ],
             "y": [
               [
-                2.21,
-                1479.5
+                2.883,
+                1479.0
               ],
               [
-                2.3,
-                1469.5
+                2.973,
+                1469.0
               ]
             ]
           }
@@ -7351,10 +7458,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s8_3.png",
-          "x": 232.0,
-          "y": 1505.5,
-          "width": 616.0,
-          "height": 79.0,
+          "x": 204.5,
+          "y": 1504.0,
+          "width": 671.0,
+          "height": 82.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -7367,35 +7474,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.57,
-          "end": 6.47,
+          "start": 5.157,
+          "end": 6.99,
           "keyframes": {
             "opacity": [
               [
-                4.57,
+                5.157,
                 0.0
               ],
               [
-                4.66,
+                5.247,
                 1.0
               ],
               [
-                6.39,
+                6.91,
                 1.0
               ],
               [
-                6.47,
+                6.99,
                 0.0
               ]
             ],
             "y": [
               [
-                4.57,
-                1515.5
+                5.157,
+                1514.0
               ],
               [
-                4.66,
-                1505.5
+                5.247,
+                1504.0
               ]
             ]
           }
@@ -7410,13 +7517,13 @@
       "id": "wireless-vote",
       "template": "ad_scene",
       "duration": 9.0,
-      "background": "#FFF3D6",
-      "background_bottom": "#F7E0BA",
+      "background": "#087E8B",
+      "background_bottom": "#0B1F4B",
       "seed": 1409,
       "elements": [
         {
           "kind": "photo",
-          "path": "assets/images/wireless/bg_takht.png",
+          "path": "assets/images/wireless/bg_vote.png",
           "x": 0,
           "y": 0,
           "width": 1080,
@@ -7615,7 +7722,7 @@
         },
         {
           "kind": "photo",
-          "path": "assets/images/wireless/postcard.png",
+          "path": "assets/images/wireless/paper_slip.png",
           "x": -520,
           "y": 966.9,
           "width": 500,
@@ -7644,11 +7751,11 @@
                 300
               ],
               [
-                0.86,
+                0.85,
                 281
               ],
               [
-                0.98,
+                0.96,
                 290
               ]
             ],
@@ -7680,7 +7787,7 @@
           "x": 540,
           "y": 270,
           "size": 108,
-          "colour": "#1F2A44",
+          "colour": "#FFFFFF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -7697,11 +7804,11 @@
                 1.0
               ],
               [
-                3.055,
+                1.885,
                 1.0
               ],
               [
-                3.255,
+                2.085,
                 0.0
               ]
             ],
@@ -7721,7 +7828,7 @@
             ]
           },
           "font": "assets/fonts/Poppins-ExtraBold.ttf",
-          "end": 3.275
+          "end": 2.105
         },
         {
           "kind": "text",
@@ -7729,7 +7836,7 @@
           "x": 540,
           "y": 384,
           "size": 108,
-          "colour": "#B4472A",
+          "colour": "#FFC83D",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -7746,11 +7853,11 @@
                 1.0
               ],
               [
-                3.055,
+                1.885,
                 1.0
               ],
               [
-                3.255,
+                2.085,
                 0.0
               ]
             ],
@@ -7770,7 +7877,7 @@
             ]
           },
           "font": "assets/fonts/Poppins-ExtraBold.ttf",
-          "end": 3.275
+          "end": 2.105
         },
         {
           "kind": "photo",
@@ -7791,80 +7898,80 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.195,
-          "end": 6.93,
+          "start": 2.025,
+          "end": 5.505,
           "keyframes": {
             "width": [
               [
-                3.195,
+                2.025,
                 300.0
               ],
               [
-                3.375,
+                2.205,
                 406.0
               ],
               [
-                3.515,
+                2.345,
                 390.0
               ]
             ],
             "height": [
               [
-                3.195,
+                2.025,
                 80.9
               ],
               [
-                3.375,
+                2.205,
                 109.4
               ],
               [
-                3.515,
+                2.345,
                 105.1
               ]
             ],
             "x": [
               [
-                3.195,
+                2.025,
                 142.0
               ],
               [
-                3.375,
+                2.205,
                 89.0
               ],
               [
-                3.515,
+                2.345,
                 97.0
               ]
             ],
             "y": [
               [
-                3.195,
+                2.025,
                 281.6
               ],
               [
-                3.375,
+                2.205,
                 267.3
               ],
               [
-                3.515,
+                2.345,
                 269.4
               ]
             ],
             "opacity": [
               [
-                3.195,
+                2.025,
                 0.0
               ],
               [
-                3.295,
+                2.125,
                 1.0
               ],
               [
-                6.75,
+                5.325,
                 1.0
               ],
               [
-                6.93,
+                5.505,
                 0.0
               ]
             ]
@@ -7889,112 +7996,112 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 4.564,
-          "end": 6.93,
+          "start": 3.514,
+          "end": 5.505,
           "keyframes": {
             "width": [
               [
-                4.564,
+                3.514,
                 300.0
               ],
               [
-                4.744,
+                3.694,
                 420.0
               ],
               [
-                4.884,
+                3.834,
                 390.0
               ],
               [
-                5.184,
+                4.134,
                 404.0
               ],
               [
-                5.444,
+                4.394,
                 390.0
               ]
             ],
             "height": [
               [
-                4.564,
+                3.514,
                 80.9
               ],
               [
-                4.744,
+                3.694,
                 113.2
               ],
               [
-                4.884,
+                3.834,
                 105.1
               ],
               [
-                5.184,
+                4.134,
                 108.9
               ],
               [
-                5.444,
+                4.394,
                 105.1
               ]
             ],
             "x": [
               [
-                4.564,
+                3.514,
                 638.0
               ],
               [
-                4.744,
+                3.694,
                 578.0
               ],
               [
-                4.884,
+                3.834,
                 593.0
               ],
               [
-                5.184,
+                4.134,
                 586.0
               ],
               [
-                5.444,
+                4.394,
                 593.0
               ]
             ],
             "y": [
               [
-                4.564,
+                3.514,
                 281.6
               ],
               [
-                4.744,
+                3.694,
                 265.4
               ],
               [
-                4.884,
+                3.834,
                 269.4
               ],
               [
-                5.184,
+                4.134,
                 267.6
               ],
               [
-                5.444,
+                4.394,
                 269.4
               ]
             ],
             "opacity": [
               [
-                4.564,
+                3.514,
                 0.0
               ],
               [
-                4.664,
+                3.614,
                 1.0
               ],
               [
-                6.75,
+                5.325,
                 1.0
               ],
               [
-                6.93,
+                5.505,
                 0.0
               ]
             ]
@@ -8003,10 +8110,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/kicker_next_chulha.png",
-          "x": 220.0,
-          "y": 770.2,
-          "width": 640,
-          "height": 59.5,
+          "x": 200.0,
+          "y": 780.6,
+          "width": 680,
+          "height": 38.8,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -8019,34 +8126,34 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 6.91,
-          "end": 8.38,
+          "start": 5.485,
+          "end": 8.405,
           "keyframes": {
             "opacity": [
               [
-                6.91,
+                5.485,
                 0.0
               ],
               [
-                7.07,
+                5.645,
                 1.0
               ],
               [
-                8.14,
+                8.165,
                 1.0
               ],
               [
-                8.38,
+                8.405,
                 0.0
               ]
             ],
             "y": [
               [
-                6.91,
+                5.485,
                 812
               ],
               [
-                7.07,
+                5.645,
                 800
               ]
             ]
@@ -8071,80 +8178,80 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 6.93,
-          "end": 8.38,
+          "start": 5.505,
+          "end": 8.405,
           "keyframes": {
             "width": [
               [
-                6.93,
+                5.505,
                 460.0
               ],
               [
-                7.13,
+                5.705,
                 652.0
               ],
               [
-                7.31,
+                5.885,
                 620.0
               ]
             ],
             "height": [
               [
-                6.93,
+                5.505,
                 258.8
               ],
               [
-                7.13,
+                5.705,
                 366.8
               ],
               [
-                7.31,
+                5.885,
                 348.8
               ]
             ],
             "x": [
               [
-                6.93,
+                5.505,
                 310.0
               ],
               [
-                7.13,
+                5.705,
                 214.0
               ],
               [
-                7.31,
+                5.885,
                 230.0
               ]
             ],
             "y": [
               [
-                6.93,
+                5.505,
                 962.6
               ],
               [
-                7.13,
+                5.705,
                 908.6
               ],
               [
-                7.31,
+                5.885,
                 917.6
               ]
             ],
             "opacity": [
               [
-                6.93,
+                5.505,
                 0.0
               ],
               [
-                7.07,
+                5.645,
                 1.0
               ],
               [
-                8.14,
+                8.165,
                 1.0
               ],
               [
-                8.38,
+                8.405,
                 0.0
               ]
             ]
@@ -8156,7 +8263,7 @@
           "x": 540,
           "y": 270,
           "size": 108,
-          "colour": "#1F2A44",
+          "colour": "#FFFFFF",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -8165,25 +8272,25 @@
           "keyframes": {
             "opacity": [
               [
-                8.4,
+                8.425,
                 0.0
               ],
               [
-                8.58,
+                8.605,
                 1.0
               ]
             ],
             "size": [
               [
-                8.4,
+                8.425,
                 108
               ],
               [
-                8.54,
+                8.565,
                 115
               ],
               [
-                8.7,
+                8.725,
                 108
               ]
             ]
@@ -8196,7 +8303,7 @@
           "x": 540,
           "y": 384,
           "size": 108,
-          "colour": "#B4472A",
+          "colour": "#FFC83D",
           "weight": "bold",
           "align": "center",
           "valign": "middle",
@@ -8205,25 +8312,25 @@
           "keyframes": {
             "opacity": [
               [
-                8.45,
+                8.475,
                 0.0
               ],
               [
-                8.63,
+                8.655,
                 1.0
               ]
             ],
             "size": [
               [
-                8.45,
+                8.475,
                 108
               ],
               [
-                8.59,
+                8.615,
                 115
               ],
               [
-                8.75,
+                8.775,
                 108
               ]
             ]
@@ -8233,10 +8340,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s9_1.png",
-          "x": 124.0,
-          "y": 1562.5,
-          "width": 832.0,
-          "height": 79.0,
+          "x": 310.0,
+          "y": 1564.0,
+          "width": 460.0,
+          "height": 76.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -8249,35 +8356,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 0.4,
-          "end": 2.56,
+          "start": 0.265,
+          "end": 1.905,
           "keyframes": {
             "opacity": [
               [
-                0.4,
+                0.265,
                 0.0
               ],
               [
-                0.49,
+                0.355,
                 1.0
               ],
               [
-                2.48,
+                1.825,
                 1.0
               ],
               [
-                2.56,
+                1.905,
                 0.0
               ]
             ],
             "y": [
               [
-                0.4,
-                1572.5
+                0.265,
+                1574.0
               ],
               [
-                0.49,
-                1562.5
+                0.355,
+                1564.0
               ]
             ]
           }
@@ -8285,10 +8392,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s9_2.png",
-          "x": 82.5,
-          "y": 1525.5,
-          "width": 915.0,
-          "height": 153.0,
+          "x": 196.0,
+          "y": 1528.5,
+          "width": 688.0,
+          "height": 147.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -8301,35 +8408,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 3.135,
-          "end": 6.335,
+          "start": 1.965,
+          "end": 5.425,
           "keyframes": {
             "opacity": [
               [
-                3.135,
+                1.965,
                 0.0
               ],
               [
-                3.225,
+                2.055,
                 1.0
               ],
               [
-                6.255,
+                5.345,
                 1.0
               ],
               [
-                6.335,
+                5.425,
                 0.0
               ]
             ],
             "y": [
               [
-                3.135,
-                1535.5
+                1.965,
+                1538.5
               ],
               [
-                3.225,
-                1525.5
+                2.055,
+                1528.5
               ]
             ]
           }
@@ -8337,10 +8444,10 @@
         {
           "kind": "photo",
           "path": "assets/images/wireless/sub_s9_3.png",
-          "x": 240.0,
-          "y": 1570.5,
-          "width": 600.0,
-          "height": 63.0,
+          "x": 201.0,
+          "y": 1524.0,
+          "width": 678.0,
+          "height": 156.0,
           "zoom": 1.0,
           "focal_x": 0.5,
           "focal_y": 0.5,
@@ -8353,35 +8460,35 @@
           "grain": 0.0,
           "vignette": 0.0,
           "radius": 0.0,
-          "start": 6.91,
-          "end": 8.29,
+          "start": 5.485,
+          "end": 8.425,
           "keyframes": {
             "opacity": [
               [
-                6.91,
+                5.485,
                 0.0
               ],
               [
-                7.0,
+                5.575,
                 1.0
               ],
               [
-                8.21,
+                8.345,
                 1.0
               ],
               [
-                8.29,
+                8.425,
                 0.0
               ]
             ],
             "y": [
               [
-                6.91,
-                1580.5
+                5.485,
+                1534.0
               ],
               [
-                7.0,
-                1570.5
+                5.575,
+                1524.0
               ]
             ]
           }

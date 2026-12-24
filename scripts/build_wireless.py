@@ -1,8 +1,11 @@
-"""Build the Hindi 'Wireless Charging' Short (Aangan Science) inside AMS.
+"""Build the Hindi 'Wireless Charging' Short (FLUXPOP restyle) inside AMS.
 
 60.0s, 9:16, 9 scenes, locked cuts 0/3/9/16/23/30/37/44/51/60s. Transitions are
 attached as each scene's outgoing ``transition`` and overlap inside the scene
-duration, so the total always stays 1800 frames.
+duration, so the total always stays 1800 frames. Visual + sound identity is the
+GenZ futuristic "FLUXPOP" reboot: glossy tech symbols, gradient editorial
+plates, gold coils, electric-blue magnetic field loops, future-pop UK-garage
+leaning music bed (104 BPM, one continuous timeline) with cut-synced SFX.
 
 Single narrator for the whole Hindi cut: one open voice, no female/male
 switching. Pick the voice with AMS_WIRELESS_VOICE (default: kokoro_hf_alpha):
@@ -15,9 +18,13 @@ Run:
     python scripts/build_wireless.py hi
     AMS_WIRELESS_PLACEHOLDER=1 python scripts/build_wireless.py hi  # silent stub
 
-Audio: the 60.0s original lo-fi dholak/ektara bed and the cue-matched SFX
+Audio: the 60.0s original futuristic future-pop bed and the cue-matched SFX
 stem are synthesized at build time by scripts/wireless_audio_master.py into
 projects/audio/ and mixed under the single narrator with ducking.
+
+S1/S9 hero: Blender 3D layers (scripts/wireless_3d_hero.py, Cycles) when
+assets/images/wireless/hero3d_{pad,paper,phone}.png exist; otherwise the
+classic 2D pad/phone/paper sprites are used as fallback.
 
 Outputs (projects/):
     wireless_hi.json, wireless_hi_draft.json,
@@ -55,14 +62,21 @@ SCRIPT_NAME = "wireless_{lang}_script.txt"
 A = "assets/images/wireless/"
 EXTRA = "assets/fonts/Poppins-ExtraBold.ttf"
 
-# Aangan palette
-INK = "#1F2A44"
-RUST = "#B4472A"
-MARIGOLD = "#F29F05"
-MINT = "#1E9B6B"
-BLUE_DEEP = "#23408E"
+# FLUXPOP palette (Peacock Volt accents)
+INK = "#18243B"          # ink on light plates
+NAVY = "#101C42"
+BLUE = "#1769FF"         # electric blue: electromagnetic process
+CYAN = "#39DFFF"
+GOLD = "#FFC83D"         # gold: power / charging / coil
+GOLD_LIGHT = "#FFE178"
+TEAL = "#087E8B"         # peacock teal
+MAROON = "#6B2434"       # maroon-brown accent on light plates
+HEAT = "#F4513D"         # heat coral
+PARROT = "#7ED957"
 WHITE = "#FFFFFF"
-CREAM = "#FFF3D6"
+ICE = "#F5FAFF"
+PEACH = "#FFE1D2"
+YELLOW = "#FFF2A6"
 
 # One narrator for the full Hindi film. Line slots stay keyed "kabir" but the
 # actual voice comes from the single selected preset below.
@@ -84,60 +98,60 @@ VOICE_PRESET = VOICE_PRESETS[VOICE_KEY]
 SCENES = [
     {
         "id": "wireless-hook", "target": 3.0, "lead": 0.10, "tail": 0.08, "gap": 0.0,
-        "lines": [("kabir", "बीच में चिट्ठी, फिर भी charge? बस 2 coil!")],
+        "lines": [("kabir", "Paper बीच में है। फिर भी phone charge?")],
         "transition": {"type": "wipe", "duration": 0.3},
     },
     {
         "id": "wireless-plug", "target": 6.0, "lead": 0.10, "tail": 0.12, "gaps": [0.25],
-        "lines": [("kabir", "जादू नहीं! ये pad plug में लगा है।"),
-                  ("kabir", "बिजली free नहीं—पर बिना तार पहुँचती कैसे?")],
+        "lines": [("kabir", "Twist ये है, pad तो plug से connected है।"),
+                  ("kabir", "फिर phone तक power बिना wire कैसे पहुँचती है?")],
         "transition": None,
     },
     {
-        "id": "wireless-coil", "target": 7.0, "lead": 0.10, "tail": 0.10, "gaps": [0.45],
-        "lines": [("kabir", "Pad के अंदर जलेबी जैसी copper coil है,"),
-                  ("kabir", "जिसमें AC current बहुत तेज़ दिशा बदलता है।")],
+        "id": "wireless-coil", "target": 7.0, "lead": 0.10, "tail": 0.10, "gaps": [0.40],
+        "lines": [("kabir", "Pad में copper coil है।"),
+                  ("kabir", "इसमें AC current तेज़ी से दिशा बदलता रहता है।")],
         "transition": {"type": "dissolve", "duration": 0.25},
     },
     {
         "id": "wireless-field", "target": 7.0, "lead": 0.10, "tail": 0.10, "gaps": [0.30],
-        "lines": [("kabir", "बदलता current, coil के आसपास बदलता magnetic field बनाता है।"),
-                  ("kabir", "दिखता नहीं, पर होता है।")],
+        "lines": [("kabir", "Current बदलता है, तो आसपास magnetic field भी बदलता है।"),
+                  ("kabir", "दिखता नहीं, पर यही असली तरीका है।")],
         "transition": {"type": "slide_left", "duration": 0.25},
     },
     {
         "id": "wireless-layers", "target": 7.0, "lead": 0.10, "tail": 0.12, "gaps": [0.22, 0.22],
-        "lines": [("kabir", "Phone के अंदर भी एक coil है।"),
-                  ("kabir", "बदलता field उसमें current पैदा करता है।"),
-                  ("kabir", "यही induction!")],
+        "lines": [("kabir", "Phone में दूसरी coil है।"),
+                  ("kabir", "बदलता magnetic field उसमें AC current बनाता है।"),
+                  ("kabir", "यही induction है!")],
         "transition": {"type": "wipe", "duration": 0.3},
     },
     {
         "id": "wireless-myth", "target": 7.0, "lead": 0.10, "tail": 0.12, "gaps": [0.28, 0.25],
-        "lines": [("kabir", "Wi-Fi है?"),
-                  ("kabir", "ना! Wi-Fi नहीं, Bluetooth नहीं, हवा में बिजली भी नहीं।"),
-                  ("kabir", "Magnetic field है।")],
+        "lines": [("kabir", "एक myth clear करें।"),
+                  ("kabir", "Wi-Fi नहीं, Bluetooth नहीं।"),
+                  ("kabir", "बिजली हवा में नहीं उड़ रही। ये magnetic field का काम है।")],
         "transition": None,
     },
     {
         "id": "wireless-convert", "target": 7.0, "lead": 0.10, "tail": 0.12, "gaps": [0.35],
-        "lines": [("kabir", "Coil में AC, battery को DC—phone का circuit बदल देता है।"),
-                  ("kabir", "पर गलती से धीमा क्यों?")],
+        "lines": [("kabir", "Coil में AC बनती है, पर battery को DC चाहिए।"),
+                  ("kabir", "Phone का circuit AC को DC में बदल देता है।")],
         "transition": {"type": "slide_left", "duration": 0.3},
     },
     {
         "id": "wireless-align", "target": 7.0, "lead": 0.10, "tail": 0.12, "gaps": [0.14, 0.12],
-        "lines": [("kabir", "दोनों coil आमने-सामने रखो।"),
-                  ("kabir", "टेढ़ा रखा तो charging धीमी या बंद।"),
-                  ("kabir", "थोड़ी गर्मी भी निकलती है।")],
+        "lines": [("kabir", "Coils सही align हों, तो charging बेहतर होती है।"),
+                  ("kabir", "Phone खिसके, तो charging घट सकती है।"),
+                  ("kabir", "कुछ energy heat बनती है।")],
         "transition": {"type": "dissolve", "duration": 0.25},
     },
     {
         "id": "wireless-vote", "target": 9.0, "lead": 0.14, "tail": 0.55, "gaps": [0.24, 0.24],
         "offset_cap": 0.30,
-        "lines": [("kabir", "दो coil, एक magnetic field, बस!"),
-                  ("kabir", "आप कौन सा charger? तार वाला एक, बिना तार दो!"),
-                  ("kabir", "अगला: induction चूल्हा!")],
+        "lines": [("kabir", "तो ये है induction!"),
+                  ("kabir", "आपका charger कौन सा है, तार वाला या बिना तार वाला?"),
+                  ("kabir", "तार वाला 1, बिना तार 2! Next, induction cooktop!")],
         "transition": None,
     },
 ]
@@ -400,11 +414,72 @@ def collect_lines(scene: dict, holder: dict, placeholder: bool):
     return placed, speed, used
 
 
+# Blender 3D hero layers (S1 hook + S9 vote). Rendered on Colab by
+# scripts/wireless_3d_hero.py into assets/images/wireless/hero3d_{pad,paper,phone}.png
+# (square RGBA, same camera). When present they replace the flat pad/phone/
+# paper sprites; until then the builder falls back to the old 2D stack so
+# placeholder builds keep working anywhere.
+HERO3D_X, HERO3D_Y, HERO3D_W = -24, 440, 1180
+
+
+def _hero3d_ok() -> bool:
+    return all((ROOT / (A + f"hero3d_{n}.png")).exists() for n in ("pad", "paper", "phone"))
+
+
+def hero_elements(slide_t0: float, dur: float, charge_pop_t: float | None = None,
+                  charge_fade_t: float | None = None) -> list:
+    """Pad/phone/paper stack for S1/S9: Blender 3D layers if rendered, else 2D."""
+    if _hero3d_ok():
+        t1 = round(slide_t0 + 0.46, 3)
+        paper = asset_photo(
+            A + "hero3d_paper.png", HERO3D_X - 640, HERO3D_Y, HERO3D_W, HERO3D_W,
+            kf={
+                "x": [[round(slide_t0, 3), HERO3D_X - 640], [t1, HERO3D_X],
+                      [round(t1 + 0.13, 3), HERO3D_X - 19], [round(t1 + 0.24, 3), HERO3D_X - 10]],
+                "opacity": [[round(slide_t0, 3), 0.0], [round(slide_t0 + 0.08, 3), 1.0]],
+            })
+        # gentle hover bob for the phone (its baked pad shadow shifts <6px, invisible)
+        mid = round(dur / 2.0, 3)
+        phone = asset_photo(
+            A + "hero3d_phone.png", HERO3D_X, HERO3D_Y, HERO3D_W, HERO3D_W,
+            kf={"y": [[0.0, HERO3D_Y], [mid, HERO3D_Y - 6], [round(dur, 3), HERO3D_Y]]})
+        return [asset_photo(A + "hero3d_pad.png", HERO3D_X, HERO3D_Y, HERO3D_W, HERO3D_W),
+                paper, phone]
+    els = [
+        asset_photo(A + "pad.png", 230, 1146, 620, 360),
+        asset_photo(A + "phone.png", 375, 500, 330, 635),
+    ]
+    if charge_pop_t is not None:
+        t = charge_pop_t
+        els.append(asset_photo(
+            A + "phone_charge.png", 375, 500, 330, 635,
+            kf={
+                "width": [[t, 323], [round(t + 0.10, 3), 338], [round(t + 0.22, 3), 330]],
+                "height": [[t, 621.6], [round(t + 0.10, 3), 650.4], [round(t + 0.22, 3), 635]],
+                "x": [[t, 378.5], [round(t + 0.10, 3), 371.0], [round(t + 0.22, 3), 375]],
+                "y": [[t, 507.2], [round(t + 0.10, 3), 493.8], [round(t + 0.22, 3), 500]],
+                "opacity": [[t, 0.0], [round(t + 0.08, 3), 1.0]],
+            }))
+    elif charge_fade_t is not None:
+        t = charge_fade_t
+        els.append(asset_photo(A + "phone_charge.png", 375, 500, 330, 635,
+                               kf={"opacity": [[t, 0.0], [round(t + 0.16, 3), 1.0]]}))
+    els.append(asset_photo(
+        A + "paper_slip.png", -520, 966.9, 500, 314.3,
+        kf={
+            "x": [[round(slide_t0, 3), -520], [round(slide_t0 + 0.46, 3), 300],
+                  [round(slide_t0 + 0.59, 3), 281], [round(slide_t0 + 0.70, 3), 290]],
+            "y": [[round(slide_t0, 3), 974], [round(slide_t0 + 0.46, 3), 966.9]],
+            "opacity": [[round(slide_t0, 3), 0.0], [round(slide_t0 + 0.08, 3), 1.0]],
+        }))
+    return els
+
+
 # ------------------------------------------------------------------- Scene 1
 def scene_hook(t, times):
     dur = t["dur"]
     els = [
-        bg_photo(A + "bg_takht.png", dur, zoom_to=1.14, focal_from=0.50, focal_to=0.52),
+        bg_photo(A + "bg_hero.png", dur, zoom_to=1.14, focal_from=0.50, focal_to=0.52),
         # charge pulse ring behind the phone
         asset_photo(
             A + "pulse_ring.png", 260, 547.5, 560, 560,
@@ -416,48 +491,28 @@ def scene_hook(t, times):
                 "opacity": [[0.95, 0.0], [1.03, 0.9], [1.35, 0.5], [1.7, 0.0]],
             },
         ),
-        # pad, phone and the charging-state overlay
-        asset_photo(A + "pad.png", 230, 1146, 620, 360),
-        asset_photo(A + "phone.png", 375, 500, 330, 635),
-        asset_photo(
-            A + "phone_charge.png", 375, 500, 330, 635,
-            kf={
-                "width": [[0.92, 323], [1.02, 338], [1.14, 330]],
-                "height": [[0.92, 621.6], [1.02, 650.4], [1.14, 635]],
-                "x": [[0.92, 378.5], [1.02, 371.0], [1.14, 375]],
-                "y": [[0.92, 507.2], [1.02, 493.8], [1.14, 500]],
-                "opacity": [[0.92, 0.0], [1.00, 1.0]],
-            },
-        ),
-        # postcard slides into the gap between phone and pad
-        asset_photo(
-            A + "postcard.png", -520, 966.9, 500, 314.3,
-            kf={
-                "x": [[0.34, -520], [0.80, 300], [0.93, 281], [1.04, 290]],
-                "y": [[0.34, 974], [0.80, 966.9]],
-                "opacity": [[0.34, 0.0], [0.42, 1.0]],
-            },
-        ),
-        # headline (instant, bold, readable muted)
-        ad_text("NO WIRE.", y=270, size=108, colour=INK, start=0.0, fade=0.10,
+        # pad / phone / paper stack (Blender 3D layers when rendered, else 2D)
+        *hero_elements(0.34, dur, charge_pop_t=0.92),
+        # headline (instant, bold, white + gold on the dark flux plate)
+        ad_text("NO WIRE.", y=270, size=108, colour=WHITE, start=0.0, fade=0.10,
                 slide_y=0, tracking=1.2, font=EXTRA,
                 kf={"opacity": [[0.0, 0.82], [0.08, 1.0]],
                     "size": [[0.0, 112], [0.10, 118], [0.26, 108]]}),
-        ad_text("CHARGING?", y=384, size=108, colour=RUST, start=0.04, fade=0.12,
+        ad_text("CHARGING?", y=384, size=108, colour=GOLD, start=0.04, fade=0.12,
                 slide_y=0, tracking=1.2, font=EXTRA,
                 kf={"opacity": [[0.04, 0.0], [0.14, 1.0]],
                     "size": [[0.04, 112], [0.15, 118], [0.30, 108]]}),
-        # Devanagari kicker 1
+        # kicker 1 ("HOW THOUGH?")
         fit_asset(
-            A + "kicker_chitthi.png", 540, 164.7, 335, start=0.38, end=1.98,
+            A + "kicker_chitthi.png", 540, 160, 560, start=0.38, end=1.98,
             kf={"opacity": [[0.38, 0.0], [0.58, 1.0], [1.78, 1.0], [1.98, 0.0]],
-                "y": [[0.38, 176.7], [0.58, 164.7]]},
+                "y": [[0.38, 172], [0.58, 160]]},
         ),
-        # Devanagari kicker 2 ("बस 2 COIL!")
+        # kicker 2 ("WAIT, HOW?")
         fit_asset(
-            A + "kicker_2coil.png", 540, 151.1, 372, start=2.02,
+            A + "kicker_2coil.png", 540, 154, 430, start=2.02,
             kf={"opacity": [[2.02, 0.0], [2.20, 1.0]],
-                "y": [[2.02, 161.1], [2.20, 151.1]]},
+                "y": [[2.02, 164], [2.20, 154]]},
         ),
         # CHARGING pill pops when the battery lights
         asset_photo(
@@ -472,9 +527,9 @@ def scene_hook(t, times):
             },
         ),
     ]
-    els += subtitle_elements(times, ["s1_1"], y=SUB_Y_HERO, pill=False)
+    els += subtitle_elements(times, ["s1_1"], y=SUB_Y_HERO, max_w=900, pill=False)
     return "ad_scene", {
-        "background": CREAM, "background_bottom": "#F7E0BA",
+        "background": "#0B1F4B", "background_bottom": "#123C8C",
         "seed": 1401, "elements": els,
     }
 
@@ -482,28 +537,31 @@ def scene_hook(t, times):
 # ------------------------------------------------------------------- Scene 2
 def scene_plug(t, times):
     dur = t["dur"]
-    els = [bg_photo(A + "bg_socket_wall.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.54),
-           ad_text("NOT FREE.", y=270, size=108, colour=INK, start=0.02, fade=0.14,
+    els = [bg_photo(A + "bg_plug.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.54),
+           ad_text("NOT MAGIC.", y=262, size=104, colour=INK, start=0.02, fade=0.14,
                    slide_y=0, tracking=1.0, font=EXTRA),
-           ad_text("PLUG, PAD.", y=384, size=108, colour=RUST, start=0.14, fade=0.14,
-                   slide_y=0, tracking=1.0, font=EXTRA)]
+           ad_text("STILL PLUGGED.", y=378, size=92, colour=MAROON, start=0.14, fade=0.14,
+                   slide_y=0, tracking=1.0, font=EXTRA),
+           fit_asset(A + "kicker_plug_pad.png", 540, 484, 440, start=0.62, end=2.62, kf={
+               "opacity": [[0.62, 0.0], [0.82, 1.0], [2.42, 1.0], [2.62, 0.0]],
+               "y": [[0.62, 496], [0.82, 484]]})]
     # power pulse spreading from the pad once the plug seats
     els.append(fit_asset(A + "pulse_ring.png", 690, 1208, 420, start=0.86, end=1.66, kf={
         **ckf(690, 1208, [(0.86, 320), (1.56, 460)], 1.0),
         "opacity": [[0.86, 0.0], [0.95, 0.9], [1.3, 0.55], [1.66, 0.0]]}))
     els.append(asset_photo(A + "pad.png", 400, 1040, 580, 337))
     # plug flies in and seats in the wall socket
-    els.append(fit_asset(A + "plug.png", 181, 743, 104, start=0.12, end=1.0, kf={
+    els.append(fit_asset(A + "plug.png", 181, 743, 104, start=0.12, kf={
         "x": [[0.12, 40], [0.58, 129]],
         "y": [[0.12, 560], [0.58, 672.2], [0.64, 666], [0.74, 672.2]],
-        "opacity": [[0.12, 0.0], [0.22, 1.0], [0.93, 1.0], [1.0, 0.0]]}))
+        "opacity": [[0.12, 0.0], [0.22, 1.0]]}))
     for sx, sy, dly in ((238, 668, 0.0), (150, 654, 0.12)):
         t0 = round(0.70 + dly, 3)
         els.append(fit_asset(A + "spark_dot.png", sx, sy, 46, start=t0, end=t0 + 0.5, kf={
             "opacity": [[t0, 0.0], [t0 + 0.06, 1.0], [t0 + 0.18, 0.3], [t0 + 0.30, 1.0], [t0 + 0.5, 0.0]]}))
     els += subtitle_elements(times, ["s2_1", "s2_2"])
     return "ad_scene", {
-        "background": "#EAF4F4", "background_bottom": "#DCEBE9",
+        "background": "#FFE1D2", "background_bottom": "#FFF8F3",
         "seed": 1402, "elements": els,
     }
 
@@ -512,18 +570,18 @@ def scene_plug(t, times):
 def scene_coil(t, times):
     dur = t["dur"]
     l1, l2 = times["l1"], times["l2"]
-    tm = max(1.9, l2 - 0.55)                 # jalebi -> copper coil morph beat
+    tm = max(1.9, l2 - 0.55)                 # glowing coil -> technical coil morph beat
     k0 = max(0.12, round(l1 - 0.08, 3))
     els = [
-        bg_photo(A + "bg_halwai_paper.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
-        ad_text("AC CURRENT", y=256, size=104, colour=INK, start=0.03, fade=0.18,
+        bg_photo(A + "bg_coil.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
+        ad_text("AC INSIDE", y=256, size=104, colour=INK, start=0.03, fade=0.18,
                 tracking=1.2, font=EXTRA),
-        fit_asset(A + "kicker_jalebi_coil.png", 540, 370, 640, start=k0,
+        fit_asset(A + "kicker_jalebi_coil.png", 540, 366, 620, start=k0,
                   kf={"opacity": [[k0, 0.0], [round(k0 + 0.2, 3), 1.0]],
-                      "y": [[k0, 382], [round(k0 + 0.2, 3), 370]]}),
+                      "y": [[k0, 378], [round(k0 + 0.2, 3), 366]]}),
     ]
-    # the jalebi is the hero of L1, then swells and dissolves into a copper coil
-    els.append(fit_asset(A + "jalebi.png", 540, 868, 560, start=0.18, kf={
+    # a glowing ACTIVE coil is the hero of L1, then settles into the crisp copper coil
+    els.append(fit_asset(A + "coil_glow.png", 540, 868, 560, start=0.18, kf={
         **ckf(540, 868, [(0.18, 300), (0.38, 604), (0.54, 560), (tm - 0.55, 556),
                          (tm - 0.05, 562), (tm + 0.34, 660)], 1.0),
         "opacity": [[0.18, 0.0], [0.30, 1.0], [round(tm - 0.02, 3), 1.0], [round(tm + 0.34, 3), 0.0]]}))
@@ -542,7 +600,7 @@ def scene_coil(t, times):
                          kf={"opacity": [[t_q, 0.0], [round(t_q + 0.2, 3), 1.0]]}))
     els += subtitle_elements(times, ["s3_1", "s3_2"])
     return "ad_scene", {
-        "background": "#FBEFD9", "background_bottom": "#F6E2C4",
+        "background": "#FFF4B8", "background_bottom": "#FFFFFF",
         "seed": 1403, "elements": els,
     }
 
@@ -552,17 +610,17 @@ def scene_field(t, times):
     dur = t["dur"]
     l2 = times["l2"]
     els = [
-        bg_photo(A + "bg_rangoli.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
-        ad_text("MAGNETIC", y=230, size=98, colour=INK, start=0.02, fade=0.18,
+        bg_photo(A + "bg_field.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
+        ad_text("MAGNETIC", y=230, size=98, colour=WHITE, start=0.02, fade=0.18,
                 tracking=1.2, font=EXTRA),
-        ad_text("FIELD", y=336, size=112, colour=BLUE_DEEP, start=0.12, fade=0.18,
+        ad_text("FIELD", y=336, size=112, colour=CYAN, start=0.12, fade=0.18,
                 tracking=2.0, font=EXTRA),
-        fit_asset(A + "kicker_dikhta_nahi.png", 540, 432, 560, start=round(l2 - 0.08, 3),
+        fit_asset(A + "kicker_dikhta_nahi.png", 540, 434, 560, start=round(l2 - 0.08, 3),
                   kf={"opacity": [[round(l2 - 0.08, 3), 0.0], [round(l2 + 0.14, 3), 1.0]],
-                      "y": [[round(l2 - 0.08, 3), 444], [round(l2 + 0.14, 3), 432]]}),
+                      "y": [[round(l2 - 0.08, 3), 446], [round(l2 + 0.14, 3), 434]]}),
     ]
-    # rangoli halo behind the pad
-    els.append(fit_asset(A + "rangoli_rings.png", 540, 1030, 620, start=0.05, kf={
+    # halo rings behind the pad
+    els.append(fit_asset(A + "field_rings.png", 540, 1030, 620, start=0.05, kf={
         **ckf(540, 1030, [(0.05, 480), (0.35, 640), (0.9, 616), (1.5, 640), (2.1, 616),
                           (2.7, 640), (3.3, 616), (3.9, 640), (4.5, 616), (5.1, 640)], 1.0),
         "opacity": [[0.05, 0.0], [0.3, 0.85]]}))
@@ -577,7 +635,7 @@ def scene_field(t, times):
         "opacity": [[0.12, 0.0], [0.22, 1.0]]}))
     els += subtitle_elements(times, ["s4_1", "s4_2"])
     return "ad_scene", {
-        "background": "#FFE5D4", "background_bottom": "#F8D0BA",
+        "background": "#065F6B", "background_bottom": "#0B1F4B",
         "seed": 1404, "elements": els,
     }
 
@@ -587,16 +645,16 @@ def scene_layers(t, times):
     dur = t["dur"]
     l2, l3 = times["l2"], times["l3"]
     els = [
-        bg_photo(A + "bg_tiffin_shelf.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
-        fit_asset(A + "kicker_phone_coil.png", 540, 300, 640, start=0.12, end=round(l3 - 0.10, 3),
+        bg_photo(A + "bg_layers.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
+        fit_asset(A + "kicker_phone_coil.png", 540, 300, 600, start=0.12, end=round(l3 - 0.10, 3),
                   kf={"opacity": [[0.12, 0.0], [0.34, 1.0], [round(l3 - 0.28, 3), 1.0], [round(l3 - 0.10, 3), 0.0]],
                       "y": [[0.12, 312], [0.34, 300]]}),
-        ad_text("INDUCTION", y=296, size=124, colour=RUST, start=round(l3 - 0.04, 3), fade=0.14,
+        ad_text("INDUCTION", y=296, size=124, colour=BLUE, start=round(l3 - 0.04, 3), fade=0.14,
                 slide_y=0, tracking=1.2, font=EXTRA,
                 kf={"opacity": [[round(l3 - 0.04, 3), 0.0], [round(l3 + 0.10, 3), 1.0]],
                     "size": [[round(l3 - 0.04, 3), 104], [round(l3 + 0.12, 3), 136], [round(l3 + 0.30, 3), 124]]}),
     ]
-    # the phone as a stack of tiffin dabbas (draw bottom-most first)
+    # the phone as a stack of frosted-glass layers (draw bottom-most first)
     layer_specs = [("layer_back.png", 1040, 0.20), ("layer_battery.png", 945, 0.32),
                    ("layer_coil.png", 850, 0.44), ("layer_frame.png", 755, 0.56),
                    ("layer_screen.png", 660, 0.68)]
@@ -635,7 +693,7 @@ def scene_layers(t, times):
         "opacity": [[t_b, 0.0], [round(t_b + 0.08, 3), 0.95], [round(t_b + 0.22, 3), 0.5], [round(t_b + 0.46, 3), 0.0]]}))
     els += subtitle_elements(times, ["s5_1", "s5_2", "s5_3"])
     return "ad_scene", {
-        "background": "#F7E7CE", "background_bottom": "#EBD0A8",
+        "background": "#E4F0FF", "background_bottom": "#FFFFFF",
         "seed": 1405, "elements": els,
     }
 
@@ -646,7 +704,7 @@ def scene_myth(t, times):
     l2, l3 = times["l2"], times["l3"]
     d2 = max(0.8, times["e2"] - l2)
     els = [
-        bg_photo(A + "bg_painted_wall.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
+        bg_photo(A + "bg_myth.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
         ad_text("MYTH vs FACT", y=256, size=92, colour=INK, start=0.04, fade=0.16,
                 tracking=1.0, font=EXTRA),
     ]
@@ -663,7 +721,7 @@ def scene_myth(t, times):
         els.append(fit_asset(A + "cross.png", cx, 640, 150, start=tc, kf={
             **ckf(cx, 640, [(tc, 70), (tc + 0.12, 172), (tc + 0.24, 150)], 1.0),
             "opacity": [[tc, 0.0], [round(tc + 0.08, 3), 1.0]] + fade_dim}))
-    # the real answer card pops on "Magnetic field है।"
+    # the real answer card pops on "ये magnetic field का काम है।"
     tf = round(l3 - 0.02, 3)
     els.append(fit_asset(A + "card_field.png", 540, 1015, 800, start=tf, kf={
         **ckf(540, 1015, [(tf, 600), (tf + 0.20, 852), (tf + 0.38, 800),
@@ -671,7 +729,7 @@ def scene_myth(t, times):
         "opacity": [[tf, 0.0], [round(tf + 0.12, 3), 1.0]]}))
     els += subtitle_elements(times, ["s6_1", "s6_2", "s6_3"])
     return "ad_scene", {
-        "background": "#EAF4F4", "background_bottom": "#D9EAEA",
+        "background": "#C9F5B0", "background_bottom": "#F4FFEF",
         "seed": 1406, "elements": els,
     }
 
@@ -685,17 +743,17 @@ def scene_convert(t, times):
     tc = round(tc, 3)
     k0 = max(0.12, round(l1 - 0.10, 3))
     els = [
-        bg_photo(A + "bg_matka_shelf.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
-        ad_text("AC", x=322, y=262, size=112, colour=BLUE_DEEP, start=0.04, fade=0.16,
+        bg_photo(A + "bg_convert.png", dur, zoom_to=1.10, focal_from=0.50, focal_to=0.52),
+        ad_text("AC", x=322, y=262, size=112, colour=CYAN, start=0.04, fade=0.16,
                 tracking=1.5, font=EXTRA),
-        ad_text("DC", x=758, y=262, size=112, colour=RUST, start=round(tc - 0.16, 3), fade=0.16,
+        ad_text("DC", x=758, y=262, size=112, colour=GOLD, start=round(tc - 0.16, 3), fade=0.16,
                 tracking=1.5, font=EXTRA),
         fit_asset(A + "arrow_right.png", 540, 272, 110, start=round(tc - 0.24, 3), kf={
             **ckf(540, 272, [(tc - 0.24, 70), (tc - 0.04, 120), (tc + 0.12, 110)], 120 / 200),
             "opacity": [[round(tc - 0.24, 3), 0.0], [round(tc - 0.12, 3), 1.0]]}),
-        fit_asset(A + "kicker_battery_dc.png", 540, 384, 640, start=k0,
+        fit_asset(A + "kicker_battery_dc.png", 540, 386, 620, start=k0,
                   kf={"opacity": [[k0, 0.0], [round(k0 + 0.2, 3), 1.0]],
-                      "y": [[k0, 396], [round(k0 + 0.2, 3), 384]]}),
+                      "y": [[k0, 398], [round(k0 + 0.2, 3), 386]]}),
     ]
     # coil + alternating AC in
     els.append(fit_asset(A + "coil_copper.png", 172, 880, 280, start=0.12, kf={
@@ -711,23 +769,23 @@ def scene_convert(t, times):
             **ckf(cx, 880, [(t0, 92), (t0 + 0.20, 120), (t0 + 0.34, 116), (tc - 0.02, 116),
                             (tc + 0.14, 132), (tc + 0.36, 116)], 0.6),
             "opacity": [[t0, 0.0], [round(t0 + 0.12, 3), 1.0]]}))
-    # the phone's circuit dabba does AC -> DC
-    els.append(fit_asset(A + "circuit_dabba.png", 520, 880, 320, start=0.42, kf={
+    # the phone's circuit chip does AC -> DC
+    els.append(fit_asset(A + "chip_circuit.png", 520, 880, 320, start=0.42, kf={
         **ckf(520, 880, [(0.42, 230), (0.62, 338), (0.80, 320)], 360 / 400),
         "opacity": [[0.42, 0.0], [round(0.52, 3), 1.0]]}))
-    # battery matka fills with DC
-    els.append(fit_asset(A + "battery_matka.png", 880, 872, 240, start=0.56, kf={
+    # battery capsule fills with DC
+    els.append(fit_asset(A + "battery_capsule.png", 880, 872, 240, start=0.56, kf={
         **ckf(880, 872, [(0.56, 170), (0.76, 252), (0.94, 240)], 420 / 300),
         "opacity": [[0.56, 0.0], [round(0.66, 3), 1.0]]}))
     els.append(asset_photo(A + "battery_full.png", 760, 704, 240, 336, start=round(tc - 0.06, 3), kf={
         "opacity": [[round(tc - 0.06, 3), 0.0], [round(tc + 0.24, 3), 1.0],
-                    [round(l2, 3), 1.0], [round(l2 + 0.45, 3), 0.55]]}))
+                    [round(l2, 3), 1.0], [round(l2 + 0.45, 3), 0.94]]}))
     els.append(fit_asset(A + "wave_dc.png", 880, 1100, 250, start=tc, kf={
         "opacity": [[tc, 0.0], [round(tc + 0.20, 3), 0.95], [round(l2, 3), 0.95],
                     [round(l2 + 0.45, 3), 0.5]]}))
     els += subtitle_elements(times, ["s7_1", "s7_2"])
     return "ad_scene", {
-        "background": "#FFF0D2", "background_bottom": "#F6DDB4",
+        "background": "#1769FF", "background_bottom": "#0E48B8",
         "seed": 1407, "elements": els,
     }
 
@@ -738,10 +796,10 @@ def scene_align(t, times):
     l2, l3 = times["l2"], times["l3"]
     tt = round(l2 + 0.18, 3)                # phone gets tilted / misaligned
     els = [
-        bg_photo(A + "bg_carrom.png", dur, zoom_to=1.08, focal_from=0.50, focal_to=0.52),
+        bg_photo(A + "bg_align.png", dur, zoom_to=1.08, focal_from=0.50, focal_to=0.52),
         ad_text("ALIGNMENT", y=256, size=104, colour=INK, start=0.03, fade=0.18,
                 tracking=1.2, font=EXTRA),
-        fit_asset(A + "kicker_tedha_dheema.png", 540, 376, 600, start=round(tt - 0.06, 3),
+        fit_asset(A + "kicker_tedha_dheema.png", 540, 376, 580, start=round(tt - 0.06, 3),
                   kf={"opacity": [[round(tt - 0.06, 3), 0.0], [round(tt + 0.14, 3), 1.0]],
                       "y": [[round(tt - 0.06, 3), 388], [round(tt + 0.14, 3), 376]]}),
     ]
@@ -766,7 +824,7 @@ def scene_align(t, times):
     els.append(fit_asset(A + "phone_coil_top.png", 540, 830, 380, start=0.20, kf={
         **ckf(540, 830, [(0.20, 270), (0.40, 400), (0.55, 380), (tt - 0.02, 380), (tt + 0.20, 410)], 1.0),
         "opacity": [[0.20, 0.0], [0.30, 1.0], [round(tt + 0.02, 3), 1.0], [round(tt + 0.20, 3), 0.0]]}))
-    # tilted copy slides off the centre on "टेढ़ा रखा..."
+    # tilted copy slides off the centre on "Phone खिसके..."
     els.append(fit_asset(A + "phone_coil_tilt.png", 676, 800, 420, start=round(tt + 0.04, 3), kf={
         **ckf(676, 800, [(tt + 0.04, 370), (tt + 0.24, 440), (tt + 0.42, 420),
                          (tt + 0.85, 432), (tt + 1.30, 420)], 1.0),
@@ -783,7 +841,7 @@ def scene_align(t, times):
         "opacity": [[tc2, 0.0], [round(tc2 + 0.10, 3), 1.0]]}))
     els += subtitle_elements(times, ["s8_1", "s8_2", "s8_3"])
     return "ad_scene", {
-        "background": "#FFF3DC", "background_bottom": "#F8E2C2",
+        "background": "#FFFFFF", "background_bottom": "#FFE1D2",
         "seed": 1408, "elements": els,
     }
 
@@ -800,30 +858,23 @@ def scene_vote(t, times):
     out_start = round(out_end - 0.24, 3)
     t_h = round(min(out_end + 0.02, dur - 0.5), 3)
     els = [
-        bg_photo(A + "bg_takht.png", dur, zoom_to=1.14, focal_from=0.50, focal_to=0.52),
+        bg_photo(A + "bg_vote.png", dur, zoom_to=1.14, focal_from=0.50, focal_to=0.52),
         asset_photo(A + "pulse_ring.png", 260, 547.5, 560, 560, kf={
             "width": [[0.95, 560], [1.65, 980]], "height": [[0.95, 560], [1.65, 980]],
             "x": [[0.95, 260], [1.65, 50]], "y": [[0.95, 537.5], [1.65, 327.5]],
             "opacity": [[0.95, 0.0], [1.03, 0.9], [1.35, 0.5], [1.7, 0.0]]}),
-        asset_photo(A + "pad.png", 230, 1146, 620, 360),
-        asset_photo(A + "phone.png", 375, 500, 330, 635),
-        asset_photo(A + "phone_charge.png", 375, 500, 330, 635, kf={
-            "opacity": [[0.50, 0.0], [0.66, 1.0]]}),
-        asset_photo(A + "postcard.png", -520, 966.9, 500, 314.3, kf={
-            "x": [[0.26, -520], [0.72, 300], [0.86, 281], [0.98, 290]],
-            "y": [[0.26, 974], [0.72, 966.9]],
-            "opacity": [[0.26, 0.0], [0.34, 1.0]]}),
+        *hero_elements(0.26, dur, charge_fade_t=0.50),
         # recap headline (L1)
-        ad_text("2 COILS.", y=270, size=108, colour=INK, start=0.02, fade=0.10, slide_y=0,
+        ad_text("2 COILS.", y=270, size=108, colour=WHITE, start=0.02, fade=0.10, slide_y=0,
                 tracking=1.2, font=EXTRA, end=round(l2 + 0.10, 3),
                 kf={"opacity": [[0.02, 0.0], [0.12, 1.0], [round(l2 - 0.12, 3), 1.0], [round(l2 + 0.08, 3), 0.0]],
                     "size": [[0.02, 108], [0.14, 116], [0.30, 108]]}),
-        ad_text("1 FIELD.", y=384, size=108, colour=RUST, start=0.14, fade=0.12, slide_y=0,
+        ad_text("1 FIELD.", y=384, size=108, colour=GOLD, start=0.14, fade=0.12, slide_y=0,
                 tracking=1.2, font=EXTRA, end=round(l2 + 0.10, 3),
                 kf={"opacity": [[0.14, 0.0], [0.26, 1.0], [round(l2 - 0.12, 3), 1.0], [round(l2 + 0.08, 3), 0.0]],
                     "size": [[0.14, 108], [0.26, 116], [0.42, 108]]}),
     ]
-    # humble vote chips in the headline zone (L2)
+    # vote chips in the headline zone (L2)
     c1s = round(l2 + 0.02, 3)
     dim = [[round(l3 - 0.20, 3), 1.0], [round(l3 - 0.02, 3), 0.0]]
     els.append(fit_asset(A + "chip_vote1.png", 292, 322, 390, start=c1s, end=round(l3 - 0.02, 3), kf={
@@ -835,22 +886,22 @@ def scene_vote(t, times):
         "opacity": [[tv2, 0.0], [round(tv2 + 0.10, 3), 1.0]] + dim}))
     # next-episode teaser (L3) popping over the hero
     k3 = round(l3 - 0.04, 3)
-    els.append(fit_asset(A + "kicker_next_chulha.png", 540, 800, 640, start=k3, end=out_end, kf={
+    els.append(fit_asset(A + "kicker_next_chulha.png", 540, 800, 680, start=k3, end=out_end, kf={
         "opacity": [[k3, 0.0], [round(l3 + 0.12, 3), 1.0], [out_start, 1.0], [out_end, 0.0]],
         "y": [[k3, 812], [round(l3 + 0.12, 3), 800]]}))
     els.append(fit_asset(A + "chulha_card.png", 540, 1092, 620, start=round(k3 + 0.02, 3), end=out_end, kf={
         **ckf(540, 1092, [(k3 + 0.02, 460), (k3 + 0.22, 652), (k3 + 0.40, 620)], 360 / 640),
         "opacity": [[round(k3 + 0.02, 3), 0.0], [round(l3 + 0.12, 3), 1.0], [out_start, 1.0], [out_end, 0.0]]}))
     # final beat: back to the hero frame + S1 headline so the loop is clean
-    for text, yy, col, dly in (("NO WIRE.", 270, INK, 0.0), ("CHARGING?", 384, RUST, 0.05)):
+    for text, yy, col, dly in (("NO WIRE.", 270, WHITE, 0.0), ("CHARGING?", 384, GOLD, 0.05)):
         th = round(t_h + dly, 3)
         els.append(ad_text(text, y=yy, size=108, colour=col, start=th, fade=0.16, slide_y=0,
                            tracking=1.2, font=EXTRA,
                            kf={"opacity": [[th, 0.0], [round(th + 0.18, 3), 1.0]],
                                "size": [[th, 108], [round(th + 0.14, 3), 115], [round(th + 0.30, 3), 108]]}))
-    els += subtitle_elements(times, ["s9_1", "s9_2", "s9_3"], y=SUB_Y_HERO, pill=False)
+    els += subtitle_elements(times, ["s9_1", "s9_2", "s9_3"], y=SUB_Y_HERO, max_w=900, pill=False)
     return "ad_scene", {
-        "background": CREAM, "background_bottom": "#F7E0BA",
+        "background": "#087E8B", "background_bottom": "#0B1F4B",
         "seed": 1409, "elements": els,
     }
 
@@ -880,7 +931,7 @@ def build_cues(abs_times: list[dict]) -> dict:
         cues[kind].append([round(max(0.0, min(59.95, float(t))), 3), round(float(g), 2)])
 
     s1, s2, s3, s4, s5, s6, s7, s8, s9 = abs_times
-    # S1 hook: landing hit, charging pulse twinkle, postcard sweep, kicker pop
+    # S1 hook: landing hit, charging pulse twinkle, paper-slip sweep, kicker pop
     add("impact", 0.0, 0.62)
     add("pop", 1.0, 0.72); add("twinkle", 1.0, 0.5)
     add("whoosh", s1["start"] + 0.66, 0.42)
@@ -888,7 +939,7 @@ def build_cues(abs_times: list[dict]) -> dict:
     # S2 plug seats in socket, pad pulses
     add("pop", s2["start"] + 0.58, 0.72); add("blip", s2["start"] + 0.66, 0.5)
     add("twinkle", s2["start"] + 0.95, 0.42)
-    # S3 jalebi pops, morphs into copper coil, AC wave + khz strip
+    # S3 glowing coil pops, settles into copper coil, AC wave + kHz strip
     add("pop", s3["start"] + 0.30, 0.62)
     tm = max(1.6, s3["l2"] - 0.55)
     add("whoosh", s3["start"] + tm + 0.16, 0.58)
@@ -897,7 +948,7 @@ def build_cues(abs_times: list[dict]) -> dict:
     # S4 field visualised around the pad
     add("pop", s4["start"] + 0.30, 0.62); add("blip", s4["start"] + 0.45, 0.45)
     add("twinkle", s4["start"] + s4["l2"], 0.34)
-    # S5 tiffin layers slide in, field hits coil, INDUCTION burst
+    # S5 frosted phone layers slide in, field hits coil, INDUCTION burst
     for k, dt in enumerate((0.20, 0.32, 0.44, 0.56, 0.68)):
         add("pop" if k % 2 == 0 else "blip", s5["start"] + dt, 0.4)
     add("twinkle", s5["start"] + s5["l2"], 0.42)
@@ -923,7 +974,7 @@ def build_cues(abs_times: list[dict]) -> dict:
     add("whoosh", s8["start"] + s8["l2"] + 0.26, 0.55)
     add("pop", s8["start"] + s8["l3"] + 0.08, 0.5)
     add("twinkle", s8["start"] + s8["l3"] + 0.10, 0.38)
-    # S9 hero returns, vote chips land, chulha teaser, loop-back sweep
+    # S9 hero returns, vote chips land, cooktop teaser, loop-back sweep
     add("impact", s9["start"], 0.62)
     add("pop", s9["start"] + 0.30, 0.52)
     add("pop", s9["start"] + s9["l2"] + 0.02, 0.62)
@@ -1024,11 +1075,11 @@ def build_lang(lang: str) -> None:
     project = {
         "uss_version": "0.1",
         "project": {
-            "name": "Wireless Charging | Aangan Science (Hindi)",
+            "name": "Wireless Charging | FLUXPOP (Hindi)",
             "width": 1080, "height": 1920, "fps": FPS,
             "output": f"wireless_{lang}.mp4",
         },
-        "brand": {"background": CREAM, "foreground": INK, "accent": MARIGOLD},
+        "brand": {"background": "#0B1F4B", "foreground": WHITE, "accent": GOLD},
         "scenes": scenes,
         "audio": {"ducking": DUCKING, "tracks": tracks},
     }
@@ -1043,7 +1094,7 @@ def build_lang(lang: str) -> None:
     (OUT_DIR / DRAFT_NAME.format(lang=lang)).write_text(
         json.dumps(draft, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     header = [
-        "Wireless Charging - Aangan Science (Hindi)",
+        "Wireless Charging - FLUXPOP (Hindi)",
         f"Single narrator: {VOICE_PRESET['label']}",
         f"Runtime: {total_duration:.2f}s | {total_frames} frames | 1080x1920 @ {FPS}fps",
         "Narration: Hindi (Devanagari) + English technical terms",

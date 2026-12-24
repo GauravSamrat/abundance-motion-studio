@@ -10,7 +10,7 @@ by ear before the 60s cut is assembled:
     Supertonic (current AMS default):
         M5 (Kabir), M1 (Arjun)
 
-Each candidate speaks exactly the same 139-word script. Latin tech words are
+Each candidate speaks exactly the same locked 9-scene script. Latin tech words are
 transliterated to Devanagari only for Kokoro, because Kokoro's Hindi phonemizer
 is eSpeak-based and reads Latin words unreliably.
 
@@ -45,15 +45,15 @@ OUT = Path(os.environ.get("AMS_AUDITION_OUT", str(ROOT / "cache" / "voice_auditi
 # (scene_id, scene_slot_seconds, narration line)
 # Same lines as projects/wireless_hi_script.txt once the full cut is built.
 SCENE_LINES: list[tuple[int, float, str]] = [
-    (1, 3.0, "अरे! बिना तार के phone charge? पर कैसे?"),
-    (2, 6.0, "जादू नहीं है! ये pad खुद plug में लगा है। बिजली free नहीं मिलती।"),
-    (3, 7.0, "Pad के अंदर जलेबी जैसी copper coil है, जिसमें AC current बहुत तेज़ दिशा बदलता है।"),
-    (4, 7.0, "बदलता current, coil के आसपास बदलता magnetic field बनाता है। दिखता नहीं, पर होता है।"),
-    (5, 7.0, "Phone के अंदर भी एक coil है। बदलता field उसमें current पैदा करता है। यही induction!"),
-    (6, 7.0, "तो ये Wi-Fi है? ना! Wi-Fi नहीं, Bluetooth नहीं, हवा में बिजली भी नहीं। Magnetic field है।"),
-    (7, 7.0, "Coil में AC आया, पर battery को DC चाहिए। Phone का circuit उसे बदल देता है।"),
-    (8, 7.0, "दोनों coil आमने-सामने रखो। टेढ़ा रखा तो charging धीमी या बंद। थोड़ी गर्मी भी निकलती है।"),
-    (9, 9.0, "दो coil, एक magnetic field, बस! आप कौन सा charger चलाते हो? तार वाला एक, बिना तार दो! अगला: induction चूल्हा!"),
+    (1, 3.0, "Paper बीच में है। फिर भी phone charge?"),
+    (2, 6.0, "Twist ये है, pad तो plug से connected है। फिर phone तक power बिना wire कैसे पहुँचती है?"),
+    (3, 7.0, "Pad में copper coil है। इसमें AC current तेज़ी से दिशा बदलता रहता है।"),
+    (4, 7.0, "Current बदलता है, तो आसपास magnetic field भी बदलता है। दिखता नहीं, पर यही असली तरीका है।"),
+    (5, 7.0, "Phone में दूसरी coil है। बदलता magnetic field उसमें AC current बनाता है। यही induction है!"),
+    (6, 7.0, "एक myth clear करें। Wi-Fi नहीं, Bluetooth नहीं। बिजली हवा में नहीं उड़ रही। ये magnetic field का काम है।"),
+    (7, 7.0, "Coil में AC बनती है, पर battery को DC चाहिए। Phone का circuit AC को DC में बदल देता है।"),
+    (8, 7.0, "Coils सही align हों, तो charging बेहतर होती है। Phone खिसके, तो charging घट सकती है। कुछ energy heat बनती है।"),
+    (9, 9.0, "तो ये है induction! आपका charger कौन सा है, तार वाला या बिना तार वाला? तार वाला 1, बिना तार 2! Next, induction cooktop!"),
 ]
 
 # ------------------------------------------------------------------ candidates
@@ -73,23 +73,36 @@ SUPERTONIC_VOICES = {
 _KOKORO_WORDS = {
     "Bluetooth": "ब्लूटूथ",
     "induction": "इंडक्शन",
+    "connected": "कनेक्टेड",
     "Magnetic": "मैग्नेटिक",
     "magnetic": "मैग्नेटिक",
     "charging": "चार्जिंग",
     "charger": "चार्जर",
+    "cooktop": "कुकटॉप",
     "battery": "बैटरी",
     "circuit": "सर्किट",
     "current": "करंट",
+    "Current": "करंट",
     "copper": "कॉपर",
+    "energy": "एनर्जी",
     "charge": "चार्ज",
     "Phone": "फोन",
     "phone": "फोन",
     "field": "फील्ड",
+    "Coils": "कॉइल्स",
     "coils": "कॉइल्स",
     "coil": "कॉइल",
     "Coil": "कॉइल",
     "Wi-Fi": "वाई-फाई",
-    "free": "फ्री",
+    "Paper": "पेपर",
+    "Twist": "ट्विस्ट",
+    "clear": "क्लियर",
+    "align": "अलाइन",
+    "power": "पावर",
+    "myth": "मिथ",
+    "heat": "हीट",
+    "Next": "नेक्स्ट",
+    "wire": "वायर",
     "plug": "प्लग",
     "Pad": "पैड",
     "pad": "पैड",
@@ -104,6 +117,8 @@ def kokoro_text(say: str) -> str:
     """Latin tech words -> Devanagari, digits -> words, dash -> comma pause."""
     out = _KOKORO_RE.sub(lambda m: _KOKORO_WORDS[m.group(1)], say)
     out = out.replace("2 ", "दो ").replace("—", ", ").replace("--", ", ")
+    out = re.sub(r"\b1\b", "एक", out)
+    out = re.sub(r"\b2\b", "दो", out)
     return out
 
 
@@ -176,7 +191,7 @@ def run_voice(voice_id: str, provider: str, voice: str, report: list[str]) -> No
         full = np.concatenate([full, arr, np.zeros(int(0.35 * SR), dtype=np.float32)])
     write_wav(OUT / f"full_{voice_id}.wav", full)
     report.append(f"  speech total {total_speech:.2f}s, full clip {len(full) / SR:.2f}s, "
-                  f"139-word script")
+                  f"locked script")
 
 
 def main(argv: list[str]) -> int:
@@ -186,7 +201,7 @@ def main(argv: list[str]) -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     report: list[str] = [
         "Wireless Charging Hindi - single-narrator voice audition",
-        "Script: 139 spoken words, same lines for every voice.",
+        "Script: same locked lines for every voice.",
         "Listen to full_<voice>.wav; scene_N.wav are the per-scene takes.",
     ]
     if which in ("all", "kokoro"):
