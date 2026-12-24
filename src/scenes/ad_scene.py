@@ -156,6 +156,12 @@ def _background(width: int, height: int, top: tuple[int, int, int],
 @lru_cache(maxsize=16)
 def _load_photo(path_text: str, stamp_ns: int) -> Image.Image:
     with Image.open(path_text) as source:
+        # Transparent PNG sprites must keep their alpha channel so layered
+        # cutouts (postcards, phone layers, coil icons) can sit on a plate.
+        if source.mode in ("RGBA", "LA") or (
+            source.mode == "P" and "transparency" in source.info
+        ):
+            return source.convert("RGBA")
         return source.convert("RGB")
 
 
@@ -227,10 +233,14 @@ def _grade(sprite: Image.Image, exposure: float, contrast: float,
             normalised = (value / 255.0) * exposure * gain
             graded = (normalised - 0.5) * contrast + 0.5
             luts.append(int(round(_clamp(graded) * 255.0)))
-    sprite = sprite.point(luts)
+    alpha = sprite.getchannel("A") if sprite.mode == "RGBA" else None
+    rgb = sprite.convert("RGB") if alpha is not None else sprite
+    rgb = rgb.point(luts)
     if abs(saturation - 1.0) > 1e-4:
-        sprite = ImageEnhance.Color(sprite).enhance(saturation)
-    return sprite
+        rgb = ImageEnhance.Color(rgb).enhance(saturation)
+    if alpha is not None:
+        rgb.putalpha(alpha)
+    return rgb
 
 
 def _draw_photo(canvas: Image.Image, element: Mapping[str, Any], t: float,
@@ -274,13 +284,26 @@ def _draw_photo(canvas: Image.Image, element: Mapping[str, Any], t: float,
         seed = int(element.get("seed", scene_seed))
         frame = int(round(t * 1000.0))
         noise = _grain_field(width, height, seed, frame)
-        array = np.asarray(sprite, dtype=np.float32) + noise[..., None] * (grain * 34.0)
-        sprite = Image.fromarray(np.clip(array, 0.0, 255.0).astype(np.uint8), "RGB")
+        array = np.asarray(sprite, dtype=np.float32)
+        if sprite.mode == "RGBA":
+            array[..., :3] += noise[..., None] * (grain * 34.0)
+            sprite = Image.fromarray(np.clip(array, 0.0, 255.0).astype(np.uint8), "RGBA")
+        else:
+            array = array + noise[..., None] * (grain * 34.0)
+            sprite = Image.fromarray(np.clip(array, 0.0, 255.0).astype(np.uint8), "RGB")
 
     vignette = _clamp(_prop(element, "vignette", t, 0.0))
     if vignette > 0.002:
         mask = _vignette_mask(width, height, round(vignette, 2))
-        sprite = Image.composite(Image.new("RGB", (width, height), (0, 0, 0)), sprite, mask)
+        if sprite.mode == "RGBA":
+            alpha = sprite.getchannel("A")
+            rgb = Image.composite(Image.new("RGB", (width, height), (0, 0, 0)),
+                                  sprite.convert("RGB"), mask)
+            rgb.putalpha(alpha)
+            sprite = rgb
+        else:
+            sprite = Image.composite(Image.new("RGB", (width, height), (0, 0, 0)),
+                                     sprite, mask)
 
     sprite = sprite.convert("RGBA")
     radius = _prop(element, "radius", t, 0.0) * scale

@@ -11,7 +11,8 @@ $size = [double]$spec.pixel_size
 $lineH = $size * [double]$spec.line_height
 $pad = [Math]::Ceiling($size * 0.34)
 $style = if ($spec.weight -eq 'regular') { [System.Drawing.FontStyle]::Regular } else { [System.Drawing.FontStyle]::Bold }
-$font = New-Object System.Drawing.Font('Nirmala UI', [single]$size, $style, [System.Drawing.GraphicsUnit]::Pixel)
+$family = if ($spec.font_family) { [string]$spec.font_family } else { 'Nirmala UI' }
+$font = New-Object System.Drawing.Font($family, [single]$size, $style, [System.Drawing.GraphicsUnit]::Pixel)
 $fmt = [System.Drawing.StringFormat]::GenericTypographic.Clone()
 $fmt.FormatFlags = $fmt.FormatFlags -bor [System.Drawing.StringFormatFlags]::NoWrap
 
