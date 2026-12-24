@@ -21,16 +21,24 @@ import sys
 from pathlib import Path
 
 import numpy as np
+import soundfile as sf
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "src"))
 
 from build_ep02 import FPS, SPEAKERS, SR  # noqa: E402
-from build_ep02_v2 import (ad_photo, ad_text, ad_circle, pop_kf,  # noqa: E402
+from build_ep02_v2 import (ad_photo, ad_text, pop_kf,  # noqa: E402
                             formula_positions, shift_times, tf_chips, tf_text)
 from ep03_tts_probe import SCENES as PROBE_SCENES, synth  # noqa: E402
 from validator import validate_project  # noqa: E402
+
+
+def ad_circle(*args, **kwargs):
+    """ad_photo wrapper that crops the photo into a circle."""
+    el = ad_photo(*args, **kwargs)
+    el["shape"] = "circle"
+    return el
 
 OUT_DIR = Path(os.environ.get("AMS_EP03_OUT_DIR", str(ROOT / "projects")))
 PROJECT_NAME = "electronics_ep03_{lang}.json"
@@ -187,52 +195,46 @@ def loop_points(cx=540, cy=1180, half_w=320, half_h=320, rad=70):
 # ============================================================
 def scene_hook(t):
     dur = t["dur"]  # 6.0
+    els = []
 
-    # Layer 1: Sand photo background (full frame)
-    # Simulates 3D sand grains with slow zoom + subtle shift (2.5D parallax)
-    layer1 = ad_photo("assets/images/ep03_light_hook.png",
-                      kf={"zoom": [[0.0, 1.00], [dur, 1.15]],
-                          "focal_y": [[0.0, 0.50], [dur, 0.52]]},
-                      focal_x=0.5, focal_y=0.5, grain=0.04, vignette=0.08)
+    # Layer 1 (back): sand + chip plate — slow push-in (0-1.2s) then drift
+    els.append(ad_photo(
+        "assets/images/ep03_light_hook.png",
+        kf={"zoom": [[0.0, 1.00], [1.2, 1.10], [2.5, 1.15], [4.2, 1.06],
+                     [dur, 1.08]],
+            "focal_y": [[0.0, 0.50], [dur, 0.52]]},
+        focal_x=0.5, focal_y=0.5, grain=0.04, vignette=0.08))
 
-    # Layer 2: Wafer layer (mid-ground, slight parallax shift)
-    # In a full 3D this would be a separate pass; here we simulate with slight x-shift
-    # via focal_x animation during the push-in
-    layer2_kf = {"zoom": [[0.0, 1.00], [dur, 1.12]],
-                 "focal_x": [[0.0, 0.50], [1.2, 0.52], [dur, 0.50]],
-                 "focal_y": [[0.0, 0.50], [dur, 0.52]]}
-    layer2 = ad_photo("assets/images/ep03_light_hook.png",
-                      kf=layer2_kf,
-                      focal_x=0.5, focal_y=0.5, grain=0.035, vignette=0.07)
+    # Layer 2 (mid): chip PNG — morph/pop target (bounce landing 2.5-4.2s)
+    els.append(ad_photo(
+        "assets/images/ep01_chip.png",
+        x=280, y=700, width=520, height=520,
+        grain=0.0, vignette=0.0, exposure=1.0, contrast=1.0, saturation=1.0,
+        kf={"opacity": [[2.25, 0.0], [2.85, 1.0], [dur, 1.0]],
+            "zoom": [[2.25, 1.00], [2.85, 1.12], [3.15, 1.00],
+                     [4.2, 1.04], [dur, 1.06]],
+            "y": [[2.25, 700], [2.85, 706], [3.15, 700], [dur, 700]]}))
 
-    # Layer 3: Chip PNG (foreground, the morph target)
-    # Starts small, grows during snap zoom, then crosses to "morphed" state
-    layer3 = ad_photo("assets/images/ep03_light_hook.png",  # reuse base; in prod use chip png
-                      kf={"zoom": [[0.0, 0.80], [1.2, 1.10], [2.5, 1.20], [4.2, 1.0], [dur, 1.0]],
-                          "focal_x": [[0.0, 0.5], [1.2, 0.55], [2.5, 0.45], [4.2, 0.5], [dur, 0.5]],
-                          "focal_y": [[0.0, 0.5], [1.2, 0.48], [2.5, 0.55], [4.2, 0.5], [dur, 0.52]]},
-                      focal_x=0.5, focal_y=0.5, grain=0.03, vignette=0.05)
+    # Layer 3 (front): electron spark on the chip pin (glow/pulse 4.2-6s)
+    els.append(ad_circle(
+        "assets/images/ep03_light_electron.png",
+        x=565, y=1075, width=90, height=90,
+        grain=0.0, vignette=0.0, exposure=1.0, contrast=1.0, saturation=1.0,
+        kf={"opacity": [[4.10, 0.0], [4.45, 1.0], [dur, 1.0]],
+            "zoom": [[4.10, 1.00], [4.55, 1.30], [5.05, 1.00],
+                     [5.55, 1.30], [dur, 1.00]]}))
 
-    els = [layer1, layer2, layer3]
-
-    # Timeline text elements
-    # "SAND → CHIP → AI?" - appears and grows
-    els.append(ad_text("SAND → CHIP → AI?", x=540, y=482, size=132, colour=INK,
-                       start=0.0, kf=pop_kf(0.0, 132, 152, 132), tracking=0.0))
-
-    # "ONE TINY SWITCH" - appears chip neeche at 4.2s
-    els.append(ad_text("ONE TINY SWITCH", x=540, y=1500, size=44, colour=GOLD,
-                       start=4.2, fade=0.24, slide_y=14, tracking=1))
-
-    # Sand drift particles effect simulated via flow (subtle)
-    # Using flow from left to right to suggest sand movement
-    els.append(tf_flow([[ -200, 1500], [ -50, 1400], [ 200, 1300], [ 400, 1200]],
-                       start=0.10, color="#B8860B", count=8, speed=250, size=6,
-                       trail=0.3, wobble=5, wobble_speed=1.0, end=3.5, out=0.05))
-
-    # "Radial light burst" at 1.2s - simulated with an overlay that fades in
-    # (In a full 3D render this would be a lens flare; here we use a photo overlay)
-    # We'll add a subtle glow via the photo grade
+    # Headline (brown -> ink), placed inside top/right safe zones
+    els.append(ad_text("EP03 · ELECTRONICS + AI", x=470, y=285, size=26,
+                       colour=BLUE, start=0.0, fade=0.22, slide_y=8,
+                       tracking=5))
+    els.append(ad_text("SAND", x=470, y=380, size=168, colour=BROWN,
+                       start=0.04, kf=pop_kf(0.04, 168, 188, 168)))
+    els.append(ad_text("→ CHIP → AI?", x=470, y=520, size=104, colour=INK,
+                       start=0.18, kf=pop_kf(0.18, 104, 122, 104)))
+    els.append(ad_text("ONE TINY SWITCH", x=470, y=1300, size=44,
+                       colour=GOLD_DEEP, start=4.20,
+                       kf=pop_kf(4.20, 44, 54, 44), tracking=1))
 
     return "ad_scene", {
         "background": "#FFF6E3", "background_bottom": "#F8E7C6",
@@ -298,7 +300,7 @@ def scene_doping(t):
     ]
     # extra electron drops into the N-type panel (2.5D: simple y-anim + opacity)
     els.append(ad_circle("assets/images/ep03_light_electron.png",
-        x=287, y=905, width=210, height=210,
+        x=182, y=905, width=210, height=210,
         grain=0.0, vignette=0.0, exposure=1.0, contrast=1.0, saturation=1.0,
         kf={"opacity": [[1.50, 0.0], [1.65, 1.0]],
             "y": [[1.50, 715], [1.66, 913], [1.76, 905], [1.86, 893],
@@ -306,7 +308,7 @@ def scene_doping(t):
     ))
     # hole drops into the P-type panel
     els.append(ad_circle("assets/images/ep03_light_hole.png",
-        x=792, y=905, width=210, height=210,
+        x=687, y=905, width=210, height=210,
         grain=0.0, vignette=0.0, exposure=1.0, contrast=1.0, saturation=1.0,
         kf={"opacity": [[3.50, 0.0], [3.65, 1.0]],
             "y": [[3.50, 715], [3.66, 913], [3.76, 905], [3.86, 893],
@@ -361,8 +363,8 @@ def scene_diode(t):
         ad_text("SILICON SPECIAL", y=176, size=30, colour=TEAL, start=0.04,
                 fade=0.22, slide_y=10, tracking=6),
     ]
-    tokens = ["P", "+", "N", "="]
-    widths = {"P": 82, "+": 74, "N": 92, "=": 74}
+    tokens = ["P", "+", "N", "=", "DIODE"]
+    widths = {"P": 82, "+": 74, "N": 92, "=": 74, "DIODE": 402}
     gap = 30
     total = sum(widths[k] for k in tokens) + gap * (len(tokens) - 1)
     cursor = 540 - total / 2
@@ -370,17 +372,14 @@ def scene_diode(t):
     for tok in tokens:
         centers[tok] = round(cursor + widths[tok] / 2, 1)
         cursor += widths[tok] + gap
-    colours = {"P": PEACH, "+": INK_SOFT, "N": BLUE, "=": INK_SOFT}
-    times = {"P": 0.10, "+": 0.50, "N": 0.90, "=": 1.30}
-    for tok in ("P", "+", "N", "="):
+    colours = {"P": PEACH, "+": INK_SOFT, "N": BLUE, "=": INK_SOFT, "DIODE": TEAL}
+    times = {"P": 0.10, "+": 0.50, "N": 0.90, "=": 1.30, "DIODE": hit - 0.06}
+    overshoot = {"P": 132, "+": 132, "N": 132, "=": 132, "DIODE": 148}
+    for tok in tokens:
         ts = times[tok]
         els.append(ad_text(tok, x=centers[tok], y=300, size=116,
                            colour=colours[tok], start=ts,
-                           kf=pop_kf(ts, 116, 132, 116)))
-    els.append(ad_text("DIODE", x=centers["DIODE"] if "DIODE" in centers else 540,
-                       y=300, size=116, colour=TEAL,
-                       start=hit - 0.06,
-                       kf=pop_kf(hit - 0.06, 116, 148, 116)))
+                           kf=pop_kf(ts, 116, overshoot[tok], 116)))
     els += [
         ad_text("P = ANODE", x=258, y=1612, size=46, colour=PEACH, start=3.15,
                 fade=0.24, slide_y=14, tracking=1),
@@ -437,9 +436,9 @@ def scene_led(t):
         tf_flow(path, start=0.35, color=BLUE, count=26, speed=430, size=10,
                 trail=0.20, wobble=0, wobble_speed=0, edge_fade=0.0),
         tf_overlay("led_on", start=1.80, inside=0.26),
-        tf_text("LIGHT FROM CURRENT", y=172, size=32, colour=TEAL, tracking=5,
+        tf_text("LIGHT FROM CURRENT", y=172, size=32, color=TEAL, tracking=5,
                 start=0.08, inside=0.34, slide=10),
-        tf_text("LED = DIODE", y=282, size=126, colour=INK, start=0.14,
+        tf_text("LED = DIODE", y=282, size=126, color=INK, start=0.14,
                 inside=0.42, width=1020),
         tf_chips([("SERIES RESISTOR", GOLD_DEEP), ("LIGHT ON", TEAL)],
                  y=1650, start=1.78, stagger=0.34, size=38, max_width=940),
@@ -461,17 +460,17 @@ def scene_transistor(t):
                 start=3.10, color=BLUE, count=16, speed=250, size=12,
                 trail=0.26, wobble=0, wobble_speed=0, edge_fade=0.05, end=7.4,
                 out=0.25),
-        tf_text("MOSFET SWITCH", y=172, size=32, colour=BLUE, tracking=6,
+        tf_text("MOSFET SWITCH", y=172, size=32, color=BLUE, tracking=6,
                 start=0.08, inside=0.34, slide=10),
-        tf_text("TRANSISTOR = SWITCH", y=276, size=88, colour=INK, start=0.14,
+        tf_text("TRANSISTOR = SWITCH", y=276, size=88, color=INK, start=0.14,
                 inside=0.42),
-        tf_text("SOURCE", x=310, y=958, size=36, colour=WHITE, weight="bold",
+        tf_text("SOURCE", x=310, y=958, size=36, color=WHITE, weight="bold",
                 start=0.34, inside=0.26, tracking=2, width=260),
-        tf_text("DRAIN", x=770, y=958, size=36, colour=WHITE, weight="bold",
+        tf_text("DRAIN", x=770, y=958, size=36, color=WHITE, weight="bold",
                 start=0.46, inside=0.26, tracking=2, width=260),
-        tf_text("GATE", x=540, y=1456, size=38, colour=WHITE, weight="bold",
+        tf_text("GATE", x=540, y=1456, size=38, color=WHITE, weight="bold",
                 start=0.58, inside=0.26, tracking=2, width=260),
-        tf_text("GATE = CONTROL", y=1606, size=42, colour=BLUE, tracking=2,
+        tf_text("GATE = CONTROL", y=1606, size=42, color=BLUE, tracking=2,
                 start=2.88, inside=0.26, anim="fade"),
         tf_chips([("GATE VOLTAGE", BLUE), ("CURRENT ON", TEAL)],
                  y=1682, start=3.12, stagger=0.42, size=38, max_width=940),
@@ -534,27 +533,27 @@ def scene_next(t):
     dur = t["dur"]  # 8.0
     els = [
         tf_bg("notes"),
-        tf_text("SEMICONDUCTOR", x=335, y=712, size=42, colour=INK, start=0.50,
+        tf_text("SEMICONDUCTOR", x=335, y=712, size=42, color=INK, start=0.50,
                 inside=0.26, slide=12, width=450),
-        tf_text("control current", x=335, y=782, size=36, colour=INK_SOFT,
+        tf_text("control current", x=335, y=782, size=36, color=INK_SOFT,
                 weight="regular", start=0.64, inside=0.26, slide=12, width=450),
-        tf_text("DIODE", x=745, y=1038, size=56, colour=TEAL, start=1.30,
+        tf_text("DIODE", x=745, y=1038, size=56, color=TEAL, start=1.30,
                 inside=0.26, slide=12, width=450),
-        tf_text("one way only", x=745, y=1108, size=36, colour=INK_SOFT,
+        tf_text("one way only", x=745, y=1108, size=36, color=INK_SOFT,
                 weight="regular", start=1.44, inside=0.26, slide=12, width=450),
-        tf_text("TRANSISTOR", x=348, y=1352, size=50, colour=INK, start=2.10,
+        tf_text("TRANSISTOR", x=348, y=1352, size=50, color=INK, start=2.10,
                 inside=0.26, slide=12, width=470),
-        tf_text("switch: ON / OFF", x=348, y=1422, size=36, colour=INK_SOFT,
+        tf_text("switch: ON / OFF", x=348, y=1422, size=36, color=INK_SOFT,
                 weight="regular", start=2.24, inside=0.26, slide=12, width=470),
         tf_sprite("quizcard", 540, 1703, 928, 350, start=3.88, inside=0.28),
         tf_sprite("nexttag", 540, 224, 860, 154, start=5.94, inside=0.28),
-        tf_text("QUIZ", x=209, y=1576, size=36, colour=INK, start=3.98,
+        tf_text("QUIZ", x=209, y=1576, size=36, color=INK, start=3.98,
                 inside=0.22, slide=8, tracking=3, width=180),
         tf_text("LED ulta lagayi: ON or OFF?", x=540, y=1668, size=48,
-                colour=INK, start=4.04, inside=0.28, slide=16, width=840),
-        tf_text("COMMENT KARO →", x=540, y=1754, size=44, colour=BLUE,
+                color=INK, start=4.04, inside=0.28, slide=16, width=840),
+        tf_text("COMMENT KARO →", x=540, y=1754, size=44, color=BLUE,
                 start=4.62, inside=0.26, slide=14, tracking=1.5, width=700),
-        tf_text("NEXT: LOGIC GATES", y=224, size=62, colour=INK, start=6.06,
+        tf_text("NEXT: LOGIC GATES", y=224, size=62, color=INK, start=6.06,
                 inside=0.26, slide=14, tracking=2, width=800),
     ]
     return "text_flow", {"elements": els}
@@ -590,11 +589,8 @@ def build_lang(lang: str):
                 "English screen text / 3-language narration", ""]
     prev_out = 0
     for idx, scene_id in enumerate(SCENE_ORDER):
-        spec = SPECS.get(scene_id, {"target": SCENE_TARGETS.get(scene_id, 5.0)})
-        # Use new targets if SPECS doesn't have them yet (probe uses 59s targets)
-        if "target" not in spec:
-            spec["target"] = SCENE_TARGETS[scene_id]
-        narr = NAR[scene_id]
+        spec = {"target": SCENE_TARGETS[scene_id]}
+        narr = NARR[scene_id]
         target_frames = round(spec["target"] * FPS)
         if abs(target_frames / FPS - spec["target"]) > 1e-6:
             raise SystemExit(f"{scene_id}: target not frame-exact, target={spec['target']}")
@@ -656,7 +652,7 @@ def build_lang(lang: str):
         txt_rows.append("")
         print(f"[{lang}] {idx + 1} {scene_id:<17} slot {spec['target']:.1f}s | "
               f"voice {placed[0]['start']:.2f}-{placed[-1]['end']:.2f} "
-              f"(slack {spec['target'] - used:+.2f}s}}", flush=True)
+              f"(slack {spec['target'] - used:+.2f}s)", flush=True)
         total_frames += target_frames
         prev_out = out_frames
 
