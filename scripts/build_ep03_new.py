@@ -35,10 +35,10 @@ from ep03_audio_master import (MUSIC_NAME, SFX_NAME,  # noqa: E402
                                prepare_ep03_audio)
 from validator import validate_project  # noqa: E402
 
-# Supertonic preset voices: Meera=F1, Arjun=M1, Nisha=F4, Kabir=M5 (10th voice).
+# Supertonic preset voices: Meera=F1, Arjun=M1, Nisha=F5 (5th female), Kabir=M5 (10th voice).
 EP03_SPEAKERS = {
     **SPEAKERS,
-    "nisha": {"name": "NISHA", "role": "TECH EXPLAINER", "voice": "F4",
+    "nisha": {"name": "NISHA", "role": "TECH EXPLAINER", "voice": "F5",
               "color": "peach", "avatar": "assets/images/ep02_meera_avatar.png",
               "say_name": "Nisha"},
     "kabir": {"name": "KABIR", "role": "AI STORYTELLER", "voice": "M5",
