@@ -618,6 +618,8 @@ MAG_LINES = {
         ("arjun", "नेक्स्ट: लॉजिक गेट्स — ज़ीरो-वन से फैसला कइसे होवै!"),
     ],
 }
+MAG_BASE_SPEED = 1.20
+MAG_MAX_SPEED = 1.65
 
 
 def build_lang(lang: str):
@@ -643,19 +645,38 @@ def build_lang(lang: str):
         duration = (target_frames + out_frames) / FPS
         scene_start = total_frames / FPS
 
-        lines = []
-        if lang in ("mag", "bho"):
+        mag_lang = lang in ("mag", "bho")
+        if mag_lang:
             say_lines = MAG_LINES[scene_id]
         else:
             say_lines = [(speaker_key, {"hi": hi, "en": en, "bn": bn}[lang])
                          for speaker_key, hi, en, bn in narr["lines"]]
-        for speaker_key, say in say_lines:
-            speaker = SPEAKERS[speaker_key]
-            vk = "F" if speaker_key == "meera" else "M"
-            arr = synth(lang, say, vk, tts_holder)
-            lines.append({"speaker": speaker_key, "say": say, "pcm": arr,
-                          "dur": len(arr) / SR})
-        content = sum(l["dur"] for l in lines) + narr["gap"] * (len(lines) - 1)
+        fixed = narr["lead"] + narr["tail"] + narr["gap"] * (len(say_lines) - 1)
+        speed = MAG_BASE_SPEED
+        while True:
+            lines = []
+            for speaker_key, say in say_lines:
+                vk = "F" if speaker_key == "meera" else "M"
+                if mag_lang:
+                    arr = synth(lang, say, vk, tts_holder, speed=speed)
+                else:
+                    arr = synth(lang, say, vk, tts_holder)
+                lines.append({"speaker": speaker_key, "say": say, "pcm": arr,
+                              "dur": len(arr) / SR})
+            content = sum(l["dur"] for l in lines) + narr["gap"] * (len(lines) - 1)
+            total_used = narr["lead"] + narr["tail"] + content
+            if not mag_lang or total_used <= spec["target"] + 1e-6:
+                break
+            if speed >= MAG_MAX_SPEED:
+                raise SystemExit(
+                    f"{scene_id} [{lang}]: narration {total_used:.2f}s exceeds "
+                    f"slot {spec['target']:.2f}s even at speed={speed:.2f}")
+            avail = spec["target"] - fixed
+            new_speed = min(MAG_MAX_SPEED,
+                            max(speed + 0.04, speed * content / avail + 0.02))
+            print(f"  [{lang}] {scene_id}: {total_used:.2f}s > {spec['target']:.1f}s, "
+                  f"speed {speed:.2f} -> {new_speed:.2f}", flush=True)
+            speed = round(new_speed, 3)
         free = spec["target"] - narr["tail"] - narr["lead"] - content
         offset = max(0.0, free / 2.0)
         if scene_id == "ep03-hook":
