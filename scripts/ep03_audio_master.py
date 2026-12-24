@@ -109,7 +109,11 @@ def prepare_ep03_audio(audio_dir, base_audio_dir=None, total_duration: float = 7
         return music_out, sfx_out
 
     base_music = _read_wav(base_audio_dir / "ep03_music_bed.wav")
-    music = _fade_edges(_loop_extend(base_music, count, xfade_s=2.0))
+    # Trim the old 59s fade-in/fade-out before looping, otherwise the seam
+    # dips in volume when the faded tail crossfades into the faded intro.
+    base_music = base_music[int(0.35 * SR):len(base_music) - int(1.50 * SR)]
+    music = _fade_edges(_loop_extend(base_music, count, xfade_s=2.0),
+                        fade_in_s=0.20, fade_out_s=1.20)
     _write_wav(music_out, music)
 
     # ---- Fresh 77s SFX stem on the new cues -------------------------------
