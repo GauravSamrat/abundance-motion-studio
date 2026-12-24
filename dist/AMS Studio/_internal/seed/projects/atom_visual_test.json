@@ -1,0 +1,24 @@
+
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Electronics - Atom Visual Test",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "output": "atom_visual_test.mp4"
+  },
+  "brand": {
+    "background": "#1B1D1E",
+    "foreground": "#E8E3D8",
+    "accent": "#BDA377"
+  },
+  "scenes": [
+    {
+      "id": "atom-introduction",
+      "template": "atom_model",
+      "duration": 8,
+      "title": "INSIDE AN ATOM"
+    }
+  ]
+}

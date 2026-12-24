@@ -1,0 +1,89 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Chip to Atom | Scene 01 Draft (16:9)",
+    "width": 960,
+    "height": 540,
+    "fps": 30,
+    "output": "chip_to_atom_s01_draft.mp4"
+  },
+  "brand": {
+    "background": "#F2F6FA",
+    "foreground": "#0F172A",
+    "accent": "#087E9A"
+  },
+  "scenes": [
+    {
+      "id": "chip-to-atom-s01",
+      "template": "cinematic_s01",
+      "duration": 20.0,
+      "title": "CHIP SE ATOM TAK"
+    }
+  ],
+  "audio": {
+    "ducking": {
+      "duck_gain": 0.35,
+      "attack": 0.06,
+      "release": 0.5
+    },
+    "tracks": [
+      {
+        "role": "music",
+        "wav": "audio/ep01_nature.wav",
+        "gain": 0.05
+      },
+      {
+        "role": "narration",
+        "wav": "chip_to_atom_s01_narration.wav"
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 0.04,
+        "gain": 0.16
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 1.7,
+        "gain": 0.12
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 5.5,
+        "gain": 0.18
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 10.7,
+        "gain": 0.2
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 11.0,
+        "gain": 0.14
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 14.95,
+        "gain": 0.24
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 18.25,
+        "gain": 0.18
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 18.6,
+        "gain": 0.24
+      }
+    ]
+  }
+}

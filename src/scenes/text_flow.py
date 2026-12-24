@@ -14,6 +14,8 @@ from typing import Any, Mapping
 
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageFont
 
+import shaped_text
+
 DESIGN_W, DESIGN_H = 1080, 1920
 
 _FONT_CANDIDATES = {
@@ -312,6 +314,28 @@ def _draw_text_element(image: Image.Image, element: Mapping[str, Any],
         return
     start = float(element.get("start", 0))
     anim = element.get("anim", "fade")
+    raw_text = str(element.get("text", ""))
+    if shaped_text.contains_bengali(raw_text):
+        logical = float(element.get("size", 64))
+        size_px = max(6.0, logical * scale)
+        align = element.get("align", "center")
+        lh = float(element.get("line_height", 1.24))
+        x = ox + float(element.get("x", DESIGN_W / 2)) * scale
+        y = oy + float(element.get("y", DESIGN_H / 2)) * scale
+        rgb = _color(element.get("color", "text"), palette)
+        appear = _opacity_start(element, t)
+        if appear <= 0.002:
+            return
+        offset = (1.0 - appear) * float(element.get("slide", 24)) * scale
+        offset_x = 0.0
+        if anim == "slide":
+            offset_x = (1.0 - appear) * float(element.get("slide_x", 80)) * scale
+        shaped_text.composite(
+            image, raw_text, size_px, logical, rgb,
+            "bold" if element.get("weight", "bold") == "bold" else "regular",
+            align, lh, x, y + offset, alpha * appear, extra_x=offset_x,
+        )
+        return
     size = max(6, round(float(element.get("size", 64)) * scale))
     tracking = float(element.get("tracking", 0)) * scale
     bold = element.get("weight", "bold") == "bold"
@@ -488,6 +512,11 @@ def _draw_chips_element(image: Image.Image, element: Mapping[str, Any],
     y = oy + float(element.get("y", DESIGN_H / 2)) * scale
     default_color = element.get("color", "blue")
     fade = float(element.get("out", 0.25))
+    # optional light-theme pill fill (defaults keep the original dark pill)
+    fill_raw = element.get("fill")
+    chip_fill = _color(fill_raw, palette) if fill_raw else (14, 19, 26)
+    chip_fill_alpha = float(element.get("fill_alpha", 210 if not fill_raw else 235))
+    chip_outline_alpha = 170 if not fill_raw else 205
 
     items = []
     for item in element.get("items", []):
@@ -533,8 +562,8 @@ def _draw_chips_element(image: Image.Image, element: Mapping[str, Any],
                 )
                 draw.rounded_rectangle(
                     box, radius=min(height / 2, 22 * scale),
-                    fill=(14, 19, 26, round(210 * alpha)),
-                    outline=(*fill_rgb, round(170 * alpha)),
+                    fill=(*chip_fill, round(chip_fill_alpha * alpha)),
+                    outline=(*fill_rgb, round(chip_outline_alpha * alpha)),
                     width=max(1, round(2.2 * scale)),
                 )
                 text_alpha = round(255 * alpha)

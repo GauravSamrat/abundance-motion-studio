@@ -1,0 +1,241 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "AMS Ad Scene Demo | The Salon Edit",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "output": "ad_scene_demo.mp4"
+  },
+  "brand": {
+    "background": "#141110",
+    "foreground": "#F5EEDD",
+    "accent": "#D6A84E"
+  },
+  "scenes": [
+    {
+      "id": "hero",
+      "template": "ad_scene",
+      "duration": 4.0,
+      "background": "#241A16",
+      "background_bottom": "#0F0C0B",
+      "seed": 11,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/placeholder_salon.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.05,
+          "focal_x": 0.52,
+          "focal_y": 0.46,
+          "keyframes": {
+            "zoom": [[0.0, 1.05], [4.0, 1.16]],
+            "focal_y": [[0.0, 0.44], [4.0, 0.52]]
+          },
+          "grade": {
+            "exposure": 1.04,
+            "contrast": 1.08,
+            "saturation": 0.92,
+            "temperature": 0.16
+          },
+          "grain": 0.32,
+          "vignette": 0.5,
+          "scrims": [
+            {"colour": "#140F0D", "strength": 0.84, "direction": "bottom", "fade": 0.62},
+            {"colour": "#140F0D", "strength": 0.56, "direction": "top", "fade": 0.34}
+          ]
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_sample_01",
+          "pose": "present",
+          "expression": "smile",
+          "x": 570,
+          "y": 1770,
+          "scale": 1.0,
+          "rotation": 0.0,
+          "start": 0.15,
+          "keyframes": {
+            "x": [[0.15, 650], [1.0, 570]],
+            "opacity": [[0.15, 0], [0.8, 1]]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "ABUNDANCE MOTION STUDIO  \u00b7  SPEC SERIES",
+          "x": 88,
+          "y": 250,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "keyframes": {"opacity": [[0.0, 0], [0.7, 1]]}
+        },
+        {
+          "kind": "text",
+          "text": "Glow,\nunhurried.",
+          "x": 84,
+          "y": 352,
+          "size": 132,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1.02,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 780,
+          "start": 0.2,
+          "keyframes": {
+            "y": [[0.2, 402], [0.95, 352]],
+            "opacity": [[0.2, 0], [0.9, 1]]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "A calm ritual for skin and hair.",
+          "x": 88,
+          "y": 742,
+          "size": 40,
+          "family": "sans",
+          "weight": "regular",
+          "colour": "#EAD9C2",
+          "align": "left",
+          "start": 0.6,
+          "keyframes": {
+            "y": [[0.6, 774], [1.3, 742]],
+            "opacity": [[0.6, 0], [1.3, 1]]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Chapter 01 \u2014 The Salon Edit",
+          "x": 88,
+          "y": 1852,
+          "size": 26,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 4,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "keyframes": {"opacity": [[0.8, 0], [1.5, 0.85]]}
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "template": "ad_scene",
+      "duration": 4.0,
+      "background": "#1A1310",
+      "background_bottom": "#0E0B0A",
+      "seed": 23,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/placeholder_salon.png",
+          "x": 84,
+          "y": 120,
+          "width": 912,
+          "height": 980,
+          "radius": 456,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.48,
+          "keyframes": {
+            "zoom": [[0.0, 1.04], [4.0, 1.14]],
+            "y": [[0.0, 162], [0.7, 120]],
+            "opacity": [[0.0, 0], [0.5, 1]]
+          },
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.06,
+            "saturation": 0.95,
+            "temperature": 0.12
+          },
+          "grain": 0.28,
+          "vignette": 0.42,
+          "scrims": [
+            {"colour": "#140F0D", "strength": 0.68, "direction": "bottom", "fade": 0.5}
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "THE SALON EDIT  \u00b7  01",
+          "x": 88,
+          "y": 1152,
+          "size": 26,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 8,
+          "colour": "#D6A84E",
+          "align": "left",
+          "keyframes": {"opacity": [[0.4, 0], [1.0, 1]]}
+        },
+        {
+          "kind": "text",
+          "text": "Book the\nritual.",
+          "x": 84,
+          "y": 1200,
+          "size": 108,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1.0,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 560,
+          "start": 0.5,
+          "keyframes": {
+            "y": [[0.5, 1242], [1.15, 1200]],
+            "opacity": [[0.5, 0], [1.1, 1]]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Hair, skin and calm \u2014 unhurried, every time.",
+          "x": 88,
+          "y": 1470,
+          "size": 36,
+          "family": "sans",
+          "weight": "regular",
+          "leading": 1.25,
+          "colour": "#EAD9C2",
+          "align": "left",
+          "max_width": 440,
+          "start": 0.8,
+          "keyframes": {"opacity": [[0.8, 0], [1.5, 1]]}
+        },
+        {
+          "kind": "text",
+          "text": "Concept preview \u00b7 placeholder art",
+          "x": 88,
+          "y": 1806,
+          "size": 23,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 1.5,
+          "colour": "#B9A58E",
+          "align": "left",
+          "keyframes": {"opacity": [[1.0, 0], [1.7, 1]]}
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_sample_01",
+          "pose": "wave",
+          "expression": "delight",
+          "x": 712,
+          "y": 1940,
+          "scale": 1.04,
+          "rotation": 0.0,
+          "start": 0.9,
+          "keyframes": {
+            "x": [[0.9, 782], [1.7, 712]],
+            "opacity": [[0.9, 0], [1.6, 1]]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "ams.identity/1",
+  "character_id": "chr_sample_01",
+  "summary": "Stylised editorial cutout: espresso bob, terracotta blouse, gold hoops.",
+  "traits": {
+    "skin_tone": "#E2AA84",
+    "hair_colour": "#2C2222",
+    "hair_style": "espresso bob with side-swept fringe",
+    "eye_colour": "#241E1C",
+    "build": "editorial, long neck, slim shoulders"
+  },
+  "palette": {
+    "skin": "#E2AA84",
+    "skin_shade": "#CC926E",
+    "hair": "#2C2222",
+    "top": "#C46244",
+    "top_shade": "#A64E36",
+    "gold": "#D6A84E",
+    "lip": "#AA4A44",
+    "ink": "#241E1C",
+    "ivory": "#F5EEDD"
+  },
+  "proportions": {
+    "head_height_units": 224,
+    "shoulder_width_units": 236,
+    "upper_arm_units": 212,
+    "forearm_units": 180
+  },
+  "invariants": [
+    "hair colour and cut",
+    "skin tone",
+    "terracotta blouse",
+    "gold hoop earrings",
+    "facial proportions"
+  ]
+}

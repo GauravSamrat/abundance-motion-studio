@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "id": "electronics-ep01",
+  "series": {
+    "id": "electronics",
+    "number": 1
+  },
+  "project": "projects/electronics_ep01.json",
+  "report": "output/electronics_ep01_final/electronics_ep01.report.json",
+  "video": "output/electronics_ep01_final/electronics_ep01.mp4",
+  "cover": "assets/youtube/ep01_shorts_cover.jpg",
+  "captions": {
+    "hi": "assets/youtube/ep01_shorts_hi.srt"
+  },
+  "youtube_metadata": "docs/youtube/ep01_metadata.json",
+  "upload_kit": "docs/youtube/ep01_upload_kit.md",
+  "publish": {
+    "date": "2026-12-24",
+    "youtube_url": "",
+    "include_video": true
+  },
+  "site": {
+    "order": 1,
+    "series": [
+      "Electronics & AI",
+      "इलेक्ट्रॉनिक्स और AI",
+      "ইলেকট্রনিক্স ও AI"
+    ],
+    "title": [
+      "How Does Electricity Reach Your Mobile? From Chip to Atom",
+      "मोबाइल में बिजली कैसे आती है? चिप से परमाणु तक",
+      "মোবাইলে বিদ্যুৎ কীভাবে আসে? চিপ থেকে পরমাণু পর্যন্ত"
+    ],
+    "summary": [
+      "Inside your phone is a tiny chip, and inside that chip are millions of electronic components that control the flow of electricity. But what is electricity? Let's look inside an atom.",
+      "आपके मोबाइल के अंदर एक छोटी सी चिप है, और उस चिप के अंदर करोड़ों electronic components जो बिजली के flow को control करते हैं। लेकिन बिजली है क्या? चलो, atom के अंदर झांकते हैं।",
+      "আপনার মোবাইলের ভেতরে একটি ছোট্ট চিপ, আর সেই চিপের ভেতরে কোটি কোটি ইলেকট্রনিক কম্পোনেন্ট যা বিদ্যুতের প্রবাহ নিয়ন্ত্রণ করে। কিন্তু বিদ্যুৎ আসলে কী? চলুন, পরমাণুর ভেতরে উঁকি দিই।"
+    ],
+    "paragraphs": [
+      [
+        "In the first episode of Electronics & AI, we start with the phone in your hand and zoom in scene by scene: the chip, the components, the atom, the nucleus and the electrons moving around it.",
+        "By the end, you will know why electrons do not follow a fixed path around the nucleus, and you will get a teaser for the next episode: how these electrons become electric current."
+      ],
+      [
+        "Electronics & AI के पहले एपिसोड में हम आपके हाथ के मोबाइल से शुरू करके एक-एक scene में अंदर जाते हैं: चिप, components, atom, nucleus और उसके चारों ओर घूमते electrons।",
+        "आखिर तक आप जान जाएँगे कि electrons nucleus के चारों ओर कोई fixed रास्ता क्यों नहीं लेते, और अगले एपिसोड की एक झलक भी मिलेगी: यही electrons electric current कैसे बनते हैं।"
+      ],
+      [
+        "Electronics & AI-এর প্রথম এপিসোডে আমরা আপনার হাতের মোবাইল থেকে শুরু করে এক এক দৃশ্যে ভেতরে যাই: চিপ, কম্পোনেন্ট, পরমাণু, নিউক্লিয়াস এবং তার চারপাশে ঘোরা ইলেকট্রন।",
+        "শেষে আপনি বুঝবেন কেন ইলেকট্রনগুলো নিউক্লিয়াসের চারপাশে নির্দিষ্ট কোনো পথে চলে না, আর পরের এপিসোডের এক ঝলকও পাবেন: এই ইলেকট্রনগুলোই কীভাবে বৈদ্যুতিক প্রবাহ হয়ে ওঠে।"
+      ]
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": [
+          "How does electricity reach my mobile?",
+          "मोबाइल में बिजली कैसे आती है?",
+          "মোবাইলে বিদ্যুৎ কীভাবে আসে?"
+        ]
+      },
+      {
+        "at": "0:13",
+        "title": [
+          "Inside the chip: how the flow of electricity is controlled",
+          "चिप के अंदर: बिजली का flow कैसे control होता है",
+          "চিপের ভেতরে: বিদ্যুতের প্রবাহ কীভাবে নিয়ন্ত্রিত হয়"
+        ]
+      },
+      {
+        "at": "0:24",
+        "title": [
+          "Inside the atom: everything is made of atoms",
+          "atom के अंदर: हर चीज़ atoms से बनी है",
+          "পরমাণুর ভেতরে: সবকিছুই পরমাণু দিয়ে তৈরি"
+        ]
+      },
+      {
+        "at": "0:46",
+        "title": [
+          "Electrons: around the nucleus, with no fixed path",
+          "electrons: nucleus के आस-पास, कोई fixed रास्ता नहीं",
+          "ইলেকট্রন: নিউক্লিয়াসের চারপাশে, নির্দিষ্ট কোনো পথ নেই"
+        ]
+      }
+    ],
+    "key_points": [
+      [
+        "What the chip inside your phone actually does",
+        "How electronic components control the flow of electricity",
+        "What is inside an atom — protons, neutrons and electrons",
+        "The nucleus, electrons and their structure",
+        "A first look at electric current"
+      ],
+      [
+        "आपके फोन के अंदर चिप असल में क्या करती है",
+        "electronic components बिजली के flow को कैसे control करते हैं",
+        "atom के अंदर क्या है — proton, neutron और electron",
+        "nucleus, electrons और उनकी बनावट",
+        "electric current पर पहली नज़र"
+      ],
+      [
+        "আপনার ফোনের ভেতরের চিপ আসলে কী করে",
+        "ইলেকট্রনিক কম্পোনেন্ট কীভাবে বিদ্যুতের প্রবাহ নিয়ন্ত্রণ করে",
+        "পরমাণুর ভেতরে কী থাকে — প্রোটন, নিউট্রন ও ইলেকট্রন",
+        "নিউক্লিয়াস, ইলেকট্রন ও তাদের গঠন",
+        "বৈদ্যুতিক প্রবাহের প্রথম ঝলক"
+      ]
+    ],
+    "credits": [
+      {
+        "label": ["Production", "निर्माण", "নির্মাণ"],
+        "value": ["Abundance India Studio", "Abundance India Studio", "Abundance India Studio"]
+      },
+      {
+        "label": ["Narration", "नैरेशन", "বর্ণনা"],
+        "value": [
+          "Hinglish synthetic narrator with Hindi subtitles",
+          "हिंग्लिश synthetic narrator और हिंदी सबटाइटल",
+          "হিংলিশ সিন্থেটিক ন্যারেটর ও হিন্দি সাবটাইটেল"
+        ]
+      },
+      {
+        "label": ["Visuals", "विज़ुअल", "ভিজ্যুয়াল"],
+        "value": [
+          "100% procedural code animation — no AI-generated images",
+          "100% procedural code animation — कोई AI-generated image नहीं",
+          "১০০% প্রোসিডিউরাল কোড অ্যানিমেশন — কোনো AI-নির্মিত ছবি নেই"
+        ]
+      },
+      {
+        "label": ["Note", "नोट", "নোট"],
+        "value": [
+          "The atom is a simplified conceptual model and is not to scale.",
+          "atom एक simplified conceptual model है और actual scale पर नहीं है।",
+          "পরমাণু একটি সরলীকৃত ধারণামূলক মডেল, বাস্তব মাপে নয়।"
+        ]
+      }
+    ]
+  },
+  "promo": {
+    "pinned_comment": "Aapko sabse interesting kya laga — Chip, Atom ya Electron? ⚡ Agli episode: Electric Current kaise banta hai? Comment karo!",
+    "youtube_community": "Naya Short live hai ⚡ \"Mobile mein bijli kaise aati hai?\" — 58 second me chip se atom tak. Dekho aur batao kaunsa part best laga!",
+    "captions": {
+      "instagram": "Mobile ke andar bijli kaise aati hai? ⚡ 58 second me chip se atom tak ka safar — bina complicated physics ke. Dekho aur batao kaunsa part sabse zyada interesting laga! Link bio me hai. 👇\n\n#Electronics #ScienceInHindi #AI #Shorts",
+      "facebook": "Ghar ke mobile ke andar karodon electronic components hain jo bijli ke flow ko control karte hain. Lekin bijli hai kya? Is 58-second animated short me chip se atom tak ka safar dekhiye — simple Hinglish me.\n\n#Electronics #ScienceInHindi #AI #Shorts",
+      "linkedin": "Naya short live hai: \"Mobile mein bijli kaise aati hai?\" — 58 seconds me mobile chip se atom, nucleus aur electrons tak. Ye Electronics & AI series ka pehla episode hai, jisme science ko simple Hinglish animation se samjhaya gaya hai.\n\nStudents, teachers aur curious learners ke feedback ka swagat hai.\n\n#Electronics #ScienceInHindi #STEM #Hinglish #AI",
+      "x": "Mobile mein bijli kaise aati hai? ⚡ 58 second me chip se atom tak — naya short live hai. #Electronics #ScienceInHindi #AI",
+      "whatsapp": "⚡ Naya short live hai: \"Mobile mein bijli kaise aati hai?\" — 58 second me chip se atom tak, simple Hinglish me. Dekho aur apna favourite part comment karo!",
+      "telegram": "⚡ Naya short: Mobile mein bijli kaise aati hai? Chip se Atom tak — 58 second ka simple Hinglish explainer. Dekho aur share karo!"
+    }
+  }
+}

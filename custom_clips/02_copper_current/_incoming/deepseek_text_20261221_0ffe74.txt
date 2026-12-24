@@ -1,0 +1,24 @@
+copper-current-clip/
+├── config.yaml
+├── requirements.txt
+├── README.md
+├── render.py                  # 主入口：编排全部阶段
+├── src/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── timeline.py            # 确定性时间线与帧时间戳
+│   ├── visuals.py             # Pillow + NumPy 逐帧渲染
+│   ├── tts_adapter.py         # TTS 抽象 + Supertonic 实现
+│   ├── subtitles.py           # SRT / timing.json / transcript
+│   └── audio_mixer.py         # 旁白 + 音效分轨 + ducking + FFmpeg 封装
+├── assets/
+│   ├── sfx/                   # 可选：自行生成的音效 WAV
+│   └── music/                 # 可选：自行生成的氛围音乐 WAV
+└── output/
+    ├── frames/                # 缓存帧（可关闭）
+    ├── narration.wav
+    ├── final.mp4
+    ├── still.png
+    ├── subtitles.srt
+    ├── transcript.txt
+    └── timing.json

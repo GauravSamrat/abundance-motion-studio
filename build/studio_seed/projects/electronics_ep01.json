@@ -1,0 +1,851 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Electronics Ep 01 | Mobile Mein Bijli",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "output": "electronics_ep01.mp4"
+  },
+  "brand": {
+    "background": "#0B1220",
+    "foreground": "#F5EEDD",
+    "accent": "#FFC857"
+  },
+  "scenes": [
+    {
+      "id": "ep01-hook",
+      "template": "text_flow",
+      "duration": 6.87,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_phone.png",
+          "width": 360,
+          "x": 540,
+          "y": 500,
+          "start": 0.25,
+          "in": 0.8,
+          "bob": 10,
+          "bob_speed": 0.8,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.62
+        },
+        {
+          "kind": "text",
+          "text": "EPISODE 1  ·  ELECTRONICS",
+          "size": 28,
+          "y": 50,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.6,
+          "tracking": 3.2,
+          "x": 250
+        },
+        {
+          "kind": "text",
+          "text": "MOBILE MEIN",
+          "size": 88,
+          "y": 1040,
+          "anim": "words",
+          "start": 0.15,
+          "stagger": 0.12
+        },
+        {
+          "kind": "text",
+          "text": "BIJLI?",
+          "size": 132,
+          "y": 1150,
+          "color": "gold",
+          "anim": "typewriter",
+          "start": 0.75,
+          "duration": 1
+        },
+        {
+          "kind": "rule",
+          "y": 1360,
+          "width": 220,
+          "start": 0.8,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "items": [
+            "AI",
+            "BOOKS",
+            "POORI DUNIYA"
+          ],
+          "size": 36,
+          "y": 1465,
+          "start": 2.35,
+          "stagger": 0.95
+        },
+        {
+          "kind": "text",
+          "text": "LEKIN YE CHALTA KAISE HAI?",
+          "size": 44,
+          "y": 1570,
+          "anim": "slide",
+          "start": 4.75,
+          "in": 0.5
+        }
+      ],
+      "fx": "drift",
+      "fx_seed": 11
+    },
+    {
+      "id": "ep01-chip",
+      "template": "text_flow",
+      "duration": 5.89,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_chip.png",
+          "width": 520,
+          "x": 540,
+          "y": 560,
+          "start": 0.6,
+          "in": 0.8,
+          "bob": 6,
+          "bob_speed": 1,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.58
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_resistor.png",
+          "width": 180,
+          "x": 270,
+          "y": 1620,
+          "start": 3.45,
+          "in": 0.55,
+          "bob": 4,
+          "bob_speed": 0.9,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.45
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_capacitor.png",
+          "width": 180,
+          "x": 540,
+          "y": 1620,
+          "start": 3.7,
+          "in": 0.55,
+          "bob": 4,
+          "bob_speed": 0.9,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.45
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_diode.png",
+          "width": 180,
+          "x": 810,
+          "y": 1620,
+          "start": 3.95,
+          "in": 0.55,
+          "bob": 4,
+          "bob_speed": 0.9,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.45
+        },
+        {
+          "kind": "text",
+          "text": "ISKE ANDAR",
+          "size": 30,
+          "y": 170,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "EK CHHOTI SI",
+          "size": 54,
+          "y": 880,
+          "anim": "words",
+          "start": 0.15,
+          "stagger": 0.1
+        },
+        {
+          "kind": "text",
+          "text": "CHIP",
+          "size": 168,
+          "y": 960,
+          "color": "gold",
+          "tracking": 8,
+          "anim": "typewriter",
+          "start": 0.95,
+          "duration": 0.7
+        },
+        {
+          "kind": "rule",
+          "y": 1220,
+          "width": 220,
+          "start": 1.1,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "KARODON",
+          "size": 86,
+          "y": 1280,
+          "color": "blue",
+          "anim": "words",
+          "start": 2.75,
+          "stagger": 0.12
+        },
+        {
+          "kind": "text",
+          "text": "electronic components",
+          "size": 50,
+          "y": 1410,
+          "anim": "slide",
+          "start": 3.15,
+          "in": 0.45
+        }
+      ],
+      "fx": "scan",
+      "fx_seed": 22
+    },
+    {
+      "id": "ep01-control",
+      "template": "text_flow",
+      "duration": 6.8,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_circuit.png",
+          "width": 560,
+          "x": 540,
+          "y": 500,
+          "start": 0.15,
+          "in": 0.75,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.55
+        },
+        {
+          "kind": "text",
+          "text": "CHIP KE ANDAR",
+          "size": 30,
+          "y": 840,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "BIJLI KA FLOW",
+          "size": 84,
+          "y": 895,
+          "anim": "typewriter",
+          "start": 0.15,
+          "duration": 1.1
+        },
+        {
+          "kind": "text",
+          "text": "CONTROL KARTA HAI",
+          "size": 46,
+          "y": 1020,
+          "anim": "words",
+          "start": 1.2,
+          "stagger": 0.12
+        },
+        {
+          "kind": "rule",
+          "y": 1125,
+          "width": 200,
+          "start": 1.5,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "size": 46,
+          "y": 1270,
+          "start": 2.65,
+          "stagger": 1.35,
+          "items": [
+            {
+              "text": "CALCULATE",
+              "color": "blue"
+            },
+            {
+              "text": "STORE",
+              "color": "gold"
+            },
+            {
+              "text": "EXECUTE",
+              "color": "blue"
+            }
+          ]
+        }
+      ],
+      "fx": "pulse",
+      "fx_seed": 33
+    },
+    {
+      "id": "ep01-atom-tease",
+      "template": "text_flow",
+      "duration": 4.43,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_atom_gateway.png",
+          "width": 480,
+          "x": 540,
+          "y": 425,
+          "start": 0.15,
+          "in": 0.75,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.58
+        },
+        {
+          "kind": "text",
+          "text": "EPISODE 1  ·  ATOM",
+          "size": 30,
+          "y": 700,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "LEKIN BIJLI",
+          "size": 84,
+          "y": 755,
+          "anim": "typewriter",
+          "start": 0.08,
+          "duration": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "KYA HAI?",
+          "size": 120,
+          "y": 870,
+          "color": "gold",
+          "anim": "typewriter",
+          "start": 0.65,
+          "duration": 0.75
+        },
+        {
+          "kind": "rule",
+          "y": 1060,
+          "width": 220,
+          "start": 0.9,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "ATOM",
+          "size": 150,
+          "y": 1110,
+          "color": "blue",
+          "tracking": 10,
+          "anim": "slide",
+          "start": 2.05,
+          "in": 0.55,
+          "slide_x": 60
+        },
+        {
+          "kind": "text",
+          "text": "ke andar jhaankte hain",
+          "size": 44,
+          "y": 1320,
+          "anim": "words",
+          "start": 2.55,
+          "stagger": 0.12
+        }
+      ],
+      "fx": "warp",
+      "fx_seed": 44
+    },
+    {
+      "id": "ep01-atoms-everywhere",
+      "template": "text_flow",
+      "duration": 6.8,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_atoms_everywhere.png",
+          "width": 600,
+          "x": 540,
+          "y": 455,
+          "start": 0.15,
+          "in": 0.75,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.55
+        },
+        {
+          "kind": "text",
+          "text": "ATOMS",
+          "size": 30,
+          "y": 795,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "HAR CHEEZ",
+          "size": 78,
+          "y": 850,
+          "anim": "words",
+          "start": 0.1,
+          "stagger": 0.12
+        },
+        {
+          "kind": "text",
+          "text": "ATOMS SE BANI HAI",
+          "size": 62,
+          "y": 970,
+          "color": "gold",
+          "anim": "words",
+          "start": 0.65,
+          "stagger": 0.22
+        },
+        {
+          "kind": "rule",
+          "y": 1120,
+          "width": 220,
+          "start": 0.8,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "size": 40,
+          "y": 1270,
+          "start": 2.35,
+          "stagger": 0.88,
+          "max_width": 920,
+          "items": [
+            {
+              "text": "PAANI",
+              "color": "blue"
+            },
+            {
+              "text": "HAWA",
+              "color": "blue"
+            },
+            {
+              "text": "HAMARA SHARIR",
+              "color": "blue"
+            },
+            {
+              "text": "SILICON CHIP",
+              "color": "gold"
+            }
+          ]
+        }
+      ],
+      "fx": "tunnel",
+      "fx_seed": 55
+    },
+    {
+      "id": "ep01-atom",
+      "template": "atom_visual",
+      "duration": 9.65,
+      "title": "ATOM",
+      "element": "CARBON",
+      "kicker": "ATOM KE ANDAR",
+      "protons": 6,
+      "neutrons": 6,
+      "electrons": 6,
+      "seed": 12,
+      "cloud_points": 5000,
+      "dust_particles": 100,
+      "show_labels": true,
+      "disclaimer": "SIMPLIFIED CONCEPTUAL MODEL  ·  NOT TO SCALE",
+      "brand": {
+        "blue": "#55B9F5",
+        "proton": "#E0725A",
+        "neutron": "#A3ABB4"
+      }
+    },
+    {
+      "id": "ep01-nucleus",
+      "template": "text_flow",
+      "duration": 5.06,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_nucleus.png",
+          "width": 480,
+          "x": 540,
+          "y": 445,
+          "start": 0.15,
+          "in": 0.75,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.58
+        },
+        {
+          "kind": "text",
+          "text": "ATOM KE CENTER MEIN",
+          "size": 30,
+          "y": 735,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "NUCLEUS",
+          "size": 140,
+          "y": 790,
+          "color": "gold",
+          "tracking": 8,
+          "anim": "typewriter",
+          "start": 0.35,
+          "duration": 0.9
+        },
+        {
+          "kind": "rule",
+          "y": 1020,
+          "width": 220,
+          "start": 0.6,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "size": 46,
+          "y": 1140,
+          "start": 2.35,
+          "stagger": 0.45,
+          "gap": 20,
+          "items": [
+            {
+              "text": "PROTON (+)",
+              "color": "proton"
+            },
+            {
+              "text": "NEUTRON (0)",
+              "color": "neutron"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "PROTONS + NEUTRONS",
+          "size": 44,
+          "y": 1290,
+          "anim": "fade",
+          "start": 2.9,
+          "in": 0.5,
+          "tracking": 2
+        }
+      ],
+      "fx": "pulse",
+      "fx_seed": 77
+    },
+    {
+      "id": "ep01-electrons",
+      "template": "text_flow",
+      "duration": 5.68,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_electrons.png",
+          "width": 540,
+          "x": 540,
+          "y": 450,
+          "start": 0.15,
+          "in": 0.75,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.58
+        },
+        {
+          "kind": "text",
+          "text": "ELECTRONS",
+          "size": 30,
+          "y": 765,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "NUCLEUS KE",
+          "size": 74,
+          "y": 820,
+          "anim": "words",
+          "start": 0.15,
+          "stagger": 0.12
+        },
+        {
+          "kind": "text",
+          "text": "AAS-PAAS",
+          "size": 112,
+          "y": 925,
+          "color": "gold",
+          "tracking": 4,
+          "anim": "typewriter",
+          "start": 0.7,
+          "duration": 0.85
+        },
+        {
+          "kind": "rule",
+          "y": 1120,
+          "width": 220,
+          "start": 0.95,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "LEKIN...",
+          "size": 42,
+          "y": 1170,
+          "anim": "fade",
+          "start": 3.05,
+          "in": 0.35,
+          "tracking": 2
+        },
+        {
+          "kind": "text",
+          "text": "NO FIXED PATH",
+          "size": 76,
+          "y": 1235,
+          "color": "blue",
+          "anim": "slide",
+          "start": 3.35,
+          "in": 0.5,
+          "slide_x": 60
+        },
+        {
+          "kind": "text",
+          "text": "koi fixed raasta nahi",
+          "size": 38,
+          "y": 1370,
+          "anim": "fade",
+          "start": 3.9,
+          "in": 0.4
+        }
+      ],
+      "fx": "warp",
+      "fx_seed": 88
+    },
+    {
+      "id": "ep01-outro",
+      "template": "text_flow",
+      "duration": 6.82,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_current_tease.png",
+          "width": 660,
+          "x": 540,
+          "y": 410,
+          "start": 0.15,
+          "in": 0.75,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "NEXT TIME  ·  EPISODE 2",
+          "size": 30,
+          "y": 660,
+          "color": "gold",
+          "anim": "fade",
+          "start": 0.05,
+          "in": 0.5,
+          "tracking": 3
+        },
+        {
+          "kind": "text",
+          "text": "YAHI ELECTRONS",
+          "size": 72,
+          "y": 715,
+          "anim": "words",
+          "start": 0.15,
+          "stagger": 0.16
+        },
+        {
+          "kind": "text",
+          "text": "ELECTRIC",
+          "size": 106,
+          "y": 830,
+          "color": "gold",
+          "tracking": 4,
+          "anim": "typewriter",
+          "start": 1.15,
+          "duration": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "CURRENT",
+          "size": 106,
+          "y": 960,
+          "color": "gold",
+          "tracking": 4,
+          "anim": "typewriter",
+          "start": 1.75,
+          "duration": 0.8
+        },
+        {
+          "kind": "rule",
+          "y": 1150,
+          "width": 220,
+          "start": 1.8,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "KAISE BANATE HAIN?",
+          "size": 48,
+          "y": 1200,
+          "anim": "words",
+          "start": 2.75,
+          "stagger": 0.14
+        },
+        {
+          "kind": "text",
+          "text": "Voltage aur Current ka khel",
+          "size": 38,
+          "y": 1320,
+          "color": "blue",
+          "anim": "fade",
+          "start": 4.6,
+          "in": 0.5
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_battery.png",
+          "width": 220,
+          "x": 360,
+          "y": 1590,
+          "start": 4.8,
+          "in": 0.6,
+          "bob": 4,
+          "bob_speed": 0.9,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.45
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_resistor.png",
+          "width": 200,
+          "x": 720,
+          "y": 1590,
+          "start": 5,
+          "in": 0.6,
+          "bob": 4,
+          "bob_speed": 1.05,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.45
+        }
+      ],
+      "fx": "tunnel",
+      "fx_seed": 99
+    }
+  ],
+  "audio": {
+    "ducking": {
+      "duck_gain": 0.35,
+      "attack": 0.06,
+      "release": 0.5
+    },
+    "tracks": [
+      {
+        "role": "music",
+        "wav": "audio/ep01_nature.wav",
+        "gain": 0.05
+      },
+      {
+        "role": "narration",
+        "wav": "electronics_ep01_narration.wav"
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 6.45,
+        "gain": 0.1
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 12.35,
+        "gain": 0.25
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 19.15,
+        "gain": 0.1
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 30.79,
+        "gain": 0.2
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 40,
+        "gain": 0.45
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 45.05,
+        "gain": 0.45
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 50.7,
+        "gain": 0.45
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 51.18,
+        "gain": 0.4
+      }
+    ]
+  }
+}

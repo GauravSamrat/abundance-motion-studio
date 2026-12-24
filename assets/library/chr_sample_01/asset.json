@@ -1,0 +1,36 @@
+{
+  "schema": "ams.asset/1",
+  "id": "chr_sample_01",
+  "type": "character",
+  "version": "1.0.0",
+  "name": "Sample Character 01",
+  "tags": [
+    "character",
+    "stylised",
+    "editorial",
+    "cutout",
+    "placeholder"
+  ],
+  "asset_class": "rigged_2d_cutout",
+  "provenance": {
+    "origin": "procedural",
+    "generator": "scripts/make_sample_character.py",
+    "model": null,
+    "prompt": null,
+    "seed": null,
+    "source": null,
+    "created": "2026-12-23"
+  },
+  "licence": {
+    "name": "AMS Original (internal placeholder)",
+    "commercial_use": true,
+    "attribution_required": false,
+    "notes": "Drawn procedurally inside AMS; no third-party assets."
+  },
+  "files": {
+    "identity": "identity.json",
+    "rig": "rig.json",
+    "poses": "poses.json",
+    "layers": "layers"
+  }
+}

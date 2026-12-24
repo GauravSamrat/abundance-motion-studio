@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<!-- DO NOT EDIT — generated from academy/content/ -->
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light, Colour &amp; Vision — AMS Academy Science Bridge</title>
+<meta name="description" content="Light, trichromatic vision, sRGB vs linear light, luminance aur contrast — formulas, worked example, AMS connection aur cited sources.">
+<link rel="canonical" href="https://abundanceindiastudio.web.app/academy/science/light-colour-vision">
+<meta property="og:site_name" content="AMS Academy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Light, Colour &amp; Vision — AMS Academy Science Bridge">
+<meta property="og:description" content="Light, trichromatic vision, sRGB vs linear light, luminance aur contrast — formulas, worked example, AMS connection aur cited sources.">
+<meta property="og:url" content="https://abundanceindiastudio.web.app/academy/science/light-colour-vision">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Light, Colour &amp; Vision — AMS Academy Science Bridge">
+<meta name="twitter:description" content="Light, trichromatic vision, sRGB vs linear light, luminance aur contrast — formulas, worked example, AMS connection aur cited sources.">
+<meta name="theme-color" content="#141110">
+<style>
+:root{color-scheme:dark;--bg:#141110;--bg2:#1b1613;--panel:#211b17;--line:#3b2f25;--ink:#f5eedd;--sub:#ead9c2;--muted:#b9a58e;--gold:#d6a84e;--gold2:#f0cd8a;--focus:#ffd98a;--radius:14px;--max:76rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 88% -8%,#2b2017 0,transparent 62%),var(--bg);color:var(--ink);font:16px/1.66 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+a{color:var(--gold2);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{color:#fff3d6}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--gold);color:#1a1208;padding:.6rem 1rem;border-radius:8px;font-weight:700}
+.skip-link:focus{top:1rem}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(20,17,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand-mark{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(145deg,var(--gold),#8e6424);color:#1a1208;font-family:Georgia,serif;font-size:1.15rem}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.site-nav{display:flex;flex-wrap:wrap;gap:.2rem .4rem;margin-left:auto}
+.site-nav a{color:var(--sub);text-decoration:none;padding:.4rem .65rem;border-radius:999px;font-size:.93rem}
+.site-nav a:hover{background:#2a221c;color:#fff}
+.site-nav a[aria-current="page"]{background:#31261c;color:var(--gold2);font-weight:600}
+main{display:block;padding:1.5rem 0 3rem}
+.crumbs{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0}
+.crumbs li+li::before{content:"›";margin-right:.35rem;color:#8d7a66}
+.crumbs a{color:var(--sub)}
+.kicker{color:var(--gold);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 .35rem}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.22;color:var(--ink);margin:2rem 0 .65rem;text-wrap:balance}
+h1{font-size:clamp(1.75rem,5vw,2.7rem);margin-top:.2rem}
+h2{font-size:clamp(1.32rem,3.4vw,1.75rem);padding-top:.4rem;border-top:1px solid var(--line)}
+h3{font-size:1.16rem;color:var(--gold2)}
+h4{font-size:1.02rem;color:var(--sub)}
+p{margin:.65rem 0}
+.lead{font-size:1.1rem;color:var(--sub);max-width:62ch}
+.muted{color:var(--muted)}
+.hero{padding:2rem 0 1rem}
+.hero .lead{font-size:1.15rem}
+.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0 0;padding:0;list-style:none}
+.pill{display:inline-flex;align-items:center;gap:.3rem;background:#2a211b;border:1px solid var(--line);color:var(--sub);border-radius:999px;padding:.22rem .7rem;font-size:.82rem;line-height:1.5}
+.pill.gold{border-color:#6f5427;color:var(--gold2)}
+.grid{display:grid;grid-template-columns:1fr;gap:1rem;margin:1rem 0 2rem}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;gap:.45rem;background:linear-gradient(180deg,var(--panel),#1a1512);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem}
+.card h3{margin:.1rem 0 0;font-size:1.14rem}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--gold2);text-decoration:underline}
+.card p{margin:.15rem 0;color:var(--sub)}
+.card .more{margin-top:auto;padding-top:.5rem;font-weight:600}
+.card .meta{color:var(--muted);font-size:.82rem}
+.doc{max-width:82ch}
+.doc>.pills{margin-top:0}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:3px solid var(--gold);background:#1d1713;border-radius:0 10px 10px 0;color:var(--sub)}
+blockquote p{margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.9em;background:#2c231c;color:#f7e8cf;padding:.1em .36em;border-radius:5px;overflow-wrap:anywhere}
+pre{background:#0f0d0c;border:1px solid var(--line);border-radius:12px;padding:1rem;overflow-x:auto;line-height:1.55}
+pre code{background:none;padding:0;font-size:.86rem;white-space:pre;overflow-wrap:normal}
+.table-wrap{overflow-x:auto;margin:1rem 0;border:1px solid var(--line);border-radius:12px;background:#191411}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid #2e251e}
+th{background:#241c16;color:var(--gold2);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td code{white-space:nowrap}
+ol,ul{padding-left:1.35rem}
+li{margin:.3rem 0}
+li.task{list-style:none;margin-left:-1.3rem}
+li.task label{display:flex;gap:.55rem;align-items:flex-start}
+li.task input{margin-top:.32rem;accent-color:var(--gold)}
+.related,.downloads{margin-top:2.2rem;padding:1rem 1.1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.related h2,.downloads h2{margin:0 0 .5rem;border:0;padding:0;font-size:1.2rem}
+.link-list{list-style:none;padding:0;margin:.3rem 0;display:grid;gap:.35rem}
+.link-list li{display:flex;flex-wrap:wrap;gap:.4rem .7rem;align-items:baseline}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid #5b4626;border-radius:5px;padding:.05rem .4rem;white-space:nowrap}
+.source-note{margin-top:1.4rem;color:var(--muted);font-size:.82rem}
+.section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem;margin-top:2.4rem;border-top:1px solid var(--line)}
+.section-head h2{border:0;margin:0;padding-top:.8rem}
+.section-head .count{color:var(--muted);font-size:.86rem}
+.term,.prop{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:.9rem 0;scroll-margin-top:6rem}
+.term h2,.term h3,.prop h3,.prop h4{margin:0 0 .3rem;border:0;padding:0}
+.prop dl{display:grid;grid-template-columns:1fr;gap:.3rem .9rem;margin:.6rem 0 0}
+@media(min-width:640px){.prop dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prop dl>div{background:#211a15;border-radius:8px;padding:.4rem .6rem}
+.prop dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.prop dd{margin:0;color:var(--sub);font-size:.9rem;overflow-wrap:anywhere}
+.letter-nav{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0;padding:0;list-style:none}
+.letter-nav a{display:inline-block;min-width:2rem;text-align:center;padding:.25rem .45rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#1d1713}
+.legend{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;margin:1rem 0}
+.legend summary{cursor:pointer;color:var(--gold2);font-weight:600}
+.search-box{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:1rem 0;padding:1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.search-box label{display:block;font-weight:600;margin-bottom:.25rem}
+.search-box input{flex:1 1 18rem;min-width:0;background:#0f0d0c;color:var(--ink);border:1px solid #4a3b2c;border-radius:10px;padding:.7rem .85rem;font:inherit}
+.btn{background:var(--gold);color:#1a1208;border:0;border-radius:10px;padding:.7rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+.results{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.7rem}
+.results li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.results h3{margin:0 0 .2rem;font-size:1.05rem}
+.snippet{color:var(--sub);font-size:.92rem;margin:.25rem 0 0}
+.hit{background:#4a3a18;color:#fff3d6;padding:0 .12em;border-radius:3px}
+.site-footer{border-top:1px solid var(--line);background:#100d0c;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
+.site-footer p{margin:.3rem 0}
+.fine{font-size:.8rem}
+.offline-nav{display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin-left:auto}
+.offline-nav a{color:var(--sub);text-decoration:none;padding:.35rem .6rem;border-radius:999px;font-size:.9rem}
+.offline-nav a:hover{background:#2a221c}
+.offline-section{padding-top:.5rem}
+.page{margin:0 0 2.5rem;padding:0 0 1rem;border-bottom:1px solid var(--line);scroll-margin-top:5rem}
+.page:last-of-type{border-bottom:0}
+.page-links{font-size:.86rem;margin-top:1rem}
+.to-top{font-size:.82rem}
+.page-nav{background:#1a1512;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.page-nav h2{margin:0 0 .4rem;border:0;padding:0;font-size:1.15rem}
+.page-nav ol,.page-nav ul{columns:1;margin:.2rem 0}
+@media(min-width:760px){.page-nav ul.cols{columns:2}}
+.home-hero h1{font-size:clamp(2.2rem,7vw,3.4rem)}
+.stat-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+@media(min-width:680px){.stat-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat-strip li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.stat-strip strong{display:block;font-size:1.35rem;color:var(--gold2);font-family:Georgia,serif}
+.stat-strip span{font-size:.82rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{.site-header,.site-footer,.skip-link,.page-links{display:none}body{background:#fff;color:#000}a{color:#000}}
+</style>
+<script type="application/ld+json" data-jsonld="0">{"@context":"https://schema.org","@type":"LearningResource","name":"Light, Colour & Vision: Pixels se Screen tak","description":"Light, trichromatic vision, sRGB vs linear light, luminance aur contrast — formulas, worked example, AMS connection aur cited sources.","url":"https://abundanceindiastudio.web.app/academy/science/light-colour-vision","inLanguage":"hi-IN","educationalLevel":"beginner","timeRequired":"PT15M","dateModified":"2026-12-23","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Abundance India Studio","url":"https://abundanceindiastudio.web.app"},"learningResourceType":"Science bridge"}</script>
+<script type="application/ld+json" data-jsonld="1">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Academy","item":"https://abundanceindiastudio.web.app/academy"},{"@type":"ListItem","position":2,"name":"Light, Colour & Vision: Pixels se Screen tak","item":"https://abundanceindiastudio.web.app/academy/science/light-colour-vision"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Seedha content par jao</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/academy"><span class="brand-mark" aria-hidden="true">A</span><span><strong>AMS Academy</strong><small>Abundance India Studio</small></span></a>
+<nav class="site-nav" aria-label="Academy"><a href="/academy">Home</a><a href="/academy/glossary">Glossary</a><a href="/academy/json-reference">JSON reference</a><a href="/academy/search">Search</a><a href="/academy/library">Library</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="doc" data-type="science">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/academy">Academy</a></li><li>Science bridge</li><li aria-current="page">Light, Colour &amp; Vision: Pixels se Screen tak</li></ol></nav>
+<h1 id="light-colour-and-vision-pixels-se-screen-tak">Light, Colour &amp; Vision: Pixels se Screen tak</h1>
+<blockquote><p><strong>Status:</strong> ✅ ready · <strong>Level:</strong> Beginner · <strong>Type:</strong> Science bridge · <strong>Reviewed:</strong> 2026-12-23<br>
+<strong>Time:</strong> ~15 min · <strong>Evidence:</strong> mixed (<code>established</code> + <code>standard</code> + implementation notes)<br>
+<strong>Linked lesson:</strong> <a href="/academy/lessons/coordinates-and-motion">1.1 Coordinates &amp; Motion</a> ·<br>
+<strong>Project:</strong> <a href="/academy/projects/character-walk">Character Walk</a></p></blockquote>
+<h2 id="overview">Overview</h2>
+<p>Screen par jo "colour" dikhta hai wo teen alag-alag cheezon ka result hai: (1) light ki physical wavelength/energy, (2) aankh aur brain ka colour perception, aur (3) display ka RGB electronics. AMS mein hum <code>#D6A84E</code> jaisi hex values, <code>grade</code>, <code>scrims</code> aur text contrast use karte hain — inka science samajhne se decisions aise nahi hote ki "number badha diya", balki reason ke saath hote hain.</p>
+<h2 id="science">Science</h2>
+<h3 id="1-light-aur-visible-spectrum">1. Light aur visible spectrum</h3>
+<ul>
+<li><strong>Light</strong> electromagnetic radiation hai — oscillating electric aur magnetic fields jo space mein travel karte hain. Visible light is spectrum ka chhota hissa hai: commonly <strong>~380–750 nm</strong> wavelength (exact boundaries intensity aur individual par depend karte hain).</li>
+<li>Different wavelengths different cone responses excite karte hain; lekin <strong>colour light ka akela property nahi hai</strong> — wo light, object reflectance, aankh aur brain ke interaction se banta hai. Isliye "colour = sirf wavelength" ek simplification hai.</li>
+</ul>
+<h3 id="2-human-colour-vision-trichromatic-opponent">2. Human colour vision (trichromatic + opponent)</h3>
+<ul>
+<li><strong>Retina</strong> mein do main photoreceptor types hain: <strong>rods</strong> (low light, brightness, colour nahi) aur <strong>cones</strong> (bright light, colour).</li>
+<li>Humans <strong>trichromatic</strong> hain — teen cone types: <strong>S</strong> (short, peak ~420–440 nm), <strong>M</strong> (medium, ~530–540 nm), <strong>L</strong> (long, ~560–570 nm). Inhe loosely "blue, green, red" cones kehte hain, par peaks ko exact primary colours mat samjho.</li>
+<li>Cone signals brain mein <strong>opponent channels</strong> (red–green, blue–yellow, light–dark) mein compare hote hain. Isliye colour vision ka modern description <strong>two-stage</strong>: trichromatic receptors + opponent processing.</li>
+<li><strong>Magenta</strong> ka koi single wavelength nahi hota — ye red aur blue ka combination hai jo brain "purple" jaisa interpret karta hai. Ye dikhata hai ki colour perception constructive hai.</li>
+<li><strong>Caveat:</strong> colour perception individual (colour vision deficiency, age), lighting aur display par vary karta hai. RGB values "universal human colour" nahi hain.</li>
+</ul>
+<h3 id="3-additive-rgb-screens">3. Additive RGB (screens)</h3>
+<ul>
+<li>Displays ke pixels mein <strong>R, G, B subpixels</strong> hote hain jo light add karte hain — isliye <strong>additive</strong> mixing:</li>
+</ul>
+<pre tabindex="0"><code class="language-text">R + G = yellow      G + B = cyan      R + B = magenta      R + G + B = white (display ke primaries par)</code></pre>
+<ul>
+<li>Paint/pigment mixing <strong>subtractive</strong> hoti hai (cyan/magenta/yellow) — RGB ko paint mixing se compare mat karo.</li>
+<li>AMS <code>#RRGGBB</code> mein har channel 8-bit hai (<code>0..255</code>): <code>256³ = 16,777,216</code> combinations. sRGB gamut human colour vision ka subset hai; kuch saturated colours screen par reproduce nahi ho sakte.</li>
+</ul>
+<h3 id="4-srgb-encoded-values-linear-light">4. sRGB: encoded values ≠ linear light</h3>
+<p>8-bit sRGB values <strong>nonlinear</strong> hain (approx gamma 2.2). Exact sRGB decode (IEC 61966-2-1):</p>
+<pre tabindex="0"><code class="language-text">c = v / 255
+c_lin = c / 12.92                         if c ≤ 0.04045
+      = ((c + 0.055) / 1.055) ^ 2.4       otherwise</code></pre>
+<ul>
+<li><strong>Kyun?</strong> Dark tones mein human eye zyada sensitive hai; nonlinear encoding 8-bit codes ko perceptual lightness ke hisaab se baantti hai, isliye banding kam hoti hai.</li>
+<li>Iska matlab: <code>v = 128</code> (mid-grey) linear light mein <strong>21.59%</strong> hai, 50% nahi. Do sRGB colours ko physically add/multiply karna ho to pehle linearize karna padta hai.</li>
+</ul>
+<h3 id="5-luminance-luma-aur-contrast">5. Luminance, luma aur contrast</h3>
+<ul>
+<li><strong>Relative luminance</strong> (linear light, WCAG 2.2 / BT.709 coefficients):</li>
+</ul>
+<pre tabindex="0"><code class="language-text">Y = 0.2126·R_lin + 0.7152·G_lin + 0.0722·B_lin          # 0..1</code></pre>
+<ul>
+<li><strong>Contrast ratio</strong> (WCAG):</li>
+</ul>
+<pre tabindex="0"><code class="language-text">ratio = (Y_lighter + 0.05) / (Y_darker + 0.05)          # 1:1 se 21:1</code></pre>
+<ul>
+<li>WCAG 2.2 <strong>AA</strong>: normal text ≥ <strong>4.5:1</strong>, large text (≥ 18 pt regular / 14 pt bold, approx 24 px / 18.66 px CSS) ≥ <strong>3:1</strong>. <strong>AAA</strong>: 7:1 / 4.5:1.</li>
+<li><strong>Luma ≠ luminance:</strong> video luma (<code>Y'</code>) gamma-encoded R'G'B' par defined hota hai. Pillow ka 8-bit <code>L</code> mode ITU-R 601-2 luma use karta hai: <code>L = 0.299·R + 0.587·G + 0.114·B</code> (yahan R,G,B 0..255 encoded values hain). Isliye luma aur linear-light luminance ke numbers alag aate hain.</li>
+<li>WCAG contrast ek <strong>specified accessibility metric</strong> hai — ye readability ka useful proxy hai, par poori human perception (font, size, glare, colour deficiency) ko cover nahi karta.</li>
+</ul>
+<h2 id="worked-example">Worked example</h2>
+<p><strong>Example 1 — Antique gold <code>#D6A84E</code> = (214, 168, 78):</strong></p>
+<pre tabindex="0"><code class="language-text">R: c = 214/255 = 0.8392 → c_lin = ((0.8392+0.055)/1.055)^2.4 = 0.6724
+G: c = 168/255 = 0.6588 → c_lin = 0.3916
+B: c =  78/255 = 0.3059 → c_lin = 0.0762
+Y = 0.2126×0.6724 + 0.7152×0.3916 + 0.0722×0.0762 = 0.4285</code></pre>
+<p><strong>Example 2 — contrast vs espresso <code>#141110</code> = (20, 17, 16), Y = 0.0059:</strong></p>
+<pre tabindex="0"><code class="language-text">Ivory  #F5EEDD : Y = 0.8578 → (0.8578 + 0.05)/(0.0059 + 0.05) = 16.25:1   ✓ AAA
+Gold   #D6A84E : Y = 0.4285 → (0.4285 + 0.05)/(0.0059 + 0.05) =  8.56:1   ✓ AAA
+Subcopy #EAD9C2: Y = 0.7101 → 13.61:1                                      ✓ AAA
+Muted  #B9A58E : Y = 0.3918 →  7.91:1                                      ✓ AAA
+Grey   (128,128,128): Y = 0.2159 → 4.76:1                                  ✓ AA (normal text)</code></pre>
+<p><strong>Example 3 — mid-grey 128:</strong> <code>c = 128/255 = 0.5020</code> → <code>c_lin = ((0.5020+0.055)/1.055)^2.4 = 0.2159</code> → linear light mein <strong>21.6%</strong>, 50% nahi. Isliye "128 = half brightness" galat intuition hai.</p>
+<p><strong>Pilot project ka background:</strong> gradient top <code>#1B1411</code> se bottom <code>#0D0B0A</code> hai (brand espresso se thoda alag). Ivory ka contrast top par <strong>15.72:1</strong>, bottom par <strong>16.98:1</strong>; gold ka top par <strong>8.29:1</strong>, bottom par <strong>8.95:1</strong> — dono WCAG AA/AAA se upar. Photo par text rakhte waqt actual pixels par check karo, kyunki photo bright ho sakti hai.</p>
+<h2 id="ams-connection">AMS connection</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">AMS jagah</th>
+<th scope="col">Kya karta hai</th>
+<th scope="col">Science connection</th>
+</tr></thead><tbody>
+<tr>
+<td><code>brand.background/foreground/accent</code></td>
+<td>Hex palette (<code>#141110</code>, <code>#F5EEDD</code>, <code>#D6A84E</code>)</td>
+<td>8-bit sRGB values; contrast calculation ka base</td>
+</tr>
+<tr>
+<td><code>ad_scene._rgb</code></td>
+<td><code>ImageColor.getrgb</code> se hex → <code>(R, G, B)</code></td>
+<td>sRGB code values, linear light nahi</td>
+</tr>
+<tr>
+<td><code>ad_scene._grade</code></td>
+<td>Per-channel LUT: <code>exposure × gain</code>, contrast around <code>0.5</code>, temperature gains <code>(1+0.12T, 1+0.02T, 1−0.14T)</code>, phir Pillow <code>Color.enhance(saturation)</code></td>
+<td>Aesthetic grading <strong>sRGB values par direct</strong>; physically linear-light exposure nahi</td>
+</tr>
+<tr>
+<td><code>ad_scene._background</code></td>
+<td>Top→bottom gradient</td>
+<td>Har row ka sRGB linear ramp</td>
+</tr>
+<tr>
+<td><code>ad_scene._draw_photo</code></td>
+<td>Grade + grain + vignette + scrims + mask</td>
+<td>Text readability ke liye contrast badhana</td>
+</tr>
+<tr>
+<td><code>photo.grade.temperature</code></td>
+<td><code>+</code> warm (R↑, B↓), <code>−</code> cool (R↓, B↑)</td>
+<td>Colour-temperature <em>look</em>; calibrated Kelvin white balance nahi</td>
+</tr>
+<tr>
+<td><code>photo.grade.saturation</code></td>
+<td><code>0</code> = grey (luma), <code>1</code> = original, <code>&gt;1</code> = vibrant</td>
+<td>Pillow luma blend; BT.601 luma weights</td>
+</tr>
+<tr>
+<td><code>encoder.py</code> (<code>yuv420p</code>)</td>
+<td>RGB → YUV 4:2:0, H.264</td>
+<td>Chroma subsampling se colour thoda shift ho sakta hai; preview PNG vs MP4 mein subtle farq</td>
+</tr>
+</tbody></table></div>
+<p><strong>Aesthetic vs physical:</strong> AMS ka grade fast aur predictable hai, par physically exact light simulation ke liye pehle sRGB → linear convert karna padega (aur phir linear operations, phir encode). Aaj AMS aisa nahi karta — ye note samajhne ke liye hai, current behaviour ka description nahi.</p>
+<h2 id="evidence">Evidence</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Claim</th>
+<th scope="col">Level</th>
+<th scope="col">Note</th>
+</tr></thead><tbody>
+<tr>
+<td>Light electromagnetic radiation hai; visible range approx 380–750 nm</td>
+<td><code>established</code></td>
+<td>Boundaries intensity/individual par depend karte hain</td>
+</tr>
+<tr>
+<td>Retina mein rods (low light) aur cones (colour) hote hain; three cone types S/M/L</td>
+<td><code>established</code></td>
+<td>Peaks approximate; CVRL fundamentals</td>
+</tr>
+<tr>
+<td>Colour vision mein trichromatic receptors + opponent processing dono contribute karte hain</td>
+<td><code>established</code> / <code>model</code></td>
+<td>Modern two-stage account; individual variation</td>
+</tr>
+<tr>
+<td>Displays additive RGB subpixels se colour banate hain</td>
+<td><code>established</code> / <code>standard</code></td>
+<td>Primaries display par depend karte hain</td>
+</tr>
+<tr>
+<td>sRGB transfer function piecewise hai (approx gamma 2.2)</td>
+<td><code>standard</code></td>
+<td>IEC 61966-2-1</td>
+</tr>
+<tr>
+<td>Relative luminance coefficients 0.2126 / 0.7152 / 0.0722</td>
+<td><code>standard</code></td>
+<td>ITU-R BT.709 / WCAG 2.2</td>
+</tr>
+<tr>
+<td>Pillow 8-bit <code>L</code> luma weights 0.299 / 0.587 / 0.114</td>
+<td><code>standard</code> (BT.601) + implementation</td>
+<td>Pillow <code>ImageEnhance.Color</code> isi luma se blend karta hai</td>
+</tr>
+<tr>
+<td>WCAG AA contrast 4.5:1 normal, 3:1 large</td>
+<td><code>standard</code></td>
+<td>WCAG 2.2</td>
+</tr>
+<tr>
+<td>AMS <code>temperature</code> warm/cool gains</td>
+<td>implementation / aesthetic</td>
+<td>Physical Kelvin colour temperature nahi</td>
+</tr>
+<tr>
+<td>Magenta ka single wavelength nahi hota</td>
+<td><code>established</code></td>
+<td>Line of purples / non-spectral colour</td>
+</tr>
+</tbody></table></div>
+<h2 id="experiment">Experiment</h2>
+<p><strong>PowerShell</strong> (Python stdlib only; kuch modify nahi hota):</p>
+<pre tabindex="0"><code class="language-powershell">Set-Location "C:\abundance india\abundance-motion-studio"
+$py = "custom_clips\02_copper_current\.venv\Scripts\python.exe"
+@'
+def srgb_to_linear(v):
+    c = v / 255.0
+    return c / 12.92 if c &lt;= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+
+def luminance(rgb):
+    r, g, b = (srgb_to_linear(v) for v in rgb)
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+def contrast(a, b):
+    la, lb = sorted((luminance(a), luminance(b)), reverse=True)
+    return (la + 0.05) / (lb + 0.05)
+
+palette = {
+    "espresso": (20, 17, 16), "ivory": (245, 238, 221),
+    "gold": (214, 168, 78), "subcopy": (234, 217, 194),
+    "muted": (185, 165, 142), "grey128": (128, 128, 128),
+}
+for name, rgb in palette.items():
+    lin = tuple(round(srgb_to_linear(v), 4) for v in rgb)
+    print(f"{name:8} linear={lin} Y={luminance(rgb):.4f}")
+for name in ("ivory", "gold", "subcopy", "muted", "grey128"):
+    print(f"{name:8} contrast vs espresso = {contrast(palette[name], palette['espresso']):.2f}:1")
+print("sRGB 128 -&gt; linear", round(srgb_to_linear(128), 4))
+print("Pillow luma of gold:", round(0.299*214 + 0.587*168 + 0.114*78, 2))
+'@ | &amp; $py -</code></pre>
+<p><strong>Expected output (verified 23 Dec 2026):</strong></p>
+<pre tabindex="0"><code class="language-text">espresso linear=(0.007, 0.0056, 0.0052) Y=0.0059
+ivory    linear=(0.9131, 0.855, 0.7231) Y=0.8578
+gold     linear=(0.6724, 0.3916, 0.0762) Y=0.4285
+subcopy  linear=(0.8228, 0.6939, 0.5395) Y=0.7101
+muted    linear=(0.4851, 0.3763, 0.2705) Y=0.3918
+grey128  linear=(0.2159, 0.2159, 0.2159) Y=0.2159
+ivory    contrast vs espresso = 16.25:1
+gold     contrast vs espresso = 8.56:1
+subcopy  contrast vs espresso = 13.61:1
+muted    contrast vs espresso = 7.91:1
+grey128  contrast vs espresso = 4.76:1
+sRGB 128 -&gt; linear 0.2159
+Pillow luma of gold: 171.49</code></pre>
+<p><strong>Kyun aisa aaya:</strong></p>
+<ul>
+<li>Har channel pehle sRGB decode se linear light mein gaya; <code>Y</code> BT.709 weights se nikla.</li>
+<li>Contrast ratio mein <code>+0.05</code> flare/offset term hai (WCAG definition), isliye max 21:1 hota hai.</li>
+<li><code>grey128</code> ka linear 0.2159 dikhata hai ki 8-bit midpoint linear midpoint nahi hai.</li>
+<li>Gold ka Pillow luma <code>171.49</code> BT.601 weights se aaya — linear-light luminance <code>Y = 0.4285</code> se alag number hai (dono ka matlab alag hai).</li>
+<li><strong>Try:</strong> apna favourite hex daalo aur contrast check karo; 4.5:1 se neeche ho to text colour/background ya scrim badlo.</li>
+</ul>
+<h2 id="creation-project">Creation project</h2>
+<p><a href="/academy/projects/character-walk">Character Walk Across Frame</a> mein ivory title, gold kicker, subcopy aur muted footer dark gradient par hain — upar ke ratios (15.72–16.98:1 ivory, 8.29–8.95:1 gold) batate hain kyun ye readable hain. Aap text colour badal kar khud contrast check kar sakte ho; photo par text rakhte waqt <code>scrims</code> se background dark karke ratio badhao.</p>
+<p>Related path: <a href="/academy/paths/foundations-01">First Pixels</a>.</p>
+<h2 id="sources">Sources</h2>
+<ol>
+<li>IEC — <em>IEC 61966-2-1:1999 Multimedia systems and equipment — Colour measurement and management — Part 2-1: Colour management — Default RGB colour space — sRGB</em> (1999, amended 2003). <a class="external" href="https://webstore.iec.ch/en/publication/6168" target="_blank" rel="noopener noreferrer">https://webstore.iec.ch/en/publication/6168</a> (accessed 2026-12-23).</li>
+<li>ITU — <em>Recommendation ITU-R BT.709-6: Parameter values for the HDTV standard for the production and international exchange of programmes</em> (2015). <a class="external" href="https://www.itu.int/rec/R-REC-BT.709/en" target="_blank" rel="noopener noreferrer">https://www.itu.int/rec/R-REC-BT.709/en</a> (accessed 2026-12-23).</li>
+<li>W3C — <em>Web Content Accessibility Guidelines (WCAG) 2.2</em> (2023), "Relative luminance" and "Contrast ratio" definitions. <a class="external" href="https://www.w3.org/TR/WCAG22/#dfn-relative-luminance" target="_blank" rel="noopener noreferrer">https://www.w3.org/TR/WCAG22/#dfn-relative-luminance</a> (accessed 2026-12-23).</li>
+<li>Colour &amp; Vision Research Laboratory (CVRL), University College London — <em>Cone fundamentals and colour vision data</em>. <a class="external" href="https://www.cvrl.org/" target="_blank" rel="noopener noreferrer">https://www.cvrl.org/</a> (accessed 2026-12-23).</li>
+<li>OpenStax — <em>Anatomy and Physiology 2e</em>, "14.1 Sensory Perception" (2022). <a class="external" href="https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception" target="_blank" rel="noopener noreferrer">https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception</a> (accessed 2026-12-23).</li>
+<li>Pillow documentation — <em>ImageEnhance</em> and <code>Image.convert</code> (<code>L</code> mode luma). <a class="external" href="https://pillow.readthedocs.io/en/stable/reference/ImageEnhance.html" target="_blank" rel="noopener noreferrer">https://pillow.readthedocs.io/en/stable/reference/ImageEnhance.html</a> (accessed 2026-12-23).</li>
+</ol>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Galti</th>
+<th scope="col">Kya hota hai</th>
+<th scope="col">Fix</th>
+</tr></thead><tbody>
+<tr>
+<td>sRGB 128 ko 50% linear light samajhna</td>
+<td>Exposure math galat</td>
+<td>Pehle sRGB decode karo: 128 → 0.2159 linear</td>
+</tr>
+<tr>
+<td><code>temperature</code> ko Kelvin white balance samajhna</td>
+<td>Look tool ko physical calibration samajhna</td>
+<td>AMS temperature aesthetic gains hai; exact white balance ke liye linear pipeline chahiye</td>
+</tr>
+<tr>
+<td>Contrast sirf brand background par check karna</td>
+<td>Photo/gradient par text kam readable ho sakta hai</td>
+<td>Actual rendered background pixels par contrast check karo; scrim use karo</td>
+</tr>
+<tr>
+<td>RGB aur CMYK/paint mixing mix karna</td>
+<td>Colours galat predict hote hain</td>
+<td>Screen additive RGB; print subtractive CMYK</td>
+</tr>
+<tr>
+<td>Hex mein <code>#</code> bhool jaana</td>
+<td>AMS fallback colour use kar sakta hai</td>
+<td><code>"#D6A84E"</code> likho</td>
+</tr>
+<tr>
+<td>WCAG ratio ko "kitna sundar dikhega" ka score samajhna</td>
+<td>Readability aur aesthetics confuse</td>
+<td>Ratio accessibility threshold hai; font/size/mood alag decisions hain</td>
+</tr>
+</tbody></table></div>
+<section class="related" aria-labelledby="related-title"><h2 id="related-title">Related</h2>
+<h3>Lessons</h3><ul class="link-list">
+<li><span class="tag">Lesson</span> <a href="/academy/lessons/coordinates-and-motion">Coordinates &amp; Motion: X, Y aur Pehla Move</a> <span class="muted">· 20 min</span></li>
+</ul>
+<h3>Projects</h3><ul class="link-list">
+<li><span class="tag">Project</span> <a href="/academy/projects/character-walk">Character Walk Across Frame — Creation Project</a> <span class="muted">· 20 min</span></li>
+</ul>
+</section>
+<p class="source-note">Generated from <code>academy/content/science/light-colour-vision.md</code> · Updated 2026-12-23 · <a href="/academy/science/light-colour-vision/index.md">Markdown mirror</a></p>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>AMS Academy</strong> — Abundance India Studio · Understand the science. Master the tools. Create anything.</p>
+<p class="fine">Generated from <code>academy/</code> by <code>scripts/academy_build.py</code> — generated pages ko manually edit mat karo.</p>
+
+</div></footer>
+</body>
+</html>

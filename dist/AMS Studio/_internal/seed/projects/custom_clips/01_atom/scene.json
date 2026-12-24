@@ -1,0 +1,23 @@
+{
+  "scene": {
+    "duration": 10.0,
+    "seed": 12,
+    "title": "INSIDE AN ATOM",
+    "element": "CARBON-12",
+    "protons": 6,
+    "neutrons": 6,
+    "electrons": 6,
+    "cloud_points": 5200,
+    "dust_particles": 110,
+    "show_labels": true,
+    "transparent_background": false
+  },
+  "brand": {
+    "background": "#1B1D1E",
+    "text": "#E8E3D8",
+    "gold": "#BDA377",
+    "blue": "#55B9F5",
+    "proton": "#E0725A",
+    "neutron": "#A3ABB4"
+  }
+}

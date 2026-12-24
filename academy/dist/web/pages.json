@@ -1,0 +1,131 @@
+[
+  {
+    "id": "path-foundations-01",
+    "slug": "foundations-01",
+    "type": "path",
+    "title": "First Pixels — Beginner Learning Path",
+    "level": "beginner",
+    "track": "paths",
+    "status": "partial",
+    "minutes": 120,
+    "url": "/academy/paths/foundations-01",
+    "seo_title": "First Pixels — Beginner Path | AMS Academy",
+    "seo_description": "Zero se shuru karo: pixels, coordinates, Studio mein character movement, rigging aur science base.",
+    "prereqs": [],
+    "downloads": [],
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "1.1",
+    "slug": "coordinates-and-motion",
+    "type": "lesson",
+    "title": "Coordinates & Motion: X, Y aur Pehla Move",
+    "level": "beginner",
+    "track": "01-digital-foundations",
+    "status": "ready",
+    "minutes": 20,
+    "url": "/academy/lessons/coordinates-and-motion",
+    "seo_title": "Coordinates & Motion — AMS Academy",
+    "seo_description": "X/Y coordinates, design canvas aur keyframes se character ko move karna seekho — formula, experiment aur real AMS project ke saath.",
+    "prereqs": [],
+    "downloads": [],
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "2.2",
+    "slug": "rigging-poses",
+    "type": "lesson",
+    "title": "Rigging: Pivots, Poses & Expressions",
+    "level": "intermediate",
+    "track": "02-2d-graphics-rigging",
+    "status": "ready",
+    "minutes": 25,
+    "url": "/academy/lessons/rigging-poses",
+    "seo_title": "Rigging: Pivots, Poses & Expressions — AMS Academy",
+    "seo_description": "Cutout character rig, pivots, parent chain, poses aur expressions — real chr_sample_01 data aur experiment ke saath.",
+    "prereqs": [
+      "1.1"
+    ],
+    "downloads": [],
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "tut-move-a-character-in-studio",
+    "slug": "move-a-character-in-studio",
+    "type": "tutorial",
+    "title": "Move a Character in Studio: X = 100 se 500 tak",
+    "level": "beginner",
+    "track": "01-digital-foundations",
+    "status": "ready",
+    "minutes": 15,
+    "url": "/academy/tutorials/move-a-character-in-studio",
+    "seo_title": "Move a Character in Studio — AMS Academy Tutorial",
+    "seo_description": "AMS Studio mein character ko x = 100 se 500 tak keyframes se move karna — step-by-step, JSON properties aur video plan ke saath.",
+    "prereqs": [
+      "1.1"
+    ],
+    "downloads": [
+      "/academy/downloads/examples/character-walk.json"
+    ],
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "tut-pose-a-cutout-character",
+    "slug": "pose-a-cutout-character",
+    "type": "tutorial",
+    "title": "Pose a Cutout Character: Present, Wave & Expressions",
+    "level": "intermediate",
+    "track": "02-2d-graphics-rigging",
+    "status": "ready",
+    "minutes": 15,
+    "url": "/academy/tutorials/pose-a-cutout-character",
+    "seo_title": "Pose a Cutout Character in Studio — AMS Academy Tutorial",
+    "seo_description": "AMS Studio mein chr_sample_01 ki pose aur expression badalna — neutral, present, wave, smile aur delight; video plan ke saath.",
+    "prereqs": [
+      "2.2"
+    ],
+    "downloads": [
+      "/academy/downloads/examples/character-walk.json"
+    ],
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "project-character-walk",
+    "slug": "character-walk",
+    "type": "project",
+    "title": "Character Walk Across Frame — Creation Project",
+    "level": "beginner",
+    "track": "01-digital-foundations",
+    "status": "ready",
+    "minutes": 20,
+    "url": "/academy/projects/character-walk",
+    "seo_title": "Character Walk Across Frame — AMS Academy Project",
+    "seo_description": "4-second vertical AMS project: chr_sample_01 ko x = 100 se 500 tak keyframes se move karo, validate karo aur render karo.",
+    "prereqs": [
+      "1.1",
+      "2.2"
+    ],
+    "downloads": [
+      "/academy/downloads/examples/character-walk.json"
+    ],
+    "updated": "2026-12-23"
+  },
+  {
+    "id": "science-light-colour-vision",
+    "slug": "light-colour-vision",
+    "type": "science",
+    "title": "Light, Colour & Vision: Pixels se Screen tak",
+    "level": "beginner",
+    "track": "cross-track",
+    "status": "ready",
+    "minutes": 15,
+    "url": "/academy/science/light-colour-vision",
+    "seo_title": "Light, Colour & Vision — AMS Academy Science Bridge",
+    "seo_description": "Light, trichromatic vision, sRGB vs linear light, luminance aur contrast — formulas, worked example, AMS connection aur cited sources.",
+    "prereqs": [
+      "1.1"
+    ],
+    "downloads": [],
+    "updated": "2026-12-23"
+  }
+]

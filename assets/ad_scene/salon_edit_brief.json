@@ -1,0 +1,71 @@
+{
+  "schema": "ams.image_brief/1",
+  "campaign": "The Salon Edit",
+  "brand": {
+    "name": "Abundance Motion Studio",
+    "palette": ["#141110", "#F5EEDD", "#D6A84E"]
+  },
+  "model": "bytedance-seed/seedream-4.5",
+  "licence": {
+    "name": "AI-generated concept asset (campaign placeholder) — check model provider terms before paid use",
+    "commercial_use": true
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "2K",
+    "output_format": "png",
+    "response_format": "b64_json"
+  },
+  "shots": [
+    {
+      "id": "salon_hero_portrait",
+      "asset_id": "ph_salon_hero_portrait",
+      "asset_type": "look",
+      "name": "Salon hero portrait",
+      "tags": ["salon", "campaign", "hero", "portrait"],
+      "aspect_ratio": "9:16",
+      "resolution": "2K",
+      "prompt": "Intimate editorial beauty portrait of an Indian woman in her late twenties with luminous natural skin and soft loose dark wavy hair, eyes gently closed, serene relaxed expression, bare shoulders draped in a rust-terracotta silk fabric, head tilted slightly, warm golden window light from the left rim-lighting her hair, deep espresso brown background, skin texture visible and natural, vertical composition with negative space at the top. Editorial beauty campaign photograph, warm natural window light, muted warm colour grade, deep espresso brown and cream palette with soft antique gold accents, fine film grain, shallow depth of field, premium calm spa mood, no text, no logos, no watermarks, no readable labels."
+    },
+    {
+      "id": "salon_hair_ritual",
+      "asset_id": "ph_salon_hair_ritual",
+      "asset_type": "look",
+      "name": "Hair ritual close-up",
+      "tags": ["salon", "campaign", "hair", "ritual"],
+      "aspect_ratio": "4:5",
+      "resolution": "2K",
+      "prompt": "Close-up editorial photograph of glossy healthy dark wavy hair cascading over a cream linen towel, a stylist's hands in soft focus gently combing through the ends with a wide wooden comb, warm golden morning light, blurred calm salon interior in the background, rust and cream tones, sense of gentle care and unhurried ritual. Editorial beauty campaign photograph, warm natural window light, muted warm colour grade, deep espresso brown and cream palette with soft antique gold accents, fine film grain, shallow depth of field, premium calm spa mood, no text, no logos, no watermarks, no readable labels."
+    },
+    {
+      "id": "salon_skin_ritual",
+      "asset_id": "ph_salon_skin_ritual",
+      "asset_type": "look",
+      "name": "Skin ritual close-up",
+      "tags": ["salon", "campaign", "skin", "ritual"],
+      "aspect_ratio": "4:5",
+      "resolution": "2K",
+      "prompt": "Close-up editorial spa photograph of a serene Indian woman lying back with eyes closed receiving a gentle facial massage, therapist's hands applying warm oil to her cheek, glowing natural skin, cream towel wrapped around her hair, small brass bowl of golden oil beside her, soft diffused warm light, calm luxurious mood. Editorial beauty campaign photograph, warm natural window light, muted warm colour grade, deep espresso brown and cream palette with soft antique gold accents, fine film grain, shallow depth of field, premium calm spa mood, no text, no logos, no watermarks, no readable labels."
+    },
+    {
+      "id": "salon_interior",
+      "asset_id": "ph_salon_interior",
+      "asset_type": "environment",
+      "name": "Salon interior",
+      "tags": ["salon", "campaign", "interior", "environment"],
+      "aspect_ratio": "9:16",
+      "resolution": "2K",
+      "prompt": "Calm premium natural beauty salon interior, vertical editorial architectural photograph: arched frameless mirrors, warm limewash plaster walls in deep espresso and cream, two terracotta velvet styling chairs, brushed brass fixtures and pendant lamps, trailing green plants, travertine floor, soft morning sunlight casting gentle shadows, no people, no signage. Editorial beauty campaign photograph, warm natural window light, muted warm colour grade, deep espresso brown and cream palette with soft antique gold accents, fine film grain, shallow depth of field, premium calm spa mood, no text, no logos, no watermarks, no readable labels."
+    },
+    {
+      "id": "salon_product_still",
+      "asset_id": "ph_salon_product_still",
+      "asset_type": "product",
+      "name": "Product still life",
+      "tags": ["salon", "campaign", "product", "still-life"],
+      "aspect_ratio": "4:5",
+      "resolution": "2K",
+      "prompt": "Minimal editorial still life of unbranded amber glass apothecary bottles and a small ceramic bowl of golden hair oil arranged on a travertine stone slab, cream linen cloth softly draped, sprigs of dried botanicals and a brass spoon, warm directional sunlight casting long soft shadows, deep espresso background. Editorial beauty campaign photograph, warm natural window light, muted warm colour grade, deep espresso brown and cream palette with soft antique gold accents, fine film grain, shallow depth of field, premium calm spa mood, no text, no logos, no watermarks, no readable labels."
+    }
+  ]
+}

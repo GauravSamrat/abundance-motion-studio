@@ -1,0 +1,30 @@
+﻿Command,Kaam (Hinglish)
+LOCAL (Windows PowerShell - repo folder),
+"$py = ""custom_clips\02_copper_current\.venv\Scripts\python.exe""",Venv Python ko $py naam se set karta hai; aage har Python command me $py use kar sakte ho.
+"& "".\AMS Studio.cmd""",AMS Studio desktop app kholta hai (Ep01 default; titlebar dropdown se Ep02 switch hota hai).
+"& "".\AMS Studio Ep02.cmd""",AMS Studio seedha Episode 2 project ke saath kholta hai.
+& $py scripts\build_ep02.py,Ep02 ka poora project build karta hai: narration timing + poster text + project JSON (TTS cache use hota hai).
+& $py src\engine.py validate projects\electronics_ep02.json,Ep02 project validate karta hai: scenes/frames/duration/audio sab sahi hai ya nahi.
+& $py src\engine.py render projects\electronics_ep02_draft.json --output output\electronics_ep02_draft,Ep02 ka 540x960 draft video render karta hai (jaldi QA ke liye).
+& $py src\engine.py render projects\electronics_ep02.json --output output\electronics_ep02_final --profile final,Ep02 ka 1080x1920 final video render karta hai.
+& $py scripts\make_ep02_visuals.py,Ep02 ke avatars aur hero PNG images dobara generate karta hai.
+& $py scripts\qa_contact_sheet.py,Draft video se 3x3 contact sheet banata hai (layout/visual check ke liye).
+& $py scripts\qa_contact_sheet.py projects\electronics_ep02.json output\electronics_ep02_final\electronics_ep02.mp4 output\electronics_ep02_qa\contact_sheet_final.png,Final video se 3x3 contact sheet banata hai.
+"& $py ""C:\Users\gaura\AppData\Local\Temp\opencode\patch_ep02_flow.py""",Ep02 current-flow animation patch apply karta hai (code + images + project JSON update).
+git status --short,Dekho kaunsi files modified ya untracked hain.
+git add src/scenes/text_flow.py src/validator.py scripts/build_ep02.py scripts/make_ep02_visuals.py projects/electronics_ep02.json projects/electronics_ep02_draft.json assets/images,Ep02 ke zaroori code/assets ko commit ke liye stage karta hai.
+"git commit -m ""Animate current flow in Episode 2 scenes""",Staged changes ka local commit banata hai.
+git push origin main,Commit ko GitHub par push karta hai taaki Codespace pull kar sake.
+,
+CODESPACE (Ubuntu bash - repo folder),
+git status --short,Codespace me kaunse local changes hain dikhata hai.
+git fetch origin,GitHub se latest commits laata hai bina merge kiye.
+git reset --hard origin/main,Codespace ko exact GitHub main code par le aata hai (local uncommitted changes delete hote hain).
+git pull --ff-only,Agar history clean hai to latest code fast-forward pull karta hai.
+sudo apt-get install -y fonts-liberation,Linux me Windows-jaisa Liberation Sans font install karta hai taaki text layout sahi rendering ho.
+python -m pip install -r requirements.txt,Pillow/numpy jaise required packages install/update karta hai.
+python src/engine.py validate projects/electronics_ep02.json,Codespace me Ep02 project valid hai ya nahi check karta hai.
+python src/engine.py render projects/electronics_ep02_draft.json --output output/electronics_ep02_draft,Codespace me 540x960 draft video render karta hai.
+python src/engine.py render projects/electronics_ep02.json --output output/electronics_ep02_final --profile final 2>&1 | tail -n 30,Codespace me 1080x1920 final video render karta hai aur report ke last 30 lines dikhata hai.
+ls -lh output/electronics_ep02_final/,Render hui video file aur uski size check karta hai.
+python scripts/qa_contact_sheet.py projects/electronics_ep02.json output/electronics_ep02_final/electronics_ep02.mp4 output/electronics_ep02_qa/contact_sheet_final.png,Codespace me final video se QA contact sheet banata hai.

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "frozen": true,
+  "executable": "C:\\abundance india\\abundance-motion-studio\\dist\\AMS Studio\\AMS Studio.exe",
+  "workspace": "C:\\abundance india\\abundance-motion-studio\\build\\smoke_workspace",
+  "project": "projects/electronics_ep01.json",
+  "scenes": 9,
+  "home_has_doctype": true,
+  "gallery_total": 36,
+  "source": "live server on an ephemeral loopback port"
+}

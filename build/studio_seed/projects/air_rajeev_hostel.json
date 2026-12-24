@@ -1,0 +1,137 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Air Rajeev Hostel | Apna Sa Ghar",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "output": "air_rajeev_hostel.mp4"
+  },
+  "brand": {
+    "background": "#0A151D",
+    "foreground": "#FFFFFF",
+    "accent": "#D9AD62"
+  },
+  "scenes": [
+    {
+      "id": "s1_title",
+      "template": "cinematic_title",
+      "duration": 8.0,
+      "title": "Air Rajeev Hostel",
+      "subtitle": "Apna sa ghar"
+    },
+    {
+      "id": "s2_emotional_flow",
+      "template": "kinetic_text",
+      "duration": 10.0,
+      "words": [
+        "Naya",
+        "Shehar",
+        "Anjaan",
+        "Raaste"
+      ]
+    },
+    {
+      "id": "s3_belonging",
+      "template": "kinetic_text",
+      "duration": 10.0,
+      "words": [
+        "Sukoon",
+        "Apnapan",
+        "Mila",
+        "Yahan"
+      ]
+    },
+    {
+      "id": "s4_finale",
+      "template": "cinematic_title",
+      "duration": 10.0,
+      "title": "Air Rajeev Hostel",
+      "subtitle": "Aaj hi aayein"
+    }
+  ],
+  "audio": {
+    "ducking": {
+      "duck_gain": 0.35,
+      "attack": 0.06,
+      "release": 0.5
+    },
+    "tracks": [
+      {
+        "role": "music",
+        "wav": "audio/ep01_nature.wav",
+        "gain": 0.05
+      },
+      {
+        "role": "narration",
+        "wav": "electronics_ep02_narration.wav"
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 7.01,
+        "gain": 0.1
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 15.28,
+        "gain": 0.22
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 23.78,
+        "gain": 0.12
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 31.61,
+        "gain": 0.2
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 38.98,
+        "gain": 0.1
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 46.61,
+        "gain": 0.22
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 55.11,
+        "gain": 0.12
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 64.21,
+        "gain": 0.24
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 0.04,
+        "gain": 0.18
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 47.11,
+        "gain": 0.16
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 64.55,
+        "gain": 0.26
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+Electronics Ep 02 v2 - Bijli ka Safar (59s, light editorial)
+Hindi narration script / Hinglish on-screen text
+
+SCENE 1 [0.00s - 5.00s] ep02-hook (ad_scene, cue 5.00s + transition 0.20s)
+  [0.14s] Dr. Meera (F1): क्या एक इलेक्ट्रॉन, स्नेल से भी स्लो हो सकता है?!
+  [3.26s] Dr. Arjun (M1): फिर बल्ब तुरंत कैसे जलता है?
+
+SCENE 2 [5.00s - 12.00s] ep02-current (text_flow, cue 7.00s + transition 0.23s)
+  [5.12s] Dr. Meera (F1): कॉपर वायर में इलेक्ट्रॉन्स सिर्फ़ मिलीमीटर पर सेकंड ड्रिफ्ट।
+  [8.66s] Dr. Arjun (M1): पर सिग्नल लाइट स्पीड से — बल्ब तुरंत ऑन!
+
+SCENE 3 [12.00s - 17.50s] ep02-direction (ad_scene, cue 5.50s + transition 0.20s)
+  [12.12s] Dr. Meera (F1): इलेक्ट्रॉन्स माइनस से प्लस जाते हैं।
+  [14.39s] Dr. Arjun (M1): कन्वेंशनल करंट प्लस से माइनस माना जाता है!
+
+SCENE 4 [17.50s - 24.50s] ep02-voltage (text_flow, cue 7.00s + transition 0.20s)
+  [17.62s] Dr. Arjun (M1): वोल्टेज बैटरी का इलेक्ट्रिकल पुश है — पोटेंशियल डिफ़रेंस।
+  [20.97s] Dr. Meera (F1): डेढ़ वोल्ट सेल, नौ वोल्ट बैटरी, बारह वोल्ट कार बैटरी!
+
+SCENE 5 [24.50s - 29.50s] ep02-circuit (ad_scene, cue 5.00s + transition 0.20s)
+  [24.62s] Dr. Meera (F1): करंट के लिए क्लोज़्ड लूप चाहिए।
+  [26.47s] Dr. Arjun (M1): स्विच ओपन — सर्किट टूटा, करंट ज़ीरो!
+
+SCENE 6 [29.50s - 36.00s] ep02-resistance (text_flow, cue 6.50s + transition 0.23s)
+  [29.62s] Dr. Arjun (M1): रोड नैरो हो जाए — ट्रैफ़िक स्लो हो जाता है।
+  [32.12s] Dr. Meera (F1): रेज़िस्टेंस करंट को ओपोज़ करता है। यूनिट: ओम।
+
+SCENE 7 [36.00s - 44.00s] ep02-ohms-law (ad_scene, cue 8.00s + transition 0.20s)
+  [36.12s] Dr. Meera (F1): ओम्स लॉ कहता है: वी इक्वल्स आई इनटू आर।
+  [38.83s] Dr. Arjun (M1): वी वोल्टेज, आई करंट, आर रेज़िस्टेंस — तीनों लिंक्ड हैं!
+
+SCENE 8 [44.00s - 51.00s] ep02-bulb-chip (text_flow, cue 7.00s + transition 0.20s)
+  [44.12s] Dr. Arjun (M1): बल्ब का फ़िलामेंट रेज़िस्टेंस से हीट होता है, फिर ग्लो करता है।
+  [47.95s] Dr. Meera (F1): चिप के अंदर ट्रांज़िस्टर्स करंट कंट्रोल करते हैं!
+
+SCENE 9 [51.00s - 59.00s] ep02-next (ad_scene, cue 8.00s + transition 0.00s)
+  [51.06s] Dr. Meera (F1): करंट फ़्लो, वोल्टेज पुश, रेज़िस्टेंस!
+  [53.41s] Dr. Arjun (M1): नेक्स्ट एपिसोड थ्री: सेमीकंडक्टर, डायोड, ट्रांजिस्टर!
+  [56.99s] Dr. Meera (F1): करंट या वोल्टेज? कमेंट करो!

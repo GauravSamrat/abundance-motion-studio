@@ -1,0 +1,100 @@
+{
+  "language": "en",
+  "cues": [
+    {
+      "start": 0.14,
+      "end": 2.235,
+      "text": "Can an electron be slower than a snail?!"
+    },
+    {
+      "start": 2.335,
+      "end": 4.57,
+      "text": "Then why does a bulb light instantly?"
+    },
+    {
+      "start": 5.12,
+      "end": 8.085,
+      "text": "Copper electrons drift just millimetres per second."
+    },
+    {
+      "start": 8.225,
+      "end": 11.385,
+      "text": "But the signal races at light speed — instant ON!"
+    },
+    {
+      "start": 12.12,
+      "end": 14.167,
+      "text": "Electrons go from minus to plus."
+    },
+    {
+      "start": 14.307,
+      "end": 16.366,
+      "text": "Conventional current: plus to minus!"
+    },
+    {
+      "start": 17.62,
+      "end": 20.521,
+      "text": "Voltage is battery's push — potential difference."
+    },
+    {
+      "start": 20.681,
+      "end": 23.725,
+      "text": "1.5V, 9V, 12V batteries!"
+    },
+    {
+      "start": 24.62,
+      "end": 26.129,
+      "text": "Current needs a closed loop."
+    },
+    {
+      "start": 26.369,
+      "end": 29.056,
+      "text": "Switch open — circuit broken, current zero!"
+    },
+    {
+      "start": 29.62,
+      "end": 31.686,
+      "text": "The road narrows — traffic slows."
+    },
+    {
+      "start": 31.846,
+      "end": 35.554,
+      "text": "Resistance opposes current. Unit: OHM."
+    },
+    {
+      "start": 36.12,
+      "end": 38.394,
+      "text": "Ohm's Law: V equals I times R."
+    },
+    {
+      "start": 38.554,
+      "end": 41.796,
+      "text": "V voltage, I current, R resistance — all linked!"
+    },
+    {
+      "start": 44.12,
+      "end": 47.072,
+      "text": "The filament heats up from resistance, then glows."
+    },
+    {
+      "start": 47.252,
+      "end": 50.141,
+      "text": "Inside a chip, transistors control current!"
+    },
+    {
+      "start": 51.06,
+      "end": 53.296,
+      "text": "Current, voltage, resistance!"
+    },
+    {
+      "start": 53.376,
+      "end": 56.21,
+      "text": "Next: semiconductor, diode, transistor!"
+    },
+    {
+      "start": 56.29,
+      "end": 58.878,
+      "text": "Current or voltage? Comment!"
+    }
+  ]
+}

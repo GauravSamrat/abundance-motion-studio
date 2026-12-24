@@ -1,0 +1,39 @@
+Electronics Ep 02 v2 LOCALIZED [en] - Bijli ka Safar (59s, light editorial)
+Narration script + localized on-screen text
+
+SCENE 1 [0.00s - 5.00s] ep02-hook (ad_scene, cue 5.00s + transition 0.20s)
+  [0.14s] Dr. Meera (F1): Can an electron be slower than a snail?!
+  [2.33s] Dr. Arjun (M1): Then why does a bulb light instantly?
+
+SCENE 2 [5.00s - 12.00s] ep02-current (text_flow, cue 7.00s + transition 0.23s)
+  [5.12s] Dr. Meera (F1): Copper electrons drift just millimetres per second.
+  [8.22s] Dr. Arjun (M1): But the signal races at light speed — instant ON!
+
+SCENE 3 [12.00s - 17.50s] ep02-direction (ad_scene, cue 5.50s + transition 0.20s)
+  [12.12s] Dr. Meera (F1): Electrons go from minus to plus.
+  [14.31s] Dr. Arjun (M1): Conventional current: plus to minus!
+
+SCENE 4 [17.50s - 24.50s] ep02-voltage (text_flow, cue 7.00s + transition 0.20s)
+  [17.62s] Dr. Arjun (M1): Voltage is battery's push — potential difference.
+  [20.68s] Dr. Meera (F1): 1.5V, 9V, 12V batteries!
+
+SCENE 5 [24.50s - 29.50s] ep02-circuit (ad_scene, cue 5.00s + transition 0.20s)
+  [24.62s] Dr. Meera (F1): Current needs a closed loop.
+  [26.37s] Dr. Arjun (M1): Switch open — circuit broken, current zero!
+
+SCENE 6 [29.50s - 36.00s] ep02-resistance (text_flow, cue 6.50s + transition 0.23s)
+  [29.62s] Dr. Arjun (M1): The road narrows — traffic slows.
+  [31.85s] Dr. Meera (F1): Resistance opposes current. Unit: OHM.
+
+SCENE 7 [36.00s - 44.00s] ep02-ohms-law (ad_scene, cue 8.00s + transition 0.20s)
+  [36.12s] Dr. Meera (F1): Ohm's Law: V equals I times R.
+  [38.55s] Dr. Arjun (M1): V voltage, I current, R resistance — all linked!
+
+SCENE 8 [44.00s - 51.00s] ep02-bulb-chip (text_flow, cue 7.00s + transition 0.20s)
+  [44.12s] Dr. Arjun (M1): The filament heats up from resistance, then glows.
+  [47.25s] Dr. Meera (F1): Inside a chip, transistors control current!
+
+SCENE 9 [51.00s - 59.00s] ep02-next (ad_scene, cue 8.00s + transition 0.00s)
+  [51.06s] Dr. Meera (F1): Current, voltage, resistance!
+  [53.38s] Dr. Arjun (M1): Next: semiconductor, diode, transistor!
+  [56.29s] Dr. Meera (F1): Current or voltage? Comment!

@@ -1,0 +1,53 @@
+{
+  "episode": "electronics_ep01",
+  "title": "Mobile Mein Bijli Kaise Aati Hai? Chip Se Atom Tak ⚡ Ep 1",
+  "alt_titles": [
+    "Mobile Mein Bijli Kaise Aati Hai? ⚡ Chip Se Atom Tak | Electronics & AI Ep 1",
+    "Bijli Mobile Mein Kaise Aati Hai? Chip Se Atom Tak ⚡ Electronics Ep 1",
+    "How Does a Phone Get Electricity? Chip, Atom & Electron ⚡ Ep 1 (Hinglish)",
+    "मोबाइल में बिजली कैसे आती है? ⚡ चिप से परमाणु तक | Electronics Ep 1"
+  ],
+  "description": "Mobile mein bijli kaise aati hai? ⚡ Mobile ke andar ek chhoti si chip — aur us chip ke andar karodon electronic components, jo bijli ke flow ko control karte hain. Lekin bijli hai kya? Chalo, atom ke andar jhaankte hain!\n\nEpisode 1 mein samjho: mobile chip se lekar atom ke nucleus, protons, neutrons aur electrons tak — bina complicated physics ke, simple Hinglish animation ke saath.\n\n⏱ Timeline (chapters)\n0:00 Mobile mein bijli kaise aati hai?\n0:13 Chip ke andar: bijli ka flow control kaise hota hai\n0:24 Atom ke andar: har cheez atoms se bani hai\n0:46 Electrons: nucleus ke aas-paas, koi fixed raasta nahi\n\n📌 Is episode mein:\n• Mobile ke andar chip kya karti hai\n• Electronic components bijli ke flow ko kaise control karte hain\n• Atom ke andar kya hai — proton, neutron, electron\n• Nucleus, electrons aur unka structure\n• Electric current ka teaser\n\n🔔 Agla episode: yahi electrons electric current kaise banate hain? Subscribe karo aur bell dabao.\n💬 Comment karo: \"Chip\", \"Atom\" ya \"Electron\" — kis part ne sabse zyada impress kiya?\n\n▶ Electronics & AI — poori series: [PLAYLIST LINK]\n👥 Community (WhatsApp): https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ\n\nNote: Atom ka model simplified hai — actual scale se nahi.\n\n#Electronics #ScienceInHindi #AI #MobileChip #Atom #Electricity #Hinglish #Shorts",
+  "tags": "mobile mein bijli kaise aati hai, mobile mein bijli, bijli kaise aati hai, bijli kahan se aati hai, mobile chip, chip kaise kaam karta hai, semiconductor, electronics in hindi, electronics and ai, how electricity works, electricity explained, electric current kya hai, atom kya hai, atom ke andar kya hai, atom explained, electron proton neutron, nucleus, science in hindi, science explained hindi, hinglish science, मोबाइल में बिजली, बिजली कैसे आती है, एटम क्या है, परमाणु, इलेक्ट्रॉन, करंट क्या है",
+  "chapters": [
+    {
+      "at": "0:00",
+      "title": "Mobile mein bijli kaise aati hai?"
+    },
+    {
+      "at": "0:13",
+      "title": "Chip ke andar: bijli ka flow control kaise hota hai"
+    },
+    {
+      "at": "0:24",
+      "title": "Atom ke andar: har cheez atoms se bani hai"
+    },
+    {
+      "at": "0:46",
+      "title": "Electrons: nucleus ke aas-paas, koi fixed raasta nahi"
+    }
+  ],
+  "hashtags": [
+    "#Electronics",
+    "#ScienceInHindi",
+    "#AI",
+    "#MobileChip",
+    "#Atom",
+    "#Electricity",
+    "#Hinglish",
+    "#Shorts"
+  ],
+  "playlist": "Electronics & AI - Science in Hinglish",
+  "caption_file": "assets/youtube/ep01_shorts_hi.srt",
+  "caption_language": "Hindi",
+  "whatsapp_community": "https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ",
+  "language_policy": {
+    "primary_language": "hi",
+    "primary_label": "Hinglish (Hindi narration)",
+    "auto_language_change": false,
+    "switch_only_on_user_request": true,
+    "youtube_shorts_auto_dub": false,
+    "youtube_shorts_auto_translated_captions": false,
+    "english_alt": "localized.en (applied only on explicit user request)"
+  }
+}

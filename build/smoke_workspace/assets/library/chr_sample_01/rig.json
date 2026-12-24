@@ -1,0 +1,209 @@
+{
+  "schema": "ams.rig/1",
+  "space": {
+    "units": "rig_px",
+    "origin": "root at torso bottom centre"
+  },
+  "parts": [
+    {
+      "id": "torso",
+      "file": "layers/torso.png",
+      "parent": "root",
+      "pivot": [
+        160,
+        440
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 20
+    },
+    {
+      "id": "head",
+      "file": "layers/head.png",
+      "parent": "torso",
+      "pivot": [
+        150,
+        330
+      ],
+      "offset": [
+        0,
+        -410
+      ],
+      "z": 30
+    },
+    {
+      "id": "hair_back",
+      "file": "layers/hair_back.png",
+      "parent": "head",
+      "pivot": [
+        150,
+        330
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 5
+    },
+    {
+      "id": "hair_front",
+      "file": "layers/hair_front.png",
+      "parent": "head",
+      "pivot": [
+        150,
+        330
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 36
+    },
+    {
+      "id": "upper_arm_l",
+      "file": "layers/upper_arm.png",
+      "parent": "torso",
+      "pivot": [
+        48,
+        32
+      ],
+      "offset": [
+        -118,
+        -378
+      ],
+      "z": 8
+    },
+    {
+      "id": "forearm_l",
+      "file": "layers/forearm.png",
+      "parent": "upper_arm_l",
+      "pivot": [
+        42,
+        26
+      ],
+      "offset": [
+        0,
+        212
+      ],
+      "z": 9
+    },
+    {
+      "id": "upper_arm_r",
+      "file": "layers/upper_arm.png",
+      "parent": "torso",
+      "pivot": [
+        48,
+        32
+      ],
+      "offset": [
+        118,
+        -378
+      ],
+      "z": 40
+    },
+    {
+      "id": "forearm_r",
+      "file": "layers/forearm.png",
+      "parent": "upper_arm_r",
+      "pivot": [
+        42,
+        26
+      ],
+      "offset": [
+        0,
+        212
+      ],
+      "z": 41
+    }
+  ],
+  "slots": {
+    "brows": {
+      "parent": "head",
+      "pivot": [
+        150,
+        330
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 32,
+      "variants": {
+        "neutral": {
+          "file": "layers/brows_neutral.png"
+        },
+        "relaxed": {
+          "file": "layers/brows_relaxed.png"
+        },
+        "raised": {
+          "file": "layers/brows_raised.png"
+        }
+      }
+    },
+    "eyes": {
+      "parent": "head",
+      "pivot": [
+        150,
+        330
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 33,
+      "variants": {
+        "open": {
+          "file": "layers/eyes_open.png"
+        },
+        "closed": {
+          "file": "layers/eyes_closed.png"
+        },
+        "happy": {
+          "file": "layers/eyes_happy.png"
+        }
+      }
+    },
+    "mouth": {
+      "parent": "head",
+      "pivot": [
+        150,
+        330
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 34,
+      "variants": {
+        "neutral": {
+          "file": "layers/mouth_neutral.png"
+        },
+        "smile": {
+          "file": "layers/mouth_smile.png"
+        },
+        "open": {
+          "file": "layers/mouth_open.png"
+        }
+      }
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "brows": "neutral",
+      "eyes": "open",
+      "mouth": "neutral"
+    },
+    "smile": {
+      "brows": "relaxed",
+      "eyes": "open",
+      "mouth": "smile"
+    },
+    "delight": {
+      "brows": "raised",
+      "eyes": "happy",
+      "mouth": "open"
+    }
+  }
+}

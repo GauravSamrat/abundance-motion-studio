@@ -1,0 +1,3217 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Electronics Ep 03 | SAND se AI (bn)",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "output": "electronics_ep03_bn.mp4"
+  },
+  "brand": {
+    "background": "#FFF6E3",
+    "foreground": "#12264A",
+    "accent": "#F5B324"
+  },
+  "scenes": [
+    {
+      "id": "ep03-hook",
+      "template": "ad_scene",
+      "duration": 5.2,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.2
+      },
+      "background": "#FFF6E3",
+      "background_bottom": "#F8E7C6",
+      "seed": 1301,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_hook.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.02,
+            "contrast": 1.02,
+            "saturation": 1.01,
+            "temperature": 0.0
+          },
+          "grain": 0.04,
+          "vignette": 0.08,
+          "radius": 0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.0
+              ],
+              [
+                5.0,
+                1.12
+              ]
+            ],
+            "focal_y": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                5.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "EP03 · ELECTRONICS + AI",
+          "x": 540,
+          "y": 178,
+          "size": 30,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 5,
+          "keyframes": {
+            "opacity": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.22,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.0,
+                188
+              ],
+              [
+                0.22,
+                178
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "SAND",
+          "x": 540,
+          "y": 306,
+          "size": 182,
+          "colour": "#8A5A2B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1,
+          "keyframes": {
+            "opacity": [
+              [
+                0.03,
+                0.0
+              ],
+              [
+                0.27,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.03,
+                332
+              ],
+              [
+                0.27,
+                306
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "to AI?!",
+          "x": 540,
+          "y": 482,
+          "size": 132,
+          "colour": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.2,
+                0.0
+              ],
+              [
+                0.34,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                0.2,
+                1.0
+              ],
+              [
+                0.4,
+                152
+              ],
+              [
+                0.56,
+                132
+              ]
+            ],
+            "y": [
+              [
+                0.2,
+                504
+              ],
+              [
+                0.48,
+                482
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "SILICON",
+          "x": 232,
+          "y": 1690,
+          "size": 44,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.0,
+          "keyframes": {
+            "opacity": [
+              [
+                2.92,
+                0.0
+              ],
+              [
+                3.06,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                2.92,
+                1.0
+              ],
+              [
+                3.12,
+                54
+              ],
+              [
+                3.28,
+                44
+              ]
+            ],
+            "y": [
+              [
+                2.92,
+                1712
+              ],
+              [
+                3.2,
+                1690
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "DIODE",
+          "x": 540,
+          "y": 1690,
+          "size": 44,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.0,
+          "keyframes": {
+            "opacity": [
+              [
+                3.38,
+                0.0
+              ],
+              [
+                3.52,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                3.38,
+                1.0
+              ],
+              [
+                3.58,
+                54
+              ],
+              [
+                3.74,
+                44
+              ]
+            ],
+            "y": [
+              [
+                3.38,
+                1712
+              ],
+              [
+                3.66,
+                1690
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "TRANSISTOR",
+          "x": 838,
+          "y": 1690,
+          "size": 44,
+          "colour": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.0,
+          "keyframes": {
+            "opacity": [
+              [
+                3.84,
+                0.0
+              ],
+              [
+                3.98,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                3.84,
+                1.0
+              ],
+              [
+                4.04,
+                54
+              ],
+              [
+                4.2,
+                44
+              ]
+            ],
+            "y": [
+              [
+                3.84,
+                1712
+              ],
+              [
+                4.12,
+                1690
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ep03-lanes",
+      "template": "ad_scene",
+      "duration": 7.2333,
+      "transition": {
+        "type": "slide_left",
+        "duration": 0.2333
+      },
+      "background": "#FFF8EC",
+      "background_bottom": "#F4E8D0",
+      "seed": 1302,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_lanes.png",
+          "x": 0,
+          "y": 0,
+          "width": 1620,
+          "height": 1920,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.02,
+            "contrast": 1.02,
+            "saturation": 1.01,
+            "temperature": 0.0
+          },
+          "grain": 0.035,
+          "vignette": 0.07,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "x": [
+              [
+                0.2,
+                0.0
+              ],
+              [
+                0.95,
+                0.0
+              ],
+              [
+                2.65,
+                -500.0
+              ],
+              [
+                7.0,
+                -500.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "COPPER",
+          "x": 300,
+          "y": 1742,
+          "size": 46,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 2,
+          "keyframes": {
+            "opacity": [
+              [
+                1.16,
+                0.0
+              ],
+              [
+                1.4,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.2,
+                300
+              ],
+              [
+                0.95,
+                300
+              ],
+              [
+                2.65,
+                -200.0
+              ],
+              [
+                7.0,
+                -200.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "RUBBER",
+          "x": 800,
+          "y": 1742,
+          "size": 46,
+          "colour": "#465C80",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 2,
+          "keyframes": {
+            "opacity": [
+              [
+                3.16,
+                0.0
+              ],
+              [
+                3.4,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.2,
+                800
+              ],
+              [
+                0.95,
+                800
+              ],
+              [
+                2.65,
+                300.0
+              ],
+              [
+                7.0,
+                300.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "SILICON",
+          "x": 1300,
+          "y": 1742,
+          "size": 46,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 2,
+          "keyframes": {
+            "opacity": [
+              [
+                5.16,
+                0.0
+              ],
+              [
+                5.4,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.2,
+                1300
+              ],
+              [
+                0.95,
+                1300
+              ],
+              [
+                2.65,
+                800.0
+              ],
+              [
+                7.0,
+                800.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Last quiz: 3 A",
+          "x": 935,
+          "y": 662,
+          "size": 34,
+          "colour": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.75,
+                0.0
+              ],
+              [
+                0.99,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.2,
+                935
+              ],
+              [
+                0.92,
+                935
+              ],
+              [
+                2.65,
+                435.0
+              ],
+              [
+                7.0,
+                435.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "THREE LANES",
+          "x": 540,
+          "y": 172,
+          "size": 32,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 6,
+          "keyframes": {
+            "opacity": [
+              [
+                0.24,
+                0.0
+              ],
+              [
+                0.46,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.24,
+                182
+              ],
+              [
+                0.46,
+                172
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "CONDUCTOR · INSULATOR",
+          "x": 540,
+          "y": 288,
+          "size": 74,
+          "colour": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.3,
+                0.0
+              ],
+              [
+                0.56,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.3,
+                310
+              ],
+              [
+                0.56,
+                288
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "SEMICONDUCTOR",
+          "x": 540,
+          "y": 398,
+          "size": 100,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.46,
+                0.0
+              ],
+              [
+                0.72,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.46,
+                420
+              ],
+              [
+                0.72,
+                398
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ep03-doping",
+      "template": "ad_scene",
+      "duration": 6.7,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.2
+      },
+      "background": "#F0F9FF",
+      "background_bottom": "#DAECFC",
+      "seed": 1303,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_doping.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.52,
+          "grade": {
+            "exposure": 1.02,
+            "contrast": 1.02,
+            "saturation": 1.01,
+            "temperature": 0.0
+          },
+          "grain": 0.035,
+          "vignette": 0.07,
+          "radius": 0,
+          "start": 0.2333,
+          "keyframes": {
+            "zoom": [
+              [
+                0.2333,
+                1.03
+              ],
+              [
+                6.5,
+                1.09
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_electron.png",
+          "x": 182,
+          "y": 905,
+          "width": 210,
+          "height": 210,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2333,
+          "keyframes": {
+            "opacity": [
+              [
+                1.7133,
+                0.0
+              ],
+              [
+                1.8533,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                1.7133,
+                715
+              ],
+              [
+                1.8933,
+                913
+              ],
+              [
+                1.9933,
+                905
+              ],
+              [
+                2.0933,
+                893
+              ],
+              [
+                2.1933,
+                905
+              ]
+            ],
+            "zoom": [
+              [
+                1.7133,
+                1.55
+              ],
+              [
+                1.9533,
+                1.0
+              ]
+            ]
+          },
+          "shape": "circle"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_hole.png",
+          "x": 687,
+          "y": 905,
+          "width": 210,
+          "height": 210,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2333,
+          "keyframes": {
+            "opacity": [
+              [
+                3.7133,
+                0.0
+              ],
+              [
+                3.8533,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                3.7133,
+                715
+              ],
+              [
+                3.8933,
+                913
+              ],
+              [
+                3.9933,
+                905
+              ],
+              [
+                4.0933,
+                893
+              ],
+              [
+                4.1933,
+                905
+              ]
+            ],
+            "zoom": [
+              [
+                3.7133,
+                1.55
+              ],
+              [
+                3.9533,
+                1.0
+              ]
+            ]
+          },
+          "shape": "circle"
+        },
+        {
+          "kind": "text",
+          "text": "SILICON + DOPING",
+          "x": 540,
+          "y": 172,
+          "size": 32,
+          "colour": "#8A5A2B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 6,
+          "keyframes": {
+            "opacity": [
+              [
+                0.2733,
+                0.0
+              ],
+              [
+                0.4933,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.2733,
+                182
+              ],
+              [
+                0.4933,
+                172
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "N-TYPE",
+          "x": 300,
+          "y": 292,
+          "size": 112,
+          "colour": "#0D4CB0",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.3333,
+                0.0
+              ],
+              [
+                0.5933,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.3333,
+                316
+              ],
+              [
+                0.5933,
+                292
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "P-TYPE",
+          "x": 790,
+          "y": 292,
+          "size": 112,
+          "colour": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.5333,
+                0.0
+              ],
+              [
+                0.7933,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.5333,
+                316
+              ],
+              [
+                0.7933,
+                292
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "EXTRA ELECTRON",
+          "x": 287,
+          "y": 722,
+          "size": 34,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.5,
+          "keyframes": {
+            "opacity": [
+              [
+                0.8533,
+                0.0
+              ],
+              [
+                1.0933,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.8533,
+                732
+              ],
+              [
+                1.0933,
+                722
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "HOLE",
+          "x": 792,
+          "y": 722,
+          "size": 34,
+          "colour": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.5,
+          "keyframes": {
+            "opacity": [
+              [
+                1.2833,
+                0.0
+              ],
+              [
+                1.5233,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                1.2833,
+                732
+              ],
+              [
+                1.5233,
+                722
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "BOTH ARE NEUTRAL",
+          "x": 540,
+          "y": 1712,
+          "size": 44,
+          "colour": "#16865D",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.5,
+          "keyframes": {
+            "opacity": [
+              [
+                4.5333,
+                0.0
+              ],
+              [
+                4.6733,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                4.5333,
+                1.0
+              ],
+              [
+                4.7333,
+                54
+              ],
+              [
+                4.8933,
+                44
+              ]
+            ],
+            "y": [
+              [
+                4.5333,
+                1734
+              ],
+              [
+                4.8133,
+                1712
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ep03-diode",
+      "template": "ad_scene",
+      "duration": 6.7,
+      "transition": {
+        "type": "wipe",
+        "duration": 0.2
+      },
+      "background": "#FFF6E3",
+      "background_bottom": "#FCEBCD",
+      "seed": 1304,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_diode.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.52,
+          "grade": {
+            "exposure": 1.02,
+            "contrast": 1.02,
+            "saturation": 1.01,
+            "temperature": 0.0
+          },
+          "grain": 0.03,
+          "vignette": 0.06,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "zoom": [
+              [
+                0.2,
+                1.02
+              ],
+              [
+                6.5,
+                1.07
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_pblock.png",
+          "x": 60,
+          "y": 870,
+          "width": 360,
+          "height": 520,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "x": [
+              [
+                0.2,
+                60
+              ],
+              [
+                1.75,
+                60
+              ],
+              [
+                2.62,
+                178
+              ],
+              [
+                2.72,
+                171
+              ],
+              [
+                2.86,
+                178
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_nblock.png",
+          "x": 660,
+          "y": 870,
+          "width": 360,
+          "height": 520,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "x": [
+              [
+                0.2,
+                660
+              ],
+              [
+                1.75,
+                660
+              ],
+              [
+                2.62,
+                542
+              ],
+              [
+                2.72,
+                549
+              ],
+              [
+                2.86,
+                542
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_junction.png",
+          "x": 440,
+          "y": 1030,
+          "width": 200,
+          "height": 200,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "opacity": [
+              [
+                2.58,
+                0.0
+              ],
+              [
+                2.74,
+                1.0
+              ]
+            ],
+            "zoom": [
+              [
+                2.58,
+                1.6
+              ],
+              [
+                2.92,
+                1.0
+              ]
+            ]
+          },
+          "shape": "circle"
+        },
+        {
+          "kind": "text",
+          "text": "SILICON SPECIAL",
+          "x": 540,
+          "y": 176,
+          "size": 30,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 6,
+          "keyframes": {
+            "opacity": [
+              [
+                0.24,
+                0.0
+              ],
+              [
+                0.46,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.24,
+                186
+              ],
+              [
+                0.46,
+                176
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "P",
+          "x": 159.0,
+          "y": 300,
+          "size": 116,
+          "colour": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.3,
+                0.0
+              ],
+              [
+                0.44,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                0.3,
+                1.0
+              ],
+              [
+                0.5,
+                132
+              ],
+              [
+                0.66,
+                116
+              ]
+            ],
+            "y": [
+              [
+                0.3,
+                322
+              ],
+              [
+                0.58,
+                300
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "+",
+          "x": 267.0,
+          "y": 300,
+          "size": 116,
+          "colour": "#465C80",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.7,
+                0.0
+              ],
+              [
+                0.84,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                0.7,
+                1.0
+              ],
+              [
+                0.9,
+                132
+              ],
+              [
+                1.06,
+                116
+              ]
+            ],
+            "y": [
+              [
+                0.7,
+                322
+              ],
+              [
+                0.98,
+                300
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "N",
+          "x": 380.0,
+          "y": 300,
+          "size": 116,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                1.1,
+                0.0
+              ],
+              [
+                1.24,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                1.1,
+                1.0
+              ],
+              [
+                1.3,
+                132
+              ],
+              [
+                1.46,
+                116
+              ]
+            ],
+            "y": [
+              [
+                1.1,
+                322
+              ],
+              [
+                1.38,
+                300
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "=",
+          "x": 493.0,
+          "y": 300,
+          "size": 116,
+          "colour": "#465C80",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                1.5,
+                0.0
+              ],
+              [
+                1.64,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                1.5,
+                1.0
+              ],
+              [
+                1.7,
+                132
+              ],
+              [
+                1.86,
+                116
+              ]
+            ],
+            "y": [
+              [
+                1.5,
+                322
+              ],
+              [
+                1.78,
+                300
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "DIODE",
+          "x": 761.0,
+          "y": 300,
+          "size": 116,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                2.56,
+                0.0
+              ],
+              [
+                2.7,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                2.56,
+                1.0
+              ],
+              [
+                2.76,
+                148
+              ],
+              [
+                2.92,
+                116
+              ]
+            ],
+            "y": [
+              [
+                2.56,
+                322
+              ],
+              [
+                2.84,
+                300
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "P = ANODE",
+          "x": 258,
+          "y": 1612,
+          "size": 46,
+          "colour": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1,
+          "keyframes": {
+            "opacity": [
+              [
+                3.35,
+                0.0
+              ],
+              [
+                3.59,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                3.35,
+                1626
+              ],
+              [
+                3.59,
+                1612
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "N = CATHODE",
+          "x": 822,
+          "y": 1612,
+          "size": 46,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1,
+          "keyframes": {
+            "opacity": [
+              [
+                3.7,
+                0.0
+              ],
+              [
+                3.94,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                3.7,
+                1626
+              ],
+              [
+                3.94,
+                1612
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "FORWARD ≈ 0.7 V",
+          "x": 540,
+          "y": 1712,
+          "size": 46,
+          "colour": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.5,
+          "keyframes": {
+            "opacity": [
+              [
+                4.12,
+                0.0
+              ],
+              [
+                4.26,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                4.12,
+                1.0
+              ],
+              [
+                4.32,
+                56
+              ],
+              [
+                4.48,
+                46
+              ]
+            ],
+            "y": [
+              [
+                4.12,
+                1734
+              ],
+              [
+                4.4,
+                1712
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ep03-oneway",
+      "template": "text_flow",
+      "duration": 7.2,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.2
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_oneway.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 0.2,
+          "in": 0.36,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "flow",
+          "start": 0.55,
+          "in": 0.45,
+          "paths": [
+            {
+              "points": [
+                [
+                  150,
+                  1160
+                ],
+                [
+                  380,
+                  1160
+                ],
+                [
+                  540,
+                  1160
+                ],
+                [
+                  700,
+                  1160
+                ],
+                [
+                  930,
+                  1160
+                ]
+              ],
+              "color": "#1677FF",
+              "count": 18,
+              "speed": 290,
+              "size": 10,
+              "trail": 0.22,
+              "wobble": 9,
+              "wobble_speed": 1.4,
+              "phase": 0.0,
+              "edge_fade": 0.04
+            }
+          ],
+          "end": 4.18,
+          "out": 0.3
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_gate_closed.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 4.2,
+          "in": 0.32,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "text",
+          "text": "DIODE GATE",
+          "x": 540,
+          "y": 172,
+          "size": 32,
+          "color": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.28,
+          "in": 0.54,
+          "slide": 10,
+          "tracking": 6,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "ONE WAY",
+          "x": 540,
+          "y": 276,
+          "size": 176,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.34,
+          "in": 0.62,
+          "slide": 24,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "FORWARD = ON",
+          "x": 540,
+          "y": 905,
+          "size": 48,
+          "color": "#0D4CB0",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 1.15,
+          "in": 0.48,
+          "slide": 0,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3,
+          "end": 4.18
+        },
+        {
+          "kind": "text",
+          "text": "REVERSE = BLOCKED",
+          "x": 540,
+          "y": 905,
+          "size": 48,
+          "color": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 4.34,
+          "in": 0.48,
+          "slide": 0,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "CURRENT",
+          "x": 540,
+          "y": 1428,
+          "size": 36,
+          "color": "#0D4CB0",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.95,
+          "in": 0.46,
+          "slide": 0,
+          "tracking": 4,
+          "stagger": 0.07,
+          "word_in": 0.3,
+          "end": 4.18
+        },
+        {
+          "kind": "chips",
+          "x": 540,
+          "y": 1660,
+          "start": 4.62,
+          "stagger": 0.42,
+          "size": 38,
+          "height": 2.02,
+          "pad_x": 0.72,
+          "gap": 14,
+          "max_width": 940,
+          "in": 0.48,
+          "out": 0.45,
+          "fill": "#FFFFFF",
+          "fill_alpha": 0.94,
+          "items": [
+            {
+              "text": "ONE WAY ONLY",
+              "color": "#00796B"
+            },
+            {
+              "text": "ALMOST ZERO REVERSE",
+              "color": "#D95C45"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep03-led",
+      "template": "text_flow",
+      "duration": 5.2333,
+      "transition": {
+        "type": "slide_left",
+        "duration": 0.2333
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_led.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 0.2,
+          "in": 0.36,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "flow",
+          "start": 0.55,
+          "in": 0.45,
+          "paths": [
+            {
+              "points": [
+                [
+                  540,
+                  1500
+                ],
+                [
+                  790.0,
+                  1500.0
+                ],
+                [
+                  808.1,
+                  1497.6
+                ],
+                [
+                  825.0,
+                  1490.6
+                ],
+                [
+                  839.5,
+                  1479.5
+                ],
+                [
+                  850.6,
+                  1465.0
+                ],
+                [
+                  857.6,
+                  1448.1
+                ],
+                [
+                  860,
+                  1430
+                ],
+                [
+                  860.0,
+                  930.0
+                ],
+                [
+                  857.6,
+                  911.9
+                ],
+                [
+                  850.6,
+                  895.0
+                ],
+                [
+                  839.5,
+                  880.5
+                ],
+                [
+                  825.0,
+                  869.4
+                ],
+                [
+                  808.1,
+                  862.4
+                ],
+                [
+                  790,
+                  860
+                ],
+                [
+                  290.0,
+                  860.0
+                ],
+                [
+                  271.9,
+                  862.4
+                ],
+                [
+                  255.0,
+                  869.4
+                ],
+                [
+                  240.5,
+                  880.5
+                ],
+                [
+                  229.4,
+                  895.0
+                ],
+                [
+                  222.4,
+                  911.9
+                ],
+                [
+                  220,
+                  930
+                ],
+                [
+                  220.0,
+                  1430.0
+                ],
+                [
+                  222.4,
+                  1448.1
+                ],
+                [
+                  229.4,
+                  1465.0
+                ],
+                [
+                  240.5,
+                  1479.5
+                ],
+                [
+                  255.0,
+                  1490.6
+                ],
+                [
+                  271.9,
+                  1497.6
+                ],
+                [
+                  290,
+                  1500
+                ],
+                [
+                  540,
+                  1500
+                ]
+              ],
+              "color": "#1677FF",
+              "count": 26,
+              "speed": 430,
+              "size": 10,
+              "trail": 0.2,
+              "wobble": 0,
+              "wobble_speed": 0,
+              "phase": 0.0,
+              "edge_fade": 0.0
+            }
+          ]
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_led_on.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 2.0,
+          "in": 0.46,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "text",
+          "text": "LIGHT FROM CURRENT",
+          "x": 540,
+          "y": 172,
+          "size": 32,
+          "color": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.28,
+          "in": 0.54,
+          "slide": 10,
+          "tracking": 5,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "LED = DIODE",
+          "x": 540,
+          "y": 282,
+          "size": 126,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 1020,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.34,
+          "in": 0.62,
+          "slide": 24,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "chips",
+          "x": 540,
+          "y": 1650,
+          "start": 1.98,
+          "stagger": 0.34,
+          "size": 38,
+          "height": 2.02,
+          "pad_x": 0.72,
+          "gap": 14,
+          "max_width": 940,
+          "in": 0.48,
+          "out": 0.45,
+          "fill": "#FFFFFF",
+          "fill_alpha": 0.94,
+          "items": [
+            {
+              "text": "SERIES RESISTOR",
+              "color": "#B36A00"
+            },
+            {
+              "text": "LIGHT ON",
+              "color": "#00796B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep03-transistor",
+      "template": "text_flow",
+      "duration": 8.2,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.2
+      },
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_transistor.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 0.2333,
+          "in": 0.3933,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_gate_press.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 3.2333,
+          "in": 0.3333,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0,
+          "end": 4.1833,
+          "out": 0.4733
+        },
+        {
+          "kind": "flow",
+          "start": 3.3333,
+          "in": 0.4833,
+          "paths": [
+            {
+              "points": [
+                [
+                  330,
+                  1110
+                ],
+                [
+                  430,
+                  1110
+                ],
+                [
+                  540,
+                  1110
+                ],
+                [
+                  650,
+                  1110
+                ],
+                [
+                  750,
+                  1110
+                ]
+              ],
+              "color": "#1677FF",
+              "count": 16,
+              "speed": 250,
+              "size": 12,
+              "trail": 0.26,
+              "wobble": 0,
+              "wobble_speed": 0,
+              "phase": 0.0,
+              "edge_fade": 0.05
+            }
+          ],
+          "end": 7.6333,
+          "out": 0.4833
+        },
+        {
+          "kind": "text",
+          "text": "MOSFET SWITCH",
+          "x": 540,
+          "y": 172,
+          "size": 32,
+          "color": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.3133,
+          "in": 0.5733,
+          "slide": 10,
+          "tracking": 6,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "TRANSISTOR = SWITCH",
+          "x": 540,
+          "y": 276,
+          "size": 88,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.3733,
+          "in": 0.6533,
+          "slide": 24,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "SOURCE",
+          "x": 310,
+          "y": 958,
+          "size": 36,
+          "color": "#FFFFFF",
+          "weight": "bold",
+          "align": "center",
+          "width": 260,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.5733,
+          "in": 0.4933,
+          "slide": 24,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "DRAIN",
+          "x": 770,
+          "y": 958,
+          "size": 36,
+          "color": "#FFFFFF",
+          "weight": "bold",
+          "align": "center",
+          "width": 260,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.6933,
+          "in": 0.4933,
+          "slide": 24,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "GATE",
+          "x": 540,
+          "y": 1456,
+          "size": 38,
+          "color": "#FFFFFF",
+          "weight": "bold",
+          "align": "center",
+          "width": 260,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.8133,
+          "in": 0.4933,
+          "slide": 24,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "GATE = CONTROL",
+          "x": 540,
+          "y": 1606,
+          "size": 42,
+          "color": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "width": 980,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 3.1133,
+          "in": 0.4933,
+          "slide": 24,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "chips",
+          "x": 540,
+          "y": 1682,
+          "start": 3.3533,
+          "stagger": 0.42,
+          "size": 38,
+          "height": 2.02,
+          "pad_x": 0.72,
+          "gap": 14,
+          "max_width": 940,
+          "in": 0.5133,
+          "out": 0.4833,
+          "fill": "#FFFFFF",
+          "fill_alpha": 0.94,
+          "items": [
+            {
+              "text": "GATE VOLTAGE",
+              "color": "#1677FF"
+            },
+            {
+              "text": "CURRENT ON",
+              "color": "#00796B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep03-bits",
+      "template": "ad_scene",
+      "duration": 6.2,
+      "transition": {
+        "type": "wipe",
+        "duration": 0.2
+      },
+      "background": "#FFF6E3",
+      "background_bottom": "#FAEBCC",
+      "seed": 1308,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_switches.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.02,
+            "contrast": 1.02,
+            "saturation": 1.01,
+            "temperature": 0.0
+          },
+          "grain": 0.035,
+          "vignette": 0.07,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "zoom": [
+              [
+                0.2,
+                3.4
+              ],
+              [
+                1.1,
+                3.4
+              ],
+              [
+                5.4,
+                1.0
+              ]
+            ],
+            "focal_x": [
+              [
+                0.2,
+                0.464
+              ],
+              [
+                1.1,
+                0.464
+              ],
+              [
+                5.4,
+                0.5
+              ]
+            ],
+            "focal_y": [
+              [
+                0.2,
+                0.633
+              ],
+              [
+                1.1,
+                0.633
+              ],
+              [
+                5.4,
+                0.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_titlecard.png",
+          "x": 40,
+          "y": 85,
+          "width": 1000,
+          "height": 430,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.22,
+                0.0
+              ],
+              [
+                0.42,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/ep03_light_bottomcard.png",
+          "x": 40,
+          "y": 1467,
+          "width": 1000,
+          "height": 330,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0,
+          "start": 0.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.22,
+                0.0
+              ],
+              [
+                0.42,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "INSIDE AI CHIP",
+          "x": 540,
+          "y": 172,
+          "size": 32,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 6,
+          "keyframes": {
+            "opacity": [
+              [
+                0.26,
+                0.0
+              ],
+              [
+                0.48,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.26,
+                182
+              ],
+              [
+                0.48,
+                172
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "ON = 1 · OFF = 0",
+          "x": 540,
+          "y": 288,
+          "size": 112,
+          "colour": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.32,
+                0.0
+              ],
+              [
+                0.58,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.32,
+                312
+              ],
+              [
+                0.58,
+                288
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "SWITCHES = BITS",
+          "x": 540,
+          "y": 436,
+          "size": 46,
+          "colour": "#B36A00",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 3,
+          "keyframes": {
+            "opacity": [
+              [
+                0.92,
+                0.0
+              ],
+              [
+                1.16,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.92,
+                450
+              ],
+              [
+                1.16,
+                436
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "1",
+          "x": 190,
+          "y": 1560,
+          "size": 72,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.82,
+                0.0
+              ],
+              [
+                0.96,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                0.82,
+                1.0
+              ],
+              [
+                1.02,
+                94
+              ],
+              [
+                1.18,
+                72
+              ]
+            ],
+            "y": [
+              [
+                0.82,
+                1582
+              ],
+              [
+                1.1,
+                1560
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "0",
+          "x": 318,
+          "y": 1560,
+          "size": 72,
+          "colour": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                1.12,
+                0.0
+              ],
+              [
+                1.26,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                1.12,
+                1.0
+              ],
+              [
+                1.32,
+                94
+              ],
+              [
+                1.48,
+                72
+              ]
+            ],
+            "y": [
+              [
+                1.12,
+                1582
+              ],
+              [
+                1.4,
+                1560
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "1",
+          "x": 446,
+          "y": 1560,
+          "size": 72,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                1.42,
+                0.0
+              ],
+              [
+                1.56,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                1.42,
+                1.0
+              ],
+              [
+                1.62,
+                94
+              ],
+              [
+                1.78,
+                72
+              ]
+            ],
+            "y": [
+              [
+                1.42,
+                1582
+              ],
+              [
+                1.7,
+                1560
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "0",
+          "x": 574,
+          "y": 1560,
+          "size": 72,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                1.72,
+                0.0
+              ],
+              [
+                1.86,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                1.72,
+                1.0
+              ],
+              [
+                1.92,
+                94
+              ],
+              [
+                2.08,
+                72
+              ]
+            ],
+            "y": [
+              [
+                1.72,
+                1582
+              ],
+              [
+                2.0,
+                1560
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "1",
+          "x": 702,
+          "y": 1560,
+          "size": 72,
+          "colour": "#D95C45",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                2.02,
+                0.0
+              ],
+              [
+                2.16,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                2.02,
+                1.0
+              ],
+              [
+                2.22,
+                94
+              ],
+              [
+                2.38,
+                72
+              ]
+            ],
+            "y": [
+              [
+                2.02,
+                1582
+              ],
+              [
+                2.3,
+                1560
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "0",
+          "x": 830,
+          "y": 1560,
+          "size": 72,
+          "colour": "#B36A00",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                2.32,
+                0.0
+              ],
+              [
+                2.46,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                2.32,
+                1.0
+              ],
+              [
+                2.52,
+                94
+              ],
+              [
+                2.68,
+                72
+              ]
+            ],
+            "y": [
+              [
+                2.32,
+                1582
+              ],
+              [
+                2.6,
+                1560
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "BILLIONS OF SWITCHES",
+          "x": 396,
+          "y": 1690,
+          "size": 40,
+          "colour": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1,
+          "keyframes": {
+            "opacity": [
+              [
+                3.223,
+                0.0
+              ],
+              [
+                3.463,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                3.223,
+                1704
+              ],
+              [
+                3.463,
+                1690
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "AI",
+          "x": 806,
+          "y": 1690,
+          "size": 56,
+          "colour": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                3.663,
+                0.0
+              ],
+              [
+                3.803,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                3.663,
+                1.0
+              ],
+              [
+                3.863,
+                72
+              ],
+              [
+                4.023,
+                56
+              ]
+            ],
+            "y": [
+              [
+                3.663,
+                1712
+              ],
+              [
+                3.943,
+                1690
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ep03-next",
+      "template": "text_flow",
+      "duration": 8.0,
+      "elements": [
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_notes.png",
+          "x": 540,
+          "y": 960,
+          "width": 1080,
+          "start": 0.2,
+          "in": 0.36,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "text",
+          "text": "SEMICONDUCTOR",
+          "x": 335,
+          "y": 712,
+          "size": 42,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 450,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.7,
+          "in": 0.46,
+          "slide": 12,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "control current",
+          "x": 335,
+          "y": 782,
+          "size": 36,
+          "color": "#465C80",
+          "weight": "regular",
+          "align": "center",
+          "width": 450,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 0.84,
+          "in": 0.46,
+          "slide": 12,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "DIODE",
+          "x": 745,
+          "y": 1038,
+          "size": 56,
+          "color": "#00796B",
+          "weight": "bold",
+          "align": "center",
+          "width": 450,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 1.5,
+          "in": 0.46,
+          "slide": 12,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "one way only",
+          "x": 745,
+          "y": 1108,
+          "size": 36,
+          "color": "#465C80",
+          "weight": "regular",
+          "align": "center",
+          "width": 450,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 1.64,
+          "in": 0.46,
+          "slide": 12,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "TRANSISTOR",
+          "x": 348,
+          "y": 1352,
+          "size": 50,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 470,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 2.3,
+          "in": 0.46,
+          "slide": 12,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "switch: ON / OFF",
+          "x": 348,
+          "y": 1422,
+          "size": 36,
+          "color": "#465C80",
+          "weight": "regular",
+          "align": "center",
+          "width": 470,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 2.44,
+          "in": 0.46,
+          "slide": 12,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_quizcard.png",
+          "x": 540,
+          "y": 1703,
+          "width": 928,
+          "height": 350,
+          "start": 4.08,
+          "in": 0.48,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep03_light_nexttag.png",
+          "x": 540,
+          "y": 224,
+          "width": 860,
+          "height": 154,
+          "start": 6.14,
+          "in": 0.48,
+          "glow": false,
+          "bob": 0,
+          "zoom_in": 0.0,
+          "slide": 0,
+          "phase": 0
+        },
+        {
+          "kind": "text",
+          "text": "QUIZ",
+          "x": 209,
+          "y": 1576,
+          "size": 36,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 180,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 4.18,
+          "in": 0.42,
+          "slide": 8,
+          "tracking": 3,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "LED ulta lagayi: ON or OFF?",
+          "x": 540,
+          "y": 1668,
+          "size": 48,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 840,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 4.24,
+          "in": 0.48,
+          "slide": 16,
+          "tracking": 0.0,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "COMMENT KARO →",
+          "x": 540,
+          "y": 1754,
+          "size": 44,
+          "color": "#1677FF",
+          "weight": "bold",
+          "align": "center",
+          "width": 700,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 4.82,
+          "in": 0.46,
+          "slide": 14,
+          "tracking": 1.5,
+          "stagger": 0.07,
+          "word_in": 0.3
+        },
+        {
+          "kind": "text",
+          "text": "NEXT: LOGIC GATES",
+          "x": 540,
+          "y": 224,
+          "size": 62,
+          "color": "#12264A",
+          "weight": "bold",
+          "align": "center",
+          "width": 800,
+          "line_height": 1.12,
+          "anim": "fade",
+          "start": 6.26,
+          "in": 0.46,
+          "slide": 14,
+          "tracking": 2,
+          "stagger": 0.07,
+          "word_in": 0.3
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "ducking": {
+      "duck_gain": 0.3,
+      "attack": 0.05,
+      "release": 0.35
+    },
+    "tracks": [
+      {
+        "role": "music",
+        "wav": "audio/ep03_music_bed.wav",
+        "gain": 0.68
+      },
+      {
+        "role": "narration",
+        "wav": "electronics_ep03_bn_narration.wav"
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/ep03_sfx_stem.wav",
+        "gain": 0.26
+      }
+    ]
+  }
+}

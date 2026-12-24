@@ -1,0 +1,35 @@
+Electronics Ep 03 — SAND se AI (59s, light editorial) | voice=hi
+English screen text / 3-language narration
+
+SCENE 1 [0.00s - 5.00s] ep03-hook (ad_scene, cue 5.00s)
+  [0.30s] Dr. Meera (hi): रेत से बना चिप AI कैसे चलाता है?
+
+SCENE 2 [5.00s - 12.00s] ep03-lanes (ad_scene, cue 7.00s)
+  [6.29s] Dr. Arjun (hi): कॉपर करंट जाने देता है, रबर रोकता है।
+  [8.68s] Dr. Meera (hi): सिलिकॉन बीच का है, कंट्रोल हो सकता है।
+
+SCENE 3 [12.00s - 18.50s] ep03-doping (ad_scene, cue 6.50s)
+  [13.23s] Dr. Arjun (hi): थोड़ा डोपिंग: एन-टाइप में एक्स्ट्रा इलेक्ट्रॉन्स,
+  [16.37s] Dr. Meera (hi): पी-टाइप में होल्स।
+
+SCENE 4 [18.50s - 25.00s] ep03-diode (ad_scene, cue 6.50s)
+  [20.75s] Dr. Meera (hi): पी और एन को जोड़ो, बन गया डायोड।
+
+SCENE 5 [25.00s - 32.00s] ep03-oneway (text_flow, cue 7.00s)
+  [26.98s] Dr. Arjun (hi): एक तरफ़ से करंट आराम से।
+  [28.72s] Dr. Meera (hi): उल्टा लगाओ? लगभग बंद!
+
+SCENE 6 [32.00s - 37.00s] ep03-led (text_flow, cue 5.00s)
+  [33.46s] Dr. Arjun (hi): एलईडी भी डायोड है, जो रोशनी देता है।
+
+SCENE 7 [37.00s - 45.00s] ep03-transistor (text_flow, cue 8.00s)
+  [39.36s] Dr. Meera (hi): ट्रांजिस्टर एक स्विच है।
+  [40.78s] Dr. Arjun (hi): गेट पर वोल्टेज दो, करंट चालू।
+
+SCENE 8 [45.00s - 51.00s] ep03-bits (ad_scene, cue 6.00s)
+  [46.07s] Dr. Arjun (hi): ऑन मतलब वन, ऑफ़ मतलब ज़ीरो।
+  [47.96s] Dr. Meera (hi): अरबों स्विचेस मिलकर ए आई चलाते हैं।
+
+SCENE 9 [51.00s - 59.00s] ep03-next (text_flow, cue 8.00s)
+  [53.09s] Dr. Meera (hi): एलईडी उल्टी लगाई तो जलेगी? कमेंट करो!
+  [55.66s] Dr. Arjun (hi): नेक्स्ट: लॉजिक गेट्स।

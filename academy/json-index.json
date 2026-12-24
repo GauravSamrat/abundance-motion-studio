@@ -1,0 +1,1163 @@
+{
+  "schema": "ams.academy.json-index/1",
+  "version": "0.1-pilot",
+  "updated": "2026-12-23",
+  "note": "Pilot JSON reference seed for A0. Covers project/brand/scene, ad_scene elements (rig, photo, text), and the rig.json / poses.json asset files used by lessons 1.1 and 2.2. Paths use a readable namespace: scene.* and element.* are common scene fields; rig.*, photo.* and text.* are ad_scene element fields of that kind; rig.parts[] / rig.slots / poses.* are asset-file fields. Defaults and ranges are taken from src/validator.py, src/scenes/ad_scene.py, src/rig2d.py and src/library.py as of 2026-12-23.",
+  "legend": {
+    "type": "JSON value type; design px unless another unit is written",
+    "default": "Value used when the key is omitted; null means no default / required",
+    "required": "true when the validator or renderer needs the key in this context",
+    "range": "Allowed values / validation rule",
+    "animatable": "true when ad_scene reads the property through _prop(...) and keyframes can drive it",
+    "module": "Primary source file(s) implementing or validating the property",
+    "lessons": "Canonical lesson ids that reference this property"
+  },
+  "properties": [
+    {
+      "path": "uss_version",
+      "type": "string",
+      "default": null,
+      "required": true,
+      "range": "\"0.1\"",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Project format version. Must be exactly \"0.1\".",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "project.name",
+      "type": "string",
+      "default": "Untitled",
+      "required": false,
+      "range": "any string",
+      "animatable": false,
+      "module": "src/compiler.py",
+      "summary": "Display name used in reports and the Studio project list.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "project.width",
+      "type": "int",
+      "default": null,
+      "required": true,
+      "range": "even integer, 2..1920",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Output width in pixels. 1080 for vertical 9:16.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "project.height",
+      "type": "int",
+      "default": null,
+      "required": true,
+      "range": "even integer, 2..1920",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Output height in pixels. 1920 for vertical 9:16.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "project.fps",
+      "type": "int",
+      "default": null,
+      "required": true,
+      "range": "integer, 1..60",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Frames per second. Scene frames = round(duration x fps).",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "project.output",
+      "type": "string",
+      "default": null,
+      "required": true,
+      "range": "file name ending .mp4, no / or \\ characters",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Final MP4 file name inside the render output folder.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "brand.background",
+      "type": "hex colour",
+      "default": null,
+      "required": true,
+      "range": "valid Pillow colour string, e.g. \"#141110\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Brand default background; also the ad_scene fallback when scene.background is omitted.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "brand.foreground",
+      "type": "hex colour",
+      "default": null,
+      "required": true,
+      "range": "valid Pillow colour string, e.g. \"#F5EEDD\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Brand default text colour when a text element has no colour.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "brand.accent",
+      "type": "hex colour",
+      "default": null,
+      "required": true,
+      "range": "valid Pillow colour string, e.g. \"#D6A84E\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Brand accent colour available in the scene palette (gold in the pilot).",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scenes",
+      "type": "array of scene objects",
+      "default": null,
+      "required": true,
+      "range": "non-empty array",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Timeline scenes in playback order.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.id",
+      "type": "string",
+      "default": null,
+      "required": true,
+      "range": "non-empty, unique across scenes",
+      "animatable": false,
+      "module": "src/validator.py",
+      "summary": "Scene identifier; sample uses \"walk\".",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.template",
+      "type": "string",
+      "default": null,
+      "required": true,
+      "range": "registered template; pilot uses \"ad_scene\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Selects the renderer for this scene.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.duration",
+      "type": "number (s)",
+      "default": null,
+      "required": true,
+      "range": "> 0; round(duration x fps) >= 1",
+      "animatable": false,
+      "module": "src/validator.py, src/timeline.py",
+      "summary": "Scene length in seconds. 4.0 s at 30 fps = 120 frames.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.background",
+      "type": "hex colour",
+      "default": "brand.background",
+      "required": false,
+      "range": "valid Pillow colour string",
+      "animatable": false,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Top colour of the vertical background gradient.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.background_bottom",
+      "type": "hex colour",
+      "default": "scenes[].background",
+      "required": false,
+      "range": "valid Pillow colour string",
+      "animatable": false,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Bottom colour of the vertical background gradient.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.seed",
+      "type": "int",
+      "default": 7,
+      "required": false,
+      "range": "integer",
+      "animatable": false,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Base seed for deterministic photo grain; photo elements may override it.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "scene.elements",
+      "type": "array of element objects",
+      "default": null,
+      "required": true,
+      "range": "non-empty array; list order = draw order (later on top)",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "ad_scene elements: rig, photo or text.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.kind",
+      "type": "string",
+      "default": null,
+      "required": true,
+      "range": "\"rig\" | \"photo\" | \"text\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Element type and which draw function runs.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.start",
+      "type": "number (s)",
+      "default": 0.0,
+      "required": false,
+      "range": ">= 0",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Time when the element's visibility window opens.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.end",
+      "type": "number (s)",
+      "default": "scene duration",
+      "required": false,
+      "range": ">= 0 and > start when both are given",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Time when the element's visibility window closes.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.in",
+      "type": "number (s)",
+      "default": 0.0,
+      "required": false,
+      "range": ">= 0",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Fade-in duration from start, smoothstep-eased.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.out",
+      "type": "number (s)",
+      "default": 0.0,
+      "required": false,
+      "range": ">= 0",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Fade-out duration before end, smoothstep-eased.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.opacity",
+      "type": "number",
+      "default": 1.0,
+      "required": false,
+      "range": "0..1",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Overall opacity multiplier; final alpha = window(t) x opacity(t).",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.keyframes",
+      "type": "object",
+      "default": null,
+      "required": false,
+      "range": "{property: [[time, value], ...]}; t >= 0, non-empty list, time order",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Per-property animation curves. Values clamp before the first and after the last key.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "element.ease",
+      "type": "string",
+      "default": "smoothstep",
+      "required": false,
+      "range": "\"linear\" for linear; any other value uses smoothstep u^2(3-2u)",
+      "animatable": false,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Easing mode for this element's keyframes.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "rig.asset",
+      "type": "string (rig)",
+      "default": null,
+      "required": true,
+      "range": "library asset id or folder with asset.json, e.g. \"chr_sample_01\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Character asset rendered by rig2d.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.pose",
+      "type": "string (rig)",
+      "default": "neutral",
+      "required": false,
+      "range": "name present in the asset's poses.json; chr_sample_01: neutral, present, wave",
+      "animatable": false,
+      "module": "src/scenes/ad_scene.py, src/rig2d.py",
+      "summary": "Static body pose for the whole element; not keyframe-able.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.expression",
+      "type": "string (rig)",
+      "default": "pose default expression",
+      "required": false,
+      "range": "name present in the asset's rig.json expressions; chr_sample_01: neutral, smile, delight",
+      "animatable": false,
+      "module": "src/scenes/ad_scene.py, src/rig2d.py",
+      "summary": "Static face override. Omit the key to use the pose's default expression.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.x",
+      "type": "number (design px, rig)",
+      "default": 540.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Rig root x on the design canvas (not the top-left corner).",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.y",
+      "type": "number (design px, rig)",
+      "default": 1700.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Rig root y on the design canvas. chr_sample_01 root = torso bottom centre.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.scale",
+      "type": "number (rig)",
+      "default": 1.55,
+      "required": false,
+      "range": "> 0",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Rig-unit to design-px multiplier; canvas scale is applied separately.",
+      "lessons": [
+        "1.1",
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.rotation",
+      "type": "number (deg, rig)",
+      "default": 0.0,
+      "required": false,
+      "range": "any number; positive = clockwise on screen",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Root tilt; pose.root.rotation is added on top by rig2d.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "photo.path",
+      "type": "string (photo)",
+      "default": null,
+      "required": true,
+      "range": "existing image file; resolved from cwd or repo root",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Photo file (PNG/JPG/WebP).",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.x",
+      "type": "number (design px, photo)",
+      "default": 0.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Photo rectangle's top-left x.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.y",
+      "type": "number (design px, photo)",
+      "default": 0.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Photo rectangle's top-left y.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.width",
+      "type": "number (design px, photo)",
+      "default": 1080.0,
+      "required": false,
+      "range": "> 0",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "On-screen photo width; with height defines the crop aspect ratio.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.height",
+      "type": "number (design px, photo)",
+      "default": 1920.0,
+      "required": false,
+      "range": "> 0",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "On-screen photo height.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.zoom",
+      "type": "number (photo)",
+      "default": 1.0,
+      "required": false,
+      "range": ">= 1.0",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "1.0 = crop-fit; larger values zoom into the source (Ken Burns).",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.focal_x",
+      "type": "number (photo)",
+      "default": 0.5,
+      "required": false,
+      "range": "0..1",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Horizontal crop centre as a fraction of source width.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.focal_y",
+      "type": "number (photo)",
+      "default": 0.5,
+      "required": false,
+      "range": "0..1",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Vertical crop centre as a fraction of source height.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.grade.exposure",
+      "type": "number (photo)",
+      "default": 1.0,
+      "required": false,
+      "range": "0..4",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Brightness multiplier in the sRGB per-channel LUT (not linear-light exposure).",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.grade.contrast",
+      "type": "number (photo)",
+      "default": 1.0,
+      "required": false,
+      "range": "0..3",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Contrast around mid-grey 0.5 in the sRGB LUT.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.grade.saturation",
+      "type": "number (photo)",
+      "default": 1.0,
+      "required": false,
+      "range": "0..3",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "0 = grey (Pillow luma blend), 1 = original, >1 = more saturated.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.grade.temperature",
+      "type": "number (photo)",
+      "default": 0.0,
+      "required": false,
+      "range": "-1..1",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Warm (+) / cool (-) channel gains; an aesthetic look, not calibrated Kelvin white balance.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.grain",
+      "type": "number (photo)",
+      "default": 0.0,
+      "required": false,
+      "range": "0..1",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Film grain strength; noise amplitude = grain x 34.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.vignette",
+      "type": "number (photo)",
+      "default": 0.0,
+      "required": false,
+      "range": "0..1",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Corner darkening strength.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.radius",
+      "type": "number (design px, photo)",
+      "default": 0.0,
+      "required": false,
+      "range": ">= 0; clamped to half the shorter side",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Rounded-corner radius for the photo mask.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.shape",
+      "type": "string (photo)",
+      "default": "rect",
+      "required": false,
+      "range": "\"rect\" | \"circle\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Photo mask shape; circle draws an ellipse filling the photo rectangle.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.seed",
+      "type": "int (photo)",
+      "default": "scene seed",
+      "required": false,
+      "range": "integer",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Overrides the scene seed for this photo's grain.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.scrims",
+      "type": "array of objects (photo)",
+      "default": [],
+      "required": false,
+      "range": "each item is a scrim object",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Gradient overlays drawn over the photo, mainly to keep text readable.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.scrims[].colour",
+      "type": "hex colour",
+      "default": "#141110",
+      "required": false,
+      "range": "valid Pillow colour string",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Scrim overlay colour.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.scrims[].strength",
+      "type": "number",
+      "default": 0.6,
+      "required": false,
+      "range": "0..1",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Maximum alpha at the scrim's dark edge.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.scrims[].direction",
+      "type": "string",
+      "default": "bottom",
+      "required": false,
+      "range": "\"top\" | \"bottom\" | \"left\" | \"right\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Which side of the photo the scrim darkens.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "photo.scrims[].fade",
+      "type": "number",
+      "default": 0.45,
+      "required": false,
+      "range": "0..1 (renderer clamps to 0.01..1)",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Fraction of the photo over which the scrim ramps.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.text",
+      "type": "string (text)",
+      "default": null,
+      "required": true,
+      "range": "non-empty after strip; \\n for manual line breaks",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Display text.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.x",
+      "type": "number (design px, text)",
+      "default": 540.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Text anchor x, interpreted according to align.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.y",
+      "type": "number (design px, text)",
+      "default": 960.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/scenes/ad_scene.py",
+      "summary": "Text anchor y, interpreted according to valign.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.size",
+      "type": "number (design px, text)",
+      "default": 64.0,
+      "required": false,
+      "range": "> 0",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Font size in design pixels.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.family",
+      "type": "string (text)",
+      "default": "sans",
+      "required": false,
+      "range": "\"sans\" | \"serif\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Font family lookup (Segoe UI / Georgia fallbacks).",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.weight",
+      "type": "string (text)",
+      "default": "bold",
+      "required": false,
+      "range": "\"regular\" | \"bold\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Font weight; only exact \"bold\" selects the bold face.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.font",
+      "type": "string (text)",
+      "default": "",
+      "required": false,
+      "range": "custom TTF path; falls back to family candidates",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Optional custom font file overriding family/weight.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.tracking",
+      "type": "number (design px, text)",
+      "default": 0.0,
+      "required": false,
+      "range": "any number",
+      "animatable": true,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Extra letter spacing.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.leading",
+      "type": "number (text)",
+      "default": 1.16,
+      "required": false,
+      "range": "> 0",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Line height multiplier; line height = size x leading.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.max_width",
+      "type": "number (design px, text)",
+      "default": null,
+      "required": false,
+      "range": "> 0",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Word-wrap width; omitted means no automatic wrapping.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.colour",
+      "type": "hex colour (text)",
+      "default": "brand.foreground",
+      "required": false,
+      "range": "valid Pillow colour string; alias \"color\" also accepted",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Text colour. \"colour\" is checked before \"color\" and the brand foreground.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.align",
+      "type": "string (text)",
+      "default": "center",
+      "required": false,
+      "range": "\"left\" | \"center\" | \"right\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Horizontal text anchor relative to x.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.valign",
+      "type": "string (text)",
+      "default": "top",
+      "required": false,
+      "range": "\"top\" | \"middle\" | \"bottom\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Vertical text anchor relative to y.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "text.case",
+      "type": "string (text)",
+      "default": "none",
+      "required": false,
+      "range": "\"none\" | \"upper\" | \"lower\"",
+      "animatable": false,
+      "module": "src/validator.py, src/scenes/ad_scene.py",
+      "summary": "Text case transform applied before drawing.",
+      "lessons": [
+        "1.1"
+      ]
+    },
+    {
+      "path": "rig.schema",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "\"ams.rig/1\"",
+      "animatable": false,
+      "module": "src/library.py",
+      "summary": "Rig file schema identifier.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.space",
+      "type": "object (rig.json)",
+      "default": null,
+      "required": false,
+      "range": "metadata object, e.g. {units: \"rig_px\", origin: \"root at torso bottom centre\"}",
+      "animatable": false,
+      "module": "assets/library/chr_sample_01/rig.json",
+      "summary": "Documents the rig coordinate space; not required by validate_rig.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.parts[].id",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "unique, not \"root\"",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Part identifier used by parent links, slots and poses.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.parts[].file",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "existing PNG path relative to the asset folder",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Layer image for this part.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.parts[].parent",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "\"root\" or another part id; no cycles",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Kinematic parent; child inherits the parent's world transform.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.parts[].pivot",
+      "type": "[x, y] (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "two finite numbers, in layer pixels",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Joint point the part rotates around; lands at the part's offset in parent space.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.parts[].offset",
+      "type": "[x, y] (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "two finite numbers, in rig pixels",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Translation from the parent pivot to this part's pivot.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.parts[].z",
+      "type": "number (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "any number; smaller draws first (behind)",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Draw order key; ties are broken by list order.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.slots.<name>.parent",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "existing part id",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Part that a swap-able slot follows (head for brows/eyes/mouth).",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.slots.<name>.pivot",
+      "type": "[x, y] (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "two finite numbers, in layer pixels",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Rotation pivot for the slot layer.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.slots.<name>.offset",
+      "type": "[x, y] (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "two finite numbers, in rig pixels",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Translation from the slot parent's pivot.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.slots.<name>.z",
+      "type": "number (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "any number; smaller draws first",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Draw order key for the slot layer.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.slots.<name>.variants.<variant>.file",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "existing PNG path relative to the asset folder",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Layer image for one variant (e.g. eyes.happy).",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "rig.expressions.<expr>.<slot>",
+      "type": "string (rig.json)",
+      "default": null,
+      "required": true,
+      "range": "variant name present in that slot",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Expression to slot-variant pick. chr_sample_01: neutral, smile, delight.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "poses.schema",
+      "type": "string (poses.json)",
+      "default": null,
+      "required": true,
+      "range": "\"ams.poses/1\"",
+      "animatable": false,
+      "module": "src/library.py",
+      "summary": "Poses file schema identifier.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "poses.poses.<pose>.expression",
+      "type": "string (poses.json)",
+      "default": "neutral (resolved in rig2d)",
+      "required": false,
+      "range": "existing expression name in rig.json",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Default expression for the pose; used when the rig element omits expression.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "poses.poses.<pose>.root.rotation",
+      "type": "number (deg, poses.json)",
+      "default": 0.0,
+      "required": false,
+      "range": "any number; added to the rig element's rotation",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Extra whole-body tilt for the pose.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "poses.poses.<pose>.parts.<id>.rotation",
+      "type": "number (deg, poses.json)",
+      "default": 0.0,
+      "required": false,
+      "range": "any number; <id> must be an existing part id",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Joint rotation override for one part in this pose.",
+      "lessons": [
+        "2.2"
+      ]
+    },
+    {
+      "path": "poses.poses.<pose>.parts.<id>.offset",
+      "type": "[x, y] (poses.json)",
+      "default": [
+        0,
+        0
+      ],
+      "required": false,
+      "range": "two finite numbers; added to the part's base offset",
+      "animatable": false,
+      "module": "src/library.py, src/rig2d.py",
+      "summary": "Optional extra translation for one part in this pose.",
+      "lessons": [
+        "2.2"
+      ]
+    }
+  ]
+}

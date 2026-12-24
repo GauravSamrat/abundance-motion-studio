@@ -1,0 +1,892 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Abundance Makeover | The Salon Edit - Reels Draft",
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "output": "abundance_makeover_reels_draft.mp4"
+  },
+  "brand": {
+    "background": "#141110",
+    "foreground": "#F5EEDD",
+    "accent": "#D6A84E"
+  },
+  "scenes": [
+    {
+      "id": "hero",
+      "template": "ad_scene",
+      "duration": 3,
+      "background": "#241A16",
+      "background_bottom": "#0F0C0B",
+      "seed": 11,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.25
+      },
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/salon_hero_portrait.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.46,
+          "keyframes": {
+            "zoom": [
+              [
+                0,
+                1.04
+              ],
+              [
+                3,
+                1.14
+              ]
+            ],
+            "focal_y": [
+              [
+                0,
+                0.44
+              ],
+              [
+                3,
+                0.5
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.05,
+            "contrast": 1.08,
+            "saturation": 0.94,
+            "temperature": 0.14
+          },
+          "grain": 0.3,
+          "vignette": 0.46,
+          "scrims": [
+            {
+              "colour": "#140F0D",
+              "strength": 0.78,
+              "direction": "top",
+              "fade": 0.55
+            },
+            {
+              "colour": "#140F0D",
+              "strength": 0.52,
+              "direction": "bottom",
+              "fade": 0.42
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "ABUNDANCE MAKEOVER",
+          "x": 88,
+          "y": 250,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0.05,
+          "keyframes": {
+            "opacity": [
+              [
+                0.05,
+                0
+              ],
+              [
+                0.45,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Glow,\nunhurried.",
+          "x": 84,
+          "y": 310,
+          "size": 112,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 820,
+          "start": 0.08,
+          "keyframes": {
+            "y": [
+              [
+                0.08,
+                350
+              ],
+              [
+                0.72,
+                310
+              ]
+            ],
+            "opacity": [
+              [
+                0.08,
+                0
+              ],
+              [
+                0.62,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "THE SALON EDIT  ·  01",
+          "x": 88,
+          "y": 1468,
+          "size": 22,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 2,
+          "colour": "#B9A58E",
+          "align": "left",
+          "start": 0.5,
+          "keyframes": {
+            "opacity": [
+              [
+                0.5,
+                0
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "template": "ad_scene",
+      "duration": 3,
+      "background": "#1E1512",
+      "background_bottom": "#0D0B0A",
+      "seed": 23,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.25
+      },
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/salon_hair_ritual.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.06,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "keyframes": {
+            "zoom": [
+              [
+                0,
+                1.06
+              ],
+              [
+                3,
+                1.16
+              ]
+            ],
+            "focal_x": [
+              [
+                0,
+                0.5
+              ],
+              [
+                3,
+                0.52
+              ]
+            ],
+            "focal_y": [
+              [
+                0,
+                0.5
+              ],
+              [
+                3,
+                0.46
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.04,
+            "contrast": 1.08,
+            "saturation": 0.92,
+            "temperature": 0.16
+          },
+          "grain": 0.3,
+          "vignette": 0.46,
+          "scrims": [
+            {
+              "colour": "#140F0D",
+              "strength": 0.8,
+              "direction": "top",
+              "fade": 0.55
+            },
+            {
+              "colour": "#140F0D",
+              "strength": 0.5,
+              "direction": "bottom",
+              "fade": 0.42
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "HAIR RITUAL",
+          "x": 88,
+          "y": 250,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0.1,
+          "keyframes": {
+            "opacity": [
+              [
+                0.1,
+                0
+              ],
+              [
+                0.5,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Silk, in every\nstrand.",
+          "x": 84,
+          "y": 310,
+          "size": 108,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 820,
+          "start": 0.13,
+          "keyframes": {
+            "y": [
+              [
+                0.13,
+                350
+              ],
+              [
+                0.77,
+                310
+              ]
+            ],
+            "opacity": [
+              [
+                0.13,
+                0
+              ],
+              [
+                0.67,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "THE SALON EDIT  ·  02",
+          "x": 88,
+          "y": 1468,
+          "size": 22,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 2,
+          "colour": "#B9A58E",
+          "align": "left",
+          "start": 0.55,
+          "keyframes": {
+            "opacity": [
+              [
+                0.55,
+                0
+              ],
+              [
+                1.05,
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "template": "ad_scene",
+      "duration": 3,
+      "background": "#201613",
+      "background_bottom": "#0D0B0A",
+      "seed": 37,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.25
+      },
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/salon_skin_ritual.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.05,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "keyframes": {
+            "zoom": [
+              [
+                0,
+                1.05
+              ],
+              [
+                3,
+                1.14
+              ]
+            ],
+            "focal_x": [
+              [
+                0,
+                0.48
+              ],
+              [
+                3,
+                0.52
+              ]
+            ],
+            "focal_y": [
+              [
+                0,
+                0.5
+              ],
+              [
+                3,
+                0.47
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.05,
+            "contrast": 1.07,
+            "saturation": 0.93,
+            "temperature": 0.12
+          },
+          "grain": 0.3,
+          "vignette": 0.46,
+          "scrims": [
+            {
+              "colour": "#140F0D",
+              "strength": 0.8,
+              "direction": "top",
+              "fade": 0.55
+            },
+            {
+              "colour": "#140F0D",
+              "strength": 0.5,
+              "direction": "bottom",
+              "fade": 0.42
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "SKIN RITUAL",
+          "x": 88,
+          "y": 250,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0.1,
+          "keyframes": {
+            "opacity": [
+              [
+                0.1,
+                0
+              ],
+              [
+                0.5,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Softly\nrestored.",
+          "x": 84,
+          "y": 310,
+          "size": 112,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 820,
+          "start": 0.13,
+          "keyframes": {
+            "y": [
+              [
+                0.13,
+                350
+              ],
+              [
+                0.77,
+                310
+              ]
+            ],
+            "opacity": [
+              [
+                0.13,
+                0
+              ],
+              [
+                0.67,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "THE SALON EDIT  ·  03",
+          "x": 88,
+          "y": 1468,
+          "size": 22,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 2,
+          "colour": "#B9A58E",
+          "align": "left",
+          "start": 0.55,
+          "keyframes": {
+            "opacity": [
+              [
+                0.55,
+                0
+              ],
+              [
+                1.05,
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "interior",
+      "template": "ad_scene",
+      "duration": 3,
+      "background": "#1C1411",
+      "background_bottom": "#0D0B0A",
+      "seed": 41,
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.25
+      },
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/salon_interior.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.48,
+          "keyframes": {
+            "zoom": [
+              [
+                0,
+                1.04
+              ],
+              [
+                3,
+                1.12
+              ]
+            ],
+            "focal_y": [
+              [
+                0,
+                0.48
+              ],
+              [
+                3,
+                0.44
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.03,
+            "contrast": 1.08,
+            "saturation": 0.92,
+            "temperature": 0.15
+          },
+          "grain": 0.28,
+          "vignette": 0.44,
+          "scrims": [
+            {
+              "colour": "#140F0D",
+              "strength": 0.88,
+              "direction": "top",
+              "fade": 0.62
+            },
+            {
+              "colour": "#140F0D",
+              "strength": 0.5,
+              "direction": "bottom",
+              "fade": 0.42
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "THE SPACE",
+          "x": 88,
+          "y": 250,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0.1,
+          "keyframes": {
+            "opacity": [
+              [
+                0.1,
+                0
+              ],
+              [
+                0.5,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Calm, by\ndesign.",
+          "x": 84,
+          "y": 310,
+          "size": 112,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 820,
+          "start": 0.13,
+          "keyframes": {
+            "y": [
+              [
+                0.13,
+                350
+              ],
+              [
+                0.77,
+                310
+              ]
+            ],
+            "opacity": [
+              [
+                0.13,
+                0
+              ],
+              [
+                0.67,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "THE SALON EDIT  ·  04",
+          "x": 88,
+          "y": 1468,
+          "size": 22,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 2,
+          "colour": "#B9A58E",
+          "align": "left",
+          "start": 0.55,
+          "keyframes": {
+            "opacity": [
+              [
+                0.55,
+                0
+              ],
+              [
+                1.05,
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "template": "ad_scene",
+      "duration": 3,
+      "background": "#1E1512",
+      "background_bottom": "#0B0908",
+      "seed": 53,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/ad_scene/salon_product_still.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.03,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "keyframes": {
+            "zoom": [
+              [
+                0,
+                1.03
+              ],
+              [
+                3,
+                1.09
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.04,
+            "contrast": 1.08,
+            "saturation": 0.94,
+            "temperature": 0.15
+          },
+          "grain": 0.28,
+          "vignette": 0.48,
+          "scrims": [
+            {
+              "colour": "#140F0D",
+              "strength": 0.84,
+              "direction": "top",
+              "fade": 0.62
+            },
+            {
+              "colour": "#140F0D",
+              "strength": 0.58,
+              "direction": "bottom",
+              "fade": 0.38
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "LAUNCH OFFER",
+          "x": 88,
+          "y": 240,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0,
+          "keyframes": {
+            "opacity": [
+              [
+                0,
+                0
+              ],
+              [
+                0.4,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "50% OFF",
+          "x": 80,
+          "y": 278,
+          "size": 150,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 920,
+          "start": 0.05,
+          "keyframes": {
+            "y": [
+              [
+                0.05,
+                314
+              ],
+              [
+                0.65,
+                278
+              ]
+            ],
+            "opacity": [
+              [
+                0.05,
+                0
+              ],
+              [
+                0.55,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "ON GOLDEN HAIR OIL",
+          "x": 88,
+          "y": 458,
+          "size": 34,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 4,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0.35,
+          "keyframes": {
+            "y": [
+              [
+                0.35,
+                476
+              ],
+              [
+                0.85,
+                458
+              ]
+            ],
+            "opacity": [
+              [
+                0.35,
+                0
+              ],
+              [
+                0.8,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "Book your ritual",
+          "x": 88,
+          "y": 520,
+          "size": 46,
+          "family": "serif",
+          "weight": "bold",
+          "colour": "#F5EEDD",
+          "align": "left",
+          "start": 0.6,
+          "keyframes": {
+            "y": [
+              [
+                0.6,
+                538
+              ],
+              [
+                1.1,
+                520
+              ]
+            ],
+            "opacity": [
+              [
+                0.6,
+                0
+              ],
+              [
+                1.05,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "ABUNDANCE MAKEOVER",
+          "x": 88,
+          "y": 1698,
+          "size": 22,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 6,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0.7,
+          "keyframes": {
+            "opacity": [
+              [
+                0.7,
+                0
+              ],
+              [
+                1.15,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "@abundancemakeover  ·  +91 98765 43210",
+          "x": 88,
+          "y": 1742,
+          "size": 26,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 1,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "start": 0.8,
+          "keyframes": {
+            "opacity": [
+              [
+                0.8,
+                0
+              ],
+              [
+                1.25,
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

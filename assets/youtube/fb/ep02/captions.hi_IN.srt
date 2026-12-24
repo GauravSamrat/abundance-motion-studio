@@ -1,0 +1,90 @@
+1
+00:00:00,140 --> 00:00:03,164
+Ek electron, snail se bhi slow ho
+sakta hai?!
+
+2
+00:00:03,264 --> 00:00:04,804
+Phir bulb turant kaise jalta hai?
+
+3
+00:00:05,120 --> 00:00:08,517
+Copper wire mein electrons sirf mm/s
+drift.
+
+4
+00:00:08,657 --> 00:00:11,155
+Par signal light-speed se — bulb
+turant ON!
+
+5
+00:00:12,120 --> 00:00:14,246
+Electrons minus se plus jaate hain.
+
+6
+00:00:14,386 --> 00:00:16,863
+Conventional current plus se minus
+maana jaata hai!
+
+7
+00:00:17,620 --> 00:00:20,813
+Voltage battery ka electrical push hai
+— potential difference.
+
+8
+00:00:20,973 --> 00:00:23,948
+1.5V cell, 9V battery, 12V car
+battery!
+
+9
+00:00:24,620 --> 00:00:26,229
+Current ke liye closed loop chahiye.
+
+10
+00:00:26,469 --> 00:00:28,734
+Switch open — circuit broken, current
+zero!
+
+11
+00:00:29,620 --> 00:00:31,959
+Road narrow ho jaaye — traffic slow ho
+jaata hai.
+
+12
+00:00:32,119 --> 00:00:35,109
+Resistance current ko oppose karta
+hai. Unit: OHM.
+
+13
+00:00:36,120 --> 00:00:38,665
+Ohm's Law kehta hai: V equals I into
+R.
+
+14
+00:00:38,825 --> 00:00:42,101
+V voltage, I current, R resistance —
+teeno linked hain!
+
+15
+00:00:44,120 --> 00:00:47,767
+Bulb ka filament resistance se heat
+hota hai, phir glow karta hai.
+
+16
+00:00:47,947 --> 00:00:50,661
+Chip ke andar transistors current
+control karte hain!
+
+17
+00:00:51,060 --> 00:00:53,325
+Current flow, voltage push,
+resistance!
+
+18
+00:00:53,405 --> 00:00:56,906
+Next Ep03: Semiconductor, Diode,
+Transistor!
+
+19
+00:00:56,986 --> 00:00:58,514
+CURRENT ya VOLTAGE? Comment karo!

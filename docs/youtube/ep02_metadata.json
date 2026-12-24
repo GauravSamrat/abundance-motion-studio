@@ -1,0 +1,119 @@
+{
+  "episode": "electronics_ep02",
+  "title": "Electron Snail Se Bhi Slow?! Current, Voltage & Resistance ⚡ Ep 2",
+  "alt_titles": [
+    "Electron Snail Se Bhi Slow?! Current, Voltage & Resistance | Electronics & AI Ep 2",
+    "Current, Voltage Aur Resistance — Asli Khel Kya Hai? ⚡ Ep 2",
+    "Why Is an Electron Slower Than a Snail? Current & Voltage ⚡ Ep 2 (Hinglish)",
+    "ইলেকট্রন শামুকের চেয়েও ধীর?! Current, Voltage ও Resistance | Ep 2"
+  ],
+  "description": "Ek electron snail se bhi slow ho sakta hai?! Phir bulb turant kaise jalta hai? Chalo samjhte hain — bijli ka safar!\n\nEpisode 2 me samjho: copper wire me electrons kitna dheere drift karte hain par signal light-speed se travel karta hai; current ka direction (minus se plus vs conventional current); voltage = battery ka electrical push; closed circuit; resistance aur Ohm's law (V = I × R); bulb ke filament se lekar chip ke transistors tak — sab simple Hinglish animation me.\n\n⏱ Timeline (chapters)\n0:00 Electron snail se bhi slow?!\n0:12 Current direction ka twist\n0:24 Closed circuit, voltage aur resistance\n0:36 Ohm's law aur bulb se chip tak\n\n📚 Is episode mein:\n• Electron drift speed vs signal speed\n• Electron flow aur conventional current ka farq\n• Voltage = potential difference, 1.5V / 9V / 12V examples\n• Current ke liye closed loop, switch open = current zero\n• Resistance aur Ohm's law: V = I × R\n• Bulb filament se lekar chip ke transistors tak\n\n🌐 Is upload Hindi/Hinglish me hai; English aur Bengali versions user ke request par alag upload honge (language lock ON).\n\n🔔 Agla episode EP03 — SAND se AI: semiconductor, diode, transistor. Subscribe karo aur bell dabao!\n\n💬 Comment karo: CURRENT ya VOLTAGE — kaunsa part sabse interesting laga?\n\n🎬 Electronics & AI — poori series: [PLAYLIST LINK]\n👥 Community (WhatsApp): https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ\n\nNote: Animations simplified hain — real scale nahi, concepts samjhane ke liye.\n\n#Electronics #ScienceInHindi #AI #ElectricCurrent #Voltage #OhmsLaw #Hinglish #Shorts",
+  "tags": "electron snail se bhi slow, electron drift speed, current kya hai, voltage kya hai, resistance kya hai, ohms law hinglish, V = I × R, conventional current, electron flow, current aur voltage, electric current explained, voltage explained, ohms law explained, resistance explained, electronics in hindi, electronics and ai, science in hindi, science explained hindi, hinglish science, how electricity works, bulb to chip, transistor, circuit, विद्युत धारा, वोल्टेज, प्रतिरोध, ओम का नियम, इलेक्ट्रॉन",
+  "chapters": [
+    {
+      "at": "0:00",
+      "title": "Electron snail se bhi slow?!"
+    },
+    {
+      "at": "0:12",
+      "title": "Current direction ka twist"
+    },
+    {
+      "at": "0:24",
+      "title": "Closed circuit, voltage aur resistance"
+    },
+    {
+      "at": "0:36",
+      "title": "Ohm's law aur bulb se chip tak"
+    }
+  ],
+  "hashtags": [
+    "#Electronics",
+    "#ScienceInHindi",
+    "#AI",
+    "#ElectricCurrent",
+    "#Voltage",
+    "#OhmsLaw",
+    "#Hinglish",
+    "#Shorts"
+  ],
+  "playlist": "Electronics & AI - Science in Hinglish",
+  "caption_file": "assets/youtube/ep02_shorts_hi.srt",
+  "caption_language": "Hindi",
+  "whatsapp_community": "https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ",
+  "video": "output/electronics_ep02_v2/electronics_ep02_v2.mp4",
+  "localized": {
+    "hi": {
+      "video": "output/electronics_ep02_v2/electronics_ep02_v2.mp4",
+      "caption_file": "assets/youtube/ep02_shorts_hi.srt",
+      "caption_language": "Hindi",
+      "thumbnail": "assets/youtube/ep02_thumb_hinglish.png",
+      "label": "Hinglish (Hindi narration)"
+    },
+    "en": {
+      "video": "output/electronics_ep02_en/electronics_ep02_en.mp4",
+      "caption_file": "assets/youtube/ep02_shorts_en.srt",
+      "caption_language": "English",
+      "thumbnail": "assets/youtube/ep02_thumb_english.png",
+      "label": "English (full English)",
+      "title": "Can an Electron Be Slower Than a Snail?! Current, Voltage & Resistance ⚡ Ep 2",
+      "description": "Can an electron be slower than a snail?! Then how does a bulb light up instantly? Let's explore how electricity travels!\n\nIn Episode 2: why electrons drift only millimetres per second in a copper wire while the signal races at light speed; electron flow vs conventional current; voltage as the battery's push (potential difference); closed circuits; resistance and Ohm's Law (V = I × R); from a bulb filament to the transistors inside a chip — simple animated explainer in English.\n\n⏱ Timeline (chapters)\n0:00 Can an electron be slower than a snail?!\n0:12 Current direction: the twist\n0:24 Closed circuit, voltage and resistance\n0:36 Ohm's Law, bulb to chip\n\n📚 In this episode:\n• Electron drift speed vs signal speed\n• Electron flow vs conventional current\n• Voltage = potential difference (1.5V / 9V / 12V examples)\n• Closed loop needed for current; switch open = current zero\n• Resistance and Ohm's Law: V = I × R\n• From bulb filament to chip transistors\n\n🌐 Available in 3 languages: Hindi/Hinglish, English (this video), Bengali (+ English technical terms).\n\n🔔 Next: EP03 — SAND to AI: semiconductor, diode, transistor. Subscribe and hit the bell!\n\n💬 Comment: CURRENT or VOLTAGE — which part was most interesting?\n\n🎬 Electronics & AI — full series: [PLAYLIST LINK]\n👥 Community (WhatsApp): https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ\n\nNote: Animations are simplified for clarity — not to real scale.\n\n#Electronics #ScienceExplained #AI #ElectricCurrent #Voltage #OhmsLaw #STEM #Shorts",
+      "tags": "electron slower than snail, electron drift speed, what is electric current, voltage explained, resistance explained, ohms law explained, V = I × R, conventional current, electron flow, current vs voltage, electric current, voltage, resistance, ohms law, electronics basics, how electricity works, electronics and ai, science explained, stem shorts, transistor, circuit, class 10 physics, electricity",
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Electron snail se bhi slow?!"
+        },
+        {
+          "at": "0:12",
+          "title": "Current direction ka twist"
+        },
+        {
+          "at": "0:24",
+          "title": "Closed circuit, voltage aur resistance"
+        },
+        {
+          "at": "0:36",
+          "title": "Ohm's law aur bulb se chip tak"
+        }
+      ]
+    },
+    "bn": {
+      "video": "output/electronics_ep02_bn/electronics_ep02_bn.mp4",
+      "caption_file": "assets/youtube/ep02_shorts_bn.srt",
+      "caption_language": "Bengali",
+      "thumbnail": "assets/youtube/ep02_thumb_english.png",
+      "label": "Bengali (+ English technical terms)",
+      "title": "ইলেকট্রন শামুকের চেয়েও ধীর?! Current, Voltage ও Resistance ⚡ Ep 2",
+      "description": "একটা ইলেকট্রন শামুকের চেয়েও ধীর?! তাহলে বাল্ব এত তাড়াতাড়ি জ্বলে কীভাবে? চলুন দেখি বিদ্যুৎ আসলে কীভাবে চলে!\n\nEpisode 2-এ বুঝুন: কপার তারে electrons মাত্র কয়েক millimetre per second drift করে, অথচ signal যায় light speed-এ; electron flow বনাম conventional current; voltage = battery-র electrical push (potential difference); closed circuit; resistance ও Ohm's Law (V = I × R); bulb-এর filament থেকে chip-এর transistor পর্যন্ত — সহজ Bengali animation-এ, English technical terms সহ।\n\n⏱ Timeline (chapters)\n0:00 ইলেকট্রন শামুকের চেয়েও ধীর?!\n0:12 Current direction-এর twist\n0:24 Closed circuit, voltage ও resistance\n0:36 Ohm's Law, bulb থেকে chip\n\n📚 এই episode-এ:\n• Electron drift speed বনাম signal speed\n• Electron flow ও conventional current\n• Voltage = potential difference (1.5V / 9V / 12V)\n• Current-এর জন্য closed loop; switch open = current zero\n• Resistance ও Ohm's Law: V = I × R\n• Bulb filament থেকে chip transistor\n\n🌐 3টি ভাষায় উপলব্ধ: Hindi/Hinglish, English, Bengali (+ English technical terms)।\n\n🔔 পরের episode EP03 — SAND থেকে AI: semiconductor, diode, transistor। Subscribe করুন আর bell চাপুন!\n\n💬 Comment করুন: CURRENT নাকি VOLTAGE — কোনটা সবচেয়ে interesting লাগল?\n\n🎬 Electronics & AI — পুরো series: [PLAYLIST LINK]\n👥 Community (WhatsApp): https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ\n\nNote: Animation গুলো সহজ করার জন্য simplified — বাস্তব scale নয়।\n\n#Electronics #ScienceBengali #AI #ElectricCurrent #Voltage #OhmsLaw #STEM #Shorts",
+      "tags": "electron, current ki, voltage ki, resistance, ohms law, current vs voltage, electron drift, conventional current, electric current explained, voltage explained, resistance explained, electronics in bengali, science in bengali, science explained bengali, electronics and ai, how electricity works, class 10 physics, বিদ্যুৎ, কারেন্ট, ভোল্টেজ, রেজিস্ট্যান্স, ওহমের সূত্র, ইলেকট্রন",
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Electron snail se bhi slow?!"
+        },
+        {
+          "at": "0:12",
+          "title": "Current direction ka twist"
+        },
+        {
+          "at": "0:24",
+          "title": "Closed circuit, voltage aur resistance"
+        },
+        {
+          "at": "0:36",
+          "title": "Ohm's law aur bulb se chip tak"
+        }
+      ]
+    }
+  },
+  "language_policy": {
+    "primary_language": "hi",
+    "primary_label": "Hinglish (Hindi narration)",
+    "auto_language_change": false,
+    "switch_only_on_user_request": true,
+    "youtube_shorts_auto_dub": false,
+    "youtube_shorts_auto_translated_captions": false,
+    "english_alt": "localized.en (applied only on explicit user request)"
+  }
+}

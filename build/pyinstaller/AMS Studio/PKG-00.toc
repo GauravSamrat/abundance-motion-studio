@@ -1,0 +1,63 @@
+('C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+ 'Studio\\AMS Studio.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('studio_launcher',
+   'C:\\abundance india\\abundance-motion-studio\\scripts\\studio_launcher.py',
+   'PYSOURCE')],
+ 'python311.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)

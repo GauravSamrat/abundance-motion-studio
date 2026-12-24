@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "generated_by": "scripts/episode_build.py",
+  "episode": "electronics-ep01",
+  "base_url": "https://abundanceindiastudio.web.app",
+  "page": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/",
+  "source": {
+    "manifest": "episodes/electronics_ep01.json",
+    "project": "projects/electronics_ep01.json",
+    "report": "output/electronics_ep01_final/electronics_ep01.report.json",
+    "video": "output/electronics_ep01_final/electronics_ep01.mp4",
+    "cover": "assets/youtube/ep01_shorts_cover.jpg",
+    "captions": {
+      "hi": "assets/youtube/ep01_shorts_hi.srt"
+    },
+    "youtube_metadata": "docs/youtube/ep01_metadata.json",
+    "upload_kit": "docs/youtube/ep01_upload_kit.md"
+  },
+  "media": {
+    "duration_seconds": 58.033,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "cover_width": 2160,
+    "cover_height": 3840,
+    "video_bytes": 5230257
+  },
+  "youtube": {
+    "title": "Mobile Mein Bijli Kaise Aati Hai? Chip Se Atom Tak ⚡ Ep 1",
+    "alt_titles": [
+      "Mobile Mein Bijli Kaise Aati Hai? ⚡ Chip Se Atom Tak | Electronics & AI Ep 1",
+      "Bijli Mobile Mein Kaise Aati Hai? Chip Se Atom Tak ⚡ Electronics Ep 1",
+      "How Does a Phone Get Electricity? Chip, Atom & Electron ⚡ Ep 1 (Hinglish)",
+      "मोबाइल में बिजली कैसे आती है? ⚡ चिप से परमाणु तक | Electronics Ep 1"
+    ],
+    "description": "Mobile mein bijli kaise aati hai? ⚡ Mobile ke andar ek chhoti si chip — aur us chip ke andar karodon electronic components, jo bijli ke flow ko control karte hain. Lekin bijli hai kya? Chalo, atom ke andar jhaankte hain!\n\nEpisode 1 mein samjho: mobile chip se lekar atom ke nucleus, protons, neutrons aur electrons tak — bina complicated physics ke, simple Hinglish animation ke saath.\n\n⏱ Timeline (chapters)\n0:00 Mobile mein bijli kaise aati hai?\n0:13 Chip ke andar: bijli ka flow control kaise hota hai\n0:24 Atom ke andar: har cheez atoms se bani hai\n0:46 Electrons: nucleus ke aas-paas, koi fixed raasta nahi\n\n📌 Is episode mein:\n• Mobile ke andar chip kya karti hai\n• Electronic components bijli ke flow ko kaise control karte hain\n• Atom ke andar kya hai — proton, neutron, electron\n• Nucleus, electrons aur unka structure\n• Electric current ka teaser\n\n🔔 Agla episode: yahi electrons electric current kaise banate hain? Subscribe karo aur bell dabao.\n💬 Comment karo: \"Chip\", \"Atom\" ya \"Electron\" — kis part ne sabse zyada impress kiya?\n\n▶ Electronics & AI — poori series: [PLAYLIST LINK]\n👥 Community (WhatsApp): https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ\n\nNote: Atom ka model simplified hai — actual scale se nahi.\n\nEpisode page: https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=youtube&utm_medium=video&utm_campaign=electronics-ep01&utm_content=description\n\n#Electronics #ScienceInHindi #AI #MobileChip #Atom #Electricity #Hinglish #Shorts",
+    "description_source": "Mobile mein bijli kaise aati hai? ⚡ Mobile ke andar ek chhoti si chip — aur us chip ke andar karodon electronic components, jo bijli ke flow ko control karte hain. Lekin bijli hai kya? Chalo, atom ke andar jhaankte hain!\n\nEpisode 1 mein samjho: mobile chip se lekar atom ke nucleus, protons, neutrons aur electrons tak — bina complicated physics ke, simple Hinglish animation ke saath.\n\n⏱ Timeline (chapters)\n0:00 Mobile mein bijli kaise aati hai?\n0:13 Chip ke andar: bijli ka flow control kaise hota hai\n0:24 Atom ke andar: har cheez atoms se bani hai\n0:46 Electrons: nucleus ke aas-paas, koi fixed raasta nahi\n\n📌 Is episode mein:\n• Mobile ke andar chip kya karti hai\n• Electronic components bijli ke flow ko kaise control karte hain\n• Atom ke andar kya hai — proton, neutron, electron\n• Nucleus, electrons aur unka structure\n• Electric current ka teaser\n\n🔔 Agla episode: yahi electrons electric current kaise banate hain? Subscribe karo aur bell dabao.\n💬 Comment karo: \"Chip\", \"Atom\" ya \"Electron\" — kis part ne sabse zyada impress kiya?\n\n▶ Electronics & AI — poori series: [PLAYLIST LINK]\n👥 Community (WhatsApp): https://chat.whatsapp.com/Ix2qGNeVL2s1V7wBy2vQGJ\n\nNote: Atom ka model simplified hai — actual scale se nahi.\n\n#Electronics #ScienceInHindi #AI #MobileChip #Atom #Electricity #Hinglish #Shorts",
+    "replace_before_publish": [
+      "[PLAYLIST LINK]"
+    ],
+    "tags_text": "mobile mein bijli kaise aati hai, mobile mein bijli, bijli kaise aati hai, bijli kahan se aati hai, mobile chip, chip kaise kaam karta hai, semiconductor, electronics in hindi, electronics and ai, how electricity works, electricity explained, electric current kya hai, atom kya hai, atom ke andar kya hai, atom explained, electron proton neutron, nucleus, science in hindi, science explained hindi, hinglish science, मोबाइल में बिजली, बिजली कैसे आती है, एटम क्या है, परमाणु, इलेक्ट्रॉन, करंट क्या है",
+    "tags": [
+      "mobile mein bijli kaise aati hai",
+      "mobile mein bijli",
+      "bijli kaise aati hai",
+      "bijli kahan se aati hai",
+      "mobile chip",
+      "chip kaise kaam karta hai",
+      "semiconductor",
+      "electronics in hindi",
+      "electronics and ai",
+      "how electricity works",
+      "electricity explained",
+      "electric current kya hai",
+      "atom kya hai",
+      "atom ke andar kya hai",
+      "atom explained",
+      "electron proton neutron",
+      "nucleus",
+      "science in hindi",
+      "science explained hindi",
+      "hinglish science",
+      "मोबाइल में बिजली",
+      "बिजली कैसे आती है",
+      "एटम क्या है",
+      "परमाणु",
+      "इलेक्ट्रॉन",
+      "करंट क्या है"
+    ],
+    "hashtags": [
+      "#Electronics",
+      "#ScienceInHindi",
+      "#AI",
+      "#MobileChip",
+      "#Atom",
+      "#Electricity",
+      "#Hinglish",
+      "#Shorts"
+    ],
+    "playlist": "Electronics & AI - Science in Hinglish",
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "Mobile mein bijli kaise aati hai?"
+      },
+      {
+        "at": "0:13",
+        "title": "Chip ke andar: bijli ka flow control kaise hota hai"
+      },
+      {
+        "at": "0:24",
+        "title": "Atom ke andar: har cheez atoms se bani hai"
+      },
+      {
+        "at": "0:46",
+        "title": "Electrons: nucleus ke aas-paas, koi fixed raasta nahi"
+      }
+    ],
+    "pinned_comment": "Aapko sabse interesting kya laga — Chip, Atom ya Electron? ⚡ Agli episode: Electric Current kaise banta hai? Comment karo!\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=youtube&utm_medium=video&utm_campaign=electronics-ep01&utm_content=pinned-comment",
+    "community_post": "Naya Short live hai ⚡ \"Mobile mein bijli kaise aati hai?\" — 58 second me chip se atom tak. Dekho aur batao kaunsa part best laga!\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=youtube&utm_medium=community&utm_campaign=electronics-ep01&utm_content=community-post",
+    "cover": "assets/youtube/ep01_shorts_cover.jpg",
+    "captions": "assets/youtube/ep01_shorts_hi.srt",
+    "upload_kit": "docs/youtube/ep01_upload_kit.md"
+  },
+  "channels": {
+    "instagram": {
+      "platform": "Instagram",
+      "placement": "bio",
+      "caption": "Mobile ke andar bijli kaise aati hai? ⚡ 58 second me chip se atom tak ka safar — bina complicated physics ke. Dekho aur batao kaunsa part sabse zyada interesting laga! Link bio me hai. 👇\n\n#Electronics #ScienceInHindi #AI #Shorts",
+      "text": "Mobile ke andar bijli kaise aati hai? ⚡ 58 second me chip se atom tak ka safar — bina complicated physics ke. Dekho aur batao kaunsa part sabse zyada interesting laga! Link bio me hai. 👇\n\n#Electronics #ScienceInHindi #AI #Shorts",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=instagram&utm_medium=social&utm_campaign=electronics-ep01&utm_content=bio-link",
+      "characters": 228
+    },
+    "facebook": {
+      "platform": "Facebook",
+      "placement": "caption",
+      "caption": "Ghar ke mobile ke andar karodon electronic components hain jo bijli ke flow ko control karte hain. Lekin bijli hai kya? Is 58-second animated short me chip se atom tak ka safar dekhiye — simple Hinglish me.\n\n#Electronics #ScienceInHindi #AI #Shorts",
+      "text": "Ghar ke mobile ke andar karodon electronic components hain jo bijli ke flow ko control karte hain. Lekin bijli hai kya? Is 58-second animated short me chip se atom tak ka safar dekhiye — simple Hinglish me.\n\n#Electronics #ScienceInHindi #AI #Shorts\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=facebook&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=facebook&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post",
+      "characters": 401
+    },
+    "linkedin": {
+      "platform": "LinkedIn",
+      "placement": "caption",
+      "caption": "Naya short live hai: \"Mobile mein bijli kaise aati hai?\" — 58 seconds me mobile chip se atom, nucleus aur electrons tak. Ye Electronics & AI series ka pehla episode hai, jisme science ko simple Hinglish animation se samjhaya gaya hai.\n\nStudents, teachers aur curious learners ke feedback ka swagat hai.\n\n#Electronics #ScienceInHindi #STEM #Hinglish #AI",
+      "text": "Naya short live hai: \"Mobile mein bijli kaise aati hai?\" — 58 seconds me mobile chip se atom, nucleus aur electrons tak. Ye Electronics & AI series ka pehla episode hai, jisme science ko simple Hinglish animation se samjhaya gaya hai.\n\nStudents, teachers aur curious learners ke feedback ka swagat hai.\n\n#Electronics #ScienceInHindi #STEM #Hinglish #AI\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=linkedin&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=linkedin&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post",
+      "characters": 505
+    },
+    "x": {
+      "platform": "X",
+      "placement": "caption",
+      "caption": "Mobile mein bijli kaise aati hai? ⚡ 58 second me chip se atom tak — naya short live hai. #Electronics #ScienceInHindi #AI",
+      "text": "Mobile mein bijli kaise aati hai? ⚡ 58 second me chip se atom tak — naya short live hai. #Electronics #ScienceInHindi #AI\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=x&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=x&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post",
+      "characters": 267
+    },
+    "whatsapp": {
+      "platform": "WhatsApp",
+      "placement": "caption",
+      "caption": "⚡ Naya short live hai: \"Mobile mein bijli kaise aati hai?\" — 58 second me chip se atom tak, simple Hinglish me. Dekho aur apna favourite part comment karo!",
+      "text": "⚡ Naya short live hai: \"Mobile mein bijli kaise aati hai?\" — 58 second me chip se atom tak, simple Hinglish me. Dekho aur apna favourite part comment karo!\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=whatsapp&utm_medium=community&utm_campaign=electronics-ep01&utm_content=broadcast",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=whatsapp&utm_medium=community&utm_campaign=electronics-ep01&utm_content=broadcast",
+      "characters": 316
+    },
+    "telegram": {
+      "platform": "Telegram",
+      "placement": "caption",
+      "caption": "⚡ Naya short: Mobile mein bijli kaise aati hai? Chip se Atom tak — 58 second ka simple Hinglish explainer. Dekho aur share karo!",
+      "text": "⚡ Naya short: Mobile mein bijli kaise aati hai? Chip se Atom tak — 58 second ka simple Hinglish explainer. Dekho aur share karo!\n\nhttps://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=telegram&utm_medium=channel&utm_campaign=electronics-ep01&utm_content=post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=telegram&utm_medium=channel&utm_campaign=electronics-ep01&utm_content=post",
+      "characters": 282
+    }
+  },
+  "utm": {
+    "youtube_description": {
+      "source": "youtube",
+      "medium": "video",
+      "campaign": "electronics-ep01",
+      "content": "description",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=youtube&utm_medium=video&utm_campaign=electronics-ep01&utm_content=description"
+    },
+    "youtube_pinned_comment": {
+      "source": "youtube",
+      "medium": "video",
+      "campaign": "electronics-ep01",
+      "content": "pinned-comment",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=youtube&utm_medium=video&utm_campaign=electronics-ep01&utm_content=pinned-comment"
+    },
+    "youtube_community": {
+      "source": "youtube",
+      "medium": "community",
+      "campaign": "electronics-ep01",
+      "content": "community-post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=youtube&utm_medium=community&utm_campaign=electronics-ep01&utm_content=community-post"
+    },
+    "instagram": {
+      "source": "instagram",
+      "medium": "social",
+      "campaign": "electronics-ep01",
+      "content": "bio-link",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=instagram&utm_medium=social&utm_campaign=electronics-ep01&utm_content=bio-link"
+    },
+    "facebook": {
+      "source": "facebook",
+      "medium": "social",
+      "campaign": "electronics-ep01",
+      "content": "post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=facebook&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post"
+    },
+    "linkedin": {
+      "source": "linkedin",
+      "medium": "social",
+      "campaign": "electronics-ep01",
+      "content": "post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=linkedin&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post"
+    },
+    "x": {
+      "source": "x",
+      "medium": "social",
+      "campaign": "electronics-ep01",
+      "content": "post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=x&utm_medium=social&utm_campaign=electronics-ep01&utm_content=post"
+    },
+    "whatsapp": {
+      "source": "whatsapp",
+      "medium": "community",
+      "campaign": "electronics-ep01",
+      "content": "broadcast",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=whatsapp&utm_medium=community&utm_campaign=electronics-ep01&utm_content=broadcast"
+    },
+    "telegram": {
+      "source": "telegram",
+      "medium": "channel",
+      "campaign": "electronics-ep01",
+      "content": "post",
+      "url": "https://abundanceindiastudio.web.app/en/episodes/electronics-ep01/?utm_source=telegram&utm_medium=channel&utm_campaign=electronics-ep01&utm_content=post"
+    }
+  }
+}

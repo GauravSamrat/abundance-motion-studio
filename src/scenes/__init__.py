@@ -9,6 +9,8 @@ from importlib import import_module
 _LOADERS = {
     "atom_visual": ("scenes.atom", "render"),
     "text_flow": ("scenes.text_flow", "render"),
+    "ad_scene": ("scenes.ad_scene", "render"),
+    "cinematic_s01": ("scenes.cinematic_s01", "render"),
 }
 
 

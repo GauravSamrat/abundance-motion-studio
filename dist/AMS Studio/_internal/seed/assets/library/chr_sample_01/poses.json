@@ -1,0 +1,58 @@
+{
+  "schema": "ams.poses/1",
+  "poses": {
+    "neutral": {
+      "expression": "neutral",
+      "root": {
+        "rotation": 0.0
+      },
+      "parts": {}
+    },
+    "present": {
+      "expression": "smile",
+      "root": {
+        "rotation": -1.5
+      },
+      "parts": {
+        "head": {
+          "rotation": -3.0
+        },
+        "upper_arm_r": {
+          "rotation": -58.0
+        },
+        "forearm_r": {
+          "rotation": -34.0
+        },
+        "upper_arm_l": {
+          "rotation": 8.0
+        },
+        "forearm_l": {
+          "rotation": -10.0
+        }
+      }
+    },
+    "wave": {
+      "expression": "delight",
+      "root": {
+        "rotation": 1.5
+      },
+      "parts": {
+        "head": {
+          "rotation": 3.0
+        },
+        "upper_arm_r": {
+          "rotation": -138.0
+        },
+        "forearm_r": {
+          "rotation": -28.0
+        },
+        "upper_arm_l": {
+          "rotation": 6.0
+        },
+        "forearm_l": {
+          "rotation": -8.0
+        }
+      }
+    }
+  }
+}

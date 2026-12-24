@@ -1,0 +1,111 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Academy Pilot | Character Walk Across Frame",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "output": "character_walk.mp4"
+  },
+  "brand": {
+    "background": "#141110",
+    "foreground": "#F5EEDD",
+    "accent": "#D6A84E"
+  },
+  "scenes": [
+    {
+      "id": "walk",
+      "template": "ad_scene",
+      "duration": 4,
+      "background": "#1B1411",
+      "background_bottom": "#0D0B0A",
+      "seed": 11,
+      "elements": [
+        {
+          "kind": "text",
+          "text": "ACADEMY PILOT  ·  COORDINATES & MOTION",
+          "x": 88,
+          "y": 240,
+          "size": 24,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#D6A84E",
+          "align": "left",
+          "start": 0,
+          "in": 0.45
+        },
+        {
+          "kind": "text",
+          "text": "Walk across\nthe frame.",
+          "x": 84,
+          "y": 320,
+          "size": 108,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1.02,
+          "colour": "#F5EEDD",
+          "align": "left",
+          "max_width": 780,
+          "start": 0.1,
+          "in": 0.55
+        },
+        {
+          "kind": "text",
+          "text": "Coordinates, keyframes aur linear motion ka pehla project.",
+          "x": 88,
+          "y": 640,
+          "size": 36,
+          "family": "sans",
+          "weight": "regular",
+          "leading": 1.2,
+          "colour": "#EAD9C2",
+          "align": "left",
+          "max_width": 820,
+          "start": 0.35,
+          "in": 0.55
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_sample_01",
+          "pose": "present",
+          "expression": "smile",
+          "x": 100,
+          "y": 1770,
+          "scale": 1,
+          "rotation": 0,
+          "start": 0.25,
+          "in": 0.25,
+          "out": 0.3,
+          "ease": "linear",
+          "keyframes": {
+            "x": [
+              [
+                0.25,
+                100
+              ],
+              [
+                2.75,
+                500
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "X: 100 → 500  ·  2.5 s  ·  ease: linear",
+          "x": 88,
+          "y": 1860,
+          "size": 24,
+          "family": "sans",
+          "weight": "regular",
+          "tracking": 2,
+          "colour": "#B9A58E",
+          "align": "left",
+          "start": 0.5,
+          "in": 0.5
+        }
+      ]
+    }
+  ]
+}

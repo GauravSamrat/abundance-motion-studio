@@ -1,0 +1,23 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Chip to Atom - Scene 01",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "output": "chip_to_atom_s01.mp4"
+  },
+  "brand": {
+    "background": "#F2F6FA",
+    "foreground": "#0F172A",
+    "accent": "#087E9A"
+  },
+  "scenes": [
+    {
+      "id": "chip-to-atom-s01",
+      "template": "cinematic_s01",
+      "duration": 20.0,
+      "title": "CHIP SE ATOM TAK"
+    }
+  ]
+}

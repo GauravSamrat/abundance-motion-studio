@@ -1,0 +1,8 @@
+Shot,Time,Panel,Action,Expected visual,Caption
+1,0:00–0:15,Title / final clip,Final MP4 play,"Character left se right slide, title upar","""Move a character in Studio"""
+2,0:15–0:40,Terminal,"Copy sample, start Studio",AMS UI -> http://127.0.0.1:8770,"""Copy sample → start Studio"""
+3,0:40–1:05,Scenes + Inspector,"Click walk, select element 4",Inspector fields + dashed overlay,"""Select rig element"""
+4,1:05–1:35,Viewer + time slider,"Scrub 0.25, 1.50, 2.75",Character invisible → middle → right,"""Keyframes = position vs time"""
+5,1:35–2:10,Inspector → Keyframes,"x, 2.75, 650, Set key",Chip 2.75s 650; scrub 1.50 → 375,"""Change the end keyframe"""
+6,2:10–2:35,Top bar + Video tab,"Validate, Save JSON, Render Draft","valid OK, saved OK, Done: …_draft.mp4; draft plays","""Validate → Save → Draft"""
+7,2:35–3:00,Top bar + Video tab,"Render Final, play MP4",1080×1920 final plays,"""Final render: 120 frames"""

@@ -5,6 +5,7 @@ from PIL import ImageColor
 
 
 REQUIRED_FIELDS = {
+    "cinematic_s01": ["title"],
     "cinematic_title": ["title"],
     "animated_stat": ["value"],
     "comparison": ["before", "after"],
@@ -14,7 +15,193 @@ REQUIRED_FIELDS = {
     "atom_model": ["title"],
     "atom_visual": ["title"],
     "text_flow": ["elements"],
+    "ad_scene": ["elements"],
 }
+
+
+def _ad_number(value):
+    return is_number(value)
+
+
+def _ad_color(value):
+    if not isinstance(value, str):
+        return False
+    try:
+        ImageColor.getrgb(value)
+        return True
+    except (ValueError, TypeError):
+        return False
+
+
+def _ad_keyframes(element, prefix, errors):
+    frames = element.get("keyframes")
+    if frames is None:
+        return
+    if not isinstance(frames, dict):
+        errors.append(f"{prefix}: keyframes must be an object")
+        return
+    for name, points in frames.items():
+        if not isinstance(points, list) or not points:
+            errors.append(f"{prefix}: keyframes.{name} must be a non-empty list")
+            continue
+        last = None
+        for point in points:
+            if (not isinstance(point, (list, tuple)) or len(point) != 2
+                    or not _ad_number(point[0]) or not _ad_number(point[1])
+                    or point[0] < 0):
+                errors.append(f"{prefix}: keyframes.{name} entries must be [time, value]")
+                break
+            if last is not None and point[0] < last:
+                errors.append(f"{prefix}: keyframes.{name} must be in time order")
+                break
+            last = point[0]
+
+
+def _ad_file_exists(path_text, directory):
+    if not isinstance(path_text, str) or not path_text:
+        return False
+    candidates = [Path(path_text)]
+    if not Path(path_text).is_absolute():
+        candidates += [directory / path_text, directory.parent / path_text,
+                       Path.cwd() / path_text]
+    return any(candidate.is_file() for candidate in candidates)
+
+
+def _ad_asset_exists(asset_id, directory):
+    if not isinstance(asset_id, str) or not asset_id:
+        return False
+    path = Path(asset_id)
+    if path.is_absolute():
+        return (path / "asset.json").is_file()
+    candidates = [
+        Path(__file__).resolve().parents[1] / "assets" / "library" / asset_id,
+        directory / asset_id, directory.parent / asset_id, Path.cwd() / asset_id,
+    ]
+    return any((candidate / "asset.json").is_file() for candidate in candidates)
+
+
+def _ad_range(element, key, low, high, prefix, errors):
+    if key in element:
+        value = element[key]
+        if not _ad_number(value) or not low <= value <= high:
+            errors.append(f"{prefix}: {key} must be a number within {low}..{high}")
+
+
+def _validate_ad_scene(scene, prefix, directory, errors):
+    for key in ("background", "background_bottom"):
+        if key in scene and not _ad_color(scene[key]):
+            errors.append(f"{prefix}: invalid {key}")
+    if "seed" in scene and type(scene["seed"]) is not int:
+        errors.append(f"{prefix}: invalid seed")
+    elements = scene.get("elements")
+    if not isinstance(elements, list) or not elements:
+        errors.append(f"{prefix}: invalid elements")
+        return
+    for index, element in enumerate(elements):
+        label = f"{prefix} element {index + 1}"
+        if not isinstance(element, dict):
+            errors.append(f"{label}: invalid object")
+            continue
+        kind = element.get("kind")
+        if kind not in ("rig", "photo", "text"):
+            errors.append(f"{label}: unknown element kind {kind!r}")
+            continue
+        for key in ("start", "end", "in", "out"):
+            if key in element and (not _ad_number(element[key]) or element[key] < 0):
+                errors.append(f"{label}: invalid {key}")
+        if (_ad_number(element.get("start")) and _ad_number(element.get("end"))
+                and element["end"] <= element["start"]):
+            errors.append(f"{label}: end must be after start")
+        _ad_range(element, "opacity", 0, 1, label, errors)
+        _ad_keyframes(element, label, errors)
+
+        if kind == "rig":
+            if not _ad_asset_exists(element.get("asset"), directory):
+                errors.append(f"{label}: rig asset not found")
+            for key in ("pose", "expression"):
+                if key in element and (not isinstance(element[key], str) or not element[key]):
+                    errors.append(f"{label}: invalid {key}")
+            for key in ("x", "y", "rotation"):
+                if key in element and not _ad_number(element[key]):
+                    errors.append(f"{label}: {key} must be a number")
+            if "scale" in element and (not _ad_number(element["scale"]) or element["scale"] <= 0):
+                errors.append(f"{label}: scale must be positive")
+
+        elif kind == "photo":
+            if not _ad_file_exists(element.get("path"), directory):
+                errors.append(f"{label}: photo not found: {element.get('path')}")
+            for key in ("x", "y"):
+                if key in element and not _ad_number(element[key]):
+                    errors.append(f"{label}: {key} must be a number")
+            for key in ("width", "height"):
+                if key in element and (not _ad_number(element[key]) or element[key] <= 0):
+                    errors.append(f"{label}: {key} must be positive")
+            if "zoom" in element and (not _ad_number(element["zoom"]) or element["zoom"] < 1):
+                errors.append(f"{label}: zoom must be >= 1")
+            _ad_range(element, "focal_x", 0, 1, label, errors)
+            _ad_range(element, "focal_y", 0, 1, label, errors)
+            _ad_range(element, "grain", 0, 1, label, errors)
+            _ad_range(element, "vignette", 0, 1, label, errors)
+            if "radius" in element and (not _ad_number(element["radius"]) or element["radius"] < 0):
+                errors.append(f"{label}: radius must be >= 0")
+            if "shape" in element and element["shape"] not in ("rect", "circle"):
+                errors.append(f"{label}: invalid shape")
+            if "seed" in element and type(element["seed"]) is not int:
+                errors.append(f"{label}: invalid seed")
+            if "grade" in element:
+                grade = element["grade"]
+                if not isinstance(grade, dict):
+                    errors.append(f"{label}: grade must be an object")
+                else:
+                    limits = {"exposure": (0, 4), "contrast": (0, 3),
+                              "saturation": (0, 3), "temperature": (-1, 1)}
+                    for key, value in grade.items():
+                        if key not in limits or not _ad_number(value):
+                            errors.append(f"{label}: invalid grade.{key}")
+                        elif not limits[key][0] <= value <= limits[key][1]:
+                            errors.append(f"{label}: grade.{key} out of range")
+            if "scrims" in element:
+                scrims = element["scrims"]
+                if not isinstance(scrims, list):
+                    errors.append(f"{label}: scrims must be a list")
+                else:
+                    for scrim in scrims:
+                        if not isinstance(scrim, dict):
+                            errors.append(f"{label}: invalid scrim")
+                            continue
+                        if "colour" in scrim and not _ad_color(scrim["colour"]):
+                            errors.append(f"{label}: invalid scrim colour")
+                        for key in ("strength", "fade"):
+                            if key in scrim and (not _ad_number(scrim[key]) or not 0 <= scrim[key] <= 1):
+                                errors.append(f"{label}: invalid scrim {key}")
+                        if "direction" in scrim and scrim["direction"] not in ("top", "bottom", "left", "right"):
+                            errors.append(f"{label}: invalid scrim direction")
+
+        elif kind == "text":
+            if not isinstance(element.get("text"), str) or not element["text"].strip():
+                errors.append(f"{label}: text is required")
+            for key in ("x", "y", "tracking"):
+                if key in element and not _ad_number(element[key]):
+                    errors.append(f"{label}: {key} must be a number")
+            for key in ("size", "max_width", "leading"):
+                if key in element and (not _ad_number(element[key]) or element[key] <= 0):
+                    errors.append(f"{label}: {key} must be positive")
+            for key in ("colour", "color"):
+                if key in element and not _ad_color(element[key]):
+                    errors.append(f"{label}: invalid {key}")
+            if "align" in element and element["align"] not in ("left", "center", "right"):
+                errors.append(f"{label}: invalid align")
+            if "valign" in element and element["valign"] not in ("top", "middle", "bottom"):
+                errors.append(f"{label}: invalid valign")
+            if "family" in element and element["family"] not in ("sans", "serif"):
+                errors.append(f"{label}: invalid family")
+            if "weight" in element and element["weight"] not in ("regular", "bold"):
+                errors.append(f"{label}: invalid weight")
+            if "case" in element and element["case"] not in ("none", "upper", "lower"):
+                errors.append(f"{label}: invalid case")
+            if "font" in element and not isinstance(element["font"], str):
+                errors.append(f"{label}: font must be text")
+
 
 
 def is_number(value):
@@ -299,6 +486,9 @@ def validate_project(project, directory=Path(".")):
                                 end = line.get("end")
                                 if not is_number(start) or not is_number(end) or start < 0 or end <= start:
                                     errors.append(f"{prefix}: invalid dialogue timing")
+
+        if template == "ad_scene":
+            _validate_ad_scene(scene, prefix, directory, errors)
 
     # Limit expensive accidental renders
 

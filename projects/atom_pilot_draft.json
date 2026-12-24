@@ -1,0 +1,37 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Atom Pilot Draft | Inside an Atom",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "output": "atom_pilot_draft.mp4"
+  },
+  "brand": {
+    "background": "#0B0D10",
+    "foreground": "#F2ECE1",
+    "accent": "#D4AF37"
+  },
+  "scenes": [
+    {
+      "id": "atom-intro",
+      "template": "atom_visual",
+      "duration": 5.0,
+      "title": "INSIDE AN ATOM",
+      "element": "CARBON-12",
+      "protons": 6,
+      "neutrons": 6,
+      "electrons": 6,
+      "seed": 12,
+      "cloud_points": 5200,
+      "dust_particles": 110,
+      "show_labels": true,
+      "disclaimer": "SIMPLIFIED CONCEPTUAL MODEL  ·  NOT TO SCALE",
+      "brand": {
+        "blue": "#55B9F5",
+        "proton": "#E0725A",
+        "neutron": "#A3ABB4"
+      }
+    }
+  ]
+}

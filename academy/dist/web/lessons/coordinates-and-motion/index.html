@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<!-- DO NOT EDIT — generated from academy/content/ -->
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordinates &amp; Motion — AMS Academy</title>
+<meta name="description" content="X/Y coordinates, design canvas aur keyframes se character ko move karna seekho — formula, experiment aur real AMS project ke saath.">
+<link rel="canonical" href="https://abundanceindiastudio.web.app/academy/lessons/coordinates-and-motion">
+<meta property="og:site_name" content="AMS Academy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Coordinates &amp; Motion — AMS Academy">
+<meta property="og:description" content="X/Y coordinates, design canvas aur keyframes se character ko move karna seekho — formula, experiment aur real AMS project ke saath.">
+<meta property="og:url" content="https://abundanceindiastudio.web.app/academy/lessons/coordinates-and-motion">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Coordinates &amp; Motion — AMS Academy">
+<meta name="twitter:description" content="X/Y coordinates, design canvas aur keyframes se character ko move karna seekho — formula, experiment aur real AMS project ke saath.">
+<meta name="theme-color" content="#141110">
+<style>
+:root{color-scheme:dark;--bg:#141110;--bg2:#1b1613;--panel:#211b17;--line:#3b2f25;--ink:#f5eedd;--sub:#ead9c2;--muted:#b9a58e;--gold:#d6a84e;--gold2:#f0cd8a;--focus:#ffd98a;--radius:14px;--max:76rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 88% -8%,#2b2017 0,transparent 62%),var(--bg);color:var(--ink);font:16px/1.66 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+a{color:var(--gold2);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{color:#fff3d6}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--gold);color:#1a1208;padding:.6rem 1rem;border-radius:8px;font-weight:700}
+.skip-link:focus{top:1rem}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(20,17,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand-mark{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(145deg,var(--gold),#8e6424);color:#1a1208;font-family:Georgia,serif;font-size:1.15rem}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.site-nav{display:flex;flex-wrap:wrap;gap:.2rem .4rem;margin-left:auto}
+.site-nav a{color:var(--sub);text-decoration:none;padding:.4rem .65rem;border-radius:999px;font-size:.93rem}
+.site-nav a:hover{background:#2a221c;color:#fff}
+.site-nav a[aria-current="page"]{background:#31261c;color:var(--gold2);font-weight:600}
+main{display:block;padding:1.5rem 0 3rem}
+.crumbs{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0}
+.crumbs li+li::before{content:"›";margin-right:.35rem;color:#8d7a66}
+.crumbs a{color:var(--sub)}
+.kicker{color:var(--gold);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 .35rem}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.22;color:var(--ink);margin:2rem 0 .65rem;text-wrap:balance}
+h1{font-size:clamp(1.75rem,5vw,2.7rem);margin-top:.2rem}
+h2{font-size:clamp(1.32rem,3.4vw,1.75rem);padding-top:.4rem;border-top:1px solid var(--line)}
+h3{font-size:1.16rem;color:var(--gold2)}
+h4{font-size:1.02rem;color:var(--sub)}
+p{margin:.65rem 0}
+.lead{font-size:1.1rem;color:var(--sub);max-width:62ch}
+.muted{color:var(--muted)}
+.hero{padding:2rem 0 1rem}
+.hero .lead{font-size:1.15rem}
+.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0 0;padding:0;list-style:none}
+.pill{display:inline-flex;align-items:center;gap:.3rem;background:#2a211b;border:1px solid var(--line);color:var(--sub);border-radius:999px;padding:.22rem .7rem;font-size:.82rem;line-height:1.5}
+.pill.gold{border-color:#6f5427;color:var(--gold2)}
+.grid{display:grid;grid-template-columns:1fr;gap:1rem;margin:1rem 0 2rem}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;gap:.45rem;background:linear-gradient(180deg,var(--panel),#1a1512);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem}
+.card h3{margin:.1rem 0 0;font-size:1.14rem}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--gold2);text-decoration:underline}
+.card p{margin:.15rem 0;color:var(--sub)}
+.card .more{margin-top:auto;padding-top:.5rem;font-weight:600}
+.card .meta{color:var(--muted);font-size:.82rem}
+.doc{max-width:82ch}
+.doc>.pills{margin-top:0}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:3px solid var(--gold);background:#1d1713;border-radius:0 10px 10px 0;color:var(--sub)}
+blockquote p{margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.9em;background:#2c231c;color:#f7e8cf;padding:.1em .36em;border-radius:5px;overflow-wrap:anywhere}
+pre{background:#0f0d0c;border:1px solid var(--line);border-radius:12px;padding:1rem;overflow-x:auto;line-height:1.55}
+pre code{background:none;padding:0;font-size:.86rem;white-space:pre;overflow-wrap:normal}
+.table-wrap{overflow-x:auto;margin:1rem 0;border:1px solid var(--line);border-radius:12px;background:#191411}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid #2e251e}
+th{background:#241c16;color:var(--gold2);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td code{white-space:nowrap}
+ol,ul{padding-left:1.35rem}
+li{margin:.3rem 0}
+li.task{list-style:none;margin-left:-1.3rem}
+li.task label{display:flex;gap:.55rem;align-items:flex-start}
+li.task input{margin-top:.32rem;accent-color:var(--gold)}
+.related,.downloads{margin-top:2.2rem;padding:1rem 1.1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.related h2,.downloads h2{margin:0 0 .5rem;border:0;padding:0;font-size:1.2rem}
+.link-list{list-style:none;padding:0;margin:.3rem 0;display:grid;gap:.35rem}
+.link-list li{display:flex;flex-wrap:wrap;gap:.4rem .7rem;align-items:baseline}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid #5b4626;border-radius:5px;padding:.05rem .4rem;white-space:nowrap}
+.source-note{margin-top:1.4rem;color:var(--muted);font-size:.82rem}
+.section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem;margin-top:2.4rem;border-top:1px solid var(--line)}
+.section-head h2{border:0;margin:0;padding-top:.8rem}
+.section-head .count{color:var(--muted);font-size:.86rem}
+.term,.prop{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:.9rem 0;scroll-margin-top:6rem}
+.term h2,.term h3,.prop h3,.prop h4{margin:0 0 .3rem;border:0;padding:0}
+.prop dl{display:grid;grid-template-columns:1fr;gap:.3rem .9rem;margin:.6rem 0 0}
+@media(min-width:640px){.prop dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prop dl>div{background:#211a15;border-radius:8px;padding:.4rem .6rem}
+.prop dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.prop dd{margin:0;color:var(--sub);font-size:.9rem;overflow-wrap:anywhere}
+.letter-nav{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0;padding:0;list-style:none}
+.letter-nav a{display:inline-block;min-width:2rem;text-align:center;padding:.25rem .45rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#1d1713}
+.legend{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;margin:1rem 0}
+.legend summary{cursor:pointer;color:var(--gold2);font-weight:600}
+.search-box{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:1rem 0;padding:1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.search-box label{display:block;font-weight:600;margin-bottom:.25rem}
+.search-box input{flex:1 1 18rem;min-width:0;background:#0f0d0c;color:var(--ink);border:1px solid #4a3b2c;border-radius:10px;padding:.7rem .85rem;font:inherit}
+.btn{background:var(--gold);color:#1a1208;border:0;border-radius:10px;padding:.7rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+.results{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.7rem}
+.results li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.results h3{margin:0 0 .2rem;font-size:1.05rem}
+.snippet{color:var(--sub);font-size:.92rem;margin:.25rem 0 0}
+.hit{background:#4a3a18;color:#fff3d6;padding:0 .12em;border-radius:3px}
+.site-footer{border-top:1px solid var(--line);background:#100d0c;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
+.site-footer p{margin:.3rem 0}
+.fine{font-size:.8rem}
+.offline-nav{display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin-left:auto}
+.offline-nav a{color:var(--sub);text-decoration:none;padding:.35rem .6rem;border-radius:999px;font-size:.9rem}
+.offline-nav a:hover{background:#2a221c}
+.offline-section{padding-top:.5rem}
+.page{margin:0 0 2.5rem;padding:0 0 1rem;border-bottom:1px solid var(--line);scroll-margin-top:5rem}
+.page:last-of-type{border-bottom:0}
+.page-links{font-size:.86rem;margin-top:1rem}
+.to-top{font-size:.82rem}
+.page-nav{background:#1a1512;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.page-nav h2{margin:0 0 .4rem;border:0;padding:0;font-size:1.15rem}
+.page-nav ol,.page-nav ul{columns:1;margin:.2rem 0}
+@media(min-width:760px){.page-nav ul.cols{columns:2}}
+.home-hero h1{font-size:clamp(2.2rem,7vw,3.4rem)}
+.stat-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+@media(min-width:680px){.stat-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat-strip li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.stat-strip strong{display:block;font-size:1.35rem;color:var(--gold2);font-family:Georgia,serif}
+.stat-strip span{font-size:.82rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{.site-header,.site-footer,.skip-link,.page-links{display:none}body{background:#fff;color:#000}a{color:#000}}
+</style>
+<script type="application/ld+json" data-jsonld="0">{"@context":"https://schema.org","@type":"LearningResource","name":"Coordinates & Motion: X, Y aur Pehla Move","description":"X/Y coordinates, design canvas aur keyframes se character ko move karna seekho — formula, experiment aur real AMS project ke saath.","url":"https://abundanceindiastudio.web.app/academy/lessons/coordinates-and-motion","inLanguage":"hi-IN","educationalLevel":"beginner","timeRequired":"PT20M","dateModified":"2026-12-23","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Abundance India Studio","url":"https://abundanceindiastudio.web.app"},"learningResourceType":"Lesson"}</script>
+<script type="application/ld+json" data-jsonld="1">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Academy","item":"https://abundanceindiastudio.web.app/academy"},{"@type":"ListItem","position":2,"name":"Coordinates & Motion: X, Y aur Pehla Move","item":"https://abundanceindiastudio.web.app/academy/lessons/coordinates-and-motion"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Seedha content par jao</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/academy"><span class="brand-mark" aria-hidden="true">A</span><span><strong>AMS Academy</strong><small>Abundance India Studio</small></span></a>
+<nav class="site-nav" aria-label="Academy"><a href="/academy">Home</a><a href="/academy/glossary">Glossary</a><a href="/academy/json-reference">JSON reference</a><a href="/academy/search">Search</a><a href="/academy/library">Library</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="doc" data-type="lesson">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/academy">Academy</a></li><li>Lesson</li><li aria-current="page">Coordinates &amp; Motion: X, Y aur Pehla Move</li></ol></nav>
+<h1 id="1-1-coordinates-and-motion-x-y-aur-pehla-move">1.1 — Coordinates &amp; Motion: X, Y aur Pehla Move</h1>
+<blockquote><p><strong>Status:</strong> ✅ ready · <strong>Level:</strong> Beginner · <strong>Track:</strong> 01-digital-foundations · <strong>Time:</strong> ~20 min<br>
+<strong>Prereqs:</strong> koi nahi · <strong>Next:</strong> <a href="/academy/tutorials/move-a-character-in-studio">Move a character in Studio</a><br>
+<strong>AMS files:</strong> <code>src/scenes/ad_scene.py</code>, <code>src/rig2d.py</code>, <code>src/ad_scene_editor.py</code><br>
+<strong>JSON:</strong> <code>rig.x</code>, <code>rig.y</code>, <code>rig.keyframes.x</code>, <code>rig.ease</code>, <code>rig.start/in/out</code><br>
+<strong>Science bridge:</strong> <a href="/academy/science/light-colour-vision">Light, Colour &amp; Vision</a></p></blockquote>
+<h2 id="overview">Overview</h2>
+<p>Screen par koi bhi cheez do numbers se pakdi jaati hai: <strong>x</strong> (left se kitna door) aur <strong>y</strong> (upar se kitna neeche). AMS mein layout <strong>1080×1920 design canvas</strong> par likha jaata hai aur output size par scale hota hai. Motion ka matlab bas itna hai ki waqt <code>t</code> ke saath <code>x</code> ya <code>y</code> ki value badalti hai — <strong>keyframes</strong> se.</p>
+<p>Is lesson ke baad aap <code>chr_sample_01</code> ko <code>x = 100</code> se <code>x = 500</code> tak move kar sakte ho, aur jaan jaoge ki linear aur smoothstep timing mein farq kya hai.</p>
+<h2 id="science-bridge">Science bridge</h2>
+<h3 id="coordinate-system-aur-axes">Coordinate system aur axes</h3>
+<ul>
+<li><strong>2D Cartesian coordinate system</strong> mein do perpendicular axes hote hain: <code>x</code> (horizontal) aur <code>y</code> (vertical). Har point <code>(x, y)</code> do numbers se describe hota hai. Ye <strong>geometry</strong> ka basic idea hai — Rene Descartes se juda, isliye "Cartesian".</li>
+<li>Maths graphs mein <code>y</code> upar badhta hai. <strong>Images aur screens par <code>y</code> neeche</strong> badhta hai, kyunki pixel rows top se count hoti hain:</li>
+</ul>
+<pre tabindex="0"><code class="language-text">(0,0) ─────────────► +x (right)
+  │
+  │
+  ▼
+ +y (down)                     (1080, 1920) = bottom-right</code></pre>
+<ul>
+<li>Isliye AMS mein <code>y = 1770</code> ka matlab "upar se 1770 px neeche" hai, aur positive rotation screen par <strong>clockwise</strong> ghumata hai.</li>
+<li><strong>Pixel</strong> is grid ka ek square hai. 1080×1920 canvas mein <code>1080 × 1920 = 2,073,600</code> pixels hain. Pixel ka colour light se aata hai — us science ke liye <a href="/academy/science/light-colour-vision">Light, Colour &amp; Vision</a> padho.</li>
+</ul>
+<h3 id="design-canvas-output-canvas">Design canvas → output canvas</h3>
+<p><code>ad_scene</code> har element ko 1080×1920 ke hisaab se rakhta hai, phir output <code>W × H</code> par fit karta hai:</p>
+<pre tabindex="0"><code class="language-text">scale = min(W / 1080, H / 1920)
+ox    = (W − 1080 × scale) / 2
+oy    = (H − 1920 × scale) / 2
+canvas_x = ox + x × scale
+canvas_y = oy + y × scale</code></pre>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Output <code>W×H</code></th>
+<th scope="col"><code>scale</code></th>
+<th scope="col"><code>ox</code></th>
+<th scope="col"><code>oy</code></th>
+<th scope="col">Root <code>x=100</code> → canvas x</th>
+<th scope="col">Root <code>x=500</code> → canvas x</th>
+</tr></thead><tbody>
+<tr>
+<td>1080×1920</td>
+<td>1.0000</td>
+<td>0.00</td>
+<td>0.00</td>
+<td>100.00</td>
+<td>500.00</td>
+</tr>
+<tr>
+<td>540×960</td>
+<td>0.5000</td>
+<td>0.00</td>
+<td>0.00</td>
+<td>50.00</td>
+<td>250.00</td>
+</tr>
+<tr>
+<td>1080×1080</td>
+<td>0.5625</td>
+<td>236.25</td>
+<td>0.00</td>
+<td>292.50</td>
+<td>517.50</td>
+</tr>
+</tbody></table></div>
+<p>Square/landscape output par design <strong>height</strong> se fit hota hai, isliye side bars (<code>ox</code>) banti hain — composition crop nahi hoti.</p>
+<h3 id="motion-ka-math-keyframes">Motion ka math: keyframes</h3>
+<p>Do keyframes <code>(t0, v0)</code> aur <code>(t1, v1)</code> ke beech, kisi time <code>t</code> par:</p>
+<pre tabindex="0"><code class="language-text">u = (t − t0) / (t1 − t0)                  # 0..1 ke beech progress
+linear:     v = v0 + (v1 − v0) × u
+smoothstep: v = v0 + (v1 − v0) × u²(3 − 2u)      # AMS default</code></pre>
+<ul>
+<li><strong>Linear</strong> = constant speed (seedhi line).</li>
+<li><strong>Smoothstep</strong> = shuru aur ant mein speed 0, beech mein tez — natural "ease in/out".</li>
+<li>Pehle keyframe se pehle value pehli key par <strong>clamp</strong> hoti hai; aakhri key ke baad aakhri value par. Beech mein hi interpolation hota hai.</li>
+</ul>
+<p><strong>Numerical example — pilot project <code>character-walk.json</code>:</strong></p>
+<p><code>x</code> keyframes: <code>[[0.25, 100], [2.75, 500]]</code>, <code>ease: "linear"</code>. Total time <code>2.5 s</code>, distance <code>400 design px</code>, isliye speed:</p>
+<pre tabindex="0"><code class="language-text">speed = (500 − 100) / (2.75 − 0.25) = 400 / 2.5 = 160 design px/s
+t = 0.875 → u = (0.875 − 0.25)/2.5 = 0.25 → x = 100 + 400×0.25 = 200
+t = 1.500 → u = 0.50 → x = 300
+t = 2.125 → u = 0.75 → x = 400</code></pre>
+<p>Agar <code>ease: "linear"</code> hata do (default smoothstep), wahi times par <code>x = 162.5, 300, 437.5</code> aata — beech mein same, kinaron ke paas dheema. Output 540×960 par speed aadhi (<code>80 output px/s</code>) dikhegi kyunki <code>scale = 0.5</code>.</p>
+<h3 id="fade-in-fade-out-ka-math">Fade-in / fade-out ka math</h3>
+<p>Sample mein rig ka <code>start: 0.25</code>, <code>in: 0.25</code>, <code>out: 0.3</code>, <code>end</code> = scene duration <code>4.0</code>:</p>
+<pre tabindex="0"><code class="language-text">alpha(t) = window(t) × opacity(t)          # opacity default 1.0
+window(t) = min( ease((t − start)/in), ease((end − t)/out) )   # andar ho to
+alpha ≤ 0.002 → element draw nahi hota</code></pre>
+<p><code>t = 0.25</code> par alpha 0; <code>t = 0.5</code> se <code>3.7</code> tak alpha 1; <code>t = 3.85</code> par <code>0.5</code>; <code>t = 4.0</code> par 0.</p>
+<h2 id="ams-concept">AMS concept</h2>
+<ul>
+<li><strong>Design canvas:</strong> <code>DESIGN_W, DESIGN_H = 1080, 1920</code> (<code>ad_scene.py</code> line 32). Saare element coordinates design px mein hain.</li>
+<li><strong>Rig ka <code>x, y</code> root ki jagah hai, character ka top-left nahi.</strong> <code>chr_sample_01</code> ka root torso ke bottom-centre par hai. <code>present</code> pose mein scale 1.0 par character root se <code>left −182, right +538, top −731, bottom +83</code> tak faila hai. Isliye <code>x: 100</code> par character ka left edge <code>100 − 182 = −82</code> (frame ke bahar) hota hai — ye left se "entry" jaisa dikhta hai.</li>
+<li><strong>Keyframes <code>_prop</code> se padhe jaate hain:</strong> <code>x</code>, <code>y</code>, <code>scale</code>, <code>rotation</code>, <code>opacity</code> jaise numeric properties keyframes se override/interpolate hote hain. Base property (<code>x: 100</code>) tab bhi JSON mein rehti hai; keyframe hone par wahi value use hoti hai.</li>
+<li><strong>Studio editing:</strong> Inspector mein kisi field ko seedha badalne se base property badalti hai. Agar us property par keyframes hain to motion keyframe values se hi chalti hai — isliye motion badalne ke liye <strong>Keyframes</strong> section (prop, time, value, <code>Set key</code>) ya preview mein rig overlay drag karo. (<code>ad_scene_editor.py</code>: <code>KEY_PROPS</code>, <code>upsert_keyframe</code>, <code>apply_transform</code>.)</li>
+<li><strong>Element order:</strong> <code>ad_scene</code> elements ko list order mein draw karta hai; baad wala element upar. Sample mein text pehle, rig baad mein, footer last — isliye footer rig ke upar draw hoga (agar overlap ho to).</li>
+</ul>
+<h2 id="json-reference">JSON reference</h2>
+<p>Sample file: <a href="/academy/downloads/examples/character-walk.json">examples/character-walk.json</a>. Full property index: <a href="/academy/json-reference">json-index.json</a>.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Property</th>
+<th scope="col">Type</th>
+<th scope="col">Sample value</th>
+<th scope="col">Rule / default</th>
+<th scope="col">Matlab</th>
+</tr></thead><tbody>
+<tr>
+<td><code>project.width</code>, <code>project.height</code></td>
+<td>int (even)</td>
+<td><code>1080</code>, <code>1920</code></td>
+<td>required, even</td>
+<td>Output canvas px</td>
+</tr>
+<tr>
+<td><code>project.fps</code></td>
+<td>number</td>
+<td><code>30</code></td>
+<td>required, &gt; 0</td>
+<td>Frames per second</td>
+</tr>
+<tr>
+<td><code>project.output</code></td>
+<td>string</td>
+<td><code>"character_walk.mp4"</code></td>
+<td><code>.mp4</code></td>
+<td>Final file ka naam</td>
+</tr>
+<tr>
+<td><code>scene.duration</code></td>
+<td>number (s)</td>
+<td><code>4.0</code></td>
+<td>&gt; 0</td>
+<td>Scene ki lambai; frames = <code>round(4.0 × 30) = 120</code></td>
+</tr>
+<tr>
+<td><code>rig.asset</code></td>
+<td>string</td>
+<td><code>"chr_sample_01"</code></td>
+<td>library asset</td>
+<td>Character id</td>
+</tr>
+<tr>
+<td><code>rig.pose</code>, <code>rig.expression</code></td>
+<td>string</td>
+<td><code>"present"</code>, <code>"smile"</code></td>
+<td>valid pose/expression</td>
+<td>Body pose + face</td>
+</tr>
+<tr>
+<td><code>rig.x</code>, <code>rig.y</code></td>
+<td>number (design px)</td>
+<td><code>100</code>, <code>1770</code></td>
+<td>defaults <code>540</code>, <code>1700</code></td>
+<td>Root ki canvas position</td>
+</tr>
+<tr>
+<td><code>rig.scale</code></td>
+<td>number</td>
+<td><code>1.0</code></td>
+<td>&gt; 0, default <code>1.55</code></td>
+<td>Rig units → design px</td>
+</tr>
+<tr>
+<td><code>rig.start</code>, <code>rig.end</code></td>
+<td>number (s)</td>
+<td><code>0.25</code>, (scene end)</td>
+<td><code>end &gt; start</code></td>
+<td>Visible window</td>
+</tr>
+<tr>
+<td><code>rig.in</code>, <code>rig.out</code></td>
+<td>number (s)</td>
+<td><code>0.25</code>, <code>0.3</code></td>
+<td>≥ 0, default <code>0</code></td>
+<td>Fade-in / fade-out duration</td>
+</tr>
+<tr>
+<td><code>rig.opacity</code></td>
+<td>number</td>
+<td>default <code>1.0</code></td>
+<td><code>0..1</code>, keyframe-able</td>
+<td>Overall opacity</td>
+</tr>
+<tr>
+<td><code>rig.keyframes.x</code></td>
+<td>array</td>
+<td><code>[[0.25, 100], [2.75, 500]]</code></td>
+<td>time order, <code>t ≥ 0</code></td>
+<td>X motion curve</td>
+</tr>
+<tr>
+<td><code>rig.ease</code></td>
+<td>string</td>
+<td><code>"linear"</code></td>
+<td><code>"linear"</code> = linear; warna smoothstep</td>
+<td>Keyframe easing</td>
+</tr>
+</tbody></table></div>
+<h2 id="experiment">Experiment</h2>
+<p><strong>PowerShell</strong> (repo root se; kuch modify nahi hota):</p>
+<pre tabindex="0"><code class="language-powershell">Set-Location "C:\abundance india\abundance-motion-studio"
+$py = "custom_clips\02_copper_current\.venv\Scripts\python.exe"
+@'
+import sys, json
+sys.path.insert(0, "src"); sys.path.insert(0, "src/scenes")
+import ad_scene
+
+project = json.load(open("academy/examples/character-walk.json", encoding="utf-8"))
+scene = project["scenes"][0]
+rig = next(e for e in scene["elements"] if e["kind"] == "rig")
+for t in (0.25, 0.875, 1.5, 2.125, 2.75, 3.7, 4.0):
+    x = ad_scene._prop(rig, "x", t, 0.0)
+    a = ad_scene._alpha(rig, t, scene["duration"])
+    print(f"t={t:.3f}  x={x:.3f}  alpha={a:.3f}")
+print("duration/frames:", scene["duration"], round(scene["duration"] * project["project"]["fps"]))
+print("speed design px/s:", (500 - 100) / (2.75 - 0.25))
+'@ | &amp; $py -</code></pre>
+<p><strong>Expected output (verified 23 Dec 2026):</strong></p>
+<pre tabindex="0"><code class="language-text">t=0.250  x=100.000  alpha=0.000
+t=0.875  x=200.000  alpha=1.000
+t=1.500  x=300.000  alpha=1.000
+t=2.125  x=400.000  alpha=1.000
+t=2.750  x=500.000  alpha=1.000
+t=3.700  x=500.000  alpha=1.000
+t=4.000  x=500.000  alpha=0.000
+duration/frames: 4.0 120
+speed design px/s: 160.0</code></pre>
+<p><strong>Kyun aisa aaya:</strong></p>
+<ul>
+<li><code>_prop</code> ne linear interpolation ki: <code>0.875 → 200</code>, <code>1.5 → 300</code>, <code>2.125 → 400</code>.</li>
+<li><code>2.75</code> ke baad koi keyframe nahi, isliye <code>x</code> aakhri value <code>500</code> par clamp hai.</li>
+<li><code>_alpha</code> ne window + fade lagaya: start par 0, fade-in ke baad 1, <code>3.7</code> tak 1, end par 0.</li>
+<li><code>ease: "linear"</code> hata kar dobara chalao (temp copy par) to <code>0.875 → 162.500</code> aur <code>2.125 → 437.500</code> milega — smoothstep ka effect.</li>
+</ul>
+<h2 id="creation-project">Creation project</h2>
+<p><a href="/academy/projects/character-walk">Character Walk Across Frame</a> — isi sample JSON ko copy karke, keyframe endpoint badal kar, validate karke render karo. Studio walkthrough ke liye <a href="/academy/tutorials/move-a-character-in-studio">Moving a character in Studio</a> follow karo.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Galti</th>
+<th scope="col">Kya hota hai</th>
+<th scope="col">Fix</th>
+</tr></thead><tbody>
+<tr>
+<td><code>x</code> field badalna jab <code>keyframes.x</code> maujood ho</td>
+<td>Inspector mein base <code>x</code> badalta hai, motion wahi rehti hai</td>
+<td>Keyframes section mein time + value dekar <code>Set key</code> karo, ya overlay drag karo</td>
+</tr>
+<tr>
+<td><code>x: 100</code> ko character ka left edge samajhna</td>
+<td>Character ka kuch hissa frame ke bahar dikhta hai</td>
+<td><code>x</code> root hai; <code>present</code> pose mein left = <code>x − 182</code> (scale 1.0)</td>
+</tr>
+<tr>
+<td><code>ease</code> bhool jaana</td>
+<td>Motion smoothstep (ease-in/out) hoti hai, constant speed nahi</td>
+<td>Constant speed ke liye <code>"ease": "linear"</code></td>
+</tr>
+<tr>
+<td><code>in</code>/<code>out</code> ke bina <code>start</code> badalna</td>
+<td>Fade nahi hoga, element achaanak dikhega</td>
+<td><code>start</code>/<code>end</code> ke saath <code>in</code>/<code>out</code> do</td>
+</tr>
+<tr>
+<td><code>zoom</code> ya negative scale</td>
+<td>Validator / <code>RigError</code></td>
+<td><code>scale &gt; 0</code></td>
+</tr>
+<tr>
+<td>Output odd dimensions</td>
+<td>Encoder error</td>
+<td>Even width/height (1080×1920, 540×960)</td>
+</tr>
+</tbody></table></div>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>AMS code (accessed 2026-12-23): <code>src/scenes/ad_scene.py</code> (<code>DESIGN_W/H</code> line 32, <code>_ease</code> 58–60, <code>_prop</code> 72–88, <code>_window</code> 91–103, <code>_alpha</code> 106–107, <code>_draw_rig</code> 313–332, <code>render</code> 437–472); <code>src/rig2d.py</code> (<code>_root_matrix</code> 37–41); <code>src/ad_scene_editor.py</code> (<code>KEY_PROPS</code> 19–23, <code>upsert_keyframe</code> 102–120, <code>apply_transform</code> 141–164).</li>
+<li>Sample project: <code>academy/examples/character-walk.json</code> (verified: 120 frames, 4.0 s, render PASS).</li>
+<li>Pillow documentation — <code>Image.transform</code> (affine transform conventions): <a class="external" href="https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.transform" target="_blank" rel="noopener noreferrer">https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.transform</a> (accessed 2026-12-23).</li>
+</ul>
+<section class="related" aria-labelledby="related-title"><h2 id="related-title">Related</h2>
+<h3>Science bridges</h3><ul class="link-list">
+<li><span class="tag">Science bridge</span> <a href="/academy/science/light-colour-vision">Light, Colour &amp; Vision: Pixels se Screen tak</a> <span class="muted">· 15 min</span></li>
+</ul>
+<h3>Tutorials</h3><ul class="link-list">
+<li><span class="tag">Tutorial</span> <a href="/academy/tutorials/move-a-character-in-studio">Move a Character in Studio: X = 100 se 500 tak</a> <span class="muted">· 15 min</span></li>
+</ul>
+<h3>Projects</h3><ul class="link-list">
+<li><span class="tag">Project</span> <a href="/academy/projects/character-walk">Character Walk Across Frame — Creation Project</a> <span class="muted">· 20 min</span></li>
+</ul>
+</section>
+<p class="source-note">Generated from <code>academy/content/lessons/01-digital-foundations/01-coordinates-and-motion.md</code> · Updated 2026-12-23 · <a href="/academy/lessons/coordinates-and-motion/index.md">Markdown mirror</a></p>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>AMS Academy</strong> — Abundance India Studio · Understand the science. Master the tools. Create anything.</p>
+<p class="fine">Generated from <code>academy/</code> by <code>scripts/academy_build.py</code> — generated pages ko manually edit mat karo.</p>
+
+</div></footer>
+</body>
+</html>

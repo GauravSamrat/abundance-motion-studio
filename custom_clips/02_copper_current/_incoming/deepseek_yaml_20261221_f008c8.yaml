@@ -1,0 +1,41 @@
+video:
+  width: 1280
+  height: 720
+  fps: 30
+  duration_sec: 15.0
+  bitrate: "6M"
+
+render:
+  draft: false
+  cache_frames: true
+  frame_cache_dir: "output/frames"
+  background: [8, 9, 12]
+
+tts:
+  engine: "supertonic"        # supertonic | dummy
+  language: "hi"
+  voice: "M1"
+  total_steps: 8
+  speed: 1.0
+  model_revision: "main"      # 可改为固定 commit SHA 以锁定版本
+  auto_download: true
+  cache_dir: "output/tts_cache"
+
+subtitle:
+  max_chars_per_line: 52
+  bottom_margin: 36
+  font_size: 30
+  keyword_gold: [212, 175, 55]
+  keyword_blue: [64, 156, 255]
+  subtitle_color: [235, 230, 220]
+
+audio:
+  narration_gain: 1.0
+  music_gain: 0.10
+  sfx_gain: 0.18
+  duck_music_under_speech: true
+  duck_amount_db: -14
+
+paths:
+  output_dir: "output"
+  still_frame_time: 7.2

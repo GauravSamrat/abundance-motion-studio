@@ -1,0 +1,9 @@
+यह मोबाइल आपके हाथ में है ना? इसमें AI है, किताबें हैं, पूरी दुनिया है। लेकिन ये चलता कैसे है?
+इसके अंदर एक छोटी सी चिप है। उस चिप में करोड़ों electronic components।
+ये बिजली के flow को control करते हैं — calculate करते हैं, store करते हैं, execute करते हैं।
+लेकिन बिजली क्या है? चलो, atom के अंदर झांकते हैं।
+हर चीज़ atoms से बनी है — पानी, हवा, हमारा शरीर, और यह silicon chip भी।
+Atom में तीन particles होते हैं: Proton — positive charge, Electron — negative charge, और Neutron — बिना charge के।
+Center में nucleus होता है, जिसमें proton और neutron रहते हैं।
+Electrons nucleus के आसपास रहते हैं — लेकिन किसी fixed path पर नहीं।
+अगली बार: यही electrons electric current कैसे बनाते हैं?

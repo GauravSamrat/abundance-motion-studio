@@ -1,0 +1,1899 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Electronics Ep 02 | Voltage aur Current ka Khel",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "output": "electronics_ep02.mp4"
+  },
+  "brand": {
+    "background": "#0B1220",
+    "foreground": "#F5EEDD",
+    "accent": "#FFC857"
+  },
+  "scenes": [
+    {
+      "id": "ep02-hook",
+      "template": "text_flow",
+      "duration": 7.3333,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "EPISODE 2  ·  VOLTAGE & CURRENT",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_duo_hero.png",
+          "width": 900,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 6.726999999999999,
+          "lines": [
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Arjun, taar mein bijli aakhir kaise bahti hai?",
+              "start": 0.55,
+              "end": 2.72
+            },
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Chalo, current, voltage aur resistance — aasaan bhaasha mein!",
+              "start": 3.08,
+              "end": 6.507
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BIJLI KAISE",
+          "size": 68,
+          "y": 896,
+          "anim": "words",
+          "start": 0.18,
+          "stagger": 0.1
+        },
+        {
+          "kind": "text",
+          "text": "BAHTI HAI?",
+          "size": 100,
+          "y": 972,
+          "anim": "typewriter",
+          "start": 0.8,
+          "color": "gold",
+          "duration": 0.9
+        },
+        {
+          "kind": "rule",
+          "y": 1110,
+          "width": 210,
+          "start": 0.95,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "Do scientists. Ek sawaal. Aasaan science!",
+          "size": 36,
+          "y": 1134,
+          "anim": "fade",
+          "start": 3.13,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "items": [
+            "CURRENT",
+            "VOLTAGE",
+            "RESISTANCE"
+          ],
+          "size": 30,
+          "y": 1244,
+          "start": 3.63,
+          "stagger": 0.45,
+          "in": 0.3,
+          "gap": 16
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_battery.png",
+          "width": 150,
+          "x": 360,
+          "y": 1352,
+          "start": 4.23,
+          "in": 0.55,
+          "bob": 4,
+          "bob_speed": 0.95,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.45
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_resistor.png",
+          "width": 150,
+          "x": 720,
+          "y": 1352,
+          "start": 4.38,
+          "in": 0.55,
+          "bob": 4,
+          "bob_speed": 1.05,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.45
+        }
+      ],
+      "fx": "drift",
+      "fx_seed": 101
+    },
+    {
+      "id": "ep02-current",
+      "template": "text_flow",
+      "duration": 8.2667,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "CURRENT  ·  ELECTRONS KA BAHAAV",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_electron_flow.png",
+          "width": 900,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "flow",
+          "start": 0.24,
+          "in": 0.55,
+          "paths": [
+            {
+              "points": [
+                [
+                  230.49,
+                  510,
+                  1
+                ],
+                [
+                  364.39,
+                  507.8,
+                  1
+                ],
+                [
+                  540,
+                  512.2,
+                  1
+                ],
+                [
+                  704.63,
+                  507.8,
+                  1
+                ],
+                [
+                  863.78,
+                  510,
+                  1
+                ]
+              ],
+              "color": "blue",
+              "count": 11,
+              "speed": 105,
+              "size": 9,
+              "trail": 0.2,
+              "wobble": 15,
+              "wobble_speed": 1.9,
+              "phase": 0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 7.636,
+          "lines": [
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Current ka matlab — conductor mein electrons ka behna.",
+              "start": 0.55,
+              "end": 3.502
+            },
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Switch on karte hi taar ke andar electrons daudne lagte hain!",
+              "start": 3.861,
+              "end": 7.416
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "ELECTRONS KA",
+          "size": 72,
+          "y": 896,
+          "anim": "words",
+          "start": 0.18,
+          "stagger": 0.11
+        },
+        {
+          "kind": "text",
+          "text": "BAHAAV",
+          "size": 112,
+          "y": 980,
+          "anim": "typewriter",
+          "start": 0.85,
+          "color": "blue",
+          "tracking": 6,
+          "duration": 0.8
+        },
+        {
+          "kind": "rule",
+          "y": 1124,
+          "width": 210,
+          "start": 1.05,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "items": [
+            "CONDUCTOR",
+            "COPPER WIRE",
+            "SWITCH ON"
+          ],
+          "size": 32,
+          "y": 1218,
+          "start": 4.21,
+          "stagger": 0.5,
+          "in": 0.3,
+          "gap": 16
+        },
+        {
+          "kind": "text",
+          "text": "Charge ka flow hi current hai.",
+          "size": 38,
+          "y": 1302,
+          "anim": "fade",
+          "start": 7.07,
+          "in": 0.45
+        }
+      ],
+      "fx": "scan",
+      "fx_seed": 112
+    },
+    {
+      "id": "ep02-direction",
+      "template": "text_flow",
+      "duration": 8.5,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "DIRECTION  ·  KAUN KIS TARAF?",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_direction_twist.png",
+          "width": 920,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.46
+        },
+        {
+          "kind": "flow",
+          "start": 0.24,
+          "in": 0.55,
+          "paths": [
+            {
+              "points": [
+                [
+                  197.09,
+                  436.82,
+                  1
+                ],
+                [
+                  880.82,
+                  436.82,
+                  1
+                ]
+              ],
+              "color": "blue",
+              "count": 11,
+              "speed": 112,
+              "size": 8,
+              "trail": 0.19,
+              "wobble": 10,
+              "wobble_speed": 1.7,
+              "phase": 0
+            },
+            {
+              "points": [
+                [
+                  882.91,
+                  639.64,
+                  1
+                ],
+                [
+                  197.09,
+                  639.64,
+                  1
+                ]
+              ],
+              "color": "gold",
+              "count": 11,
+              "speed": 112,
+              "size": 8,
+              "trail": 0.19,
+              "wobble": 10,
+              "wobble_speed": 1.7,
+              "phase": 0.45
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 7.878,
+          "lines": [
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Electrons negative se positive ki taraf jaate hain.",
+              "start": 0.55,
+              "end": 3.477
+            },
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Aur conventional current? Positive se negative ki taraf maana jaata hai!",
+              "start": 3.837,
+              "end": 7.658
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "ELECTRONS",
+          "size": 50,
+          "y": 896,
+          "anim": "words",
+          "start": 0.15,
+          "color": "blue",
+          "tracking": 4,
+          "stagger": 0.1
+        },
+        {
+          "kind": "text",
+          "text": "-  TO  +",
+          "size": 80,
+          "y": 948,
+          "anim": "typewriter",
+          "start": 0.65,
+          "color": "blue",
+          "tracking": 4,
+          "duration": 0.6
+        },
+        {
+          "kind": "text",
+          "text": "electrons ka raasta",
+          "size": 30,
+          "y": 1034,
+          "anim": "fade",
+          "start": 1.25,
+          "in": 0.4
+        },
+        {
+          "kind": "text",
+          "text": "CONVENTIONAL CURRENT",
+          "size": 44,
+          "y": 1112,
+          "anim": "words",
+          "start": 3.89,
+          "color": "gold",
+          "tracking": 2,
+          "stagger": 0.1
+        },
+        {
+          "kind": "text",
+          "text": "+  TO  -",
+          "size": 78,
+          "y": 1166,
+          "anim": "typewriter",
+          "start": 4.39,
+          "color": "gold",
+          "tracking": 4,
+          "duration": 0.6
+        },
+        {
+          "kind": "text",
+          "text": "positive se negative ka rule",
+          "size": 30,
+          "y": 1252,
+          "anim": "fade",
+          "start": 4.99,
+          "in": 0.4
+        }
+      ],
+      "fx": "warp",
+      "fx_seed": 123
+    },
+    {
+      "id": "ep02-voltage",
+      "template": "text_flow",
+      "duration": 7.8333,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "VOLTAGE  ·  ELECTRIC PUSH",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_battery_push.png",
+          "width": 880,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "flow",
+          "start": 0.24,
+          "in": 0.55,
+          "paths": [
+            {
+              "points": [
+                [
+                  282.44,
+                  467.07,
+                  1
+                ],
+                [
+                  218.05,
+                  467.07,
+                  1
+                ],
+                [
+                  218.05,
+                  692.44,
+                  1
+                ],
+                [
+                  851.22,
+                  692.44,
+                  1
+                ],
+                [
+                  851.22,
+                  467.07,
+                  1
+                ],
+                [
+                  788.98,
+                  467.07,
+                  1
+                ]
+              ],
+              "color": "blue",
+              "count": 16,
+              "speed": 160,
+              "size": 8,
+              "trail": 0.16,
+              "wobble": 3,
+              "wobble_speed": 2,
+              "phase": 0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 7.226,
+          "lines": [
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "To electrons chalte kyun hain? Jawaab hai — voltage!",
+              "start": 0.55,
+              "end": 3.421
+            },
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Battery ke terminals ke beech jo push hai, wahi voltage hai.",
+              "start": 3.781,
+              "end": 7.006
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BATTERY KA",
+          "size": 68,
+          "y": 896,
+          "anim": "words",
+          "start": 0.2,
+          "stagger": 0.11
+        },
+        {
+          "kind": "text",
+          "text": "PUSH",
+          "size": 118,
+          "y": 972,
+          "anim": "typewriter",
+          "start": 0.9,
+          "color": "gold",
+          "tracking": 10,
+          "duration": 0.75
+        },
+        {
+          "kind": "rule",
+          "y": 1120,
+          "width": 210,
+          "start": 1.1,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "Voltage = Potential Difference",
+          "size": 38,
+          "y": 1144,
+          "anim": "fade",
+          "start": 3.93,
+          "color": "blue",
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "items": [
+            {
+              "text": "1.5V CELL",
+              "color": "gold"
+            },
+            {
+              "text": "9V BATTERY",
+              "color": "blue"
+            },
+            {
+              "text": "12V CAR",
+              "color": "gold"
+            }
+          ],
+          "size": 30,
+          "y": 1246,
+          "start": 4.53,
+          "stagger": 0.45,
+          "in": 0.3,
+          "gap": 14
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep01_battery.png",
+          "width": 150,
+          "x": 540,
+          "y": 1348,
+          "start": 5.13,
+          "in": 0.55,
+          "bob": 4,
+          "bob_speed": 0.95,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.45
+        }
+      ],
+      "fx": "pulse",
+      "fx_seed": 134
+    },
+    {
+      "id": "ep02-circuit",
+      "template": "text_flow",
+      "duration": 7.3667,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "CIRCUIT  ·  BAND YA TOOTA?",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_circuit_loop.png",
+          "width": 760,
+          "x": 540,
+          "y": 500,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "flow",
+          "start": 0.24,
+          "in": 0.55,
+          "paths": [
+            {
+              "points": [
+                [
+                  301.14,
+                  597.71,
+                  1
+                ],
+                [
+                  305.39,
+                  624.55,
+                  1
+                ],
+                [
+                  317.73,
+                  648.77,
+                  1
+                ],
+                [
+                  336.95,
+                  667.98,
+                  1
+                ],
+                [
+                  361.16,
+                  680.32,
+                  1
+                ],
+                [
+                  388,
+                  684.57,
+                  1
+                ],
+                [
+                  692,
+                  684.57,
+                  1
+                ],
+                [
+                  718.84,
+                  680.32,
+                  1
+                ],
+                [
+                  743.05,
+                  667.98,
+                  1
+                ],
+                [
+                  762.27,
+                  648.77,
+                  1
+                ],
+                [
+                  774.61,
+                  624.55,
+                  1
+                ],
+                [
+                  778.86,
+                  597.71,
+                  1
+                ],
+                [
+                  778.86,
+                  424,
+                  1
+                ],
+                [
+                  774.61,
+                  397.16,
+                  1
+                ],
+                [
+                  762.27,
+                  372.95,
+                  1
+                ],
+                [
+                  743.05,
+                  353.73,
+                  1
+                ],
+                [
+                  718.84,
+                  341.39,
+                  1
+                ],
+                [
+                  692,
+                  337.14,
+                  1
+                ],
+                [
+                  388,
+                  337.14,
+                  1
+                ],
+                [
+                  361.16,
+                  341.39,
+                  1
+                ],
+                [
+                  336.95,
+                  353.73,
+                  1
+                ],
+                [
+                  317.73,
+                  372.95,
+                  1
+                ],
+                [
+                  305.39,
+                  397.16,
+                  1
+                ],
+                [
+                  301.14,
+                  424,
+                  1
+                ]
+              ],
+              "closed": true,
+              "color": "blue",
+              "count": 18,
+              "speed": 165,
+              "size": 8,
+              "trail": 0.17,
+              "wobble": 2,
+              "wobble_speed": 1.8,
+              "phase": 0
+            }
+          ],
+          "occluders": [
+            [
+              246.86,
+              439.2,
+              355.43,
+              582.51
+            ],
+            [
+              468.34,
+              254.63,
+              611.66,
+              397.94
+            ],
+            [
+              464,
+              649.83,
+              642.06,
+              706.29
+            ]
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 6.758,
+          "lines": [
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Current tabhi bahta hai jab circuit poora band ho.",
+              "start": 0.55,
+              "end": 2.713
+            },
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Switch khula hai? Circuit toota — aur current turant band!",
+              "start": 3.073,
+              "end": 6.538
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "LOOP POORA",
+          "size": 86,
+          "y": 920,
+          "anim": "words",
+          "start": 0.2,
+          "stagger": 0.12
+        },
+        {
+          "kind": "text",
+          "text": "TABHI CURRENT!",
+          "size": 78,
+          "y": 1012,
+          "anim": "typewriter",
+          "start": 0.95,
+          "color": "gold",
+          "duration": 0.85
+        },
+        {
+          "kind": "rule",
+          "y": 1122,
+          "width": 210,
+          "start": 1.15,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "ON = circuit band  |  OFF = circuit toota",
+          "size": 33,
+          "y": 1146,
+          "anim": "fade",
+          "start": 3.22,
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "items": [
+            {
+              "text": "ON: CURRENT",
+              "color": "gold"
+            },
+            {
+              "text": "OFF: NO CURRENT",
+              "color": "blue"
+            }
+          ],
+          "size": 32,
+          "y": 1248,
+          "start": 3.82,
+          "stagger": 0.5,
+          "in": 0.3,
+          "gap": 20
+        }
+      ],
+      "fx": "tunnel",
+      "fx_seed": 145
+    },
+    {
+      "id": "ep02-resistance",
+      "template": "text_flow",
+      "duration": 7.6333,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "RESISTANCE  ·  CURRENT KA VIRODH",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_resistor.png",
+          "width": 920,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.48
+        },
+        {
+          "kind": "flow",
+          "start": 0.24,
+          "in": 0.55,
+          "paths": [
+            {
+              "points": [
+                [
+                  183.22,
+                  521.22,
+                  1
+                ],
+                [
+                  396.39,
+                  521.22,
+                  1
+                ],
+                [
+                  414.34,
+                  521.22,
+                  0.42
+                ],
+                [
+                  665.66,
+                  521.22,
+                  0.42
+                ],
+                [
+                  683.61,
+                  521.22,
+                  1
+                ],
+                [
+                  896.78,
+                  521.22,
+                  1
+                ]
+              ],
+              "color": "blue",
+              "count": 16,
+              "speed": 168,
+              "size": 8,
+              "trail": 0.16,
+              "wobble": 3,
+              "wobble_speed": 2.1,
+              "phase": 0
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 7.011,
+          "lines": [
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Raasta sankra ho to bheed rukti hai — taar mein bhi virodh hota hai.",
+              "start": 0.55,
+              "end": 4.485
+            },
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Isi virodh ko resistance kehte hain.",
+              "start": 4.845,
+              "end": 6.791
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "RASTA SANKRA,",
+          "size": 70,
+          "y": 920,
+          "anim": "words",
+          "start": 0.2,
+          "stagger": 0.11
+        },
+        {
+          "kind": "text",
+          "text": "BHEED RUKTI HAI",
+          "size": 68,
+          "y": 1004,
+          "anim": "typewriter",
+          "start": 0.95,
+          "color": "gold",
+          "duration": 0.85
+        },
+        {
+          "kind": "rule",
+          "y": 1092,
+          "width": 210,
+          "start": 1.1,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "Isi virodh ka naam: RESISTANCE",
+          "size": 40,
+          "y": 1118,
+          "anim": "fade",
+          "start": 4.89,
+          "in": 0.45
+        },
+        {
+          "kind": "chips",
+          "items": [
+            {
+              "text": "RESISTOR",
+              "color": "blue"
+            },
+            {
+              "text": "OHM (Ω)",
+              "color": "gold"
+            },
+            {
+              "text": "CURRENT CONTROL",
+              "color": "blue"
+            }
+          ],
+          "size": 32,
+          "y": 1244,
+          "start": 5.34,
+          "stagger": 0.5,
+          "in": 0.3,
+          "gap": 16
+        }
+      ],
+      "fx": "pulse",
+      "fx_seed": 156
+    },
+    {
+      "id": "ep02-ohms-law",
+      "template": "text_flow",
+      "duration": 8.5,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "OHM'S LAW  ·  V = I × R",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_ohms_law.png",
+          "width": 840,
+          "x": 540,
+          "y": 505,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 7.886,
+          "lines": [
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Aur voltage, current aur resistance — teeno jude hain.",
+              "start": 0.55,
+              "end": 3.544
+            },
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Voltage = Current × Resistance — yahi Ohm's Law hai!",
+              "start": 3.904,
+              "end": 7.666
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "OHM'S LAW",
+          "size": 94,
+          "y": 910,
+          "anim": "typewriter",
+          "start": 3.95,
+          "color": "gold",
+          "tracking": 4,
+          "duration": 0.8
+        },
+        {
+          "kind": "text",
+          "text": "Voltage = Current × Resistance",
+          "size": 46,
+          "y": 1018,
+          "anim": "words",
+          "start": 4.35,
+          "stagger": 0.12
+        },
+        {
+          "kind": "rule",
+          "y": 1098,
+          "width": 210,
+          "start": 4.65,
+          "in": 0.45
+        },
+        {
+          "kind": "chips",
+          "items": [
+            {
+              "text": "V IN VOLTS",
+              "color": "gold"
+            },
+            {
+              "text": "I IN AMPERES",
+              "color": "blue"
+            },
+            {
+              "text": "R IN OHMS",
+              "color": "blue"
+            }
+          ],
+          "size": 32,
+          "y": 1190,
+          "start": 4.95,
+          "stagger": 0.5,
+          "in": 0.3,
+          "gap": 16
+        },
+        {
+          "kind": "text",
+          "text": "Teeno ka seedha rishta!",
+          "size": 40,
+          "y": 1284,
+          "anim": "fade",
+          "start": 5.8,
+          "color": "blue",
+          "in": 0.5
+        }
+      ],
+      "fx": "warp",
+      "fx_seed": 167
+    },
+    {
+      "id": "ep02-bulb-chip",
+      "template": "text_flow",
+      "duration": 9.1,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "POWER  ·  BULB SE CHIP TAK",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_bulb_chip.png",
+          "width": 880,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "gold",
+          "glow_scale": 0.5
+        },
+        {
+          "kind": "flow",
+          "start": 0.3,
+          "in": 0.5,
+          "paths": [
+            {
+              "points": [
+                [
+                  507.58,
+                  521.58,
+                  1
+                ],
+                [
+                  597.89,
+                  521.58,
+                  1
+                ],
+                [
+                  651.16,
+                  557.47,
+                  1
+                ]
+              ],
+              "color": "blue",
+              "count": 5,
+              "speed": 88,
+              "size": 6.5,
+              "trail": 0.16,
+              "wobble": 2.5,
+              "wobble_speed": 2,
+              "phase": 0
+            },
+            {
+              "points": [
+                [
+                  734.53,
+                  591.05,
+                  1
+                ],
+                [
+                  755.37,
+                  567.89,
+                  1
+                ],
+                [
+                  755.37,
+                  544.74,
+                  1
+                ],
+                [
+                  776.21,
+                  523.89,
+                  1
+                ],
+                [
+                  797.05,
+                  523.89,
+                  1
+                ]
+              ],
+              "color": "blue",
+              "count": 4,
+              "speed": 55,
+              "size": 4.5,
+              "trail": 0.12,
+              "wobble": 0.5,
+              "wobble_speed": 2.2,
+              "phase": 0.3
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 8.485000000000001,
+          "lines": [
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Bulb ke filament mein resistance current ko garmi aur roshni banata hai.",
+              "start": 0.55,
+              "end": 4.574
+            },
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Aur chip ke andar transistor har pal current ko control karte hain!",
+              "start": 4.934,
+              "end": 8.265
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "GARMI + ROSHNI",
+          "size": 68,
+          "y": 908,
+          "anim": "words",
+          "start": 0.2,
+          "stagger": 0.11
+        },
+        {
+          "kind": "text",
+          "text": "BULB SE CHIP TAK",
+          "size": 66,
+          "y": 988,
+          "anim": "typewriter",
+          "start": 0.95,
+          "color": "gold",
+          "duration": 0.85
+        },
+        {
+          "kind": "rule",
+          "y": 1086,
+          "width": 210,
+          "start": 1.1,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "Filament = resistance.  Transistor = control.",
+          "size": 33,
+          "y": 1110,
+          "anim": "fade",
+          "start": 5.03,
+          "in": 0.45
+        },
+        {
+          "kind": "chips",
+          "items": [
+            {
+              "text": "BULB",
+              "color": "gold"
+            },
+            {
+              "text": "HEATER",
+              "color": "blue"
+            },
+            {
+              "text": "CHIP",
+              "color": "blue"
+            },
+            {
+              "text": "TRANSISTOR",
+              "color": "gold"
+            }
+          ],
+          "size": 32,
+          "y": 1228,
+          "start": 5.53,
+          "stagger": 0.45,
+          "in": 0.3,
+          "gap": 14,
+          "max_width": 900
+        }
+      ],
+      "fx": "scan",
+      "fx_seed": 178
+    },
+    {
+      "id": "ep02-next",
+      "template": "text_flow",
+      "duration": 10.7667,
+      "elements": [
+        {
+          "kind": "cast",
+          "x": 540,
+          "y": 1820,
+          "card_width": 448,
+          "height": 148,
+          "gap": 32,
+          "start": 0.06,
+          "in": 0.5,
+          "members": [
+            {
+              "id": "meera",
+              "name": "DR. MEERA",
+              "role": "PHYSICIST",
+              "avatar": "assets/images/ep02_meera_avatar.png",
+              "color": "gold"
+            },
+            {
+              "id": "arjun",
+              "name": "DR. ARJUN",
+              "role": "ELECTRONICS EXPERT",
+              "avatar": "assets/images/ep02_arjun_avatar.png",
+              "color": "blue"
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NEXT TIME  ·  EPISODE 3",
+          "size": 26,
+          "y": 46,
+          "anim": "fade",
+          "start": 0.04,
+          "color": "gold",
+          "in": 0.5,
+          "tracking": 3.2
+        },
+        {
+          "kind": "image",
+          "path": "assets/images/ep02_next_semicon.png",
+          "width": 900,
+          "x": 540,
+          "y": 510,
+          "start": 0.16,
+          "in": 0.72,
+          "bob": 5,
+          "bob_speed": 0.85,
+          "zoom_in": 0.06,
+          "glow": true,
+          "glow_color": "blue",
+          "glow_scale": 0.48
+        },
+        {
+          "kind": "dialogue",
+          "x": 540,
+          "y": 1566,
+          "width": 948,
+          "height": 216,
+          "size": 42,
+          "start": 0.39,
+          "end": 9.711,
+          "lines": [
+            {
+              "speaker": "meera",
+              "name": "DR. MEERA",
+              "color": "gold",
+              "text": "Current bahaav hai, voltage push hai, resistance control — yaad rakhna!",
+              "start": 0.55,
+              "end": 4.93
+            },
+            {
+              "speaker": "arjun",
+              "name": "DR. ARJUN",
+              "color": "blue",
+              "text": "Agle episode mein — semiconductor, diode aur transistor! Milte hain!",
+              "start": 5.29,
+              "end": 9.491
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NEXT TIME  ·  EPISODE 3",
+          "size": 26,
+          "y": 900,
+          "anim": "fade",
+          "start": 0.12,
+          "color": "gold",
+          "in": 0.45,
+          "tracking": 3.2
+        },
+        {
+          "kind": "text",
+          "text": "SEMICONDUCTOR",
+          "size": 70,
+          "y": 938,
+          "anim": "words",
+          "start": 0.3,
+          "stagger": 0.11
+        },
+        {
+          "kind": "text",
+          "text": "DIODE & TRANSISTOR",
+          "size": 68,
+          "y": 1012,
+          "anim": "typewriter",
+          "start": 1.05,
+          "color": "gold",
+          "duration": 0.8
+        },
+        {
+          "kind": "rule",
+          "y": 1110,
+          "width": 210,
+          "start": 1.25,
+          "in": 0.5
+        },
+        {
+          "kind": "text",
+          "text": "Chip ke andar ka asli jaadu!",
+          "size": 40,
+          "y": 1134,
+          "anim": "fade",
+          "start": 5.39,
+          "color": "blue",
+          "in": 0.5
+        },
+        {
+          "kind": "chips",
+          "items": [
+            {
+              "text": "SEMICONDUCTOR",
+              "color": "blue"
+            },
+            {
+              "text": "DIODE",
+              "color": "gold"
+            },
+            {
+              "text": "TRANSISTOR",
+              "color": "gold"
+            },
+            {
+              "text": "CHIP",
+              "color": "blue"
+            }
+          ],
+          "size": 29,
+          "y": 1278,
+          "start": 5.99,
+          "stagger": 0.4,
+          "in": 0.3,
+          "gap": 12,
+          "max_width": 920
+        }
+      ],
+      "fx": "tunnel",
+      "fx_seed": 189
+    }
+  ],
+  "audio": {
+    "ducking": {
+      "duck_gain": 0.35,
+      "attack": 0.06,
+      "release": 0.5
+    },
+    "tracks": [
+      {
+        "role": "music",
+        "wav": "audio/ep01_nature.wav",
+        "gain": 0.05
+      },
+      {
+        "role": "narration",
+        "wav": "electronics_ep02_narration.wav"
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 7.01,
+        "gain": 0.1
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 15.28,
+        "gain": 0.22
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 23.78,
+        "gain": 0.12
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 31.61,
+        "gain": 0.2
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 38.98,
+        "gain": 0.1
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 46.61,
+        "gain": 0.22
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 55.11,
+        "gain": 0.12
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/whoosh.wav",
+        "start": 64.21,
+        "gain": 0.24
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 0.04,
+        "gain": 0.18
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 47.11,
+        "gain": 0.16
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/impact.wav",
+        "start": 64.55,
+        "gain": 0.26
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+1
+00:00:00,300 --> 00:00:02,718
+How does a chip made from sand run AI?
+
+2
+00:00:05,884 --> 00:00:07,893
+Copper conducts, rubber blocks.
+
+3
+00:00:08,033 --> 00:00:11,116
+Silicon sits in between, and we can
+control it.
+
+4
+00:00:12,723 --> 00:00:16,272
+Add a little doping: N-type gets extra
+electrons,
+
+5
+00:00:16,412 --> 00:00:17,777
+P-type gets holes.
+
+6
+00:00:20,466 --> 00:00:23,034
+Join P and N, and you get a diode.
+
+7
+00:00:26,333 --> 00:00:28,147
+One way, current flows.
+
+8
+00:00:28,287 --> 00:00:30,667
+Reverse it, and it's almost blocked.
+
+9
+00:00:33,318 --> 00:00:35,682
+An LED is a diode that gives light.
+
+10
+00:00:38,666 --> 00:00:40,368
+A transistor is a switch.
+
+11
+00:00:40,528 --> 00:00:43,334
+Put voltage on the gate, and current
+flows.
+
+12
+00:00:45,653 --> 00:00:47,731
+On is one, off is zero.
+
+13
+00:00:47,871 --> 00:00:50,347
+Billions of switches together run AI.
+
+14
+00:00:52,585 --> 00:00:55,772
+Flip the LED: will it glow? Comment!
+
+15
+00:00:55,872 --> 00:00:57,395
+Next: logic gates.

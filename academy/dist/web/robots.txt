@@ -1,0 +1,4 @@
+# DO NOT EDIT — generated from academy/content/ by scripts/academy_build.py
+User-agent: *
+Allow: /academy
+Sitemap: https://abundanceindiastudio.web.app/academy/sitemap.xml

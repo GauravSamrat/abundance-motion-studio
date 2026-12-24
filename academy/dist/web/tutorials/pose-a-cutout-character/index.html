@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<!-- DO NOT EDIT — generated from academy/content/ -->
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pose a Cutout Character in Studio — AMS Academy Tutorial</title>
+<meta name="description" content="AMS Studio mein chr_sample_01 ki pose aur expression badalna — neutral, present, wave, smile aur delight; video plan ke saath.">
+<link rel="canonical" href="https://abundanceindiastudio.web.app/academy/tutorials/pose-a-cutout-character">
+<meta property="og:site_name" content="AMS Academy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pose a Cutout Character in Studio — AMS Academy Tutorial">
+<meta property="og:description" content="AMS Studio mein chr_sample_01 ki pose aur expression badalna — neutral, present, wave, smile aur delight; video plan ke saath.">
+<meta property="og:url" content="https://abundanceindiastudio.web.app/academy/tutorials/pose-a-cutout-character">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pose a Cutout Character in Studio — AMS Academy Tutorial">
+<meta name="twitter:description" content="AMS Studio mein chr_sample_01 ki pose aur expression badalna — neutral, present, wave, smile aur delight; video plan ke saath.">
+<meta name="theme-color" content="#141110">
+<style>
+:root{color-scheme:dark;--bg:#141110;--bg2:#1b1613;--panel:#211b17;--line:#3b2f25;--ink:#f5eedd;--sub:#ead9c2;--muted:#b9a58e;--gold:#d6a84e;--gold2:#f0cd8a;--focus:#ffd98a;--radius:14px;--max:76rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 88% -8%,#2b2017 0,transparent 62%),var(--bg);color:var(--ink);font:16px/1.66 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+a{color:var(--gold2);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{color:#fff3d6}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--gold);color:#1a1208;padding:.6rem 1rem;border-radius:8px;font-weight:700}
+.skip-link:focus{top:1rem}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(20,17,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand-mark{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(145deg,var(--gold),#8e6424);color:#1a1208;font-family:Georgia,serif;font-size:1.15rem}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.site-nav{display:flex;flex-wrap:wrap;gap:.2rem .4rem;margin-left:auto}
+.site-nav a{color:var(--sub);text-decoration:none;padding:.4rem .65rem;border-radius:999px;font-size:.93rem}
+.site-nav a:hover{background:#2a221c;color:#fff}
+.site-nav a[aria-current="page"]{background:#31261c;color:var(--gold2);font-weight:600}
+main{display:block;padding:1.5rem 0 3rem}
+.crumbs{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0}
+.crumbs li+li::before{content:"›";margin-right:.35rem;color:#8d7a66}
+.crumbs a{color:var(--sub)}
+.kicker{color:var(--gold);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 .35rem}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.22;color:var(--ink);margin:2rem 0 .65rem;text-wrap:balance}
+h1{font-size:clamp(1.75rem,5vw,2.7rem);margin-top:.2rem}
+h2{font-size:clamp(1.32rem,3.4vw,1.75rem);padding-top:.4rem;border-top:1px solid var(--line)}
+h3{font-size:1.16rem;color:var(--gold2)}
+h4{font-size:1.02rem;color:var(--sub)}
+p{margin:.65rem 0}
+.lead{font-size:1.1rem;color:var(--sub);max-width:62ch}
+.muted{color:var(--muted)}
+.hero{padding:2rem 0 1rem}
+.hero .lead{font-size:1.15rem}
+.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0 0;padding:0;list-style:none}
+.pill{display:inline-flex;align-items:center;gap:.3rem;background:#2a211b;border:1px solid var(--line);color:var(--sub);border-radius:999px;padding:.22rem .7rem;font-size:.82rem;line-height:1.5}
+.pill.gold{border-color:#6f5427;color:var(--gold2)}
+.grid{display:grid;grid-template-columns:1fr;gap:1rem;margin:1rem 0 2rem}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;gap:.45rem;background:linear-gradient(180deg,var(--panel),#1a1512);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem}
+.card h3{margin:.1rem 0 0;font-size:1.14rem}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--gold2);text-decoration:underline}
+.card p{margin:.15rem 0;color:var(--sub)}
+.card .more{margin-top:auto;padding-top:.5rem;font-weight:600}
+.card .meta{color:var(--muted);font-size:.82rem}
+.doc{max-width:82ch}
+.doc>.pills{margin-top:0}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:3px solid var(--gold);background:#1d1713;border-radius:0 10px 10px 0;color:var(--sub)}
+blockquote p{margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.9em;background:#2c231c;color:#f7e8cf;padding:.1em .36em;border-radius:5px;overflow-wrap:anywhere}
+pre{background:#0f0d0c;border:1px solid var(--line);border-radius:12px;padding:1rem;overflow-x:auto;line-height:1.55}
+pre code{background:none;padding:0;font-size:.86rem;white-space:pre;overflow-wrap:normal}
+.table-wrap{overflow-x:auto;margin:1rem 0;border:1px solid var(--line);border-radius:12px;background:#191411}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid #2e251e}
+th{background:#241c16;color:var(--gold2);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td code{white-space:nowrap}
+ol,ul{padding-left:1.35rem}
+li{margin:.3rem 0}
+li.task{list-style:none;margin-left:-1.3rem}
+li.task label{display:flex;gap:.55rem;align-items:flex-start}
+li.task input{margin-top:.32rem;accent-color:var(--gold)}
+.related,.downloads{margin-top:2.2rem;padding:1rem 1.1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.related h2,.downloads h2{margin:0 0 .5rem;border:0;padding:0;font-size:1.2rem}
+.link-list{list-style:none;padding:0;margin:.3rem 0;display:grid;gap:.35rem}
+.link-list li{display:flex;flex-wrap:wrap;gap:.4rem .7rem;align-items:baseline}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid #5b4626;border-radius:5px;padding:.05rem .4rem;white-space:nowrap}
+.source-note{margin-top:1.4rem;color:var(--muted);font-size:.82rem}
+.section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem;margin-top:2.4rem;border-top:1px solid var(--line)}
+.section-head h2{border:0;margin:0;padding-top:.8rem}
+.section-head .count{color:var(--muted);font-size:.86rem}
+.term,.prop{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:.9rem 0;scroll-margin-top:6rem}
+.term h2,.term h3,.prop h3,.prop h4{margin:0 0 .3rem;border:0;padding:0}
+.prop dl{display:grid;grid-template-columns:1fr;gap:.3rem .9rem;margin:.6rem 0 0}
+@media(min-width:640px){.prop dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prop dl>div{background:#211a15;border-radius:8px;padding:.4rem .6rem}
+.prop dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.prop dd{margin:0;color:var(--sub);font-size:.9rem;overflow-wrap:anywhere}
+.letter-nav{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0;padding:0;list-style:none}
+.letter-nav a{display:inline-block;min-width:2rem;text-align:center;padding:.25rem .45rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#1d1713}
+.legend{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;margin:1rem 0}
+.legend summary{cursor:pointer;color:var(--gold2);font-weight:600}
+.search-box{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:1rem 0;padding:1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.search-box label{display:block;font-weight:600;margin-bottom:.25rem}
+.search-box input{flex:1 1 18rem;min-width:0;background:#0f0d0c;color:var(--ink);border:1px solid #4a3b2c;border-radius:10px;padding:.7rem .85rem;font:inherit}
+.btn{background:var(--gold);color:#1a1208;border:0;border-radius:10px;padding:.7rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+.results{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.7rem}
+.results li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.results h3{margin:0 0 .2rem;font-size:1.05rem}
+.snippet{color:var(--sub);font-size:.92rem;margin:.25rem 0 0}
+.hit{background:#4a3a18;color:#fff3d6;padding:0 .12em;border-radius:3px}
+.site-footer{border-top:1px solid var(--line);background:#100d0c;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
+.site-footer p{margin:.3rem 0}
+.fine{font-size:.8rem}
+.offline-nav{display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin-left:auto}
+.offline-nav a{color:var(--sub);text-decoration:none;padding:.35rem .6rem;border-radius:999px;font-size:.9rem}
+.offline-nav a:hover{background:#2a221c}
+.offline-section{padding-top:.5rem}
+.page{margin:0 0 2.5rem;padding:0 0 1rem;border-bottom:1px solid var(--line);scroll-margin-top:5rem}
+.page:last-of-type{border-bottom:0}
+.page-links{font-size:.86rem;margin-top:1rem}
+.to-top{font-size:.82rem}
+.page-nav{background:#1a1512;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.page-nav h2{margin:0 0 .4rem;border:0;padding:0;font-size:1.15rem}
+.page-nav ol,.page-nav ul{columns:1;margin:.2rem 0}
+@media(min-width:760px){.page-nav ul.cols{columns:2}}
+.home-hero h1{font-size:clamp(2.2rem,7vw,3.4rem)}
+.stat-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+@media(min-width:680px){.stat-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat-strip li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.stat-strip strong{display:block;font-size:1.35rem;color:var(--gold2);font-family:Georgia,serif}
+.stat-strip span{font-size:.82rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{.site-header,.site-footer,.skip-link,.page-links{display:none}body{background:#fff;color:#000}a{color:#000}}
+</style>
+<script type="application/ld+json" data-jsonld="0">{"@context":"https://schema.org","@type":"LearningResource","name":"Pose a Cutout Character: Present, Wave & Expressions","description":"AMS Studio mein chr_sample_01 ki pose aur expression badalna — neutral, present, wave, smile aur delight; video plan ke saath.","url":"https://abundanceindiastudio.web.app/academy/tutorials/pose-a-cutout-character","inLanguage":"hi-IN","educationalLevel":"intermediate","timeRequired":"PT15M","dateModified":"2026-12-23","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Abundance India Studio","url":"https://abundanceindiastudio.web.app"},"learningResourceType":"Tutorial"}</script>
+<script type="application/ld+json" data-jsonld="1">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Academy","item":"https://abundanceindiastudio.web.app/academy"},{"@type":"ListItem","position":2,"name":"Pose a Cutout Character: Present, Wave & Expressions","item":"https://abundanceindiastudio.web.app/academy/tutorials/pose-a-cutout-character"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Seedha content par jao</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/academy"><span class="brand-mark" aria-hidden="true">A</span><span><strong>AMS Academy</strong><small>Abundance India Studio</small></span></a>
+<nav class="site-nav" aria-label="Academy"><a href="/academy">Home</a><a href="/academy/glossary">Glossary</a><a href="/academy/json-reference">JSON reference</a><a href="/academy/search">Search</a><a href="/academy/library">Library</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="doc" data-type="tutorial">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/academy">Academy</a></li><li>Tutorial</li><li aria-current="page">Pose a Cutout Character: Present, Wave &amp; Expressions</li></ol></nav>
+<h1 id="pose-a-cutout-character-present-wave-and-expressions">Pose a Cutout Character: Present, Wave &amp; Expressions</h1>
+<blockquote><p><strong>Status:</strong> ✅ ready (video ⬜ planned) · <strong>Level:</strong> Intermediate · <strong>Time:</strong> ~15 min<br>
+<strong>Lesson:</strong> <a href="/academy/lessons/rigging-poses">2.2 Rigging: Pivots, Poses &amp; Expressions</a> ·<br>
+<strong>Project:</strong> <a href="/academy/projects/character-walk">Character Walk</a> ·<br>
+<strong>Download:</strong> <a href="/academy/downloads/examples/character-walk.json">character-walk.json</a></p></blockquote>
+<h2 id="1-hum-kya-banane-wale-hain">1. Hum kya banane wale hain?</h2>
+<p><code>chr_sample_01</code> cutout character ki <strong>body pose</strong> (<code>neutral</code>, <code>present</code>, <code>wave</code>) aur <strong>face expression</strong> (<code>neutral</code>, <code>smile</code>, <code>delight</code>) ko Studio se badalna, aur ye samajhna ki pose ka default expression kab lagta hai aur explicit <code>expression</code> kab override karta hai.</p>
+<p>Final result: wahi 4-second clip, par character <code>wave</code> pose mein right hand upar + <code>delight</code> face ke saath — ya aapka chuna hua pose/expression combination. Render output: <code>output/academy_pose_lab_final/character_walk.mp4</code>.</p>
+<blockquote><p><strong>Note:</strong> <code>pose</code> aur <code>expression</code> <strong>keyframe-able nahi hain</strong> — ye poore element par static<br>
+rehte hain. Mid-scene pose change karne ke liye do rig elements (alag <code>start</code>/<code>end</code>) use<br>
+karo; ek hi rig ka pose time ke saath nahi badalta.</p></blockquote>
+<h2 id="2-required-tools-and-assets">2. Required tools and assets</h2>
+<ul>
+<li>AMS repo root: <code>C:\abundance india\abundance-motion-studio</code></li>
+<li>Venv Python: <code>custom_clips\02_copper_current\.venv\Scripts\python.exe</code></li>
+<li>Studio server: <code>scripts\studio_ui.py</code> → <a class="external" href="http://127.0.0.1:8770" target="_blank" rel="noopener noreferrer">http://127.0.0.1:8770</a></li>
+<li>Starter project: <a href="/academy/downloads/examples/character-walk.json">academy/examples/character-walk.json</a></li>
+<li>Character asset: <code>assets/library/chr_sample_01</code> — <code>rig.json</code> (parts, slots, expressions), <code>poses.json</code> (3 poses), <code>layers/</code> (PNG cutouts)</li>
+</ul>
+<p><strong>Naya practice copy (tutorial 1 ki copy se alag):</strong></p>
+<pre tabindex="0"><code class="language-powershell">Set-Location "C:\abundance india\abundance-motion-studio"
+$py = "custom_clips\02_copper_current\.venv\Scripts\python.exe"
+Copy-Item academy\examples\character-walk.json projects\academy_pose_lab.json
+&amp; $py scripts\studio_ui.py projects\academy_pose_lab.json</code></pre>
+<p>Browser mein <code>http://127.0.0.1:8770</code> kholo; band karne ke liye terminal mein <code>Ctrl+C</code>.</p>
+<h2 id="3-studio-mein-kaun-sa-panel-kholna-hai">3. Studio mein kaun sa panel kholna hai?</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Panel</th>
+<th scope="col">Kahan</th>
+<th scope="col">Kya karna hai</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Scenes</strong></td>
+<td>Left sidebar</td>
+<td><code>walk</code> scene select karo</td>
+</tr>
+<tr>
+<td><strong>Viewer → Frame</strong></td>
+<td>Center</td>
+<td>Time slider <code>1.50</code> par le jao (character beech mein, <code>x = 300</code> design px)</td>
+</tr>
+<tr>
+<td><strong>Inspector → Element</strong></td>
+<td>Right sidebar</td>
+<td>Dropdown mein <code>4. rig - chr_sample_01 present / smile</code> select karo</td>
+</tr>
+<tr>
+<td><strong>Pose / Expression fields</strong></td>
+<td>Inspector ke top fields</td>
+<td><code>pose</code> dropdown: neutral / present / wave; <code>expression</code> dropdown: <code>(pose default)</code> / neutral / smile / delight</td>
+</tr>
+<tr>
+<td><strong>Top bar</strong></td>
+<td>Upar</td>
+<td><code>Validate</code>, <code>Save JSON</code>, <code>Render Draft</code>, <code>Render Final</code></td>
+</tr>
+</tbody></table></div>
+<p><code>expression</code> dropdown mein <strong><code>(pose default)</code></strong> ka matlab hai JSON mein <code>expression</code> key hata do — phir pose apna default expression use karega. Koi bhi explicit expression chuno to wahi face lagega, chahe pose kuch bhi ho.</p>
+<h2 id="4-kaun-si-json-properties-change-karni-hain">4. Kaun si JSON properties change karni hain?</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Property</th>
+<th scope="col">Starter value</th>
+<th scope="col">Badal kar</th>
+<th scope="col">Asar</th>
+</tr></thead><tbody>
+<tr>
+<td><code>rig.pose</code></td>
+<td><code>"present"</code></td>
+<td><code>"neutral"</code> / <code>"present"</code> / <code>"wave"</code></td>
+<td>Body joints ki rotation (<code>poses.json</code> se)</td>
+</tr>
+<tr>
+<td><code>rig.expression</code></td>
+<td><code>"smile"</code></td>
+<td>hata do / <code>"neutral"</code> / <code>"smile"</code> / <code>"delight"</code></td>
+<td>Face slots (<code>brows</code>, <code>eyes</code>, <code>mouth</code>) ka pick</td>
+</tr>
+<tr>
+<td><code>poses.poses.wave.root.rotation</code></td>
+<td><code>1.5</code></td>
+<td>number (deg)</td>
+<td>Wave pose ka root tilt</td>
+</tr>
+<tr>
+<td><code>poses.poses.wave.parts.upper_arm_r.rotation</code></td>
+<td><code>-138.0</code></td>
+<td>number (deg)</td>
+<td>Right shoulder ka rotation</td>
+</tr>
+<tr>
+<td><code>poses.poses.wave.parts.forearm_r.rotation</code></td>
+<td><code>-28.0</code></td>
+<td>number (deg)</td>
+<td>Right elbow ka rotation</td>
+</tr>
+<tr>
+<td><code>rig.expressions.delight</code></td>
+<td><code>{brows: raised, eyes: happy, mouth: open}</code></td>
+<td>existing variants ka combination</td>
+<td>Naya expression naam (asset file edit)</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Expression resolution:</strong> <code>element.expression</code> (agar diya ho) → warna <code>pose.expression</code> → warna <code>"neutral"</code>. Isliye sample mein <code>expression: "smile"</code> explicit hai; sirf <code>pose</code> badalne se face <code>smile</code> hi rahega.</li>
+<li><strong>Pose default:</strong> <code>neutral → neutral</code>, <code>present → smile</code>, <code>wave → delight</code>.</li>
+<li><strong>Blank expression JSON mein:</strong> key <strong>hatao</strong> (ya <code>null</code>), <code>"expression": ""</code> mat likho — empty string unknown expression ban kar <code>RigError</code> dega. Studio blank chunne par key delete kar deta hai.</li>
+</ul>
+<h2 id="5-step-by-step-demonstration">5. Step-by-step demonstration</h2>
+<ol>
+<li><strong>Kholo:</strong> section 2 ke command se Studio start karo; browser mein <code>http://127.0.0.1:8770</code>.</li>
+<li><strong>Scene + time:</strong> left <code>Scenes</code> mein <code>walk</code> click karo; time slider <code>1.50</code> par le jao.</li>
+<li><strong>Rig select:</strong> <code>Inspector → Element</code> dropdown mein <code>4. rig - chr_sample_01 present / smile</code> chuno. Fields mein <code>pose: present</code>, <code>expression: smile</code> dikhega; character right arm right side faila kar smile kar raha hai.</li>
+<li><strong>Pose badlo, expression same rakho:</strong> <code>pose</code> dropdown <code>neutral</code> karo. Character ke arms neeche aa jayenge, par face <strong>smile hi rahega</strong> — kyunki <code>expression</code> explicit <code>"smile"</code> hai. Ye step yaad rakho: pose default tabhi lagta hai jab expression blank ho.</li>
+<li><strong>Expression blank karo:</strong> <code>expression</code> dropdown <code>(pose default)</code> chuno. Ab face neutral ho jayega (kyunki pose <code>neutral</code> hai). JSON se <code>expression</code> key hat gayi.</li>
+<li><strong>Pose defaults dekho:</strong> ab <code>pose</code> ko <code>present</code> karo → right arm out + <strong>smile</strong> (pose default); phir <code>wave</code> karo → right hand upar + <strong>delight</strong> (raised brows, happy eyes, open mouth). Expression field blank hi rehne do.</li>
+<li><strong>Explicit override try karo:</strong> pose <code>wave</code> par rehne do; <code>expression</code> dropdown <code>smile</code> chuno → body wave hi rahegi, face smile ban jayega. Wapas <code>(pose default)</code> karo → delight wapas aa jayega.</li>
+<li><strong>Final chuno:</strong> pose <code>wave</code>, expression <code>(pose default)</code> (ya explicit <code>delight</code>) rakho. <code>Validate</code> → status <code>valid OK</code>; <code>Save JSON</code> → <code>saved OK</code>.</li>
+<li><strong>Draft + Final render:</strong> <code>Render Draft</code> (540×960) → <code>Video</code> tab mein dekho; <code>Render Final</code> (1080×1920) → <code>output/academy_pose_lab_final/character_walk.mp4</code>.</li>
+</ol>
+<blockquote><p><strong>Tip:</strong> <code>Save JSON</code> aur render buttons current project ko <code>projects/academy_pose_lab.json</code><br>
+mein save karte hain. <code>Render Draft</code> alag <code>projects/academy_pose_lab_draft.json</code> (540×960)<br>
+banata hai; original <code>academy/examples/character-walk.json</code> untouched rehta hai.</p></blockquote>
+<h2 id="6-expected-visual-output">6. Expected visual output</h2>
+<p><strong>Preview (540×960):</strong> root <code>(x=300, y=1770)</code> design → canvas <code>(150, 885)</code> at <code>t = 1.50</code>; character top ~<code>1039 × 0.5 = 519.5</code> px, bottom ~<code>926.5</code> px.</p>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Pose</th>
+<th scope="col">Default expression</th>
+<th scope="col">Dikhne mein kya badalta hai</th>
+</tr></thead><tbody>
+<tr>
+<td><code>neutral</code></td>
+<td><code>neutral</code></td>
+<td>Dono arms neeche; face neutral (brows neutral, eyes open, mouth neutral)</td>
+</tr>
+<tr>
+<td><code>present</code></td>
+<td><code>smile</code></td>
+<td>Right arm right side faila (<code>upper_arm_r −58°</code>, <code>forearm_r −34°</code>); relaxed brows + smile</td>
+</tr>
+<tr>
+<td><code>wave</code></td>
+<td><code>delight</code></td>
+<td>Right hand upar (<code>upper_arm_r −138°</code>, <code>forearm_r −28°</code>); raised brows, happy eyes, open mouth</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Expression</th>
+<th scope="col">brows</th>
+<th scope="col">eyes</th>
+<th scope="col">mouth</th>
+</tr></thead><tbody>
+<tr>
+<td><code>neutral</code></td>
+<td>neutral</td>
+<td>open</td>
+<td>neutral</td>
+</tr>
+<tr>
+<td><code>smile</code></td>
+<td>relaxed</td>
+<td>open</td>
+<td>smile</td>
+</tr>
+<tr>
+<td><code>delight</code></td>
+<td>raised</td>
+<td>happy</td>
+<td>open</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Render outputs:</strong> draft <code>output/academy_pose_lab_draft/academy_pose_lab_draft.mp4</code> (540×960); final <code>output/academy_pose_lab_final/character_walk.mp4</code> (1080×1920@30, 120 frames, 4.0 s).</li>
+<li><strong>Terminal check (read-only):</strong></li>
+</ul>
+<pre tabindex="0"><code class="language-powershell">&amp; $py src\engine.py validate projects\academy_pose_lab.json</code></pre>
+<p>Expected: <code>Project valid</code> + <code>scenes: 1, frames: 120, duration: 4.0, overlap_frames: 0, segments: 1</code>.</p>
+<h2 id="7-common-mistakes">7. Common mistakes</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Galti</th>
+<th scope="col">Kya hota hai</th>
+<th scope="col">Fix</th>
+</tr></thead><tbody>
+<tr>
+<td>Sirf <code>pose</code> badalna aur default expression expect karna</td>
+<td>Explicit <code>expression</code> (sample mein <code>"smile"</code>) bana rehta hai</td>
+<td><code>expression</code> ko <code>(pose default)</code> karo (JSON se key hatao)</td>
+</tr>
+<tr>
+<td>JSON mein <code>"expression": ""</code> likhna</td>
+<td><code>RigError: Unknown expression ''</code></td>
+<td>Key hatao ya <code>null</code> do; Studio blank option use karo</td>
+</tr>
+<tr>
+<td>Pose/expression ko keyframe karna</td>
+<td>Koi effect nahi; static value hi chalti hai</td>
+<td>Do rig elements ya future pose-swap</td>
+</tr>
+<tr>
+<td><code>x, y</code> ko character ka top-left samajhna</td>
+<td><code>wave</code> mein top <code>y − 768 × scale</code> tak jaata hai</td>
+<td>Extents table (lesson 2.2) se check karo</td>
+</tr>
+<tr>
+<td><code>pose</code> ki spelling galat (<code>wav</code>, <code>Wave</code>)</td>
+<td><code>RigError: Unknown pose '…'; available: ['neutral', 'present', 'wave']</code></td>
+<td>Studio dropdown use karo</td>
+</tr>
+<tr>
+<td><code>wave</code> ke saath <code>smile</code> reh jaana</td>
+<td>Face delight ke bajaye smile dikhta hai</td>
+<td>Blank <code>(pose default)</code> ya explicit <code>delight</code></td>
+</tr>
+<tr>
+<td>Original example file directly edit karna</td>
+<td>Downloadable sample badal jayega</td>
+<td><code>projects/academy_pose_lab.json</code> copy par kaam karo</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-practice-challenge">8. Practice challenge</h2>
+<p><strong>Challenge:</strong> practice copy mein ye sequence banao aur har step ka face/body observe karo:</p>
+<ol>
+<li><code>pose = wave</code>, <code>expression = (pose default)</code> → right hand upar, face <strong>delight</strong>.</li>
+<li>Wahi pose, <code>expression = smile</code> → body same, face <strong>smile</strong>.</li>
+<li>Wahi pose, <code>expression = neutral</code> → body same, face <strong>neutral</strong>.</li>
+<li>Wapas <code>(pose default)</code> → delight.</li>
+</ol>
+<p><strong>Success criteria:</strong></p>
+<ol>
+<li>Aap bata sako ki blank expression par <code>wave</code> ke teeno slots kya pick karta hai: <code>brows: raised</code>, <code>eyes: happy</code>, <code>mouth: open</code>.</li>
+<li>Explicit <code>smile</code> par picks <code>brows: relaxed</code>, <code>eyes: open</code>, <code>mouth: smile</code> hote hain — body phir bhi wave rehti hai.</li>
+<li><code>Save JSON</code> ke baad <code>projects/academy_pose_lab.json</code> mein aapke chune hue pose/expression ke saath <code>Validate</code> pass ho.</li>
+<li>Draft render mein character <code>t = 1.50</code> par beech mein, right hand upar dikhe.</li>
+</ol>
+<p><strong>Bonus:</strong> copy ki JSON mein <code>pose</code> <code>"present"</code>, <code>expression</code> <code>"delight"</code> karke dekho — right arm right side faila hoga par face delight hoga (pose aur expression independent hain).</p>
+<h2 id="9-downloadable-example-project">9. Downloadable example project</h2>
+<ul>
+<li><a href="/academy/downloads/examples/character-walk.json">character-walk.json</a> — starter sample (pose <code>present</code>, expression <code>smile</code>), 4.0 s, 1080×1920@30, 120 frames, render <code>PASS</code>.</li>
+<li>Project brief: <a href="/academy/projects/character-walk">Character Walk Across Frame</a>.</li>
+<li>Asset licence/provenance: <code>assets/library/chr_sample_01/asset.json</code>; rig data: <code>rig.json</code>, <code>poses.json</code>.</li>
+</ul>
+<h2 id="video-production-future">Video production (future)</h2>
+<blockquote><p><strong>Video status:</strong> ⬜ planned · <strong>Target length:</strong> ~2.5 min (150 s) · <strong>A0 mein sirf plan hai, recording nahi hui.</strong></p></blockquote>
+<h3 id="narration-script">Narration script</h3>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Time</th>
+<th scope="col">On-screen</th>
+<th scope="col">Narration (Hinglish)</th>
+</tr></thead><tbody>
+<tr>
+<td>0:00–0:15</td>
+<td>Final clip (<code>wave</code> + delight)</td>
+<td>"Ab hum cutout character ko sirf move nahi karenge — usko pose aur expression denge."</td>
+</tr>
+<tr>
+<td>0:15–0:35</td>
+<td>Terminal copy + start</td>
+<td>"Sample ko <code>academy_pose_lab.json</code> naam se copy karke Studio kholte hain."</td>
+</tr>
+<tr>
+<td>0:35–0:55</td>
+<td>Inspector element 4</td>
+<td>"Time 1.50 par character beech mein hai. Inspector mein pose <code>present</code> aur expression <code>smile</code> dikh raha hai."</td>
+</tr>
+<tr>
+<td>0:55–1:20</td>
+<td>Pose dropdown → neutral</td>
+<td>"Pose <code>neutral</code> karte hain — arms neeche aa gaye, par face smile hi hai. Kyunki expression explicit <code>smile</code> hai."</td>
+</tr>
+<tr>
+<td>1:20–1:45</td>
+<td>Expression → (pose default), phir pose present/wave</td>
+<td>"Expression blank karte hain. Ab pose apna default expression laata hai: present par smile, wave par delight."</td>
+</tr>
+<tr>
+<td>1:45–2:10</td>
+<td>Wave + explicit smile</td>
+<td>"Wave ke saath smile force karo — body wave, face smile. Pose aur expression independent hain."</td>
+</tr>
+<tr>
+<td>2:10–2:30</td>
+<td>Validate, Save, Render Draft/Final</td>
+<td>"Default wapas laao, validate karo, save karo, aur draft aur final render dekho."</td>
+</tr>
+</tbody></table></div>
+<h3 id="screen-recording-plan">Screen-recording plan</h3>
+<ul>
+<li><strong>Resolution:</strong> 1920×1080 desktop capture; Studio full window; Inspector ke <code>pose</code> aur <code>expression</code> dropdowns zoom/highlight taaki values clearly dikhein.</li>
+<li><strong>Cursor/highlight:</strong> dropdown kholne se pehle hover; <code>(pose default)</code> option par gold callout; face ka close-up dikhane ke liye preview par 1.3× zoom crop.</li>
+<li><strong>Takes:</strong> (1) copy + start, (2) element select + time 1.50, (3) pose neutral + explicit smile persists, (4) expression blank + pose present/wave defaults, (5) override wave + smile, (6) validate/save/render. Har pose change par 1 s hold.</li>
+<li><strong>Cleanup:</strong> <code>projects/academy_pose_lab.json</code>, <code>projects/academy_pose_lab_draft.json</code>, aur <code>output/academy_pose_lab_*</code> delete karo; original sample untouched.</li>
+<li><strong>Captions:</strong> pose/expression names English mein as-is; explanation Hinglish.</li>
+</ul>
+<h3 id="shot-list">Shot list</h3>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Shot</th>
+<th scope="col">Time</th>
+<th scope="col">Panel</th>
+<th scope="col">Action</th>
+<th scope="col">Expected visual</th>
+<th scope="col">Caption</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>0:00–0:15</td>
+<td>Title / final clip</td>
+<td>Final MP4 play</td>
+<td>Character wave + delight</td>
+<td>"Pose a cutout character"</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0:15–0:35</td>
+<td>Terminal</td>
+<td>Copy sample, start Studio</td>
+<td><code>AMS UI -&gt; http://127.0.0.1:8770</code></td>
+<td>"Copy → start Studio"</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0:35–0:55</td>
+<td>Inspector</td>
+<td>Select rig, time 1.50</td>
+<td><code>pose: present</code>, <code>expression: smile</code></td>
+<td>"Pose + expression fields"</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0:55–1:20</td>
+<td>Pose dropdown</td>
+<td>Select <code>neutral</code></td>
+<td>Arms down, face still smile</td>
+<td>"Pose changes, expression persists"</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1:20–1:45</td>
+<td>Expression dropdown</td>
+<td>Select <code>(pose default)</code>, cycle pose</td>
+<td>neutral → neutral; present → smile; wave → delight</td>
+<td>"Pose default expression"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>1:45–2:10</td>
+<td>Expression dropdown</td>
+<td>On wave, select <code>smile</code></td>
+<td>Body wave, face smile</td>
+<td>"Explicit override"</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2:10–2:30</td>
+<td>Top bar + Video tab</td>
+<td>Validate, Save JSON, Render Draft, Render Final</td>
+<td><code>valid OK</code>, <code>saved OK</code>, draft/final play</td>
+<td>"Validate → Save → Render"</td>
+</tr>
+</tbody></table></div>
+<section class="related" aria-labelledby="related-title"><h2 id="related-title">Related</h2>
+<h3>Lesson</h3><ul class="link-list">
+<li><span class="tag">Lesson</span> <a href="/academy/lessons/rigging-poses">Rigging: Pivots, Poses &amp; Expressions</a> <span class="muted">· 25 min</span></li>
+</ul>
+<h3>Project</h3><ul class="link-list">
+<li><span class="tag">Project</span> <a href="/academy/projects/character-walk">Character Walk Across Frame — Creation Project</a> <span class="muted">· 20 min</span></li>
+</ul>
+</section>
+<section class="downloads" aria-labelledby="downloads-title"><h2 id="downloads-title">Downloads</h2><ul class="link-list"><li><a href="/academy/downloads/examples/character-walk.json" download>character-walk.json</a> <span class="muted">· examples/character-walk.json · 2,429 bytes</span></li></ul></section>
+<p class="source-note">Generated from <code>academy/content/tutorials/pose-a-cutout-character.md</code> · Updated 2026-12-23 · <a href="/academy/tutorials/pose-a-cutout-character/index.md">Markdown mirror</a></p>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>AMS Academy</strong> — Abundance India Studio · Understand the science. Master the tools. Create anything.</p>
+<p class="fine">Generated from <code>academy/</code> by <code>scripts/academy_build.py</code> — generated pages ko manually edit mat karo.</p>
+
+</div></footer>
+</body>
+</html>

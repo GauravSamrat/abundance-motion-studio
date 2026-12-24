@@ -1,0 +1,76 @@
+{
+    "uss_version": "0.1",
+    "project": {
+        "name": "Abundance Creative Showcase",
+        "width": 640,
+        "height": 360,
+        "fps": 24,
+        "output": "creative_showcase.mp4"
+    },
+    "brand": {
+        "background": "#1B1D1E",
+        "foreground": "#E8E3D8",
+        "accent": "#BDA377"
+    },
+    "scenes": [
+        {
+            "id": "intro",
+            "template": "cinematic_title",
+            "duration": 3,
+            "title": "ABUNDANCE",
+            "subtitle": "Ideas into motion."
+        },
+        {
+            "id": "stat",
+            "template": "animated_stat",
+            "duration": 3,
+            "value": 100,
+            "suffix": "%",
+            "label": "CREATIVE FREEDOM"
+        },
+        {
+            "id": "compare",
+            "template": "comparison",
+            "duration": 3,
+            "before": "Complexity",
+            "after": "Clarity"
+        },
+        {
+            "id": "words",
+            "template": "kinetic_text",
+            "duration": 3,
+            "words": [
+                "LEARN.",
+                "CREATE.",
+                "EVOLVE."
+            ]
+        },
+        {
+            "id": "chart",
+            "template": "bar_chart",
+            "duration": 3,
+            "title": "Illustrative Growth",
+            "data": [
+                {
+                    "label": "Learn",
+                    "value": 70
+                },
+                {
+                    "label": "Create",
+                    "value": 85
+                },
+                {
+                    "label": "Grow",
+                    "value": 100
+                }
+            ]
+        },
+        {
+            "id": "product",
+            "template": "product_showcase",
+            "duration": 3,
+            "title": "Bodhloom",
+            "subtitle": "Read. Reflect. Evolve."
+        }
+    ]
+}

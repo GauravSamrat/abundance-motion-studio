@@ -1,0 +1,1163 @@
+([('AMS Studio.exe',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\AMS Studio.exe',
+   'EXECUTABLE'),
+  ('MSVCP140_1.dll', 'C:\\Windows\\system32\\MSVCP140_1.dll', 'BINARY'),
+  ('PIL\\_avif.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PIL\\_avif.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imaging.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PIL\\_imaging.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingcms.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PIL\\_imagingcms.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingft.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PIL\\_imagingft.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingtk.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PIL\\_imagingtk.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_webp.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\PIL\\_webp.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('_asyncio.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_asyncio.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_decimal.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_elementtree.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_elementtree.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_multiprocessing.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('_overlapped.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_overlapped.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('_uuid.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\_uuid.pyd',
+   'EXTENSION'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-fibers-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-private-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-private-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('base_library.zip',
+   'C:\\abundance india\\abundance-motion-studio\\build\\pyinstaller\\AMS '
+   'Studio\\base_library.zip',
+   'DATA'),
+  ('charset_normalizer\\cd.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\charset_normalizer\\cd.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('charset_normalizer\\md.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\charset_normalizer\\md.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('libcrypto-3.dll',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\libcrypto-3.dll',
+   'BINARY'),
+  ('libffi-8.dll',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\libffi-8.dll',
+   'BINARY'),
+  ('libssl-3.dll',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\libssl-3.dll',
+   'BINARY'),
+  ('msvcp140.dll',
+   'C:\\Program Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\msvcp140.dll',
+   'BINARY'),
+  ('numpy-2.4.6.dist-info\\DELVEWHEEL',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\DELVEWHEEL',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\INSTALLER',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\INSTALLER',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\METADATA',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\METADATA',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\RECORD',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\RECORD',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\REQUESTED',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\REQUESTED',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\WHEEL',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\WHEEL',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\entry_points.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\entry_points.txt',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\LICENSE.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy-2.4.6.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'DATA'),
+  ('numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll',
+   'BINARY'),
+  ('numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'BINARY'),
+  ('numpy\\_core\\_multiarray_tests.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_tests.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\_core\\_multiarray_umath.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\fft\\_pocketfft_umath.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\fft\\_pocketfft_umath.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\linalg\\_umath_linalg.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\linalg\\_umath_linalg.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_bounded_integers.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_bounded_integers.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_common.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_common.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_generator.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_generator.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_mt19937.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_mt19937.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_pcg64.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_pcg64.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_philox.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_philox.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_sfc64.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\_sfc64.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\bit_generator.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\bit_generator.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\mtrand.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\numpy\\random\\mtrand.cp311-win_amd64.pyd',
+   'EXTENSION'),
+  ('onnxruntime\\capi\\onnxruntime.dll',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime.dll',
+   'BINARY'),
+  ('onnxruntime\\capi\\onnxruntime_providers_shared.dll',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime_providers_shared.dll',
+   'BINARY'),
+  ('onnxruntime\\capi\\onnxruntime_pybind11_state.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime_pybind11_state.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('python311.dll',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\python311.dll',
+   'BINARY'),
+  ('seed\\assets\\ad_scene\\README.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\README.md',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\placeholder_salon.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\placeholder_salon.png',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\salon_edit_brief.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\salon_edit_brief.json',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\salon_hair_ritual.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\salon_hair_ritual.png',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\salon_hero_portrait.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\salon_hero_portrait.png',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\salon_interior.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\salon_interior.png',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\salon_product_still.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\salon_product_still.png',
+   'DATA'),
+  ('seed\\assets\\ad_scene\\salon_skin_ritual.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\ad_scene\\salon_skin_ritual.png',
+   'DATA'),
+  ('seed\\assets\\brand\\README.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\README.md',
+   'DATA'),
+  ('seed\\assets\\brand\\avatar_gold_cream.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\avatar_gold_cream.png',
+   'DATA'),
+  ('seed\\assets\\brand\\logo_black.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\logo_black.png',
+   'DATA'),
+  ('seed\\assets\\brand\\logo_cream.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\logo_cream.png',
+   'DATA'),
+  ('seed\\assets\\brand\\logo_gold.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\logo_gold.png',
+   'DATA'),
+  ('seed\\assets\\brand\\mark_gold_cream.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\mark_gold_cream.png',
+   'DATA'),
+  ('seed\\assets\\brand\\wordmark_banner.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\brand\\wordmark_banner.png',
+   'DATA'),
+  ('seed\\assets\\catalog.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\catalog.json',
+   'DATA'),
+  ('seed\\assets\\characters\\fox\\CREDITS.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\characters\\fox\\CREDITS.md',
+   'DATA'),
+  ('seed\\assets\\characters\\fox\\Fox.glb',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\characters\\fox\\Fox.glb',
+   'DATA'),
+  ('seed\\assets\\characters\\fox\\LICENSE.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\characters\\fox\\LICENSE.md',
+   'DATA'),
+  ('seed\\assets\\characters\\mage\\CREDITS.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\characters\\mage\\CREDITS.md',
+   'DATA'),
+  ('seed\\assets\\characters\\mage\\LICENSE.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\characters\\mage\\LICENSE.txt',
+   'DATA'),
+  ('seed\\assets\\characters\\mage\\Mage.glb',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\characters\\mage\\Mage.glb',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_atom_gateway.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_atom_gateway.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_atoms_everywhere.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_atoms_everywhere.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_battery.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_battery.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_capacitor.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_capacitor.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_chip.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_chip.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_circuit.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_circuit.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_current_tease.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_current_tease.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_diode.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_diode.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_electrons.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_electrons.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_nucleus.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_nucleus.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_phone.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_phone.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep01_resistor.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep01_resistor.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_arjun_avatar.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_arjun_avatar.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_battery_push.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_battery_push.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_bulb_chip.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_bulb_chip.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_circuit_loop.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_circuit_loop.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_direction_twist.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_direction_twist.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_duo_hero.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_duo_hero.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_electron_flow.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_electron_flow.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_meera_avatar.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_meera_avatar.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_next_semicon.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_next_semicon.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_ohms_law.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_ohms_law.png',
+   'DATA'),
+  ('seed\\assets\\images\\ep02_resistor.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\images\\ep02_resistor.png',
+   'DATA'),
+  ('seed\\assets\\library\\README.md',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\README.md',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\asset.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\asset.json',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\identity.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\identity.json',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\brows_neutral.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\brows_neutral.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\brows_raised.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\brows_raised.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\brows_relaxed.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\brows_relaxed.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\eyes_closed.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\eyes_closed.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\eyes_happy.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\eyes_happy.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\eyes_open.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\eyes_open.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\forearm.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\forearm.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\hair_back.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\hair_back.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\hair_front.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\hair_front.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\head.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\head.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\mouth_neutral.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\mouth_neutral.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\mouth_open.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\mouth_open.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\mouth_smile.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\mouth_smile.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\torso.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\torso.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\layers\\upper_arm.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\layers\\upper_arm.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\poses.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\poses.json',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\renders\\pose_sheet.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\renders\\pose_sheet.png',
+   'DATA'),
+  ('seed\\assets\\library\\chr_sample_01\\rig.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\library\\chr_sample_01\\rig.json',
+   'DATA'),
+  ('seed\\assets\\youtube\\ep01_shorts_cover.jpg',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\youtube\\ep01_shorts_cover.jpg',
+   'DATA'),
+  ('seed\\assets\\youtube\\ep01_shorts_cover.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\youtube\\ep01_shorts_cover.png',
+   'DATA'),
+  ('seed\\assets\\youtube\\ep01_shorts_hi.srt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\assets\\youtube\\ep01_shorts_hi.srt',
+   'DATA'),
+  ('seed\\audio\\air_rajeev_narration.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\audio\\air_rajeev_narration.wav',
+   'DATA'),
+  ('seed\\projects\\abundance_makeover_reels.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\abundance_makeover_reels.json',
+   'DATA'),
+  ('seed\\projects\\abundance_makeover_reels_draft.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\abundance_makeover_reels_draft.json',
+   'DATA'),
+  ('seed\\projects\\academy_character_walk.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\academy_character_walk.json',
+   'DATA'),
+  ('seed\\projects\\academy_character_walk_draft.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\academy_character_walk_draft.json',
+   'DATA'),
+  ('seed\\projects\\ad_scene_demo.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\ad_scene_demo.json',
+   'DATA'),
+  ('seed\\projects\\air_rajeev_hostel.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\air_rajeev_hostel.json',
+   'DATA'),
+  ('seed\\projects\\air_rajeev_hostel.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\air_rajeev_hostel.txt',
+   'DATA'),
+  ('seed\\projects\\atom_pilot.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\atom_pilot.json',
+   'DATA'),
+  ('seed\\projects\\atom_pilot_draft.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\atom_pilot_draft.json',
+   'DATA'),
+  ('seed\\projects\\atom_visual_test.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\atom_visual_test.json',
+   'DATA'),
+  ('seed\\projects\\audio\\digital_pulse.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio\\digital_pulse.wav',
+   'DATA'),
+  ('seed\\projects\\audio\\ep01_nature.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio\\ep01_nature.wav',
+   'DATA'),
+  ('seed\\projects\\audio\\ep01_pad.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio\\ep01_pad.wav',
+   'DATA'),
+  ('seed\\projects\\audio\\impact.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio\\impact.wav',
+   'DATA'),
+  ('seed\\projects\\audio\\riser.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio\\riser.wav',
+   'DATA'),
+  ('seed\\projects\\audio\\whoosh.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio\\whoosh.wav',
+   'DATA'),
+  ('seed\\projects\\audio_showcase.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\audio_showcase.json',
+   'DATA'),
+  ('seed\\projects\\bodhloom_universal.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\bodhloom_universal.json',
+   'DATA'),
+  ('seed\\projects\\cinematic_showcase.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\cinematic_showcase.json',
+   'DATA'),
+  ('seed\\projects\\creative_showcase.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\creative_showcase.json',
+   'DATA'),
+  ('seed\\projects\\custom_clips\\01_atom\\atom.mp4',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\custom_clips\\01_atom\\atom.mp4',
+   'DATA'),
+  ('seed\\projects\\custom_clips\\01_atom\\atom_renderer.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\custom_clips\\01_atom\\atom_renderer.py',
+   'DATA'),
+  ('seed\\projects\\custom_clips\\01_atom\\render_test.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\custom_clips\\01_atom\\render_test.py',
+   'DATA'),
+  ('seed\\projects\\custom_clips\\01_atom\\requirements.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\custom_clips\\01_atom\\requirements.txt',
+   'DATA'),
+  ('seed\\projects\\custom_clips\\01_atom\\scene.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\custom_clips\\01_atom\\scene.json',
+   'DATA'),
+  ('seed\\projects\\custom_clips\\01_atom\\still.png',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\custom_clips\\01_atom\\still.png',
+   'DATA'),
+  ('seed\\projects\\electronics_ep01.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep01.json',
+   'DATA'),
+  ('seed\\projects\\electronics_ep01.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep01.txt',
+   'DATA'),
+  ('seed\\projects\\electronics_ep01_draft.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep01_draft.json',
+   'DATA'),
+  ('seed\\projects\\electronics_ep01_narration.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep01_narration.wav',
+   'DATA'),
+  ('seed\\projects\\electronics_ep01_narration_raw.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep01_narration_raw.wav',
+   'DATA'),
+  ('seed\\projects\\electronics_ep02.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep02.json',
+   'DATA'),
+  ('seed\\projects\\electronics_ep02.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep02.txt',
+   'DATA'),
+  ('seed\\projects\\electronics_ep02_draft.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep02_draft.json',
+   'DATA'),
+  ('seed\\projects\\electronics_ep02_narration.wav',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\electronics_ep02_narration.wav',
+   'DATA'),
+  ('seed\\projects\\encounter.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\encounter.json',
+   'DATA'),
+  ('seed\\projects\\ep01_test_hi.txt',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\ep01_test_hi.txt',
+   'DATA'),
+  ('seed\\projects\\valley_story.json',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\projects\\valley_story.json',
+   'DATA'),
+  ('seed\\scripts\\academy_build.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\academy_build.py',
+   'DATA'),
+  ('seed\\scripts\\benchmark_cycles.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\benchmark_cycles.py',
+   'DATA'),
+  ('seed\\scripts\\benchmark_devices.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\benchmark_devices.py',
+   'DATA'),
+  ('seed\\scripts\\benchmark_encounter.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\benchmark_encounter.py',
+   'DATA'),
+  ('seed\\scripts\\benchmark_frame.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\benchmark_frame.py',
+   'DATA'),
+  ('seed\\scripts\\build_ep02.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\build_ep02.py',
+   'DATA'),
+  ('seed\\scripts\\check_blender.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\check_blender.py',
+   'DATA'),
+  ('seed\\scripts\\check_encounter.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\check_encounter.py',
+   'DATA'),
+  ('seed\\scripts\\episode_build.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\episode_build.py',
+   'DATA'),
+  ('seed\\scripts\\inspect_asset.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\inspect_asset.py',
+   'DATA'),
+  ('seed\\scripts\\make_ad_scene_placeholder.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_ad_scene_placeholder.py',
+   'DATA'),
+  ('seed\\scripts\\make_air_rajeev_narration.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_air_rajeev_narration.py',
+   'DATA'),
+  ('seed\\scripts\\make_brand_art.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_brand_art.py',
+   'DATA'),
+  ('seed\\scripts\\make_ep01_ambience.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_ep01_ambience.py',
+   'DATA'),
+  ('seed\\scripts\\make_ep01_assets.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_ep01_assets.py',
+   'DATA'),
+  ('seed\\scripts\\make_ep01_visuals.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_ep01_visuals.py',
+   'DATA'),
+  ('seed\\scripts\\make_ep02_visuals.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_ep02_visuals.py',
+   'DATA'),
+  ('seed\\scripts\\make_salon_art.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_salon_art.py',
+   'DATA'),
+  ('seed\\scripts\\make_salon_images.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_salon_images.py',
+   'DATA'),
+  ('seed\\scripts\\make_sample_character.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\make_sample_character.py',
+   'DATA'),
+  ('seed\\scripts\\package_studio.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\package_studio.py',
+   'DATA'),
+  ('seed\\scripts\\plan_story.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\plan_story.py',
+   'DATA'),
+  ('seed\\scripts\\prove_edits.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\prove_edits.py',
+   'DATA'),
+  ('seed\\scripts\\qa_contact_sheet.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\qa_contact_sheet.py',
+   'DATA'),
+  ('seed\\scripts\\render_project.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\render_project.py',
+   'DATA'),
+  ('seed\\scripts\\studio_app.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\studio_app.py',
+   'DATA'),
+  ('seed\\scripts\\studio_launcher.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\studio_launcher.py',
+   'DATA'),
+  ('seed\\scripts\\studio_recipe.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\studio_recipe.py',
+   'DATA'),
+  ('seed\\scripts\\studio_ui.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\studio_ui.py',
+   'DATA'),
+  ('seed\\scripts\\studio_workspace.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\studio_workspace.py',
+   'DATA'),
+  ('seed\\scripts\\update_air_rajeev.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\update_air_rajeev.py',
+   'DATA'),
+  ('seed\\scripts\\update_air_rajeev_final.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\update_air_rajeev_final.py',
+   'DATA'),
+  ('seed\\scripts\\voice_audition.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\scripts\\voice_audition.py',
+   'DATA'),
+  ('seed\\src\\ad_scene_editor.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\ad_scene_editor.py',
+   'DATA'),
+  ('seed\\src\\animation.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\animation.py',
+   'DATA'),
+  ('seed\\src\\audio.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\audio.py',
+   'DATA'),
+  ('seed\\src\\audio_timeline.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\audio_timeline.py',
+   'DATA'),
+  ('seed\\src\\blender_preview.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\blender_preview.py',
+   'DATA'),
+  ('seed\\src\\cache.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\cache.py',
+   'DATA'),
+  ('seed\\src\\characters.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\characters.py',
+   'DATA'),
+  ('seed\\src\\cinematic.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\cinematic.py',
+   'DATA'),
+  ('seed\\src\\compiler.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\compiler.py',
+   'DATA'),
+  ('seed\\src\\creative.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\creative.py',
+   'DATA'),
+  ('seed\\src\\encoder.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\encoder.py',
+   'DATA'),
+  ('seed\\src\\engine.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\engine.py',
+   'DATA'),
+  ('seed\\src\\graphics.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\graphics.py',
+   'DATA'),
+  ('seed\\src\\hyperframes_adapter.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\hyperframes_adapter.py',
+   'DATA'),
+  ('seed\\src\\imagegen.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\imagegen.py',
+   'DATA'),
+  ('seed\\src\\library.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\library.py',
+   'DATA'),
+  ('seed\\src\\muxer.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\muxer.py',
+   'DATA'),
+  ('seed\\src\\narration.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\narration.py',
+   'DATA'),
+  ('seed\\src\\plate_adapter.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\plate_adapter.py',
+   'DATA'),
+  ('seed\\src\\render_device.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\render_device.py',
+   'DATA'),
+  ('seed\\src\\rig2d.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\rig2d.py',
+   'DATA'),
+  ('seed\\src\\scene_registry.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scene_registry.py',
+   'DATA'),
+  ('seed\\src\\scenes\\__init__.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scenes\\__init__.py',
+   'DATA'),
+  ('seed\\src\\scenes\\ad_scene.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scenes\\ad_scene.py',
+   'DATA'),
+  ('seed\\src\\scenes\\atom.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scenes\\atom.py',
+   'DATA'),
+  ('seed\\src\\scenes\\atom_renderer.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scenes\\atom_renderer.py',
+   'DATA'),
+  ('seed\\src\\scenes\\atom_vertical.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scenes\\atom_vertical.py',
+   'DATA'),
+  ('seed\\src\\scenes\\text_flow.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\scenes\\text_flow.py',
+   'DATA'),
+  ('seed\\src\\sound_effects.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\sound_effects.py',
+   'DATA'),
+  ('seed\\src\\templates.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\templates.py',
+   'DATA'),
+  ('seed\\src\\timeline.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\timeline.py',
+   'DATA'),
+  ('seed\\src\\transitions.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\transitions.py',
+   'DATA'),
+  ('seed\\src\\tts.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\tts.py',
+   'DATA'),
+  ('seed\\src\\validator.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\validator.py',
+   'DATA'),
+  ('seed\\src\\valley.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\valley.py',
+   'DATA'),
+  ('seed\\src\\voice_audio.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\voice_audio.py',
+   'DATA'),
+  ('seed\\src\\world_build.py',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\src\\world_build.py',
+   'DATA'),
+  ('seed\\ui\\index.html',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\build\\studio_seed\\ui\\index.html',
+   'DATA'),
+  ('select.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('ucrtbase.dll',
+   'C:\\Program Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\ucrtbase.dll',
+   'BINARY'),
+  ('unicodedata.pyd',
+   'C:\\Users\\gaura\\AppData\\Local\\Programs\\Python\\Python311\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('vcruntime140.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\vcruntime140.dll',
+   'BINARY'),
+  ('vcruntime140_1.dll',
+   'C:\\Program '
+   'Files\\Microsoft\\jdk-17.0.20.101-hotspot\\bin\\vcruntime140_1.dll',
+   'BINARY'),
+  ('yaml\\_yaml.cp311-win_amd64.pyd',
+   'C:\\abundance '
+   'india\\abundance-motion-studio\\custom_clips\\02_copper_current\\.venv\\Lib\\site-packages\\yaml\\_yaml.cp311-win_amd64.pyd',
+   'EXTENSION')],)

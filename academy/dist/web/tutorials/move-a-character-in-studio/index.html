@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<!-- DO NOT EDIT — generated from academy/content/ -->
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Move a Character in Studio — AMS Academy Tutorial</title>
+<meta name="description" content="AMS Studio mein character ko x = 100 se 500 tak keyframes se move karna — step-by-step, JSON properties aur video plan ke saath.">
+<link rel="canonical" href="https://abundanceindiastudio.web.app/academy/tutorials/move-a-character-in-studio">
+<meta property="og:site_name" content="AMS Academy">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Move a Character in Studio — AMS Academy Tutorial">
+<meta property="og:description" content="AMS Studio mein character ko x = 100 se 500 tak keyframes se move karna — step-by-step, JSON properties aur video plan ke saath.">
+<meta property="og:url" content="https://abundanceindiastudio.web.app/academy/tutorials/move-a-character-in-studio">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Move a Character in Studio — AMS Academy Tutorial">
+<meta name="twitter:description" content="AMS Studio mein character ko x = 100 se 500 tak keyframes se move karna — step-by-step, JSON properties aur video plan ke saath.">
+<meta name="theme-color" content="#141110">
+<style>
+:root{color-scheme:dark;--bg:#141110;--bg2:#1b1613;--panel:#211b17;--line:#3b2f25;--ink:#f5eedd;--sub:#ead9c2;--muted:#b9a58e;--gold:#d6a84e;--gold2:#f0cd8a;--focus:#ffd98a;--radius:14px;--max:76rem}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 88% -8%,#2b2017 0,transparent 62%),var(--bg);color:var(--ink);font:16px/1.66 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+a{color:var(--gold2);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:hover{color:#fff3d6}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--gold);color:#1a1208;padding:.6rem 1rem;border-radius:8px;font-weight:700}
+.skip-link:focus{top:1rem}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(20,17,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand-mark{display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(145deg,var(--gold),#8e6424);color:#1a1208;font-family:Georgia,serif;font-size:1.15rem}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.site-nav{display:flex;flex-wrap:wrap;gap:.2rem .4rem;margin-left:auto}
+.site-nav a{color:var(--sub);text-decoration:none;padding:.4rem .65rem;border-radius:999px;font-size:.93rem}
+.site-nav a:hover{background:#2a221c;color:#fff}
+.site-nav a[aria-current="page"]{background:#31261c;color:var(--gold2);font-weight:600}
+main{display:block;padding:1.5rem 0 3rem}
+.crumbs{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0}
+.crumbs li+li::before{content:"›";margin-right:.35rem;color:#8d7a66}
+.crumbs a{color:var(--sub)}
+.kicker{color:var(--gold);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin:0 0 .35rem}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;line-height:1.22;color:var(--ink);margin:2rem 0 .65rem;text-wrap:balance}
+h1{font-size:clamp(1.75rem,5vw,2.7rem);margin-top:.2rem}
+h2{font-size:clamp(1.32rem,3.4vw,1.75rem);padding-top:.4rem;border-top:1px solid var(--line)}
+h3{font-size:1.16rem;color:var(--gold2)}
+h4{font-size:1.02rem;color:var(--sub)}
+p{margin:.65rem 0}
+.lead{font-size:1.1rem;color:var(--sub);max-width:62ch}
+.muted{color:var(--muted)}
+.hero{padding:2rem 0 1rem}
+.hero .lead{font-size:1.15rem}
+.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0 0;padding:0;list-style:none}
+.pill{display:inline-flex;align-items:center;gap:.3rem;background:#2a211b;border:1px solid var(--line);color:var(--sub);border-radius:999px;padding:.22rem .7rem;font-size:.82rem;line-height:1.5}
+.pill.gold{border-color:#6f5427;color:var(--gold2)}
+.grid{display:grid;grid-template-columns:1fr;gap:1rem;margin:1rem 0 2rem}
+@media(min-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;gap:.45rem;background:linear-gradient(180deg,var(--panel),#1a1512);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.1rem}
+.card h3{margin:.1rem 0 0;font-size:1.14rem}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--gold2);text-decoration:underline}
+.card p{margin:.15rem 0;color:var(--sub)}
+.card .more{margin-top:auto;padding-top:.5rem;font-weight:600}
+.card .meta{color:var(--muted);font-size:.82rem}
+.doc{max-width:82ch}
+.doc>.pills{margin-top:0}
+blockquote{margin:1rem 0;padding:.7rem 1rem;border-left:3px solid var(--gold);background:#1d1713;border-radius:0 10px 10px 0;color:var(--sub)}
+blockquote p{margin:0}
+code{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.9em;background:#2c231c;color:#f7e8cf;padding:.1em .36em;border-radius:5px;overflow-wrap:anywhere}
+pre{background:#0f0d0c;border:1px solid var(--line);border-radius:12px;padding:1rem;overflow-x:auto;line-height:1.55}
+pre code{background:none;padding:0;font-size:.86rem;white-space:pre;overflow-wrap:normal}
+.table-wrap{overflow-x:auto;margin:1rem 0;border:1px solid var(--line);border-radius:12px;background:#191411}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.55rem .7rem;border-bottom:1px solid #2e251e}
+th{background:#241c16;color:var(--gold2);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td code{white-space:nowrap}
+ol,ul{padding-left:1.35rem}
+li{margin:.3rem 0}
+li.task{list-style:none;margin-left:-1.3rem}
+li.task label{display:flex;gap:.55rem;align-items:flex-start}
+li.task input{margin-top:.32rem;accent-color:var(--gold)}
+.related,.downloads{margin-top:2.2rem;padding:1rem 1.1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.related h2,.downloads h2{margin:0 0 .5rem;border:0;padding:0;font-size:1.2rem}
+.link-list{list-style:none;padding:0;margin:.3rem 0;display:grid;gap:.35rem}
+.link-list li{display:flex;flex-wrap:wrap;gap:.4rem .7rem;align-items:baseline}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid #5b4626;border-radius:5px;padding:.05rem .4rem;white-space:nowrap}
+.source-note{margin-top:1.4rem;color:var(--muted);font-size:.82rem}
+.section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem;margin-top:2.4rem;border-top:1px solid var(--line)}
+.section-head h2{border:0;margin:0;padding-top:.8rem}
+.section-head .count{color:var(--muted);font-size:.86rem}
+.term,.prop{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin:.9rem 0;scroll-margin-top:6rem}
+.term h2,.term h3,.prop h3,.prop h4{margin:0 0 .3rem;border:0;padding:0}
+.prop dl{display:grid;grid-template-columns:1fr;gap:.3rem .9rem;margin:.6rem 0 0}
+@media(min-width:640px){.prop dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prop dl>div{background:#211a15;border-radius:8px;padding:.4rem .6rem}
+.prop dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.prop dd{margin:0;color:var(--sub);font-size:.9rem;overflow-wrap:anywhere}
+.letter-nav{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0;padding:0;list-style:none}
+.letter-nav a{display:inline-block;min-width:2rem;text-align:center;padding:.25rem .45rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#1d1713}
+.legend{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;margin:1rem 0}
+.legend summary{cursor:pointer;color:var(--gold2);font-weight:600}
+.search-box{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:1rem 0;padding:1rem;background:#1a1512;border:1px solid var(--line);border-radius:var(--radius)}
+.search-box label{display:block;font-weight:600;margin-bottom:.25rem}
+.search-box input{flex:1 1 18rem;min-width:0;background:#0f0d0c;color:var(--ink);border:1px solid #4a3b2c;border-radius:10px;padding:.7rem .85rem;font:inherit}
+.btn{background:var(--gold);color:#1a1208;border:0;border-radius:10px;padding:.7rem 1rem;font:inherit;font-weight:700;cursor:pointer}
+.results{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.7rem}
+.results li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.results h3{margin:0 0 .2rem;font-size:1.05rem}
+.snippet{color:var(--sub);font-size:.92rem;margin:.25rem 0 0}
+.hit{background:#4a3a18;color:#fff3d6;padding:0 .12em;border-radius:3px}
+.site-footer{border-top:1px solid var(--line);background:#100d0c;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
+.site-footer p{margin:.3rem 0}
+.fine{font-size:.8rem}
+.offline-nav{display:flex;flex-wrap:wrap;gap:.25rem .5rem;margin-left:auto}
+.offline-nav a{color:var(--sub);text-decoration:none;padding:.35rem .6rem;border-radius:999px;font-size:.9rem}
+.offline-nav a:hover{background:#2a221c}
+.offline-section{padding-top:.5rem}
+.page{margin:0 0 2.5rem;padding:0 0 1rem;border-bottom:1px solid var(--line);scroll-margin-top:5rem}
+.page:last-of-type{border-bottom:0}
+.page-links{font-size:.86rem;margin-top:1rem}
+.to-top{font-size:.82rem}
+.page-nav{background:#1a1512;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1rem 0}
+.page-nav h2{margin:0 0 .4rem;border:0;padding:0;font-size:1.15rem}
+.page-nav ol,.page-nav ul{columns:1;margin:.2rem 0}
+@media(min-width:760px){.page-nav ul.cols{columns:2}}
+.home-hero h1{font-size:clamp(2.2rem,7vw,3.4rem)}
+.stat-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0 1.5rem;padding:0;list-style:none}
+@media(min-width:680px){.stat-strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat-strip li{background:#1a1512;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.stat-strip strong{display:block;font-size:1.35rem;color:var(--gold2);font-family:Georgia,serif}
+.stat-strip span{font-size:.82rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+@media print{.site-header,.site-footer,.skip-link,.page-links{display:none}body{background:#fff;color:#000}a{color:#000}}
+</style>
+<script type="application/ld+json" data-jsonld="0">{"@context":"https://schema.org","@type":"LearningResource","name":"Move a Character in Studio: X = 100 se 500 tak","description":"AMS Studio mein character ko x = 100 se 500 tak keyframes se move karna — step-by-step, JSON properties aur video plan ke saath.","url":"https://abundanceindiastudio.web.app/academy/tutorials/move-a-character-in-studio","inLanguage":"hi-IN","educationalLevel":"beginner","timeRequired":"PT15M","dateModified":"2026-12-23","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Abundance India Studio","url":"https://abundanceindiastudio.web.app"},"learningResourceType":"Tutorial"}</script>
+<script type="application/ld+json" data-jsonld="1">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Academy","item":"https://abundanceindiastudio.web.app/academy"},{"@type":"ListItem","position":2,"name":"Move a Character in Studio: X = 100 se 500 tak","item":"https://abundanceindiastudio.web.app/academy/tutorials/move-a-character-in-studio"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Seedha content par jao</a>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="/academy"><span class="brand-mark" aria-hidden="true">A</span><span><strong>AMS Academy</strong><small>Abundance India Studio</small></span></a>
+<nav class="site-nav" aria-label="Academy"><a href="/academy">Home</a><a href="/academy/glossary">Glossary</a><a href="/academy/json-reference">JSON reference</a><a href="/academy/search">Search</a><a href="/academy/library">Library</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+<article class="doc" data-type="tutorial">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/academy">Academy</a></li><li>Tutorial</li><li aria-current="page">Move a Character in Studio: X = 100 se 500 tak</li></ol></nav>
+<h1 id="move-a-character-in-studio-x-100-se-500-tak">Move a Character in Studio: X = 100 se 500 tak</h1>
+<blockquote><p><strong>Status:</strong> ✅ ready (video ⬜ planned) · <strong>Level:</strong> Beginner · <strong>Time:</strong> ~15 min<br>
+<strong>Lesson:</strong> <a href="/academy/lessons/coordinates-and-motion">1.1 Coordinates &amp; Motion</a> ·<br>
+<strong>Project:</strong> <a href="/academy/projects/character-walk">Character Walk</a> ·<br>
+<strong>Download:</strong> <a href="/academy/downloads/examples/character-walk.json">character-walk.json</a></p></blockquote>
+<h2 id="1-hum-kya-banane-wale-hain">1. Hum kya banane wale hain?</h2>
+<p>Ek 4-second vertical clip (<code>1080×1920</code>, 30 fps) jisme <code>chr_sample_01</code> left se entry karke <code>x = 100</code> se <code>x = 500</code> tak <strong>2.5 second</strong> mein constant speed se slide karta hai. Title upar rehta hai, character <code>present</code> pose + <code>smile</code> expression mein hai, aur start/end par fade hota hai.</p>
+<p>Final result: <code>output/academy_character_walk_final/character_walk.mp4</code> — 120 frames, 4.0 s.</p>
+<h2 id="2-required-tools-and-assets">2. Required tools and assets</h2>
+<ul>
+<li>AMS repo root: <code>C:\abundance india\abundance-motion-studio</code></li>
+<li>Venv Python: <code>custom_clips\02_copper_current\.venv\Scripts\python.exe</code> (Pillow + NumPy installed)</li>
+<li>Studio server: <code>scripts\studio_ui.py</code> → <a class="external" href="http://127.0.0.1:8770" target="_blank" rel="noopener noreferrer">http://127.0.0.1:8770</a></li>
+<li>Starter project: <a href="/academy/downloads/examples/character-walk.json">academy/examples/character-walk.json</a></li>
+<li>Character asset: <code>assets/library/chr_sample_01</code> (<code>rig.json</code>, <code>poses.json</code>, <code>layers/</code>)</li>
+<li>Browser: koi bhi modern browser (Chrome/Edge/Firefox)</li>
+</ul>
+<p><strong>Pehla step — copy banao (original example untouched):</strong></p>
+<pre tabindex="0"><code class="language-powershell">Set-Location "C:\abundance india\abundance-motion-studio"
+$py = "custom_clips\02_copper_current\.venv\Scripts\python.exe"
+Copy-Item academy\examples\character-walk.json projects\academy_character_walk.json
+&amp; $py scripts\studio_ui.py projects\academy_character_walk.json</code></pre>
+<p>Terminal mein <code>AMS UI -&gt; http://127.0.0.1:8770  (projects/academy_character_walk.json)</code> dikhega. Browser mein <code>http://127.0.0.1:8770</code> kholo. Band karne ke liye terminal mein <code>Ctrl+C</code>.</p>
+<h2 id="3-studio-mein-kaun-sa-panel-kholna-hai">3. Studio mein kaun sa panel kholna hai?</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Panel</th>
+<th scope="col">Kahan</th>
+<th scope="col">Kya karna hai</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>Scenes</strong></td>
+<td>Left sidebar</td>
+<td><code>walk</code> scene par click karo (1 scene, <code>ad_scene · 4s</code>)</td>
+</tr>
+<tr>
+<td><strong>Viewer → Frame</strong></td>
+<td>Center</td>
+<td>Frame preview + neeche time slider; <code>0.00s</code> se <code>4.00s</code></td>
+</tr>
+<tr>
+<td><strong>Inspector → Element</strong></td>
+<td>Right sidebar</td>
+<td>Element dropdown mein <code>4. rig - chr_sample_01 present / smile</code> select karo</td>
+</tr>
+<tr>
+<td><strong>Keyframes</strong></td>
+<td>Inspector ke andar (fields ke neeche)</td>
+<td><code>x</code> keyframes chips + naya key set karne ka form</td>
+</tr>
+<tr>
+<td><strong>Top bar</strong></td>
+<td>Upar</td>
+<td><code>Validate</code>, <code>Save JSON</code>, <code>Render Draft</code>, <code>Render Final</code></td>
+</tr>
+</tbody></table></div>
+<p>Rig select karne par preview mein dashed overlay box dikhega. Time slider ko <code>1.50</code> par le jao — character frame ke beech mein dikhega. Inspector ka <code>x</code> field <strong>base value</strong> (<code>100</code>) dikhata hai; animated position time ke hisaab se overlay/preview mein dikhti hai.</p>
+<h2 id="4-kaun-si-json-properties-change-karni-hain">4. Kaun si JSON properties change karni hain?</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Property</th>
+<th scope="col">Starter value</th>
+<th scope="col">Kya badal sakte ho</th>
+<th scope="col">Asar</th>
+</tr></thead><tbody>
+<tr>
+<td><code>rig.x</code></td>
+<td><code>100</code></td>
+<td>base value; keyframes hone par override</td>
+<td>Root ki initial x (base)</td>
+</tr>
+<tr>
+<td><code>rig.keyframes.x</code></td>
+<td><code>[[0.25, 100], [2.75, 500]]</code></td>
+<td>end value <code>500 → 650</code> (practice)</td>
+<td>Motion ka endpoint</td>
+</tr>
+<tr>
+<td><code>rig.ease</code></td>
+<td><code>"linear"</code></td>
+<td>hata do → smoothstep</td>
+<td>Constant speed vs ease-in/out</td>
+</tr>
+<tr>
+<td><code>rig.start</code></td>
+<td><code>0.25</code></td>
+<td><code>0.1</code> etc.</td>
+<td>Entry time</td>
+</tr>
+<tr>
+<td><code>rig.in</code>, <code>rig.out</code></td>
+<td><code>0.25</code>, <code>0.3</code></td>
+<td><code>0.1</code>–<code>0.5</code></td>
+<td>Fade-in / fade-out duration</td>
+</tr>
+<tr>
+<td><code>rig.y</code></td>
+<td><code>1770</code></td>
+<td>design px</td>
+<td>Root ki vertical position</td>
+</tr>
+<tr>
+<td><code>rig.scale</code></td>
+<td><code>1.0</code></td>
+<td>&gt; 0</td>
+<td>Character ka size</td>
+</tr>
+<tr>
+<td><code>rig.pose</code>, <code>rig.expression</code></td>
+<td><code>"present"</code>, <code>"smile"</code></td>
+<td>valid values</td>
+<td>Body pose + face</td>
+</tr>
+</tbody></table></div>
+<p><strong>Motion formula:</strong> <code>x(t) = 100 + (500 − 100) × (t − 0.25) / (2.75 − 0.25)</code> for <code>0.25 ≤ t ≤ 2.75</code>; uske bahar pehli/aakhri key par clamp. Detail lesson 1.1 mein.</p>
+<h2 id="5-step-by-step-demonstration">5. Step-by-step demonstration</h2>
+<ol>
+<li><strong>Kholo:</strong> upar wale command se Studio start karo aur browser mein <code>http://127.0.0.1:8770</code> kholo.</li>
+<li><strong>Scene select:</strong> left <code>Scenes</code> panel mein <code>walk</code> par click karo; viewer <code>Frame</code> tab par ho.</li>
+<li><strong>Rig select:</strong> right <code>Inspector → Element</code> dropdown mein <code>4. rig - chr_sample_01 present / smile</code> chuno.</li>
+<li><strong>Start key dekho:</strong> time slider <code>0.25</code> par le jao. Overlay left mein, character invisible (alpha 0). Keyframes section mein <code>x</code> ke chips <code>0.25s 100</code> aur <code>2.75s 500</code> dikhenge.</li>
+<li><strong>Middle check:</strong> slider <code>1.50</code> par le jao — overlay/character beech mein (<code>x = 300</code> design px). <code>2.75</code> par right side (<code>x = 500</code>).</li>
+<li><strong>Keyframe badlo (practice):</strong> Keyframes form mein prop <code>x</code>, time <code>2.75</code>, value <code>650</code> daal kar <code>Set key</code> click karo. Purana <code>2.75s 500</code> chip <code>2.75s 650</code> ban jayega.</li>
+<li><strong>Verify karo:</strong> slider <code>1.50</code> par overlay <code>x = 375</code> par, <code>2.125</code> par <code>x = 512.5</code> par. Character ka right arm frame ke bahar jaane lagega (root <code>650 + 538 = 1188 &gt; 1080</code>). Wapas <code>500</code> karna ho to time <code>2.75</code>, value <code>500</code>, <code>Set key</code>.</li>
+<li><strong>Save:</strong> top bar <code>Validate</code> → status <code>valid OK</code>; phir <code>Save JSON</code> → status <code>saved OK</code> aur <code>projects/academy_character_walk.json</code> update ho jaata hai.</li>
+<li><strong>Draft render:</strong> <code>Render Draft</code> click karo (540×960, fast). <code>Render output</code> dock mein <code>Done: output/academy_character_walk_draft/academy_character_walk_draft.mp4</code> aane par <code>Video</code> tab mein draft dekho.</li>
+<li><strong>Final render:</strong> <code>Render Final</code> click karo (1080×1920, 30 fps, 120 frames). Output: <code>output/academy_character_walk_final/character_walk.mp4</code> + <code>character_walk.report.json</code>.</li>
+</ol>
+<blockquote><p><strong>Note:</strong> <code>Save JSON</code> aur dono render buttons current in-memory project ko pehle validate<br>
+karke <code>projects/academy_character_walk.json</code> mein save karte hain; <code>Render Draft</code> ek alag<br>
+<code>projects/academy_character_walk_draft.json</code> bhi banata hai (540×960 draft ke liye).</p></blockquote>
+<h2 id="6-expected-visual-output">6. Expected visual output</h2>
+<ul>
+<li><strong>Viewer:</strong> upar kicker (gold), serif title "Walk across the frame.", subtitle; neeche gradient background par character. <code>t = 0.25</code> par character invisible, <code>0.5</code> tak fade-in, <code>0.25 → 2.75</code> tak left se right slide, <code>3.7 → 4.0</code> fade-out.</li>
+<li><strong>Motion values (starter):</strong></li>
+</ul>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Time <code>t</code></th>
+<th scope="col"><code>x</code> (design px)</th>
+<th scope="col"><code>alpha</code></th>
+<th scope="col">Kya dikhega</th>
+</tr></thead><tbody>
+<tr>
+<td>0.250</td>
+<td>100.000</td>
+<td>0.000</td>
+<td>rig invisible (overlay left)</td>
+</tr>
+<tr>
+<td>0.875</td>
+<td>200.000</td>
+<td>1.000</td>
+<td>left se thoda andar</td>
+</tr>
+<tr>
+<td>1.500</td>
+<td>300.000</td>
+<td>1.000</td>
+<td>beech mein</td>
+</tr>
+<tr>
+<td>2.125</td>
+<td>400.000</td>
+<td>1.000</td>
+<td>beech se right</td>
+</tr>
+<tr>
+<td>2.750</td>
+<td>500.000</td>
+<td>1.000</td>
+<td>right position</td>
+</tr>
+<tr>
+<td>4.000</td>
+<td>500.000</td>
+<td>0.000</td>
+<td>fade-out complete</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Terminal verification (read-only):</strong></li>
+</ul>
+<pre tabindex="0"><code class="language-powershell">&amp; $py src\engine.py validate projects\academy_character_walk.json</code></pre>
+<p>Expected: <code>Project valid</code> + <code>valid: true, scenes: 1, frames: 120, duration: 4.0, overlap_frames: 0, segments: 1</code>. Final MP4 ke liye <code>ffprobe</code> width <code>1080</code>, height <code>1920</code>, fps <code>30</code>, frames <code>120</code> dikhayega.</p>
+<h2 id="7-common-mistakes">7. Common mistakes</h2>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Galti</th>
+<th scope="col">Kya hota hai</th>
+<th scope="col">Fix</th>
+</tr></thead><tbody>
+<tr>
+<td>Inspector ke <code>x</code> field mein <code>500</code> likhna jab <code>keyframes.x</code> maujood hai</td>
+<td>Motion wahi rehti hai; <code>x</code> field sirf base value hai</td>
+<td>Keyframes form mein time <code>2.75</code>, value <code>500</code>, <code>Set key</code></td>
+</tr>
+<tr>
+<td>Keyframe time galat (jaise <code>2.5</code> ke bajaye <code>25</code>)</td>
+<td>Naya key bahut door lag jaata hai, motion badal jaati hai</td>
+<td>Time seconds mein (<code>0..4</code>), chips check karo</td>
+</tr>
+<tr>
+<td><code>ease: "linear"</code> hatana</td>
+<td>Motion smoothstep ban jaati hai; <code>0.875</code> par <code>162.5</code></td>
+<td>Constant speed chahiye to <code>"ease": "linear"</code> rakho</td>
+</tr>
+<tr>
+<td><code>x = 100</code> ko left edge samajhna</td>
+<td>Character ka left hissa frame ke bahar dikhta hai</td>
+<td><code>x</code> root hai; <code>present</code> mein left = <code>x − 182</code> (scale 1.0)</td>
+</tr>
+<tr>
+<td>Studio band karke terminal mein <code>Ctrl+C</code> na dabana</td>
+<td>Port 8770 busy; dobara start fail</td>
+<td>Terminal mein <code>Ctrl+C</code>, phir dobara start</td>
+</tr>
+<tr>
+<td>Original <code>academy/examples/character-walk.json</code> ko directly edit karna</td>
+<td>Downloadable example badal jayega</td>
+<td>Pehle <code>projects/</code> mein copy banao (section 2)</td>
+</tr>
+<tr>
+<td>Draft render ko final samajhna</td>
+<td>540×960 milta hai, 1080×1920 nahi</td>
+<td>Final ke liye <code>Render Final</code></td>
+</tr>
+</tbody></table></div>
+<h2 id="8-practice-challenge">8. Practice challenge</h2>
+<p><strong>Challenge:</strong> starter copy mein <code>x</code> ka end keyframe <code>2.75 s → 650</code> karo (Studio mein ya copy ki JSON mein), phir <code>Validate</code> + <code>Render Draft</code> karo.</p>
+<p><strong>Success criteria:</strong></p>
+<ol>
+<li><code>t = 1.50</code> par root <code>x = 375</code> ho (<code>100 + 550 × 0.5</code>).</li>
+<li><code>t = 2.125</code> par root <code>x = 512.5</code> ho (<code>100 + 550 × 0.75</code>).</li>
+<li><code>t = 2.75</code> par root <code>x = 650</code> ho; character ka right arm frame se bahar crop ho (<code>650 + 538 = 1188 &gt; 1080</code>) — ye intentional hai, kyunki <code>x</code> root hai aur <code>present</code> pose ka right extent <code>+538</code> hai.</li>
+<li>Draft MP4 mein character pehle se zyada right tak jata dikhe.</li>
+</ol>
+<p><strong>Bonus:</strong> copy ki JSON mein <code>"ease": "linear"</code> hata kar <code>t = 0.875</code> par <code>x = 162.5</code> verify karo (smoothstep). Wapas <code>"linear"</code> laga kar <code>200</code> par aa jao.</p>
+<h2 id="9-downloadable-example-project">9. Downloadable example project</h2>
+<ul>
+<li><a href="/academy/downloads/examples/character-walk.json">character-walk.json</a> — 4.0 s, 1080×1920@30, 120 frames, render <code>PASS</code> (verified 23 Dec 2026; cold 27.77 s).</li>
+<li>Ye Academy pilot ka original educational sample hai; ise copy karke practice karo. Asset <code>chr_sample_01</code> ka licence/provenance <code>assets/library/chr_sample_01/asset.json</code> mein dekho.</li>
+<li>Related brief: <a href="/academy/projects/character-walk">Character Walk Across Frame</a>.</li>
+</ul>
+<h2 id="video-production-future">Video production (future)</h2>
+<blockquote><p><strong>Video status:</strong> ⬜ planned · <strong>Target length:</strong> ~3 min (180 s) · <strong>A0 mein sirf plan hai, recording nahi hui.</strong></p></blockquote>
+<h3 id="narration-script">Narration script</h3>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Time</th>
+<th scope="col">On-screen</th>
+<th scope="col">Narration (Hinglish)</th>
+</tr></thead><tbody>
+<tr>
+<td>0:00–0:15</td>
+<td>Title card + final clip</td>
+<td>"Aaj hum AMS Studio mein ek cutout character ko left se right move karenge — bina koi code likhe."</td>
+</tr>
+<tr>
+<td>0:15–0:40</td>
+<td>Terminal + copy command</td>
+<td>"Pehle sample project ko <code>projects</code> folder mein copy karte hain, taaki original example safe rahe. Phir Studio start karte hain."</td>
+</tr>
+<tr>
+<td>0:40–1:05</td>
+<td>Scenes + Inspector</td>
+<td>"Left mein <code>walk</code> scene hai. Right Inspector mein element number 4 — <code>chr_sample_01</code>, pose <code>present</code>, expression <code>smile</code> — select karte hain."</td>
+</tr>
+<tr>
+<td>1:05–1:35</td>
+<td>Time slider 0.25 → 1.50 → 2.75</td>
+<td>"Time 0.25 par character invisible hai. 1.50 par beech mein, 2.75 par right side. Ye teen numbers keyframes se aa rahe hain."</td>
+</tr>
+<tr>
+<td>1:35–2:10</td>
+<td>Keyframes form + Set key</td>
+<td>"Keyframes section mein prop <code>x</code>, time <code>2.75</code>, value <code>650</code> daal kar <code>Set key</code> dabao. Ab 1.50 par character 375 par hai — kyunki speed constant hai."</td>
+</tr>
+<tr>
+<td>2:10–2:35</td>
+<td>Validate + Save JSON + Render Draft</td>
+<td>"Validate karo, Save JSON dabao, aur Render Draft se 540×960 preview dekho."</td>
+</tr>
+<tr>
+<td>2:35–3:00</td>
+<td>Render Final + MP4</td>
+<td>"Aur final render — 1080×1920, 30 frames per second, poore 120 frames. Ab aap khud end value badal kar dekho."</td>
+</tr>
+</tbody></table></div>
+<h3 id="screen-recording-plan">Screen-recording plan</h3>
+<ul>
+<li><strong>Resolution:</strong> 1920×1080 desktop capture; browser 100% zoom, Studio full window (Scenes · Viewer · Inspector teeno dikhein). Optional picture-in-picture 9:16 preview.</li>
+<li><strong>Cursor/highlight:</strong> cursor slow; click se pehle 0.5 s hover; key panels par subtle gold highlight (brand <code>#D6A84E</code>); text callouts mein exact field names (<code>prop</code>, <code>time</code>, <code>value</code>).</li>
+<li><strong>Takes:</strong> (1) terminal copy + start, (2) Inspector selection + time scrub, (3) keyframe edit <code>650</code>, (4) validate/save/draft, (5) final render + playback. Har take ke baad 1 s hold.</li>
+<li><strong>Cleanup:</strong> recording ke baad <code>projects/academy_character_walk.json</code> copy aur <code>output/academy_character_walk_*</code> delete karo; original example untouched.</li>
+<li><strong>Captions:</strong> English technical terms (<code>keyframe</code>, <code>ease: linear</code>, <code>Render Draft</code>) screen par as-is; narration Hinglish.</li>
+</ul>
+<h3 id="shot-list">Shot list</h3>
+<div class="table-wrap"><table><thead><tr>
+<th scope="col">Shot</th>
+<th scope="col">Time</th>
+<th scope="col">Panel</th>
+<th scope="col">Action</th>
+<th scope="col">Expected visual</th>
+<th scope="col">Caption</th>
+</tr></thead><tbody>
+<tr>
+<td>1</td>
+<td>0:00–0:15</td>
+<td>Title / final clip</td>
+<td>Final MP4 play</td>
+<td>Character left se right slide, title upar</td>
+<td>"Move a character in Studio"</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0:15–0:40</td>
+<td>Terminal</td>
+<td>Copy sample, start Studio</td>
+<td><code>AMS UI -&gt; http://127.0.0.1:8770</code></td>
+<td>"Copy sample → start Studio"</td>
+</tr>
+<tr>
+<td>3</td>
+<td>0:40–1:05</td>
+<td>Scenes + Inspector</td>
+<td>Click <code>walk</code>, select element 4</td>
+<td>Inspector fields + dashed overlay</td>
+<td>"Select rig element"</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1:05–1:35</td>
+<td>Viewer + time slider</td>
+<td>Scrub 0.25, 1.50, 2.75</td>
+<td>Character invisible → middle → right</td>
+<td>"Keyframes = position vs time"</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1:35–2:10</td>
+<td>Inspector → Keyframes</td>
+<td><code>x</code>, <code>2.75</code>, <code>650</code>, <code>Set key</code></td>
+<td>Chip <code>2.75s 650</code>; scrub 1.50 → 375</td>
+<td>"Change the end keyframe"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2:10–2:35</td>
+<td>Top bar + Video tab</td>
+<td>Validate, Save JSON, Render Draft</td>
+<td><code>valid OK</code>, <code>saved OK</code>, <code>Done: …_draft.mp4</code>; draft plays</td>
+<td>"Validate → Save → Draft"</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2:35–3:00</td>
+<td>Top bar + Video tab</td>
+<td>Render Final, play MP4</td>
+<td>1080×1920 final plays</td>
+<td>"Final render: 120 frames"</td>
+</tr>
+</tbody></table></div>
+<section class="related" aria-labelledby="related-title"><h2 id="related-title">Related</h2>
+<h3>Lesson</h3><ul class="link-list">
+<li><span class="tag">Lesson</span> <a href="/academy/lessons/coordinates-and-motion">Coordinates &amp; Motion: X, Y aur Pehla Move</a> <span class="muted">· 20 min</span></li>
+</ul>
+<h3>Project</h3><ul class="link-list">
+<li><span class="tag">Project</span> <a href="/academy/projects/character-walk">Character Walk Across Frame — Creation Project</a> <span class="muted">· 20 min</span></li>
+</ul>
+</section>
+<section class="downloads" aria-labelledby="downloads-title"><h2 id="downloads-title">Downloads</h2><ul class="link-list"><li><a href="/academy/downloads/examples/character-walk.json" download>character-walk.json</a> <span class="muted">· examples/character-walk.json · 2,429 bytes</span></li></ul></section>
+<p class="source-note">Generated from <code>academy/content/tutorials/move-a-character-in-studio.md</code> · Updated 2026-12-23 · <a href="/academy/tutorials/move-a-character-in-studio/index.md">Markdown mirror</a></p>
+</article>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p><strong>AMS Academy</strong> — Abundance India Studio · Understand the science. Master the tools. Create anything.</p>
+<p class="fine">Generated from <code>academy/</code> by <code>scripts/academy_build.py</code> — generated pages ko manually edit mat karo.</p>
+
+</div></footer>
+</body>
+</html>

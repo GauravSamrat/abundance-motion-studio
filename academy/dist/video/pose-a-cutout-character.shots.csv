@@ -1,0 +1,8 @@
+Shot,Time,Panel,Action,Expected visual,Caption
+1,0:00–0:15,Title / final clip,Final MP4 play,Character wave + delight,"""Pose a cutout character"""
+2,0:15–0:35,Terminal,"Copy sample, start Studio",AMS UI -> http://127.0.0.1:8770,"""Copy → start Studio"""
+3,0:35–0:55,Inspector,"Select rig, time 1.50","pose: present, expression: smile","""Pose + expression fields"""
+4,0:55–1:20,Pose dropdown,Select neutral,"Arms down, face still smile","""Pose changes, expression persists"""
+5,1:20–1:45,Expression dropdown,"Select (pose default), cycle pose",neutral → neutral; present → smile; wave → delight,"""Pose default expression"""
+6,1:45–2:10,Expression dropdown,"On wave, select smile","Body wave, face smile","""Explicit override"""
+7,2:10–2:30,Top bar + Video tab,"Validate, Save JSON, Render Draft, Render Final","valid OK, saved OK, draft/final play","""Validate → Save → Render"""

@@ -1,0 +1,15 @@
+Chip to Atom - Scene 01 (Hindi narration, Hinglish on-screen)
+20.0 s | 1080x1920 @ 30 fps | voice M1
+
+[ 0.25s -  2.14s] आपके फ़ोन के अंदर बिजली आती कहाँ से है?
+                      Aapke phone ke andar bijli aati kahan se hai?
+[ 3.00s -  4.13s] चलिए, फ़ोन खोलकर देखते हैं!
+                      Chaliye, phone kholkar dekhte hain!
+[ 5.85s -  9.35s] पहले बैटरी — यहाँ केमिकल एनर्जी, इलेक्ट्रिक एनर्जी बनती है।
+                      Pehle battery — yahan chemical energy, electric energy banti hai.
+[10.70s - 14.58s] फिर आती है चिप — फ़ोन का दिमाग़, जिसमें अरबों ट्रांज़िस्टर हैं।
+                      Phir aati hai chip — phone ka dimaag, jismein arabon transistor hain.
+[15.05s - 18.04s] और हर ट्रांज़िस्टर सिर्फ़ एक स्विच है — ऑन या ऑफ़।
+                      Aur har transistor sirf ek switch hai — ON ya OFF.
+[18.16s - 19.53s] चिप से एटम तक — अंदर चलते हैं!
+                      Chip se atom tak — andar chalte hain!

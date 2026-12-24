@@ -1,0 +1,24 @@
+{
+  "uss_version": "0.1",
+  "project": {"name": "Orbit | The valley trail", "width": 640, "height": 360, "fps": 12, "output": "trail.mp4"},
+  "brand": {"background": "#101729", "foreground": "#F5EEDD", "accent": "#7CE4CA"},
+  "creative": {
+    "version": 1,
+    "entities": [
+      {"id": "valley", "kind": "environment", "asset": "valley-walk"},
+      {"id": "ember", "kind": "character", "asset": "fox-original"},
+      {"id": "tracker", "kind": "camera", "binding": "trail-side"}
+    ]
+  },
+  "scenes": [
+    {"id": "dawn", "template": "cinematic_title", "duration": 1, "title": "THE VALLEY TRAIL",
+     "shot": {"id": "approach", "environment": "valley", "camera": "tracker",
+       "state": {"character": "ember", "visible": true},
+       "action": {"id": "first-steps", "type": "walk", "frames": [1, 5, 9]}}},
+    {"id": "close", "template": "cinematic_title", "duration": 1, "title": "FOLLOW THE LIGHT",
+     "shot": {"id": "ascent", "environment": "valley", "camera": "tracker",
+       "state": {"character": "ember", "visible": true},
+       "action": {"id": "hill-climb", "type": "walk", "frames": [13, 17, 21]}}}
+  ],
+  "audio": {"tracks": [{"role": "narration", "provider": "kokoro", "voice": "af_heart", "text": "Follow the light."}]}
+}

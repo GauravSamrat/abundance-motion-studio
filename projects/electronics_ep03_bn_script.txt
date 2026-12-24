@@ -1,0 +1,35 @@
+Electronics Ep 03 — SAND se AI (59s, light editorial) | voice=bn
+English screen text / 3-language narration
+
+SCENE 1 [0.00s - 5.00s] ep03-hook (ad_scene, cue 5.00s)
+  [0.30s] Dr. Meera (bn): বালি থেকে তৈরি chip AI চালায় কীভাবে?
+
+SCENE 2 [5.00s - 12.00s] ep03-lanes (ad_scene, cue 7.00s)
+  [6.07s] Dr. Arjun (bn): Copper current যেতে দেয়, rubber আটকায়।
+  [8.52s] Dr. Meera (bn): Silicon মাঝামাঝি, control করা যায়।
+
+SCENE 3 [12.00s - 18.50s] ep03-doping (ad_scene, cue 6.50s)
+  [13.62s] Dr. Arjun (bn): একটু doping: N-type-এ বাড়তি electron,
+  [15.99s] Dr. Meera (bn): P-type-এ hole।
+
+SCENE 4 [18.50s - 25.00s] ep03-diode (ad_scene, cue 6.50s)
+  [21.03s] Dr. Meera (bn): P আর N জুড়লেই DIODE।
+
+SCENE 5 [25.00s - 32.00s] ep03-oneway (text_flow, cue 7.00s)
+  [26.58s] Dr. Arjun (bn): এক দিকে current চলে।
+  [27.96s] Dr. Meera (bn): উল্টো করলে? প্রায় বন্ধ!
+
+SCENE 6 [32.00s - 37.00s] ep03-led (text_flow, cue 5.00s)
+  [33.40s] Dr. Arjun (bn): LED-ও একটা diode, যেটা আলো দেয়।
+
+SCENE 7 [37.00s - 45.00s] ep03-transistor (text_flow, cue 8.00s)
+  [39.31s] Dr. Meera (bn): Transistor একটা switch।
+  [41.02s] Dr. Arjun (bn): Gate-এ voltage দিলে current চালু।
+
+SCENE 8 [45.00s - 51.00s] ep03-bits (ad_scene, cue 6.00s)
+  [45.79s] Dr. Arjun (bn): ON মানে one, OFF মানে zero।
+  [48.08s] Dr. Meera (bn): কোটি কোটি switch মিলে AI চালায়।
+
+SCENE 9 [51.00s - 59.00s] ep03-next (text_flow, cue 8.00s)
+  [52.50s] Dr. Meera (bn): LED উল্টো লাগালে জ্বলবে? Comment করো!
+  [55.89s] Dr. Arjun (bn): Next: logic gates.
