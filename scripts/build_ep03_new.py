@@ -656,7 +656,7 @@ def build_lang(lang: str):
         txt_rows.append("")
         print(f"[{lang}] {idx + 1} {scene_id:<17} slot {spec['target']:.1f}s | "
               f"voice {placed[0]['start']:.2f}-{placed[-1]['end']:.2f} "
-              f"(slack {spec['target'] - used:+.2f}s}", flush=True)
+              f"(slack {spec['target'] - used:+.2f}s}}", flush=True)
         total_frames += target_frames
         prev_out = out_frames
 
