@@ -31,7 +31,20 @@ from build_ep02 import FPS, SPEAKERS, SR  # noqa: E402
 from build_ep02_v2 import (ad_photo, ad_text, pop_kf,  # noqa: E402
                             formula_positions, shift_times, tf_chips, tf_text)
 from ep03_tts_probe import SCENES as PROBE_SCENES, synth  # noqa: E402
+from ep03_audio_master import (MUSIC_NAME, SFX_NAME,  # noqa: E402
+                               prepare_ep03_audio)
 from validator import validate_project  # noqa: E402
+
+# Supertonic preset voices: Meera=F1, Arjun=M1, Nisha=F4, Kabir=M5 (10th voice).
+EP03_SPEAKERS = {
+    **SPEAKERS,
+    "nisha": {"name": "NISHA", "role": "TECH EXPLAINER", "voice": "F4",
+              "color": "peach", "avatar": "assets/images/ep02_meera_avatar.png",
+              "say_name": "Nisha"},
+    "kabir": {"name": "KABIR", "role": "AI STORYTELLER", "voice": "M5",
+              "color": "teal", "avatar": "assets/images/ep02_arjun_avatar.png",
+              "say_name": "Kabir"},
+}
 
 
 def ad_circle(*args, **kwargs):
@@ -96,8 +109,8 @@ TRANSITIONS = {
 LANG_GAIN = {"hi": 1.0, "en": 1.0, "bn": 1.0, "mag": 1.0, "bho": 1.0}
 LANG_POST = {"hi": (0.84, 1.50), "en": (0.80, 1.21), "bn": (0.80, 1.35),
              "mag": (0.84, 1.50), "bho": (0.84, 1.50)}
-LANG_MUSIC = {"hi": 0.60, "en": 0.66, "bn": 0.68, "mag": 0.60, "bho": 0.60}
-LANG_SFX = {"hi": 0.26, "en": 0.25, "bn": 0.26, "mag": 0.26, "bho": 0.26}
+LANG_MUSIC = {"hi": 0.72, "en": 0.75, "bn": 0.75, "mag": 0.72, "bho": 0.72}
+LANG_SFX = {"hi": 0.58, "en": 0.56, "bn": 0.58, "mag": 0.58, "bho": 0.58}
 
 HOOK_OFFSET = 0.16
 
@@ -586,7 +599,7 @@ MAG_LINES = {
     ],
     "ep03-lanes": [
         ("arjun", "कॉपर करंट के आगे बढ़ावै, रबर रास्ता रोकै!"),
-        ("meera", "सिलिकॉन बीच में बा — ना पूरा कंडक्टर, ना इंसुलेटर।"),
+        ("nisha", "सिलिकॉन बीच में बा — ना पूरा कंडक्टर, ना इंसुलेटर।"),
     ],
     "ep03-doping": [
         ("arjun", "शुद्ध सिलिकॉन में करंट ठीक से ना बहै, त एही खातिर थोड़ा मसाला मिलावल जाइ — डोपिंग!"),
@@ -594,20 +607,20 @@ MAG_LINES = {
     ],
     "ep03-diode": [
         ("meera", "अब पी-टाइप आ एन-टाइप के जोड़ल जाइ — त बन जाइ डायोड!"),
-        ("arjun", "ई एक वन-वे गेट बा — करंट खाली एक दिशा में जा सकै!"),
+        ("kabir", "ई एक वन-वे गेट बा — करंट खाली एक दिशा में जा सकै!"),
     ],
     "ep03-oneway": [
         ("arjun", "सही दिशा? करंट आराम से बहै।"),
-        ("meera", "उल्टा कइल त? रास्ता बंद — करंट लगभग सुन्न!"),
+        ("nisha", "उल्टा कइल त? रास्ता बंद — करंट लगभग सुन्न!"),
     ],
     "ep03-led": [
         ("meera", "LED भी एक डायोड बा — करंट मिलते ही बत्ती जरावै!"),
-        ("arjun", "ओकरा साथे एक छोटा resistor — ताकि LED सुरक्षित रहै!"),
+        ("kabir", "ओकरा साथे एक छोटा resistor — ताकि LED सुरक्षित रहै!"),
     ],
     "ep03-transistor": [
         ("arjun", "अब आवै सबसे ज़रूरी हीरो — ट्रांजिस्टर!"),
-        ("meera", "ई अइसन स्विच बा, जे करंट से ना, गेट के वोल्टेज से कंट्रोल होवै!"),
-        ("arjun", "गेट पर वोल्टेज देल त — करंट चालू माने ऑन; वोल्टेज हटावल त — बंद!"),
+        ("nisha", "ई अइसन स्विच बा, जे करंट से ना, गेट के वोल्टेज से कंट्रोल होवै!"),
+        ("kabir", "गेट पर वोल्टेज देल त — करंट चालू माने ऑन; वोल्टेज हटावल त — बंद!"),
     ],
     "ep03-bits": [
         ("arjun", "ऑन माने वन, ऑफ़ माने ज़ीरो — बस एही कंप्यूटर के भाषा बा!"),
@@ -629,7 +642,7 @@ HI_LINES = {
     ],
     "ep03-lanes": [
         ("arjun", "कॉपर current को आगे बढ़ाता है, रबर रास्ता रोकता है!"),
-        ("meera", "सिलिकॉन बीच में है — ना पूरा conductor, ना insulator।"),
+        ("nisha", "सिलिकॉन बीच में है — ना पूरा conductor, ना insulator।"),
     ],
     "ep03-doping": [
         ("arjun", "शुद्ध सिलिकॉन में current ठीक से नहीं बहता, इसलिए थोड़ा मसाला मिलाया जाता है — doping!"),
@@ -637,20 +650,20 @@ HI_LINES = {
     ],
     "ep03-diode": [
         ("meera", "अब P-type और N-type को जोड़ा जाता है — तो बन जाता है diode!"),
-        ("arjun", "ये एक one-way gate है — current सिर्फ़ एक दिशा में जा सकता है!"),
+        ("kabir", "ये एक one-way gate है — current सिर्फ़ एक दिशा में जा सकता है!"),
     ],
     "ep03-oneway": [
         ("arjun", "सही दिशा? current आराम से बहता है।"),
-        ("meera", "उल्टा किया तो? रास्ता बंद — current लगभग zero!"),
+        ("nisha", "उल्टा किया तो? रास्ता बंद — current लगभग zero!"),
     ],
     "ep03-led": [
         ("meera", "LED भी एक diode है — current मिलते ही बत्ती जला देता है!"),
-        ("arjun", "उसके साथ एक छोटा resistor — ताकि LED safe रहे!"),
+        ("kabir", "उसके साथ एक छोटा resistor — ताकि LED safe रहे!"),
     ],
     "ep03-transistor": [
         ("arjun", "अब आता है सबसे ज़रूरी hero — transistor!"),
-        ("meera", "ये ऐसा switch है, जो current से नहीं, gate के voltage से control होता है!"),
-        ("arjun", "gate पर voltage दिया तो — current चालू माने ON; voltage हटाया तो — OFF!"),
+        ("nisha", "ये ऐसा switch है, जो current से नहीं, gate के voltage से control होता है!"),
+        ("kabir", "gate पर voltage दिया तो — current चालू माने ON; voltage हटाया तो — OFF!"),
     ],
     "ep03-bits": [
         ("arjun", "ON माने one, OFF माने zero — बस यही computer की भाषा है!"),
@@ -707,11 +720,13 @@ def build_lang(lang: str):
         while True:
             lines = []
             for speaker_key, say in say_lines:
-                vk = "F" if speaker_key == "meera" else "M"
+                preset = EP03_SPEAKERS[speaker_key]["voice"]
                 if fit_lang:
-                    arr = synth(lang, say, vk, tts_holder, speed=speed)
+                    arr = synth(lang, say, preset, tts_holder, speed=speed)
                 else:
-                    arr = synth(lang, say, vk, tts_holder)
+                    # edge-tts voices are selected by gender ("F" / "M")
+                    arr = synth(lang, say, "F" if preset.startswith("F") else "M",
+                                tts_holder)
                 lines.append({"speaker": speaker_key, "say": say, "pcm": arr,
                               "dur": len(arr) / SR})
             content = sum(l["dur"] for l in lines) + narr["gap"] * (len(lines) - 1)
@@ -764,7 +779,7 @@ def build_lang(lang: str):
                         f"{scene_start + target_frames / FPS:.2f}s] {scene_id} "
                         f"({template}, cue {target_frames / FPS:.2f}s)")
         for line in placed:
-            sp = SPEAKERS[line["speaker"]]
+            sp = EP03_SPEAKERS[line["speaker"]]
             txt_rows.append(f"  [{scene_start + line['start']:.2f}s] "
                             f"{sp['say_name']} ({lang}): {line['say']}")
         txt_rows.append("")
@@ -791,12 +806,15 @@ def build_lang(lang: str):
     narration = ceil * np.tanh(narration * g2 / ceil)
     narr_path = OUT_DIR / NARR_NAME.format(lang=lang)
     sf.write(str(narr_path), narration, SR, subtype="PCM_16")
+    # 77s stems: extended music + fresh SFX whooshes/accents on the new cues.
+    prepare_ep03_audio(OUT_DIR / "audio", ROOT / "projects" / "audio",
+                       total_duration=77.0)
     audio = {
-        "ducking": {"duck_gain": 0.30, "attack": 0.05, "release": 0.35},
+        "ducking": {"duck_gain": 0.45, "attack": 0.04, "release": 0.28},
         "tracks": [
-            {"role": "music", "wav": "audio/ep03_music_bed.wav", "gain": LANG_MUSIC[lang]},
+            {"role": "music", "wav": f"audio/{MUSIC_NAME}", "gain": LANG_MUSIC[lang]},
             {"role": "narration", "wav": NARR_NAME.format(lang=lang)},
-            {"role": "sfx", "wav": "audio/ep03_sfx_stem.wav", "gain": LANG_SFX[lang]},
+            {"role": "sfx", "wav": f"audio/{SFX_NAME}", "gain": LANG_SFX[lang]},
         ],
     }
     project = {
