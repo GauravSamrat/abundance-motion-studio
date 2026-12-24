@@ -101,7 +101,10 @@ _KOKORO_RE = re.compile(r"\b(" + "|".join(
 
 
 def kokoro_text(say: str) -> str:
-    return _KOKORO_RE.sub(lambda m: _KOKORO_WORDS[m.group(1)], say)
+    """Latin tech words -> Devanagari, digits -> words, dash -> comma pause."""
+    out = _KOKORO_RE.sub(lambda m: _KOKORO_WORDS[m.group(1)], say)
+    out = out.replace("2 ", "दो ").replace("—", ", ").replace("--", ", ")
+    return out
 
 
 # --------------------------------------------------------------------- helpers

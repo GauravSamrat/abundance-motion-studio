@@ -1,0 +1,8416 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Wireless Charging | 540p draft (Hindi)",
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "output": "wireless_hi_draft.mp4"
+  },
+  "brand": {
+    "background": "#FFF3D6",
+    "foreground": "#1F2A44",
+    "accent": "#F29F05"
+  },
+  "scenes": [
+    {
+      "id": "wireless-hook",
+      "template": "ad_scene",
+      "duration": 3.0,
+      "background": "#FFF3D6",
+      "background_bottom": "#F7E0BA",
+      "seed": 1401,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_takht.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                3.0,
+                1.14
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                3.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pulse_ring.png",
+          "x": 260,
+          "y": 547.5,
+          "width": 560,
+          "height": 560,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "width": [
+              [
+                0.95,
+                560
+              ],
+              [
+                1.65,
+                980
+              ]
+            ],
+            "height": [
+              [
+                0.95,
+                560
+              ],
+              [
+                1.65,
+                980
+              ]
+            ],
+            "x": [
+              [
+                0.95,
+                260
+              ],
+              [
+                1.65,
+                50
+              ]
+            ],
+            "y": [
+              [
+                0.95,
+                537.5
+              ],
+              [
+                1.65,
+                327.5
+              ]
+            ],
+            "opacity": [
+              [
+                0.95,
+                0.0
+              ],
+              [
+                1.03,
+                0.9
+              ],
+              [
+                1.35,
+                0.5
+              ],
+              [
+                1.7,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pad.png",
+          "x": 230,
+          "y": 1146,
+          "width": 620,
+          "height": 360,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/phone.png",
+          "x": 375,
+          "y": 500,
+          "width": 330,
+          "height": 635,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/phone_charge.png",
+          "x": 375,
+          "y": 500,
+          "width": 330,
+          "height": 635,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "width": [
+              [
+                0.92,
+                323
+              ],
+              [
+                1.02,
+                338
+              ],
+              [
+                1.14,
+                330
+              ]
+            ],
+            "height": [
+              [
+                0.92,
+                621.6
+              ],
+              [
+                1.02,
+                650.4
+              ],
+              [
+                1.14,
+                635
+              ]
+            ],
+            "x": [
+              [
+                0.92,
+                378.5
+              ],
+              [
+                1.02,
+                371.0
+              ],
+              [
+                1.14,
+                375
+              ]
+            ],
+            "y": [
+              [
+                0.92,
+                507.2
+              ],
+              [
+                1.02,
+                493.8
+              ],
+              [
+                1.14,
+                500
+              ]
+            ],
+            "opacity": [
+              [
+                0.92,
+                0.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/postcard.png",
+          "x": -520,
+          "y": 966.9,
+          "width": 500,
+          "height": 314.3,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "x": [
+              [
+                0.34,
+                -520
+              ],
+              [
+                0.8,
+                300
+              ],
+              [
+                0.93,
+                281
+              ],
+              [
+                1.04,
+                290
+              ]
+            ],
+            "y": [
+              [
+                0.34,
+                974
+              ],
+              [
+                0.8,
+                966.9
+              ]
+            ],
+            "opacity": [
+              [
+                0.34,
+                0.0
+              ],
+              [
+                0.42,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "NO WIRE.",
+          "x": 540,
+          "y": 270,
+          "size": 108,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.0,
+                0.82
+              ],
+              [
+                0.08,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                0.0,
+                112
+              ],
+              [
+                0.1,
+                118
+              ],
+              [
+                0.26,
+                108
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "text",
+          "text": "CHARGING?",
+          "x": 540,
+          "y": 384,
+          "size": 108,
+          "colour": "#B4472A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.04,
+                0.0
+              ],
+              [
+                0.14,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                0.04,
+                112
+              ],
+              [
+                0.15,
+                118
+              ],
+              [
+                0.3,
+                108
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_chitthi.png",
+          "x": 372.5,
+          "y": 122.0,
+          "width": 335,
+          "height": 85.4,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.38,
+          "end": 1.98,
+          "keyframes": {
+            "opacity": [
+              [
+                0.38,
+                0.0
+              ],
+              [
+                0.58,
+                1.0
+              ],
+              [
+                1.78,
+                1.0
+              ],
+              [
+                1.98,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.38,
+                176.7
+              ],
+              [
+                0.58,
+                164.7
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_2coil.png",
+          "x": 354.0,
+          "y": 122.0,
+          "width": 372,
+          "height": 58.2,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.02,
+          "keyframes": {
+            "opacity": [
+              [
+                2.02,
+                0.0
+              ],
+              [
+                2.2,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                2.02,
+                161.1
+              ],
+              [
+                2.2,
+                151.1
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/chip_charging.png",
+          "x": 400,
+          "y": 440.5,
+          "width": 280,
+          "height": 55,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.98,
+          "keyframes": {
+            "opacity": [
+              [
+                0.98,
+                0.0
+              ],
+              [
+                1.06,
+                1.0
+              ]
+            ],
+            "width": [
+              [
+                0.98,
+                280
+              ],
+              [
+                1.12,
+                368
+              ],
+              [
+                1.28,
+                350
+              ]
+            ],
+            "height": [
+              [
+                0.98,
+                55
+              ],
+              [
+                1.12,
+                72.3
+              ],
+              [
+                1.28,
+                68.75
+              ]
+            ],
+            "x": [
+              [
+                0.98,
+                400
+              ],
+              [
+                1.12,
+                356
+              ],
+              [
+                1.28,
+                365
+              ]
+            ],
+            "y": [
+              [
+                0.98,
+                440.5
+              ],
+              [
+                1.12,
+                431.9
+              ],
+              [
+                1.28,
+                433.75
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s1_1.png",
+          "x": 174.5,
+          "y": 1529.5,
+          "width": 731.0,
+          "height": 145.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.09,
+          "end": 3.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.09,
+                0.0
+              ],
+              [
+                0.18,
+                1.0
+              ],
+              [
+                2.92,
+                1.0
+              ],
+              [
+                3.0,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.09,
+                1539.5
+              ],
+              [
+                0.18,
+                1529.5
+              ]
+            ]
+          }
+        }
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "wireless-plug",
+      "template": "ad_scene",
+      "duration": 6.0,
+      "background": "#EAF4F4",
+      "background_bottom": "#DCEBE9",
+      "seed": 1402,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_socket_wall.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                6.0,
+                1.1
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                6.0,
+                0.54
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "NOT FREE.",
+          "x": 540,
+          "y": 270,
+          "size": 108,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.16,
+                1.0
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "text",
+          "text": "PLUG, PAD.",
+          "x": 540,
+          "y": 384,
+          "size": 108,
+          "colour": "#B4472A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.14,
+                0.0
+              ],
+              [
+                0.28,
+                1.0
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pulse_ring.png",
+          "x": 480.0,
+          "y": 998.0,
+          "width": 420,
+          "height": 420.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.86,
+          "end": 1.66,
+          "keyframes": {
+            "width": [
+              [
+                0.86,
+                320.0
+              ],
+              [
+                1.56,
+                460.0
+              ]
+            ],
+            "height": [
+              [
+                0.86,
+                320.0
+              ],
+              [
+                1.56,
+                460.0
+              ]
+            ],
+            "x": [
+              [
+                0.86,
+                530.0
+              ],
+              [
+                1.56,
+                460.0
+              ]
+            ],
+            "y": [
+              [
+                0.86,
+                1048.0
+              ],
+              [
+                1.56,
+                978.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.86,
+                0.0
+              ],
+              [
+                0.95,
+                0.9
+              ],
+              [
+                1.3,
+                0.55
+              ],
+              [
+                1.66,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pad.png",
+          "x": 400,
+          "y": 1040,
+          "width": 580,
+          "height": 337,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/plug.png",
+          "x": 129.0,
+          "y": 672.1,
+          "width": 104,
+          "height": 141.8,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.12,
+          "end": 1.0,
+          "keyframes": {
+            "x": [
+              [
+                0.12,
+                40
+              ],
+              [
+                0.58,
+                129
+              ]
+            ],
+            "y": [
+              [
+                0.12,
+                560
+              ],
+              [
+                0.58,
+                672.2
+              ],
+              [
+                0.64,
+                666
+              ],
+              [
+                0.74,
+                672.2
+              ]
+            ],
+            "opacity": [
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.22,
+                1.0
+              ],
+              [
+                0.93,
+                1.0
+              ],
+              [
+                1.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/spark_dot.png",
+          "x": 215.0,
+          "y": 645.0,
+          "width": 46,
+          "height": 46.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.7,
+          "end": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.7,
+                0.0
+              ],
+              [
+                0.76,
+                1.0
+              ],
+              [
+                0.8799999999999999,
+                0.3
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.2,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/spark_dot.png",
+          "x": 127.0,
+          "y": 631.0,
+          "width": 46,
+          "height": 46.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.82,
+          "end": 1.3199999999999998,
+          "keyframes": {
+            "opacity": [
+              [
+                0.82,
+                0.0
+              ],
+              [
+                0.8799999999999999,
+                1.0
+              ],
+              [
+                1.0,
+                0.3
+              ],
+              [
+                1.1199999999999999,
+                1.0
+              ],
+              [
+                1.3199999999999998,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.425,
+          "end": 5.655,
+          "keyframes": {
+            "opacity": [
+              [
+                0.425,
+                0.0
+              ],
+              [
+                0.525,
+                1.0
+              ],
+              [
+                5.575,
+                1.0
+              ],
+              [
+                5.655,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s2_1.png",
+          "x": 141.0,
+          "y": 1503.0,
+          "width": 798.0,
+          "height": 84.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.455,
+          "end": 3.135,
+          "keyframes": {
+            "opacity": [
+              [
+                0.455,
+                0.0
+              ],
+              [
+                0.545,
+                1.0
+              ],
+              [
+                3.055,
+                1.0
+              ],
+              [
+                3.135,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.455,
+                1513.0
+              ],
+              [
+                0.545,
+                1503.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s2_2.png",
+          "x": 157.5,
+          "y": 1466.5,
+          "width": 765.0,
+          "height": 157.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.205,
+          "end": 5.625,
+          "keyframes": {
+            "opacity": [
+              [
+                3.205,
+                0.0
+              ],
+              [
+                3.295,
+                1.0
+              ],
+              [
+                5.545,
+                1.0
+              ],
+              [
+                5.625,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                3.205,
+                1476.5
+              ],
+              [
+                3.295,
+                1466.5
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wireless-coil",
+      "template": "ad_scene",
+      "duration": 7.0,
+      "background": "#FBEFD9",
+      "background_bottom": "#F6E2C4",
+      "seed": 1403,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_halwai_paper.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                7.0,
+                1.1
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                7.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "AC CURRENT",
+          "x": 540,
+          "y": 256,
+          "size": 104,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.03,
+                0.0
+              ],
+              [
+                0.21,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.03,
+                272
+              ],
+              [
+                0.21,
+                256
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_jalebi_coil.png",
+          "x": 220.0,
+          "y": 319.1,
+          "width": 640,
+          "height": 101.8,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.695,
+          "keyframes": {
+            "opacity": [
+              [
+                0.695,
+                0.0
+              ],
+              [
+                0.895,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.695,
+                382
+              ],
+              [
+                0.895,
+                370
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/jalebi.png",
+          "x": 260.0,
+          "y": 588.0,
+          "width": 560,
+          "height": 560.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.18,
+          "keyframes": {
+            "width": [
+              [
+                0.18,
+                300.0
+              ],
+              [
+                0.38,
+                604.0
+              ],
+              [
+                0.54,
+                560.0
+              ],
+              [
+                2.625,
+                556.0
+              ],
+              [
+                3.125,
+                562.0
+              ],
+              [
+                3.515,
+                660.0
+              ]
+            ],
+            "height": [
+              [
+                0.18,
+                300.0
+              ],
+              [
+                0.38,
+                604.0
+              ],
+              [
+                0.54,
+                560.0
+              ],
+              [
+                2.625,
+                556.0
+              ],
+              [
+                3.125,
+                562.0
+              ],
+              [
+                3.515,
+                660.0
+              ]
+            ],
+            "x": [
+              [
+                0.18,
+                390.0
+              ],
+              [
+                0.38,
+                238.0
+              ],
+              [
+                0.54,
+                260.0
+              ],
+              [
+                2.625,
+                262.0
+              ],
+              [
+                3.125,
+                259.0
+              ],
+              [
+                3.515,
+                210.0
+              ]
+            ],
+            "y": [
+              [
+                0.18,
+                718.0
+              ],
+              [
+                0.38,
+                566.0
+              ],
+              [
+                0.54,
+                588.0
+              ],
+              [
+                2.625,
+                590.0
+              ],
+              [
+                3.125,
+                587.0
+              ],
+              [
+                3.515,
+                538.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.18,
+                0.0
+              ],
+              [
+                0.3,
+                1.0
+              ],
+              [
+                3.155,
+                1.0
+              ],
+              [
+                3.515,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/coil_copper.png",
+          "x": 260.0,
+          "y": 588.0,
+          "width": 560,
+          "height": 560.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.175,
+          "keyframes": {
+            "width": [
+              [
+                3.175,
+                400.0
+              ],
+              [
+                3.455,
+                592.0
+              ],
+              [
+                3.675,
+                554.0
+              ],
+              [
+                4.125,
+                562.0
+              ],
+              [
+                4.575,
+                552.0
+              ]
+            ],
+            "height": [
+              [
+                3.175,
+                400.0
+              ],
+              [
+                3.455,
+                592.0
+              ],
+              [
+                3.675,
+                554.0
+              ],
+              [
+                4.125,
+                562.0
+              ],
+              [
+                4.575,
+                552.0
+              ]
+            ],
+            "x": [
+              [
+                3.175,
+                340.0
+              ],
+              [
+                3.455,
+                244.0
+              ],
+              [
+                3.675,
+                263.0
+              ],
+              [
+                4.125,
+                259.0
+              ],
+              [
+                4.575,
+                264.0
+              ]
+            ],
+            "y": [
+              [
+                3.175,
+                668.0
+              ],
+              [
+                3.455,
+                572.0
+              ],
+              [
+                3.675,
+                591.0
+              ],
+              [
+                4.125,
+                587.0
+              ],
+              [
+                4.575,
+                592.0
+              ]
+            ],
+            "opacity": [
+              [
+                3.175,
+                0.0
+              ],
+              [
+                3.395,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/ac_wave.png",
+          "x": 390.0,
+          "y": 1153.7,
+          "width": 300,
+          "height": 116.7,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.725,
+          "keyframes": {
+            "width": [
+              [
+                3.725,
+                270.0
+              ],
+              [
+                3.925,
+                320.0
+              ],
+              [
+                4.165,
+                300.0
+              ]
+            ],
+            "height": [
+              [
+                3.725,
+                105.0
+              ],
+              [
+                3.925,
+                124.4
+              ],
+              [
+                4.165,
+                116.7
+              ]
+            ],
+            "x": [
+              [
+                3.725,
+                405.0
+              ],
+              [
+                3.925,
+                380.0
+              ],
+              [
+                4.165,
+                390.0
+              ]
+            ],
+            "y": [
+              [
+                3.725,
+                1159.5
+              ],
+              [
+                3.925,
+                1149.8
+              ],
+              [
+                4.165,
+                1153.7
+              ]
+            ],
+            "opacity": [
+              [
+                3.725,
+                0.0
+              ],
+              [
+                3.825,
+                1.0
+              ],
+              [
+                4.095,
+                0.5
+              ],
+              [
+                4.365,
+                1.0
+              ],
+              [
+                4.635,
+                0.5
+              ],
+              [
+                4.905,
+                1.0
+              ],
+              [
+                5.175,
+                0.5
+              ],
+              [
+                5.445,
+                1.0
+              ],
+              [
+                5.715,
+                0.5
+              ],
+              [
+                5.985,
+                1.0
+              ],
+              [
+                6.255,
+                0.5
+              ],
+              [
+                6.525,
+                1.0
+              ],
+              [
+                6.75,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/strip_qikhz.png",
+          "x": 230.0,
+          "y": 1305.8,
+          "width": 620,
+          "height": 78.3,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.025,
+          "keyframes": {
+            "opacity": [
+              [
+                4.025,
+                0.0
+              ],
+              [
+                4.225,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.705,
+          "end": 6.395,
+          "keyframes": {
+            "opacity": [
+              [
+                0.705,
+                0.0
+              ],
+              [
+                0.805,
+                1.0
+              ],
+              [
+                6.315,
+                1.0
+              ],
+              [
+                6.395,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s3_1.png",
+          "x": 243.0,
+          "y": 1465.5,
+          "width": 594.0,
+          "height": 159.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.735,
+          "end": 3.415,
+          "keyframes": {
+            "opacity": [
+              [
+                0.735,
+                0.0
+              ],
+              [
+                0.825,
+                1.0
+              ],
+              [
+                3.335,
+                1.0
+              ],
+              [
+                3.415,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.735,
+                1475.5
+              ],
+              [
+                0.825,
+                1465.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s3_2.png",
+          "x": 192.5,
+          "y": 1469.0,
+          "width": 695.0,
+          "height": 152.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.685,
+          "end": 6.365,
+          "keyframes": {
+            "opacity": [
+              [
+                3.685,
+                0.0
+              ],
+              [
+                3.775,
+                1.0
+              ],
+              [
+                6.285,
+                1.0
+              ],
+              [
+                6.365,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                3.685,
+                1479.0
+              ],
+              [
+                3.775,
+                1469.0
+              ]
+            ]
+          }
+        }
+      ],
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.25
+      }
+    },
+    {
+      "id": "wireless-field",
+      "template": "ad_scene",
+      "duration": 7.0,
+      "background": "#FFE5D4",
+      "background_bottom": "#F8D0BA",
+      "seed": 1404,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_rangoli.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                7.0,
+                1.1
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                7.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "MAGNETIC",
+          "x": 540,
+          "y": 230,
+          "size": 98,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.2,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.02,
+                246
+              ],
+              [
+                0.2,
+                230
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "text",
+          "text": "FIELD",
+          "x": 540,
+          "y": 336,
+          "size": 112,
+          "colour": "#23408E",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 2.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.3,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.12,
+                352
+              ],
+              [
+                0.3,
+                336
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_dikhta_nahi.png",
+          "x": 260.0,
+          "y": 388.7,
+          "width": 560,
+          "height": 86.5,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.22,
+          "keyframes": {
+            "opacity": [
+              [
+                4.22,
+                0.0
+              ],
+              [
+                4.44,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                4.22,
+                444
+              ],
+              [
+                4.44,
+                432
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/rangoli_rings.png",
+          "x": 230.0,
+          "y": 720.0,
+          "width": 620,
+          "height": 620.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.05,
+          "keyframes": {
+            "width": [
+              [
+                0.05,
+                480.0
+              ],
+              [
+                0.35,
+                640.0
+              ],
+              [
+                0.9,
+                616.0
+              ],
+              [
+                1.5,
+                640.0
+              ],
+              [
+                2.1,
+                616.0
+              ],
+              [
+                2.7,
+                640.0
+              ],
+              [
+                3.3,
+                616.0
+              ],
+              [
+                3.9,
+                640.0
+              ],
+              [
+                4.5,
+                616.0
+              ],
+              [
+                5.1,
+                640.0
+              ]
+            ],
+            "height": [
+              [
+                0.05,
+                480.0
+              ],
+              [
+                0.35,
+                640.0
+              ],
+              [
+                0.9,
+                616.0
+              ],
+              [
+                1.5,
+                640.0
+              ],
+              [
+                2.1,
+                616.0
+              ],
+              [
+                2.7,
+                640.0
+              ],
+              [
+                3.3,
+                616.0
+              ],
+              [
+                3.9,
+                640.0
+              ],
+              [
+                4.5,
+                616.0
+              ],
+              [
+                5.1,
+                640.0
+              ]
+            ],
+            "x": [
+              [
+                0.05,
+                300.0
+              ],
+              [
+                0.35,
+                220.0
+              ],
+              [
+                0.9,
+                232.0
+              ],
+              [
+                1.5,
+                220.0
+              ],
+              [
+                2.1,
+                232.0
+              ],
+              [
+                2.7,
+                220.0
+              ],
+              [
+                3.3,
+                232.0
+              ],
+              [
+                3.9,
+                220.0
+              ],
+              [
+                4.5,
+                232.0
+              ],
+              [
+                5.1,
+                220.0
+              ]
+            ],
+            "y": [
+              [
+                0.05,
+                790.0
+              ],
+              [
+                0.35,
+                710.0
+              ],
+              [
+                0.9,
+                722.0
+              ],
+              [
+                1.5,
+                710.0
+              ],
+              [
+                2.1,
+                722.0
+              ],
+              [
+                2.7,
+                710.0
+              ],
+              [
+                3.3,
+                722.0
+              ],
+              [
+                3.9,
+                710.0
+              ],
+              [
+                4.5,
+                722.0
+              ],
+              [
+                5.1,
+                710.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.05,
+                0.0
+              ],
+              [
+                0.3,
+                0.85
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/field_loops.png",
+          "x": 160.0,
+          "y": 750.0,
+          "width": 760,
+          "height": 520.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.25,
+          "keyframes": {
+            "width": [
+              [
+                0.25,
+                600.0
+              ],
+              [
+                0.55,
+                800.0
+              ],
+              [
+                0.97,
+                756.0
+              ],
+              [
+                1.39,
+                800.0
+              ],
+              [
+                1.81,
+                756.0
+              ],
+              [
+                2.23,
+                800.0
+              ],
+              [
+                2.65,
+                756.0
+              ],
+              [
+                3.07,
+                800.0
+              ],
+              [
+                3.49,
+                756.0
+              ],
+              [
+                3.91,
+                800.0
+              ],
+              [
+                4.33,
+                756.0
+              ],
+              [
+                4.75,
+                800.0
+              ],
+              [
+                5.17,
+                756.0
+              ],
+              [
+                5.59,
+                800.0
+              ],
+              [
+                6.01,
+                756.0
+              ],
+              [
+                6.43,
+                800.0
+              ],
+              [
+                6.65,
+                778.0
+              ]
+            ],
+            "height": [
+              [
+                0.25,
+                410.5
+              ],
+              [
+                0.55,
+                547.4
+              ],
+              [
+                0.97,
+                517.3
+              ],
+              [
+                1.39,
+                547.4
+              ],
+              [
+                1.81,
+                517.3
+              ],
+              [
+                2.23,
+                547.4
+              ],
+              [
+                2.65,
+                517.3
+              ],
+              [
+                3.07,
+                547.4
+              ],
+              [
+                3.49,
+                517.3
+              ],
+              [
+                3.91,
+                547.4
+              ],
+              [
+                4.33,
+                517.3
+              ],
+              [
+                4.75,
+                547.4
+              ],
+              [
+                5.17,
+                517.3
+              ],
+              [
+                5.59,
+                547.4
+              ],
+              [
+                6.01,
+                517.3
+              ],
+              [
+                6.43,
+                547.4
+              ],
+              [
+                6.65,
+                532.3
+              ]
+            ],
+            "x": [
+              [
+                0.25,
+                240.0
+              ],
+              [
+                0.55,
+                140.0
+              ],
+              [
+                0.97,
+                162.0
+              ],
+              [
+                1.39,
+                140.0
+              ],
+              [
+                1.81,
+                162.0
+              ],
+              [
+                2.23,
+                140.0
+              ],
+              [
+                2.65,
+                162.0
+              ],
+              [
+                3.07,
+                140.0
+              ],
+              [
+                3.49,
+                162.0
+              ],
+              [
+                3.91,
+                140.0
+              ],
+              [
+                4.33,
+                162.0
+              ],
+              [
+                4.75,
+                140.0
+              ],
+              [
+                5.17,
+                162.0
+              ],
+              [
+                5.59,
+                140.0
+              ],
+              [
+                6.01,
+                162.0
+              ],
+              [
+                6.43,
+                140.0
+              ],
+              [
+                6.65,
+                151.0
+              ]
+            ],
+            "y": [
+              [
+                0.25,
+                804.8
+              ],
+              [
+                0.55,
+                736.3
+              ],
+              [
+                0.97,
+                751.4
+              ],
+              [
+                1.39,
+                736.3
+              ],
+              [
+                1.81,
+                751.4
+              ],
+              [
+                2.23,
+                736.3
+              ],
+              [
+                2.65,
+                751.4
+              ],
+              [
+                3.07,
+                736.3
+              ],
+              [
+                3.49,
+                751.4
+              ],
+              [
+                3.91,
+                736.3
+              ],
+              [
+                4.33,
+                751.4
+              ],
+              [
+                4.75,
+                736.3
+              ],
+              [
+                5.17,
+                751.4
+              ],
+              [
+                5.59,
+                736.3
+              ],
+              [
+                6.01,
+                751.4
+              ],
+              [
+                6.43,
+                736.3
+              ],
+              [
+                6.65,
+                743.9
+              ]
+            ],
+            "opacity": [
+              [
+                0.25,
+                0.0
+              ],
+              [
+                0.35,
+                1.0
+              ],
+              [
+                0.77,
+                0.68
+              ],
+              [
+                1.19,
+                1.0
+              ],
+              [
+                1.61,
+                0.68
+              ],
+              [
+                2.03,
+                1.0
+              ],
+              [
+                2.45,
+                0.68
+              ],
+              [
+                2.87,
+                1.0
+              ],
+              [
+                3.29,
+                0.68
+              ],
+              [
+                3.71,
+                1.0
+              ],
+              [
+                4.13,
+                0.68
+              ],
+              [
+                4.55,
+                1.0
+              ],
+              [
+                4.97,
+                0.68
+              ],
+              [
+                5.39,
+                1.0
+              ],
+              [
+                5.81,
+                0.68
+              ],
+              [
+                6.23,
+                1.0
+              ],
+              [
+                6.65,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pad_top.png",
+          "x": 325.0,
+          "y": 821.0,
+          "width": 430,
+          "height": 430.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.12,
+          "keyframes": {
+            "width": [
+              [
+                0.12,
+                300.0
+              ],
+              [
+                0.32,
+                456.0
+              ],
+              [
+                0.48,
+                430.0
+              ]
+            ],
+            "height": [
+              [
+                0.12,
+                300.0
+              ],
+              [
+                0.32,
+                456.0
+              ],
+              [
+                0.48,
+                430.0
+              ]
+            ],
+            "x": [
+              [
+                0.12,
+                390.0
+              ],
+              [
+                0.32,
+                312.0
+              ],
+              [
+                0.48,
+                325.0
+              ]
+            ],
+            "y": [
+              [
+                0.12,
+                886.0
+              ],
+              [
+                0.32,
+                808.0
+              ],
+              [
+                0.48,
+                821.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.22,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.91,
+          "end": 6.19,
+          "keyframes": {
+            "opacity": [
+              [
+                0.91,
+                0.0
+              ],
+              [
+                1.01,
+                1.0
+              ],
+              [
+                6.11,
+                1.0
+              ],
+              [
+                6.19,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s4_1.png",
+          "x": 124.5,
+          "y": 1466.5,
+          "width": 831.0,
+          "height": 157.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.94,
+          "end": 4.14,
+          "keyframes": {
+            "opacity": [
+              [
+                0.94,
+                0.0
+              ],
+              [
+                1.03,
+                1.0
+              ],
+              [
+                4.06,
+                1.0
+              ],
+              [
+                4.14,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.94,
+                1476.5
+              ],
+              [
+                1.03,
+                1466.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s4_2.png",
+          "x": 249.0,
+          "y": 1507.0,
+          "width": 582.0,
+          "height": 76.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.26,
+          "end": 6.16,
+          "keyframes": {
+            "opacity": [
+              [
+                4.26,
+                0.0
+              ],
+              [
+                4.35,
+                1.0
+              ],
+              [
+                6.08,
+                1.0
+              ],
+              [
+                6.16,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                4.26,
+                1517.0
+              ],
+              [
+                4.35,
+                1507.0
+              ]
+            ]
+          }
+        }
+      ],
+      "transition": {
+        "type": "slide_left",
+        "duration": 0.25
+      }
+    },
+    {
+      "id": "wireless-layers",
+      "template": "ad_scene",
+      "duration": 7.0,
+      "background": "#F7E7CE",
+      "background_bottom": "#EBD0A8",
+      "seed": 1405,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_tiffin_shelf.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                7.0,
+                1.1
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                7.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_phone_coil.png",
+          "x": 220.0,
+          "y": 245.8,
+          "width": 640,
+          "height": 108.4,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.12,
+          "end": 5.38,
+          "keyframes": {
+            "opacity": [
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.34,
+                1.0
+              ],
+              [
+                5.2,
+                1.0
+              ],
+              [
+                5.38,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.12,
+                312
+              ],
+              [
+                0.34,
+                300
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "INDUCTION",
+          "x": 540,
+          "y": 296,
+          "size": 124,
+          "colour": "#B4472A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                5.44,
+                0.0
+              ],
+              [
+                5.58,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                5.44,
+                104
+              ],
+              [
+                5.6,
+                136
+              ],
+              [
+                5.78,
+                124
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/layer_back.png",
+          "x": 260.0,
+          "y": 970.0,
+          "width": 560,
+          "height": 140.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.2,
+                0.0
+              ],
+              [
+                0.36,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.2,
+                350.0
+              ],
+              [
+                0.44,
+                253.0
+              ],
+              [
+                0.56,
+                260.0
+              ]
+            ],
+            "y": [
+              [
+                0.2,
+                1014.0
+              ],
+              [
+                0.44,
+                967.0
+              ],
+              [
+                0.56,
+                970.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/layer_battery.png",
+          "x": 260.0,
+          "y": 875.0,
+          "width": 560,
+          "height": 140.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.32,
+          "keyframes": {
+            "opacity": [
+              [
+                0.32,
+                0.0
+              ],
+              [
+                0.48,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.32,
+                350.0
+              ],
+              [
+                0.56,
+                253.0
+              ],
+              [
+                0.68,
+                260.0
+              ]
+            ],
+            "y": [
+              [
+                0.32,
+                919.0
+              ],
+              [
+                0.56,
+                872.0
+              ],
+              [
+                0.68,
+                875.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/layer_coil.png",
+          "x": 260.0,
+          "y": 780.0,
+          "width": 560,
+          "height": 140.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.44,
+          "keyframes": {
+            "opacity": [
+              [
+                0.44,
+                0.0
+              ],
+              [
+                0.6,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.44,
+                350.0
+              ],
+              [
+                0.68,
+                253.0
+              ],
+              [
+                0.8,
+                260.0
+              ],
+              [
+                2.96,
+                260
+              ],
+              [
+                3.16,
+                240
+              ],
+              [
+                3.38,
+                255
+              ],
+              [
+                3.62,
+                247
+              ],
+              [
+                3.88,
+                255
+              ]
+            ],
+            "y": [
+              [
+                0.44,
+                824.0
+              ],
+              [
+                0.68,
+                777.0
+              ],
+              [
+                0.8,
+                780.0
+              ],
+              [
+                2.96,
+                780
+              ],
+              [
+                3.16,
+                775
+              ],
+              [
+                3.38,
+                778.8
+              ],
+              [
+                3.62,
+                776.8
+              ],
+              [
+                3.88,
+                778.8
+              ]
+            ],
+            "width": [
+              [
+                2.96,
+                560
+              ],
+              [
+                3.16,
+                600
+              ],
+              [
+                3.38,
+                570
+              ],
+              [
+                3.62,
+                586
+              ],
+              [
+                3.88,
+                570
+              ]
+            ],
+            "height": [
+              [
+                2.96,
+                140
+              ],
+              [
+                3.16,
+                150
+              ],
+              [
+                3.38,
+                142.5
+              ],
+              [
+                3.62,
+                146.5
+              ],
+              [
+                3.88,
+                142.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/layer_frame.png",
+          "x": 260.0,
+          "y": 685.0,
+          "width": 560,
+          "height": 140.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.56,
+          "keyframes": {
+            "opacity": [
+              [
+                0.56,
+                0.0
+              ],
+              [
+                0.72,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.56,
+                350.0
+              ],
+              [
+                0.8,
+                253.0
+              ],
+              [
+                0.92,
+                260.0
+              ]
+            ],
+            "y": [
+              [
+                0.56,
+                729.0
+              ],
+              [
+                0.8,
+                682.0
+              ],
+              [
+                0.92,
+                685.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/layer_screen.png",
+          "x": 260.0,
+          "y": 590.0,
+          "width": 560,
+          "height": 140.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.68,
+          "keyframes": {
+            "opacity": [
+              [
+                0.68,
+                0.0
+              ],
+              [
+                0.84,
+                1.0
+              ]
+            ],
+            "x": [
+              [
+                0.68,
+                350.0
+              ],
+              [
+                0.92,
+                253.0
+              ],
+              [
+                1.04,
+                260.0
+              ]
+            ],
+            "y": [
+              [
+                0.68,
+                634.0
+              ],
+              [
+                0.92,
+                587.0
+              ],
+              [
+                1.04,
+                590.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/field_loops.png",
+          "x": 260.0,
+          "y": 658.4,
+          "width": 560,
+          "height": 383.2,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.97,
+          "keyframes": {
+            "width": [
+              [
+                2.97,
+                430.0
+              ],
+              [
+                3.19,
+                612.0
+              ],
+              [
+                3.51,
+                560.0
+              ],
+              [
+                3.83,
+                612.0
+              ],
+              [
+                4.15,
+                560.0
+              ],
+              [
+                4.47,
+                612.0
+              ],
+              [
+                4.79,
+                560.0
+              ],
+              [
+                5.11,
+                612.0
+              ],
+              [
+                5.43,
+                560.0
+              ],
+              [
+                5.54,
+                586.0
+              ]
+            ],
+            "height": [
+              [
+                2.97,
+                294.2
+              ],
+              [
+                3.19,
+                418.7
+              ],
+              [
+                3.51,
+                383.2
+              ],
+              [
+                3.83,
+                418.7
+              ],
+              [
+                4.15,
+                383.2
+              ],
+              [
+                4.47,
+                418.7
+              ],
+              [
+                4.79,
+                383.2
+              ],
+              [
+                5.11,
+                418.7
+              ],
+              [
+                5.43,
+                383.2
+              ],
+              [
+                5.54,
+                400.9
+              ]
+            ],
+            "x": [
+              [
+                2.97,
+                325.0
+              ],
+              [
+                3.19,
+                234.0
+              ],
+              [
+                3.51,
+                260.0
+              ],
+              [
+                3.83,
+                234.0
+              ],
+              [
+                4.15,
+                260.0
+              ],
+              [
+                4.47,
+                234.0
+              ],
+              [
+                4.79,
+                260.0
+              ],
+              [
+                5.11,
+                234.0
+              ],
+              [
+                5.43,
+                260.0
+              ],
+              [
+                5.54,
+                247.0
+              ]
+            ],
+            "y": [
+              [
+                2.97,
+                702.9
+              ],
+              [
+                3.19,
+                640.6
+              ],
+              [
+                3.51,
+                658.4
+              ],
+              [
+                3.83,
+                640.6
+              ],
+              [
+                4.15,
+                658.4
+              ],
+              [
+                4.47,
+                640.6
+              ],
+              [
+                4.79,
+                658.4
+              ],
+              [
+                5.11,
+                640.6
+              ],
+              [
+                5.43,
+                658.4
+              ],
+              [
+                5.54,
+                649.5
+              ]
+            ],
+            "opacity": [
+              [
+                2.97,
+                0.0
+              ],
+              [
+                3.07,
+                0.92
+              ],
+              [
+                3.39,
+                0.62
+              ],
+              [
+                3.71,
+                0.92
+              ],
+              [
+                4.03,
+                0.62
+              ],
+              [
+                4.35,
+                0.92
+              ],
+              [
+                4.67,
+                0.62
+              ],
+              [
+                4.99,
+                0.92
+              ],
+              [
+                5.31,
+                0.62
+              ],
+              [
+                5.54,
+                0.92
+              ],
+              [
+                5.56,
+                0.9
+              ],
+              [
+                5.76,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pulse_ring.png",
+          "x": 350.0,
+          "y": 660.0,
+          "width": 380,
+          "height": 380.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 5.5,
+          "end": 5.98,
+          "keyframes": {
+            "width": [
+              [
+                5.5,
+                380.0
+              ],
+              [
+                5.92,
+                640.0
+              ]
+            ],
+            "height": [
+              [
+                5.5,
+                380.0
+              ],
+              [
+                5.92,
+                640.0
+              ]
+            ],
+            "x": [
+              [
+                5.5,
+                350.0
+              ],
+              [
+                5.92,
+                220.0
+              ]
+            ],
+            "y": [
+              [
+                5.5,
+                660.0
+              ],
+              [
+                5.92,
+                530.0
+              ]
+            ],
+            "opacity": [
+              [
+                5.5,
+                0.0
+              ],
+              [
+                5.58,
+                0.95
+              ],
+              [
+                5.72,
+                0.5
+              ],
+              [
+                5.96,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.49,
+          "end": 6.59,
+          "keyframes": {
+            "opacity": [
+              [
+                0.49,
+                0.0
+              ],
+              [
+                0.59,
+                1.0
+              ],
+              [
+                6.51,
+                1.0
+              ],
+              [
+                6.59,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s5_1.png",
+          "x": 167.5,
+          "y": 1506.0,
+          "width": 745.0,
+          "height": 78.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.52,
+          "end": 2.94,
+          "keyframes": {
+            "opacity": [
+              [
+                0.52,
+                0.0
+              ],
+              [
+                0.61,
+                1.0
+              ],
+              [
+                2.86,
+                1.0
+              ],
+              [
+                2.94,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.52,
+                1516.0
+              ],
+              [
+                0.61,
+                1506.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s5_2.png",
+          "x": 271.5,
+          "y": 1469.0,
+          "width": 537.0,
+          "height": 152.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.98,
+          "end": 5.4,
+          "keyframes": {
+            "opacity": [
+              [
+                2.98,
+                0.0
+              ],
+              [
+                3.07,
+                1.0
+              ],
+              [
+                5.32,
+                1.0
+              ],
+              [
+                5.4,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                2.98,
+                1479.0
+              ],
+              [
+                3.07,
+                1469.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s5_3.png",
+          "x": 345.0,
+          "y": 1508.5,
+          "width": 390.0,
+          "height": 73.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 5.44,
+          "end": 6.56,
+          "keyframes": {
+            "opacity": [
+              [
+                5.44,
+                0.0
+              ],
+              [
+                5.53,
+                1.0
+              ],
+              [
+                6.48,
+                1.0
+              ],
+              [
+                6.56,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                5.44,
+                1518.5
+              ],
+              [
+                5.53,
+                1508.5
+              ]
+            ]
+          }
+        }
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "wireless-myth",
+      "template": "ad_scene",
+      "duration": 7.0,
+      "background": "#EAF4F4",
+      "background_bottom": "#D9EAEA",
+      "seed": 1406,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_painted_wall.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                7.0,
+                1.1
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                7.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "MYTH vs FACT",
+          "x": 540,
+          "y": 256,
+          "size": 92,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.04,
+                0.0
+              ],
+              [
+                0.2,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.04,
+                272
+              ],
+              [
+                0.2,
+                256
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/card_wifi.png",
+          "x": 55.0,
+          "y": 531.1,
+          "width": 270,
+          "height": 217.7,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 1.945,
+          "keyframes": {
+            "width": [
+              [
+                1.945,
+                170.0
+              ],
+              [
+                2.105,
+                288.0
+              ],
+              [
+                2.225,
+                270.0
+              ]
+            ],
+            "height": [
+              [
+                1.945,
+                137.1
+              ],
+              [
+                2.105,
+                232.3
+              ],
+              [
+                2.225,
+                217.7
+              ]
+            ],
+            "x": [
+              [
+                1.945,
+                105.0
+              ],
+              [
+                2.105,
+                46.0
+              ],
+              [
+                2.225,
+                55.0
+              ]
+            ],
+            "y": [
+              [
+                1.945,
+                571.5
+              ],
+              [
+                2.105,
+                523.9
+              ],
+              [
+                2.225,
+                531.1
+              ]
+            ],
+            "opacity": [
+              [
+                1.945,
+                0.0
+              ],
+              [
+                2.045,
+                1.0
+              ],
+              [
+                5.075,
+                1.0
+              ],
+              [
+                5.275,
+                0.32
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/cross.png",
+          "x": 115.0,
+          "y": 565.0,
+          "width": 150,
+          "height": 150.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.145,
+          "keyframes": {
+            "width": [
+              [
+                2.145,
+                70.0
+              ],
+              [
+                2.265,
+                172.0
+              ],
+              [
+                2.385,
+                150.0
+              ]
+            ],
+            "height": [
+              [
+                2.145,
+                70.0
+              ],
+              [
+                2.265,
+                172.0
+              ],
+              [
+                2.385,
+                150.0
+              ]
+            ],
+            "x": [
+              [
+                2.145,
+                155.0
+              ],
+              [
+                2.265,
+                104.0
+              ],
+              [
+                2.385,
+                115.0
+              ]
+            ],
+            "y": [
+              [
+                2.145,
+                605.0
+              ],
+              [
+                2.265,
+                554.0
+              ],
+              [
+                2.385,
+                565.0
+              ]
+            ],
+            "opacity": [
+              [
+                2.145,
+                0.0
+              ],
+              [
+                2.225,
+                1.0
+              ],
+              [
+                5.075,
+                1.0
+              ],
+              [
+                5.275,
+                0.32
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/card_bluetooth.png",
+          "x": 405.0,
+          "y": 531.1,
+          "width": 270,
+          "height": 217.7,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.851,
+          "keyframes": {
+            "width": [
+              [
+                2.851,
+                170.0
+              ],
+              [
+                3.011,
+                288.0
+              ],
+              [
+                3.131,
+                270.0
+              ]
+            ],
+            "height": [
+              [
+                2.851,
+                137.1
+              ],
+              [
+                3.011,
+                232.3
+              ],
+              [
+                3.131,
+                217.7
+              ]
+            ],
+            "x": [
+              [
+                2.851,
+                455.0
+              ],
+              [
+                3.011,
+                396.0
+              ],
+              [
+                3.131,
+                405.0
+              ]
+            ],
+            "y": [
+              [
+                2.851,
+                571.5
+              ],
+              [
+                3.011,
+                523.9
+              ],
+              [
+                3.131,
+                531.1
+              ]
+            ],
+            "opacity": [
+              [
+                2.851,
+                0.0
+              ],
+              [
+                2.951,
+                1.0
+              ],
+              [
+                5.075,
+                1.0
+              ],
+              [
+                5.275,
+                0.32
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/cross.png",
+          "x": 465.0,
+          "y": 565.0,
+          "width": 150,
+          "height": 150.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.051,
+          "keyframes": {
+            "width": [
+              [
+                3.051,
+                70.0
+              ],
+              [
+                3.171,
+                172.0
+              ],
+              [
+                3.291,
+                150.0
+              ]
+            ],
+            "height": [
+              [
+                3.051,
+                70.0
+              ],
+              [
+                3.171,
+                172.0
+              ],
+              [
+                3.291,
+                150.0
+              ]
+            ],
+            "x": [
+              [
+                3.051,
+                505.0
+              ],
+              [
+                3.171,
+                454.0
+              ],
+              [
+                3.291,
+                465.0
+              ]
+            ],
+            "y": [
+              [
+                3.051,
+                605.0
+              ],
+              [
+                3.171,
+                554.0
+              ],
+              [
+                3.291,
+                565.0
+              ]
+            ],
+            "opacity": [
+              [
+                3.051,
+                0.0
+              ],
+              [
+                3.131,
+                1.0
+              ],
+              [
+                5.075,
+                1.0
+              ],
+              [
+                5.275,
+                0.32
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/card_air.png",
+          "x": 755.0,
+          "y": 531.1,
+          "width": 270,
+          "height": 217.7,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.697,
+          "keyframes": {
+            "width": [
+              [
+                3.697,
+                170.0
+              ],
+              [
+                3.857,
+                288.0
+              ],
+              [
+                3.977,
+                270.0
+              ]
+            ],
+            "height": [
+              [
+                3.697,
+                137.1
+              ],
+              [
+                3.857,
+                232.3
+              ],
+              [
+                3.977,
+                217.7
+              ]
+            ],
+            "x": [
+              [
+                3.697,
+                805.0
+              ],
+              [
+                3.857,
+                746.0
+              ],
+              [
+                3.977,
+                755.0
+              ]
+            ],
+            "y": [
+              [
+                3.697,
+                571.5
+              ],
+              [
+                3.857,
+                523.9
+              ],
+              [
+                3.977,
+                531.1
+              ]
+            ],
+            "opacity": [
+              [
+                3.697,
+                0.0
+              ],
+              [
+                3.797,
+                1.0
+              ],
+              [
+                5.075,
+                1.0
+              ],
+              [
+                5.275,
+                0.32
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/cross.png",
+          "x": 815.0,
+          "y": 565.0,
+          "width": 150,
+          "height": 150.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.897,
+          "keyframes": {
+            "width": [
+              [
+                3.897,
+                70.0
+              ],
+              [
+                4.017,
+                172.0
+              ],
+              [
+                4.137,
+                150.0
+              ]
+            ],
+            "height": [
+              [
+                3.897,
+                70.0
+              ],
+              [
+                4.017,
+                172.0
+              ],
+              [
+                4.137,
+                150.0
+              ]
+            ],
+            "x": [
+              [
+                3.897,
+                855.0
+              ],
+              [
+                4.017,
+                804.0
+              ],
+              [
+                4.137,
+                815.0
+              ]
+            ],
+            "y": [
+              [
+                3.897,
+                605.0
+              ],
+              [
+                4.017,
+                554.0
+              ],
+              [
+                4.137,
+                565.0
+              ]
+            ],
+            "opacity": [
+              [
+                3.897,
+                0.0
+              ],
+              [
+                3.977,
+                1.0
+              ],
+              [
+                5.075,
+                1.0
+              ],
+              [
+                5.275,
+                0.32
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/card_field.png",
+          "x": 140.0,
+          "y": 804.5,
+          "width": 800,
+          "height": 421.1,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 5.115,
+          "keyframes": {
+            "width": [
+              [
+                5.115,
+                600.0
+              ],
+              [
+                5.315,
+                852.0
+              ],
+              [
+                5.495,
+                800.0
+              ],
+              [
+                6.115,
+                808.0
+              ],
+              [
+                6.715,
+                800.0
+              ]
+            ],
+            "height": [
+              [
+                5.115,
+                315.8
+              ],
+              [
+                5.315,
+                448.4
+              ],
+              [
+                5.495,
+                421.1
+              ],
+              [
+                6.115,
+                425.3
+              ],
+              [
+                6.715,
+                421.1
+              ]
+            ],
+            "x": [
+              [
+                5.115,
+                240.0
+              ],
+              [
+                5.315,
+                114.0
+              ],
+              [
+                5.495,
+                140.0
+              ],
+              [
+                6.115,
+                136.0
+              ],
+              [
+                6.715,
+                140.0
+              ]
+            ],
+            "y": [
+              [
+                5.115,
+                857.1
+              ],
+              [
+                5.315,
+                790.8
+              ],
+              [
+                5.495,
+                804.5
+              ],
+              [
+                6.115,
+                802.4
+              ],
+              [
+                6.715,
+                804.5
+              ]
+            ],
+            "opacity": [
+              [
+                5.115,
+                0.0
+              ],
+              [
+                5.235,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.575,
+          "end": 6.505,
+          "keyframes": {
+            "opacity": [
+              [
+                0.575,
+                0.0
+              ],
+              [
+                0.675,
+                1.0
+              ],
+              [
+                6.425,
+                1.0
+              ],
+              [
+                6.505,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s6_1.png",
+          "x": 427.0,
+          "y": 1507.0,
+          "width": 226.0,
+          "height": 76.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.605,
+          "end": 1.725,
+          "keyframes": {
+            "opacity": [
+              [
+                0.605,
+                0.0
+              ],
+              [
+                0.695,
+                1.0
+              ],
+              [
+                1.645,
+                1.0
+              ],
+              [
+                1.725,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.605,
+                1517.0
+              ],
+              [
+                0.695,
+                1507.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s6_2.png",
+          "x": 150.0,
+          "y": 1469.5,
+          "width": 780.0,
+          "height": 151.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 1.825,
+          "end": 5.025,
+          "keyframes": {
+            "opacity": [
+              [
+                1.825,
+                0.0
+              ],
+              [
+                1.915,
+                1.0
+              ],
+              [
+                4.945,
+                1.0
+              ],
+              [
+                5.025,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                1.825,
+                1479.5
+              ],
+              [
+                1.915,
+                1469.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s6_3.png",
+          "x": 306.0,
+          "y": 1504.5,
+          "width": 468.0,
+          "height": 81.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 5.095,
+          "end": 6.475,
+          "keyframes": {
+            "opacity": [
+              [
+                5.095,
+                0.0
+              ],
+              [
+                5.185,
+                1.0
+              ],
+              [
+                6.395,
+                1.0
+              ],
+              [
+                6.475,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                5.095,
+                1514.5
+              ],
+              [
+                5.185,
+                1504.5
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wireless-convert",
+      "template": "ad_scene",
+      "duration": 7.0,
+      "background": "#FFF0D2",
+      "background_bottom": "#F6DDB4",
+      "seed": 1407,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_matka_shelf.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                7.0,
+                1.1
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                7.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "AC",
+          "x": 322,
+          "y": 262,
+          "size": 112,
+          "colour": "#23408E",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.5,
+          "keyframes": {
+            "opacity": [
+              [
+                0.04,
+                0.0
+              ],
+              [
+                0.2,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.04,
+                278
+              ],
+              [
+                0.2,
+                262
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "text",
+          "text": "DC",
+          "x": 758,
+          "y": 262,
+          "size": 112,
+          "colour": "#B4472A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.5,
+          "keyframes": {
+            "opacity": [
+              [
+                2.295,
+                0.0
+              ],
+              [
+                2.455,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                2.295,
+                278
+              ],
+              [
+                2.455,
+                262
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/arrow_right.png",
+          "x": 485.0,
+          "y": 239.0,
+          "width": 110,
+          "height": 66.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.215,
+          "keyframes": {
+            "width": [
+              [
+                2.215,
+                70.0
+              ],
+              [
+                2.415,
+                120.0
+              ],
+              [
+                2.575,
+                110.0
+              ]
+            ],
+            "height": [
+              [
+                2.215,
+                42.0
+              ],
+              [
+                2.415,
+                72.0
+              ],
+              [
+                2.575,
+                66.0
+              ]
+            ],
+            "x": [
+              [
+                2.215,
+                505.0
+              ],
+              [
+                2.415,
+                480.0
+              ],
+              [
+                2.575,
+                485.0
+              ]
+            ],
+            "y": [
+              [
+                2.215,
+                251.0
+              ],
+              [
+                2.415,
+                236.0
+              ],
+              [
+                2.575,
+                239.0
+              ]
+            ],
+            "opacity": [
+              [
+                2.215,
+                0.0
+              ],
+              [
+                2.335,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_battery_dc.png",
+          "x": 220.0,
+          "y": 343.9,
+          "width": 640,
+          "height": 80.2,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.715,
+          "keyframes": {
+            "opacity": [
+              [
+                0.715,
+                0.0
+              ],
+              [
+                0.915,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.715,
+                396
+              ],
+              [
+                0.915,
+                384
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/coil_copper.png",
+          "x": 32.0,
+          "y": 740.0,
+          "width": 280,
+          "height": 280.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.12,
+          "keyframes": {
+            "width": [
+              [
+                0.12,
+                190.0
+              ],
+              [
+                0.32,
+                292.0
+              ],
+              [
+                0.46,
+                280.0
+              ]
+            ],
+            "height": [
+              [
+                0.12,
+                190.0
+              ],
+              [
+                0.32,
+                292.0
+              ],
+              [
+                0.46,
+                280.0
+              ]
+            ],
+            "x": [
+              [
+                0.12,
+                77.0
+              ],
+              [
+                0.32,
+                26.0
+              ],
+              [
+                0.46,
+                32.0
+              ]
+            ],
+            "y": [
+              [
+                0.12,
+                785.0
+              ],
+              [
+                0.32,
+                734.0
+              ],
+              [
+                0.46,
+                740.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.22,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/ac_wave.png",
+          "x": 42.0,
+          "y": 1027.4,
+          "width": 260,
+          "height": 101.1,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.755,
+          "keyframes": {
+            "width": [
+              [
+                0.755,
+                220.0
+              ],
+              [
+                0.955,
+                264.0
+              ],
+              [
+                1.115,
+                260.0
+              ]
+            ],
+            "height": [
+              [
+                0.755,
+                85.6
+              ],
+              [
+                0.955,
+                102.7
+              ],
+              [
+                1.115,
+                101.1
+              ]
+            ],
+            "x": [
+              [
+                0.755,
+                62.0
+              ],
+              [
+                0.955,
+                40.0
+              ],
+              [
+                1.115,
+                42.0
+              ]
+            ],
+            "y": [
+              [
+                0.755,
+                1035.2
+              ],
+              [
+                0.955,
+                1026.7
+              ],
+              [
+                1.115,
+                1027.5
+              ]
+            ],
+            "opacity": [
+              [
+                0.755,
+                0.0
+              ],
+              [
+                0.855,
+                1.0
+              ],
+              [
+                1.145,
+                0.55
+              ],
+              [
+                1.435,
+                1.0
+              ],
+              [
+                1.725,
+                0.55
+              ],
+              [
+                2.015,
+                1.0
+              ],
+              [
+                2.305,
+                0.55
+              ],
+              [
+                2.595,
+                1.0
+              ],
+              [
+                2.885,
+                0.55
+              ],
+              [
+                3.175,
+                1.0
+              ],
+              [
+                3.465,
+                0.55
+              ],
+              [
+                3.755,
+                1.0
+              ],
+              [
+                4.045,
+                0.55
+              ],
+              [
+                4.335,
+                1.0
+              ],
+              [
+                4.625,
+                0.55
+              ],
+              [
+                4.915,
+                1.0
+              ],
+              [
+                5.205,
+                0.55
+              ],
+              [
+                5.495,
+                1.0
+              ],
+              [
+                5.785,
+                0.55
+              ],
+              [
+                6.075,
+                1.0
+              ],
+              [
+                6.365,
+                0.55
+              ],
+              [
+                6.655,
+                1.0
+              ],
+              [
+                6.8,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/arrow_right.png",
+          "x": 287.0,
+          "y": 845.2,
+          "width": 116,
+          "height": 69.6,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.4,
+          "keyframes": {
+            "width": [
+              [
+                0.4,
+                92.0
+              ],
+              [
+                0.6,
+                120.0
+              ],
+              [
+                0.74,
+                116.0
+              ],
+              [
+                2.435,
+                116.0
+              ],
+              [
+                2.595,
+                132.0
+              ],
+              [
+                2.815,
+                116.0
+              ]
+            ],
+            "height": [
+              [
+                0.4,
+                55.2
+              ],
+              [
+                0.6,
+                72.0
+              ],
+              [
+                0.74,
+                69.6
+              ],
+              [
+                2.435,
+                69.6
+              ],
+              [
+                2.595,
+                79.2
+              ],
+              [
+                2.815,
+                69.6
+              ]
+            ],
+            "x": [
+              [
+                0.4,
+                299.0
+              ],
+              [
+                0.6,
+                285.0
+              ],
+              [
+                0.74,
+                287.0
+              ],
+              [
+                2.435,
+                287.0
+              ],
+              [
+                2.595,
+                279.0
+              ],
+              [
+                2.815,
+                287.0
+              ]
+            ],
+            "y": [
+              [
+                0.4,
+                852.4
+              ],
+              [
+                0.6,
+                844.0
+              ],
+              [
+                0.74,
+                845.2
+              ],
+              [
+                2.435,
+                845.2
+              ],
+              [
+                2.595,
+                840.4
+              ],
+              [
+                2.815,
+                845.2
+              ]
+            ],
+            "opacity": [
+              [
+                0.4,
+                0.0
+              ],
+              [
+                0.52,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/arrow_right.png",
+          "x": 630.0,
+          "y": 845.2,
+          "width": 116,
+          "height": 69.6,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.48,
+          "keyframes": {
+            "width": [
+              [
+                0.48,
+                92.0
+              ],
+              [
+                0.68,
+                120.0
+              ],
+              [
+                0.82,
+                116.0
+              ],
+              [
+                2.435,
+                116.0
+              ],
+              [
+                2.595,
+                132.0
+              ],
+              [
+                2.815,
+                116.0
+              ]
+            ],
+            "height": [
+              [
+                0.48,
+                55.2
+              ],
+              [
+                0.68,
+                72.0
+              ],
+              [
+                0.82,
+                69.6
+              ],
+              [
+                2.435,
+                69.6
+              ],
+              [
+                2.595,
+                79.2
+              ],
+              [
+                2.815,
+                69.6
+              ]
+            ],
+            "x": [
+              [
+                0.48,
+                642.0
+              ],
+              [
+                0.68,
+                628.0
+              ],
+              [
+                0.82,
+                630.0
+              ],
+              [
+                2.435,
+                630.0
+              ],
+              [
+                2.595,
+                622.0
+              ],
+              [
+                2.815,
+                630.0
+              ]
+            ],
+            "y": [
+              [
+                0.48,
+                852.4
+              ],
+              [
+                0.68,
+                844.0
+              ],
+              [
+                0.82,
+                845.2
+              ],
+              [
+                2.435,
+                845.2
+              ],
+              [
+                2.595,
+                840.4
+              ],
+              [
+                2.815,
+                845.2
+              ]
+            ],
+            "opacity": [
+              [
+                0.48,
+                0.0
+              ],
+              [
+                0.6,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/circuit_dabba.png",
+          "x": 360.0,
+          "y": 736.0,
+          "width": 320,
+          "height": 288.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.42,
+          "keyframes": {
+            "width": [
+              [
+                0.42,
+                230.0
+              ],
+              [
+                0.62,
+                338.0
+              ],
+              [
+                0.8,
+                320.0
+              ]
+            ],
+            "height": [
+              [
+                0.42,
+                207.0
+              ],
+              [
+                0.62,
+                304.2
+              ],
+              [
+                0.8,
+                288.0
+              ]
+            ],
+            "x": [
+              [
+                0.42,
+                405.0
+              ],
+              [
+                0.62,
+                351.0
+              ],
+              [
+                0.8,
+                360.0
+              ]
+            ],
+            "y": [
+              [
+                0.42,
+                776.5
+              ],
+              [
+                0.62,
+                727.9
+              ],
+              [
+                0.8,
+                736.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.42,
+                0.0
+              ],
+              [
+                0.52,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/battery_matka.png",
+          "x": 760.0,
+          "y": 704.0,
+          "width": 240,
+          "height": 336.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.56,
+          "keyframes": {
+            "width": [
+              [
+                0.56,
+                170.0
+              ],
+              [
+                0.76,
+                252.0
+              ],
+              [
+                0.94,
+                240.0
+              ]
+            ],
+            "height": [
+              [
+                0.56,
+                238.0
+              ],
+              [
+                0.76,
+                352.8
+              ],
+              [
+                0.94,
+                336.0
+              ]
+            ],
+            "x": [
+              [
+                0.56,
+                795.0
+              ],
+              [
+                0.76,
+                754.0
+              ],
+              [
+                0.94,
+                760.0
+              ]
+            ],
+            "y": [
+              [
+                0.56,
+                753.0
+              ],
+              [
+                0.76,
+                695.6
+              ],
+              [
+                0.94,
+                704.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.56,
+                0.0
+              ],
+              [
+                0.66,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/battery_full.png",
+          "x": 760,
+          "y": 704,
+          "width": 240,
+          "height": 336,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.395,
+          "keyframes": {
+            "opacity": [
+              [
+                2.395,
+                0.0
+              ],
+              [
+                2.695,
+                1.0
+              ],
+              [
+                4.445,
+                1.0
+              ],
+              [
+                4.895,
+                0.55
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/wave_dc.png",
+          "x": 755.0,
+          "y": 1051.4,
+          "width": 250,
+          "height": 97.2,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.455,
+          "keyframes": {
+            "opacity": [
+              [
+                2.455,
+                0.0
+              ],
+              [
+                2.655,
+                0.95
+              ],
+              [
+                4.445,
+                0.95
+              ],
+              [
+                4.895,
+                0.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.745,
+          "end": 6.335,
+          "keyframes": {
+            "opacity": [
+              [
+                0.745,
+                0.0
+              ],
+              [
+                0.845,
+                1.0
+              ],
+              [
+                6.255,
+                1.0
+              ],
+              [
+                6.335,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s7_1.png",
+          "x": 159.0,
+          "y": 1466.5,
+          "width": 762.0,
+          "height": 157.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.775,
+          "end": 4.235,
+          "keyframes": {
+            "opacity": [
+              [
+                0.775,
+                0.0
+              ],
+              [
+                0.865,
+                1.0
+              ],
+              [
+                4.155,
+                1.0
+              ],
+              [
+                4.235,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.775,
+                1476.5
+              ],
+              [
+                0.865,
+                1466.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s7_2.png",
+          "x": 261.5,
+          "y": 1511.5,
+          "width": 557.0,
+          "height": 67.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.405,
+          "end": 6.305,
+          "keyframes": {
+            "opacity": [
+              [
+                4.405,
+                0.0
+              ],
+              [
+                4.495,
+                1.0
+              ],
+              [
+                6.225,
+                1.0
+              ],
+              [
+                6.305,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                4.405,
+                1521.5
+              ],
+              [
+                4.495,
+                1511.5
+              ]
+            ]
+          }
+        }
+      ],
+      "transition": {
+        "type": "slide_left",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "wireless-align",
+      "template": "ad_scene",
+      "duration": 7.0,
+      "background": "#FFF3DC",
+      "background_bottom": "#F8E2C2",
+      "seed": 1408,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_carrom.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                7.0,
+                1.08
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                7.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "ALIGNMENT",
+          "x": 540,
+          "y": 256,
+          "size": 104,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.03,
+                0.0
+              ],
+              [
+                0.21,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                0.03,
+                272
+              ],
+              [
+                0.21,
+                256
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_tedha_dheema.png",
+          "x": 240.0,
+          "y": 321.6,
+          "width": 600,
+          "height": 108.8,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.37,
+          "keyframes": {
+            "opacity": [
+              [
+                2.37,
+                0.0
+              ],
+              [
+                2.57,
+                1.0
+              ]
+            ],
+            "y": [
+              [
+                2.37,
+                388
+              ],
+              [
+                2.57,
+                376
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/field_loops.png",
+          "x": 230.0,
+          "y": 737.9,
+          "width": 620,
+          "height": 424.2,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.28,
+          "keyframes": {
+            "width": [
+              [
+                0.28,
+                450.0
+              ],
+              [
+                0.54,
+                650.0
+              ],
+              [
+                0.96,
+                612.0
+              ],
+              [
+                1.38,
+                650.0
+              ],
+              [
+                1.8,
+                612.0
+              ],
+              [
+                2.22,
+                650.0
+              ],
+              [
+                2.45,
+                631.0
+              ],
+              [
+                2.77,
+                560.0
+              ],
+              [
+                3.33,
+                590.0
+              ],
+              [
+                3.93,
+                555.0
+              ],
+              [
+                4.53,
+                590.0
+              ],
+              [
+                5.13,
+                555.0
+              ],
+              [
+                5.73,
+                590.0
+              ],
+              [
+                6.33,
+                560.0
+              ]
+            ],
+            "height": [
+              [
+                0.28,
+                307.9
+              ],
+              [
+                0.54,
+                444.7
+              ],
+              [
+                0.96,
+                418.7
+              ],
+              [
+                1.38,
+                444.7
+              ],
+              [
+                1.8,
+                418.7
+              ],
+              [
+                2.22,
+                444.7
+              ],
+              [
+                2.45,
+                431.7
+              ],
+              [
+                2.77,
+                383.2
+              ],
+              [
+                3.33,
+                403.7
+              ],
+              [
+                3.93,
+                379.7
+              ],
+              [
+                4.53,
+                403.7
+              ],
+              [
+                5.13,
+                379.7
+              ],
+              [
+                5.73,
+                403.7
+              ],
+              [
+                6.33,
+                383.2
+              ]
+            ],
+            "x": [
+              [
+                0.28,
+                315.0
+              ],
+              [
+                0.54,
+                215.0
+              ],
+              [
+                0.96,
+                234.0
+              ],
+              [
+                1.38,
+                215.0
+              ],
+              [
+                1.8,
+                234.0
+              ],
+              [
+                2.22,
+                215.0
+              ],
+              [
+                2.45,
+                224.5
+              ],
+              [
+                2.77,
+                260.0
+              ],
+              [
+                3.33,
+                245.0
+              ],
+              [
+                3.93,
+                262.5
+              ],
+              [
+                4.53,
+                245.0
+              ],
+              [
+                5.13,
+                262.5
+              ],
+              [
+                5.73,
+                245.0
+              ],
+              [
+                6.33,
+                260.0
+              ]
+            ],
+            "y": [
+              [
+                0.28,
+                796.0
+              ],
+              [
+                0.54,
+                727.6
+              ],
+              [
+                0.96,
+                740.6
+              ],
+              [
+                1.38,
+                727.6
+              ],
+              [
+                1.8,
+                740.6
+              ],
+              [
+                2.22,
+                727.6
+              ],
+              [
+                2.45,
+                734.1
+              ],
+              [
+                2.77,
+                758.4
+              ],
+              [
+                3.33,
+                748.1
+              ],
+              [
+                3.93,
+                760.1
+              ],
+              [
+                4.53,
+                748.1
+              ],
+              [
+                5.13,
+                760.1
+              ],
+              [
+                5.73,
+                748.1
+              ],
+              [
+                6.33,
+                758.4
+              ]
+            ],
+            "opacity": [
+              [
+                0.28,
+                0.0
+              ],
+              [
+                0.38,
+                0.95
+              ],
+              [
+                0.8,
+                0.66
+              ],
+              [
+                1.22,
+                0.95
+              ],
+              [
+                1.64,
+                0.66
+              ],
+              [
+                2.06,
+                0.95
+              ],
+              [
+                2.41,
+                0.95
+              ],
+              [
+                2.43,
+                0.95
+              ],
+              [
+                2.77,
+                0.24
+              ],
+              [
+                3.17,
+                0.42
+              ],
+              [
+                3.67,
+                0.24
+              ],
+              [
+                4.17,
+                0.42
+              ],
+              [
+                4.67,
+                0.24
+              ],
+              [
+                5.17,
+                0.42
+              ],
+              [
+                5.67,
+                0.24
+              ],
+              [
+                6.17,
+                0.42
+              ],
+              [
+                6.67,
+                0.24
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pad_top.png",
+          "x": 370.0,
+          "y": 882.0,
+          "width": 340,
+          "height": 340.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.1,
+          "keyframes": {
+            "width": [
+              [
+                0.1,
+                240.0
+              ],
+              [
+                0.3,
+                358.0
+              ],
+              [
+                0.44,
+                340.0
+              ]
+            ],
+            "height": [
+              [
+                0.1,
+                240.0
+              ],
+              [
+                0.3,
+                358.0
+              ],
+              [
+                0.44,
+                340.0
+              ]
+            ],
+            "x": [
+              [
+                0.1,
+                420.0
+              ],
+              [
+                0.3,
+                361.0
+              ],
+              [
+                0.44,
+                370.0
+              ]
+            ],
+            "y": [
+              [
+                0.1,
+                932.0
+              ],
+              [
+                0.3,
+                873.0
+              ],
+              [
+                0.44,
+                882.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.1,
+                0.0
+              ],
+              [
+                0.2,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/phone_coil_top.png",
+          "x": 350.0,
+          "y": 640.0,
+          "width": 380,
+          "height": 380.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.2,
+          "keyframes": {
+            "width": [
+              [
+                0.2,
+                270.0
+              ],
+              [
+                0.4,
+                400.0
+              ],
+              [
+                0.55,
+                380.0
+              ],
+              [
+                2.41,
+                380.0
+              ],
+              [
+                2.63,
+                410.0
+              ]
+            ],
+            "height": [
+              [
+                0.2,
+                270.0
+              ],
+              [
+                0.4,
+                400.0
+              ],
+              [
+                0.55,
+                380.0
+              ],
+              [
+                2.41,
+                380.0
+              ],
+              [
+                2.63,
+                410.0
+              ]
+            ],
+            "x": [
+              [
+                0.2,
+                405.0
+              ],
+              [
+                0.4,
+                340.0
+              ],
+              [
+                0.55,
+                350.0
+              ],
+              [
+                2.41,
+                350.0
+              ],
+              [
+                2.63,
+                335.0
+              ]
+            ],
+            "y": [
+              [
+                0.2,
+                695.0
+              ],
+              [
+                0.4,
+                630.0
+              ],
+              [
+                0.55,
+                640.0
+              ],
+              [
+                2.41,
+                640.0
+              ],
+              [
+                2.63,
+                625.0
+              ]
+            ],
+            "opacity": [
+              [
+                0.2,
+                0.0
+              ],
+              [
+                0.3,
+                1.0
+              ],
+              [
+                2.45,
+                1.0
+              ],
+              [
+                2.63,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/phone_coil_tilt.png",
+          "x": 466.0,
+          "y": 590.0,
+          "width": 420,
+          "height": 420.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.47,
+          "keyframes": {
+            "width": [
+              [
+                2.47,
+                370.0
+              ],
+              [
+                2.67,
+                440.0
+              ],
+              [
+                2.85,
+                420.0
+              ],
+              [
+                3.28,
+                432.0
+              ],
+              [
+                3.73,
+                420.0
+              ]
+            ],
+            "height": [
+              [
+                2.47,
+                370.0
+              ],
+              [
+                2.67,
+                440.0
+              ],
+              [
+                2.85,
+                420.0
+              ],
+              [
+                3.28,
+                432.0
+              ],
+              [
+                3.73,
+                420.0
+              ]
+            ],
+            "x": [
+              [
+                2.47,
+                491.0
+              ],
+              [
+                2.67,
+                456.0
+              ],
+              [
+                2.85,
+                466.0
+              ],
+              [
+                3.28,
+                460.0
+              ],
+              [
+                3.73,
+                466.0
+              ]
+            ],
+            "y": [
+              [
+                2.47,
+                615.0
+              ],
+              [
+                2.67,
+                580.0
+              ],
+              [
+                2.85,
+                590.0
+              ],
+              [
+                3.28,
+                584.0
+              ],
+              [
+                3.73,
+                590.0
+              ]
+            ],
+            "opacity": [
+              [
+                2.47,
+                0.0
+              ],
+              [
+                2.65,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/heat_waves.png",
+          "x": 717.0,
+          "y": 924.8,
+          "width": 190,
+          "height": 142.5,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.59,
+          "keyframes": {
+            "width": [
+              [
+                4.59,
+                150.0
+              ],
+              [
+                4.75,
+                204.0
+              ],
+              [
+                5.09,
+                190.0
+              ],
+              [
+                5.43,
+                204.0
+              ],
+              [
+                5.77,
+                190.0
+              ],
+              [
+                6.11,
+                204.0
+              ],
+              [
+                6.45,
+                190.0
+              ],
+              [
+                6.79,
+                204.0
+              ]
+            ],
+            "height": [
+              [
+                4.59,
+                112.5
+              ],
+              [
+                4.75,
+                153.0
+              ],
+              [
+                5.09,
+                142.5
+              ],
+              [
+                5.43,
+                153.0
+              ],
+              [
+                5.77,
+                142.5
+              ],
+              [
+                6.11,
+                153.0
+              ],
+              [
+                6.45,
+                142.5
+              ],
+              [
+                6.79,
+                153.0
+              ]
+            ],
+            "x": [
+              [
+                4.59,
+                737.0
+              ],
+              [
+                4.75,
+                710.0
+              ],
+              [
+                5.09,
+                717.0
+              ],
+              [
+                5.43,
+                710.0
+              ],
+              [
+                5.77,
+                717.0
+              ],
+              [
+                6.11,
+                710.0
+              ],
+              [
+                6.45,
+                717.0
+              ],
+              [
+                6.79,
+                710.0
+              ]
+            ],
+            "y": [
+              [
+                4.59,
+                939.8
+              ],
+              [
+                4.75,
+                919.5
+              ],
+              [
+                5.09,
+                924.8
+              ],
+              [
+                5.43,
+                919.5
+              ],
+              [
+                5.77,
+                924.8
+              ],
+              [
+                6.11,
+                919.5
+              ],
+              [
+                6.45,
+                924.8
+              ],
+              [
+                6.79,
+                919.5
+              ]
+            ],
+            "opacity": [
+              [
+                4.59,
+                0.0
+              ],
+              [
+                4.69,
+                1.0
+              ],
+              [
+                5.03,
+                0.72
+              ],
+              [
+                5.37,
+                1.0
+              ],
+              [
+                5.71,
+                0.72
+              ],
+              [
+                6.05,
+                1.0
+              ],
+              [
+                6.39,
+                0.72
+              ],
+              [
+                6.73,
+                1.0
+              ],
+              [
+                6.85,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/chip_heat.png",
+          "x": 390.0,
+          "y": 1238.4,
+          "width": 300,
+          "height": 107.1,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.66,
+          "keyframes": {
+            "width": [
+              [
+                4.66,
+                200.0
+              ],
+              [
+                4.84,
+                320.0
+              ],
+              [
+                5.0,
+                300.0
+              ]
+            ],
+            "height": [
+              [
+                4.66,
+                71.4
+              ],
+              [
+                4.84,
+                114.3
+              ],
+              [
+                5.0,
+                107.1
+              ]
+            ],
+            "x": [
+              [
+                4.66,
+                440.0
+              ],
+              [
+                4.84,
+                380.0
+              ],
+              [
+                5.0,
+                390.0
+              ]
+            ],
+            "y": [
+              [
+                4.66,
+                1256.3
+              ],
+              [
+                4.84,
+                1234.8
+              ],
+              [
+                5.0,
+                1238.5
+              ]
+            ],
+            "opacity": [
+              [
+                4.66,
+                0.0
+              ],
+              [
+                4.76,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_pill.png",
+          "x": 40,
+          "y": 1442,
+          "width": 1000,
+          "height": 206,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.58,
+          "end": 6.5,
+          "keyframes": {
+            "opacity": [
+              [
+                0.58,
+                0.0
+              ],
+              [
+                0.68,
+                1.0
+              ],
+              [
+                6.42,
+                1.0
+              ],
+              [
+                6.5,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s8_1.png",
+          "x": 186.5,
+          "y": 1508.5,
+          "width": 707.0,
+          "height": 73.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.61,
+          "end": 2.25,
+          "keyframes": {
+            "opacity": [
+              [
+                0.61,
+                0.0
+              ],
+              [
+                0.7,
+                1.0
+              ],
+              [
+                2.17,
+                1.0
+              ],
+              [
+                2.25,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.61,
+                1518.5
+              ],
+              [
+                0.7,
+                1508.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s8_2.png",
+          "x": 269.5,
+          "y": 1469.5,
+          "width": 541.0,
+          "height": 151.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 2.21,
+          "end": 4.63,
+          "keyframes": {
+            "opacity": [
+              [
+                2.21,
+                0.0
+              ],
+              [
+                2.3,
+                1.0
+              ],
+              [
+                4.55,
+                1.0
+              ],
+              [
+                4.63,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                2.21,
+                1479.5
+              ],
+              [
+                2.3,
+                1469.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s8_3.png",
+          "x": 232.0,
+          "y": 1505.5,
+          "width": 616.0,
+          "height": 79.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.57,
+          "end": 6.47,
+          "keyframes": {
+            "opacity": [
+              [
+                4.57,
+                0.0
+              ],
+              [
+                4.66,
+                1.0
+              ],
+              [
+                6.39,
+                1.0
+              ],
+              [
+                6.47,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                4.57,
+                1515.5
+              ],
+              [
+                4.66,
+                1505.5
+              ]
+            ]
+          }
+        }
+      ],
+      "transition": {
+        "type": "dissolve",
+        "duration": 0.25
+      }
+    },
+    {
+      "id": "wireless-vote",
+      "template": "ad_scene",
+      "duration": 9.0,
+      "background": "#FFF3D6",
+      "background_bottom": "#F7E0BA",
+      "seed": 1409,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/bg_takht.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "zoom": 1.04,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.02,
+            "saturation": 1.02,
+            "temperature": 0.0
+          },
+          "grain": 0.025,
+          "vignette": 0.06,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.04
+              ],
+              [
+                9.0,
+                1.14
+              ]
+            ],
+            "focal_x": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                9.0,
+                0.52
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pulse_ring.png",
+          "x": 260,
+          "y": 547.5,
+          "width": 560,
+          "height": 560,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "width": [
+              [
+                0.95,
+                560
+              ],
+              [
+                1.65,
+                980
+              ]
+            ],
+            "height": [
+              [
+                0.95,
+                560
+              ],
+              [
+                1.65,
+                980
+              ]
+            ],
+            "x": [
+              [
+                0.95,
+                260
+              ],
+              [
+                1.65,
+                50
+              ]
+            ],
+            "y": [
+              [
+                0.95,
+                537.5
+              ],
+              [
+                1.65,
+                327.5
+              ]
+            ],
+            "opacity": [
+              [
+                0.95,
+                0.0
+              ],
+              [
+                1.03,
+                0.9
+              ],
+              [
+                1.35,
+                0.5
+              ],
+              [
+                1.7,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/pad.png",
+          "x": 230,
+          "y": 1146,
+          "width": 620,
+          "height": 360,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/phone.png",
+          "x": 375,
+          "y": 500,
+          "width": 330,
+          "height": 635,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/phone_charge.png",
+          "x": 375,
+          "y": 500,
+          "width": 330,
+          "height": 635,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "opacity": [
+              [
+                0.5,
+                0.0
+              ],
+              [
+                0.66,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/postcard.png",
+          "x": -520,
+          "y": 966.9,
+          "width": 500,
+          "height": 314.3,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.0,
+          "keyframes": {
+            "x": [
+              [
+                0.26,
+                -520
+              ],
+              [
+                0.72,
+                300
+              ],
+              [
+                0.86,
+                281
+              ],
+              [
+                0.98,
+                290
+              ]
+            ],
+            "y": [
+              [
+                0.26,
+                974
+              ],
+              [
+                0.72,
+                966.9
+              ]
+            ],
+            "opacity": [
+              [
+                0.26,
+                0.0
+              ],
+              [
+                0.34,
+                1.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "2 COILS.",
+          "x": 540,
+          "y": 270,
+          "size": 108,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.12,
+                1.0
+              ],
+              [
+                3.055,
+                1.0
+              ],
+              [
+                3.255,
+                0.0
+              ]
+            ],
+            "size": [
+              [
+                0.02,
+                108
+              ],
+              [
+                0.14,
+                116
+              ],
+              [
+                0.3,
+                108
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf",
+          "end": 3.275
+        },
+        {
+          "kind": "text",
+          "text": "1 FIELD.",
+          "x": 540,
+          "y": 384,
+          "size": 108,
+          "colour": "#B4472A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                0.14,
+                0.0
+              ],
+              [
+                0.26,
+                1.0
+              ],
+              [
+                3.055,
+                1.0
+              ],
+              [
+                3.255,
+                0.0
+              ]
+            ],
+            "size": [
+              [
+                0.14,
+                108
+              ],
+              [
+                0.26,
+                116
+              ],
+              [
+                0.42,
+                108
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf",
+          "end": 3.275
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/chip_vote1.png",
+          "x": 97.0,
+          "y": 269.4,
+          "width": 390,
+          "height": 105.1,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.195,
+          "end": 6.93,
+          "keyframes": {
+            "width": [
+              [
+                3.195,
+                300.0
+              ],
+              [
+                3.375,
+                406.0
+              ],
+              [
+                3.515,
+                390.0
+              ]
+            ],
+            "height": [
+              [
+                3.195,
+                80.9
+              ],
+              [
+                3.375,
+                109.4
+              ],
+              [
+                3.515,
+                105.1
+              ]
+            ],
+            "x": [
+              [
+                3.195,
+                142.0
+              ],
+              [
+                3.375,
+                89.0
+              ],
+              [
+                3.515,
+                97.0
+              ]
+            ],
+            "y": [
+              [
+                3.195,
+                281.6
+              ],
+              [
+                3.375,
+                267.3
+              ],
+              [
+                3.515,
+                269.4
+              ]
+            ],
+            "opacity": [
+              [
+                3.195,
+                0.0
+              ],
+              [
+                3.295,
+                1.0
+              ],
+              [
+                6.75,
+                1.0
+              ],
+              [
+                6.93,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/chip_vote2.png",
+          "x": 593.0,
+          "y": 269.4,
+          "width": 390,
+          "height": 105.1,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 4.564,
+          "end": 6.93,
+          "keyframes": {
+            "width": [
+              [
+                4.564,
+                300.0
+              ],
+              [
+                4.744,
+                420.0
+              ],
+              [
+                4.884,
+                390.0
+              ],
+              [
+                5.184,
+                404.0
+              ],
+              [
+                5.444,
+                390.0
+              ]
+            ],
+            "height": [
+              [
+                4.564,
+                80.9
+              ],
+              [
+                4.744,
+                113.2
+              ],
+              [
+                4.884,
+                105.1
+              ],
+              [
+                5.184,
+                108.9
+              ],
+              [
+                5.444,
+                105.1
+              ]
+            ],
+            "x": [
+              [
+                4.564,
+                638.0
+              ],
+              [
+                4.744,
+                578.0
+              ],
+              [
+                4.884,
+                593.0
+              ],
+              [
+                5.184,
+                586.0
+              ],
+              [
+                5.444,
+                593.0
+              ]
+            ],
+            "y": [
+              [
+                4.564,
+                281.6
+              ],
+              [
+                4.744,
+                265.4
+              ],
+              [
+                4.884,
+                269.4
+              ],
+              [
+                5.184,
+                267.6
+              ],
+              [
+                5.444,
+                269.4
+              ]
+            ],
+            "opacity": [
+              [
+                4.564,
+                0.0
+              ],
+              [
+                4.664,
+                1.0
+              ],
+              [
+                6.75,
+                1.0
+              ],
+              [
+                6.93,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/kicker_next_chulha.png",
+          "x": 220.0,
+          "y": 770.2,
+          "width": 640,
+          "height": 59.5,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 6.91,
+          "end": 8.38,
+          "keyframes": {
+            "opacity": [
+              [
+                6.91,
+                0.0
+              ],
+              [
+                7.07,
+                1.0
+              ],
+              [
+                8.14,
+                1.0
+              ],
+              [
+                8.38,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                6.91,
+                812
+              ],
+              [
+                7.07,
+                800
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/chulha_card.png",
+          "x": 230.0,
+          "y": 917.6,
+          "width": 620,
+          "height": 348.8,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 6.93,
+          "end": 8.38,
+          "keyframes": {
+            "width": [
+              [
+                6.93,
+                460.0
+              ],
+              [
+                7.13,
+                652.0
+              ],
+              [
+                7.31,
+                620.0
+              ]
+            ],
+            "height": [
+              [
+                6.93,
+                258.8
+              ],
+              [
+                7.13,
+                366.8
+              ],
+              [
+                7.31,
+                348.8
+              ]
+            ],
+            "x": [
+              [
+                6.93,
+                310.0
+              ],
+              [
+                7.13,
+                214.0
+              ],
+              [
+                7.31,
+                230.0
+              ]
+            ],
+            "y": [
+              [
+                6.93,
+                962.6
+              ],
+              [
+                7.13,
+                908.6
+              ],
+              [
+                7.31,
+                917.6
+              ]
+            ],
+            "opacity": [
+              [
+                6.93,
+                0.0
+              ],
+              [
+                7.07,
+                1.0
+              ],
+              [
+                8.14,
+                1.0
+              ],
+              [
+                8.38,
+                0.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "NO WIRE.",
+          "x": 540,
+          "y": 270,
+          "size": 108,
+          "colour": "#1F2A44",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                8.4,
+                0.0
+              ],
+              [
+                8.58,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                8.4,
+                108
+              ],
+              [
+                8.54,
+                115
+              ],
+              [
+                8.7,
+                108
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "text",
+          "text": "CHARGING?",
+          "x": 540,
+          "y": 384,
+          "size": 108,
+          "colour": "#B4472A",
+          "weight": "bold",
+          "align": "center",
+          "valign": "middle",
+          "leading": 1.06,
+          "tracking": 1.2,
+          "keyframes": {
+            "opacity": [
+              [
+                8.45,
+                0.0
+              ],
+              [
+                8.63,
+                1.0
+              ]
+            ],
+            "size": [
+              [
+                8.45,
+                108
+              ],
+              [
+                8.59,
+                115
+              ],
+              [
+                8.75,
+                108
+              ]
+            ]
+          },
+          "font": "assets/fonts/Poppins-ExtraBold.ttf"
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s9_1.png",
+          "x": 124.0,
+          "y": 1562.5,
+          "width": 832.0,
+          "height": 79.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 0.4,
+          "end": 2.56,
+          "keyframes": {
+            "opacity": [
+              [
+                0.4,
+                0.0
+              ],
+              [
+                0.49,
+                1.0
+              ],
+              [
+                2.48,
+                1.0
+              ],
+              [
+                2.56,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                0.4,
+                1572.5
+              ],
+              [
+                0.49,
+                1562.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s9_2.png",
+          "x": 82.5,
+          "y": 1525.5,
+          "width": 915.0,
+          "height": 153.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 3.135,
+          "end": 6.335,
+          "keyframes": {
+            "opacity": [
+              [
+                3.135,
+                0.0
+              ],
+              [
+                3.225,
+                1.0
+              ],
+              [
+                6.255,
+                1.0
+              ],
+              [
+                6.335,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                3.135,
+                1535.5
+              ],
+              [
+                3.225,
+                1525.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/images/wireless/sub_s9_3.png",
+          "x": 240.0,
+          "y": 1570.5,
+          "width": 600.0,
+          "height": 63.0,
+          "zoom": 1.0,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.0,
+            "saturation": 1.0,
+            "temperature": 0.0
+          },
+          "grain": 0.0,
+          "vignette": 0.0,
+          "radius": 0.0,
+          "start": 6.91,
+          "end": 8.29,
+          "keyframes": {
+            "opacity": [
+              [
+                6.91,
+                0.0
+              ],
+              [
+                7.0,
+                1.0
+              ],
+              [
+                8.21,
+                1.0
+              ],
+              [
+                8.29,
+                0.0
+              ]
+            ],
+            "y": [
+              [
+                6.91,
+                1580.5
+              ],
+              [
+                7.0,
+                1570.5
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "ducking": {
+      "duck_gain": 0.5,
+      "attack": 0.05,
+      "release": 0.3,
+      "threshold": 0.02
+    },
+    "tracks": [
+      {
+        "role": "narration",
+        "wav": "wireless_hi_narration.wav"
+      },
+      {
+        "role": "music",
+        "wav": "audio/wireless_music_60.wav",
+        "gain": 0.8
+      },
+      {
+        "role": "sfx",
+        "wav": "audio/wireless_sfx_60.wav",
+        "gain": 0.72
+      }
+    ]
+  }
+}
