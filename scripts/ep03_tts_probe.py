@@ -118,7 +118,8 @@ def synth_hi(say: str, voice: str, tts_holder: dict, speed: float = 1.05) -> np.
     if not raw.is_file():
         if tts_holder.get("tts") is None:
             from supertonic import TTS
-            tts_holder["tts"] = TTS(auto_download=False)
+            # Colab / fresh machines: download ONNX model into the cache on first run
+            tts_holder["tts"] = TTS(auto_download=True)
         tts = tts_holder["tts"]
         style = tts.get_voice_style(voice)
         wav, _dur = tts.synthesize(say, voice_style=style, lang="hi",
