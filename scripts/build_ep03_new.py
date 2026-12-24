@@ -225,12 +225,12 @@ def scene_hook(t):
                      [5.55, 1.30], [dur, 1.00]]}))
 
     # Headline (brown -> ink), placed inside top/right safe zones
-    els.append(ad_text("EP03 · ELECTRONICS + AI", x=470, y=285, size=26,
+    els.append(ad_text("EP03 | ELECTRONICS + AI", x=470, y=285, size=26,
                        colour=BLUE, start=0.0, fade=0.22, slide_y=8,
                        tracking=5))
     els.append(ad_text("SAND", x=470, y=380, size=168, colour=BROWN,
                        start=0.04, kf=pop_kf(0.04, 168, 188, 168)))
-    els.append(ad_text("→ CHIP → AI?", x=470, y=520, size=104, colour=INK,
+    els.append(ad_text("> CHIP > AI?", x=470, y=520, size=104, colour=INK,
                        start=0.18, kf=pop_kf(0.18, 104, 122, 104)))
     els.append(ad_text("ONE TINY SWITCH", x=470, y=1300, size=44,
                        colour=GOLD_DEEP, start=4.20,
@@ -276,7 +276,7 @@ def scene_lanes(t):
     els += [
         ad_text("THREE LANES", y=172, size=32, colour=BLUE, start=0.04,
                 fade=0.22, slide_y=10, tracking=6),
-        ad_text("CONDUCTOR · INSULATOR", y=288, size=74, colour=INK,
+        ad_text("CONDUCTOR | INSULATOR", y=288, size=74, colour=INK,
                 start=0.10, fade=0.26, slide_y=22),
         ad_text("SEMICONDUCTOR", y=398, size=100, colour=TEAL, start=0.26,
                 fade=0.26, slide_y=22),
@@ -385,7 +385,7 @@ def scene_diode(t):
                 fade=0.24, slide_y=14, tracking=1),
         ad_text("N = CATHODE", x=822, y=1612, size=46, colour=BLUE, start=3.50,
                 fade=0.24, slide_y=14, tracking=1),
-        ad_text("FORWARD ≈ 0.7 V", y=1712, size=46, colour=INK, start=3.92,
+        ad_text("FORWARD ~ 0.7 V", y=1712, size=46, colour=INK, start=3.92,
                 kf=pop_kf(3.92, 46, 56, 46), tracking=1.5),
     ]
     return "ad_scene", {
@@ -500,7 +500,7 @@ def scene_bits(t):
                  kf={"opacity": [[0.02, 0.0], [0.22, 1.0]]}),
         ad_text("INSIDE AI CHIP", y=172, size=32, colour=BLUE, start=0.06,
                 fade=0.22, slide_y=10, tracking=6),
-        ad_text("ON = 1 · OFF = 0", y=288, size=112, colour=INK, start=0.12,
+        ad_text("ON = 1 | OFF = 0", y=288, size=112, colour=INK, start=0.12,
                 fade=0.26, slide_y=24),
         ad_text("SWITCHES = BITS", y=436, size=46, colour=GOLD_DEEP, start=0.72,
                 fade=0.24, slide_y=14, tracking=3),
@@ -551,7 +551,7 @@ def scene_next(t):
                 inside=0.22, slide=8, tracking=3, width=180),
         tf_text("LED ulta lagayi: ON or OFF?", x=540, y=1668, size=48,
                 color=INK, start=4.04, inside=0.28, slide=16, width=840),
-        tf_text("COMMENT KARO →", x=540, y=1754, size=44, color=BLUE,
+        tf_text("COMMENT KARO >", x=540, y=1754, size=44, color=BLUE,
                 start=4.62, inside=0.26, slide=14, tracking=1.5, width=700),
         tf_text("NEXT: LOGIC GATES", y=224, size=62, color=INK, start=6.06,
                 inside=0.26, slide=14, tracking=2, width=800),
