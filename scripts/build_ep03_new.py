@@ -621,6 +621,49 @@ MAG_LINES = {
 MAG_BASE_SPEED = 1.20
 MAG_MAX_SPEED = 1.65
 
+# Hindi + English technical terms (same content as the Magahi script).
+# This replaces the older shorter `hi` narration inside the builder.
+HI_LINES = {
+    "ep03-hook": [
+        ("meera", "अरे सुनो! रेत से बनी ये चिप, और इसमें AI? चलो, एक छोटे switch से पूरी कहानी समझो!"),
+    ],
+    "ep03-lanes": [
+        ("arjun", "कॉपर current को आगे बढ़ाता है, रबर रास्ता रोकता है!"),
+        ("meera", "सिलिकॉन बीच में है — ना पूरा conductor, ना insulator।"),
+    ],
+    "ep03-doping": [
+        ("arjun", "शुद्ध सिलिकॉन में current ठीक से नहीं बहता, इसलिए थोड़ा मसाला मिलाया जाता है — doping!"),
+        ("meera", "extra electrons वाला N-type, और खाली जगह यानी holes वाला P-type!"),
+    ],
+    "ep03-diode": [
+        ("meera", "अब P-type और N-type को जोड़ा जाता है — तो बन जाता है diode!"),
+        ("arjun", "ये एक one-way gate है — current सिर्फ़ एक दिशा में जा सकता है!"),
+    ],
+    "ep03-oneway": [
+        ("arjun", "सही दिशा? current आराम से बहता है।"),
+        ("meera", "उल्टा किया तो? रास्ता बंद — current लगभग zero!"),
+    ],
+    "ep03-led": [
+        ("meera", "LED भी एक diode है — current मिलते ही बत्ती जला देता है!"),
+        ("arjun", "उसके साथ एक छोटा resistor — ताकि LED safe रहे!"),
+    ],
+    "ep03-transistor": [
+        ("arjun", "अब आता है सबसे ज़रूरी hero — transistor!"),
+        ("meera", "ये ऐसा switch है, जो current से नहीं, gate के voltage से control होता है!"),
+        ("arjun", "gate पर voltage दिया तो — current चालू माने ON; voltage हटाया तो — OFF!"),
+    ],
+    "ep03-bits": [
+        ("arjun", "ON माने one, OFF माने zero — बस यही computer की भाषा है!"),
+        ("meera", "अरबों ऐसे switches मिलकर photo, video और AI चलाते हैं!"),
+    ],
+    "ep03-next": [
+        ("meera", "LED उल्टा लगा दिया तो जलेगी या नहीं? comment करो!"),
+        ("arjun", "Next: logic gates — zero-one से फ़ैसला कैसे होता है!"),
+    ],
+}
+HI_BASE_SPEED = 1.08
+HI_MAX_SPEED = 1.40
+
 
 def build_lang(lang: str):
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -646,18 +689,26 @@ def build_lang(lang: str):
         scene_start = total_frames / FPS
 
         mag_lang = lang in ("mag", "bho")
+        fit_lang = mag_lang or lang == "hi"
         if mag_lang:
             say_lines = MAG_LINES[scene_id]
+            max_speed = MAG_MAX_SPEED
+            speed = MAG_BASE_SPEED
+        elif lang == "hi":
+            say_lines = HI_LINES[scene_id]
+            max_speed = HI_MAX_SPEED
+            speed = HI_BASE_SPEED
         else:
             say_lines = [(speaker_key, {"hi": hi, "en": en, "bn": bn}[lang])
                          for speaker_key, hi, en, bn in narr["lines"]]
+            max_speed = 1.0
+            speed = 1.0
         fixed = narr["lead"] + narr["tail"] + narr["gap"] * (len(say_lines) - 1)
-        speed = MAG_BASE_SPEED
         while True:
             lines = []
             for speaker_key, say in say_lines:
                 vk = "F" if speaker_key == "meera" else "M"
-                if mag_lang:
+                if fit_lang:
                     arr = synth(lang, say, vk, tts_holder, speed=speed)
                 else:
                     arr = synth(lang, say, vk, tts_holder)
@@ -665,14 +716,14 @@ def build_lang(lang: str):
                               "dur": len(arr) / SR})
             content = sum(l["dur"] for l in lines) + narr["gap"] * (len(lines) - 1)
             total_used = narr["lead"] + narr["tail"] + content
-            if not mag_lang or total_used <= spec["target"] + 1e-6:
+            if not fit_lang or total_used <= spec["target"] + 1e-6:
                 break
-            if speed >= MAG_MAX_SPEED:
+            if speed >= max_speed:
                 raise SystemExit(
                     f"{scene_id} [{lang}]: narration {total_used:.2f}s exceeds "
                     f"slot {spec['target']:.2f}s even at speed={speed:.2f}")
             avail = spec["target"] - fixed
-            new_speed = min(MAG_MAX_SPEED,
+            new_speed = min(max_speed,
                             max(speed + 0.04, speed * content / avail + 0.02))
             print(f"  [{lang}] {scene_id}: {total_used:.2f}s > {spec['target']:.1f}s, "
                   f"speed {speed:.2f} -> {new_speed:.2f}", flush=True)

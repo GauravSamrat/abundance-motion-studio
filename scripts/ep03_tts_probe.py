@@ -162,7 +162,8 @@ def synth_edge(lang: str, text: str, voice_key: str, tts_holder: dict) -> np.nda
 def synth(lang: str, say: str, voice_key: str, tts_holder: dict,
           speed: float | None = None) -> np.ndarray:
     if lang == "hi":
-        return synth_hi(say, "F1" if voice_key == "F" else "M1", tts_holder)
+        return synth_hi(say, "F1" if voice_key == "F" else "M1", tts_holder,
+                        speed=1.05 if speed is None else speed)
     if lang in ("mag", "bho"):
         # Magahi/Bhojpuri: Devanagari text, Hindi Supertonic voice. Speed is
         # passed by the builder (auto-fitted per scene to the locked cue slot).
