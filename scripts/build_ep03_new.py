@@ -93,10 +93,11 @@ TRANSITIONS = {
 }
 
 # Per-language audio master
-LANG_GAIN = {"hi": 1.0, "en": 1.0, "bn": 1.0}
-LANG_POST = {"hi": (0.84, 1.50), "en": (0.80, 1.21), "bn": (0.80, 1.35)}
-LANG_MUSIC = {"hi": 0.60, "en": 0.66, "bn": 0.68}
-LANG_SFX = {"hi": 0.26, "en": 0.25, "bn": 0.26}
+LANG_GAIN = {"hi": 1.0, "en": 1.0, "bn": 1.0, "mag": 1.0, "bho": 1.0}
+LANG_POST = {"hi": (0.84, 1.50), "en": (0.80, 1.21), "bn": (0.80, 1.35),
+             "mag": (0.84, 1.50), "bho": (0.84, 1.50)}
+LANG_MUSIC = {"hi": 0.60, "en": 0.66, "bn": 0.68, "mag": 0.60, "bho": 0.60}
+LANG_SFX = {"hi": 0.26, "en": 0.25, "bn": 0.26, "mag": 0.26, "bho": 0.26}
 
 HOOK_OFFSET = 0.16
 
@@ -232,9 +233,9 @@ def scene_hook(t):
                        start=0.04, kf=pop_kf(0.04, 168, 188, 168)))
     els.append(ad_text("> CHIP > AI?", x=470, y=520, size=104, colour=INK,
                        start=0.18, kf=pop_kf(0.18, 104, 122, 104)))
-    els.append(ad_text("ONE TINY SWITCH", x=470, y=1300, size=44,
+    els.append(ad_text("ONE TINY SWITCH = FULL STORY!", x=470, y=1300, size=40,
                        colour=GOLD_DEEP, start=4.20,
-                       kf=pop_kf(4.20, 44, 54, 44), tracking=1))
+                       kf=pop_kf(4.20, 40, 50, 40), tracking=1))
 
     return "ad_scene", {
         "background": "#FFF6E3", "background_bottom": "#F8E7C6",
@@ -315,7 +316,7 @@ def scene_doping(t):
                   [3.96, 893], [4.06, 905]]},
     ))
     els += [
-        ad_text("SILICON + DOPING", y=172, size=32, colour=BROWN, start=0.04,
+        ad_text("DOPING = A LITTLE MASALA", y=172, size=32, colour=BROWN, start=0.04,
                 fade=0.22, slide_y=10, tracking=6),
         ad_text("N-TYPE", x=300, y=292, size=112, colour=BLUE_DEEP, start=0.10,
                 fade=0.26, slide_y=24),
@@ -438,7 +439,7 @@ def scene_led(t):
         tf_overlay("led_on", start=1.80, inside=0.26),
         tf_text("LIGHT FROM CURRENT", y=172, size=32, color=TEAL, tracking=5,
                 start=0.08, inside=0.34, slide=10),
-        tf_text("LED = DIODE", y=282, size=126, color=INK, start=0.14,
+        tf_text("LED = DIODE + LIGHT", y=282, size=96, color=INK, start=0.14,
                 inside=0.42, width=1020),
         tf_chips([("SERIES RESISTOR", GOLD_DEEP), ("LIGHT ON", TEAL)],
                  y=1650, start=1.78, stagger=0.34, size=38, max_width=940),
@@ -575,7 +576,48 @@ BUILDERS = {
 # narration lead/gap/tail per scene id
 NARR = {s["id"]: {"lead": s["lead"], "gap": s["gap"], "tail": s["tail"],
                   "lines": s["lines"]} for s in PROBE_SCENES}
-LANG_KEY = {"hi": 2, "en": 3, "bn": 4}  # index in PROBE line tuple
+LANG_KEY = {"hi": 2, "en": 3, "bn": 4, "mag": 5, "bho": 5}  # index in PROBE line tuple
+
+# Magahi / Bhojpuri narration (Devanagari text, spoken by the Hindi Supertonic
+# voices F1/M1). "mag" is the primary name; "bho" is accepted as an alias.
+MAG_LINES = {
+    "ep03-hook": [
+        ("meera", "अरे सुन ना! रेत से बनल ई चिप, आ एकरा में AI? चलु, एक छोटा स्विच से पूरा कहानी समझी!"),
+    ],
+    "ep03-lanes": [
+        ("arjun", "कॉपर करंट के आगे बढ़ावै, रबर रास्ता रोकै!"),
+        ("meera", "सिलिकॉन बीच में बा — ना पूरा कंडक्टर, ना इंसुलेटर।"),
+    ],
+    "ep03-doping": [
+        ("arjun", "शुद्ध सिलिकॉन में करंट ठीक से ना बहै, त एही खातिर थोड़ा मसाला मिलावल जाइ — डोपिंग!"),
+        ("meera", "एक्स्ट्रा इलेक्ट्रॉन्स वाला एन-टाइप, आ खाली जगह माने होल्स वाला पी-टाइप!"),
+    ],
+    "ep03-diode": [
+        ("meera", "अब पी-टाइप आ एन-टाइप के जोड़ल जाइ — त बन जाइ डायोड!"),
+        ("arjun", "ई एक वन-वे गेट बा — करंट खाली एक दिशा में जा सकै!"),
+    ],
+    "ep03-oneway": [
+        ("arjun", "सही दिशा? करंट आराम से बहै।"),
+        ("meera", "उल्टा कइल त? रास्ता बंद — करंट लगभग सुन्न!"),
+    ],
+    "ep03-led": [
+        ("meera", "LED भी एक डायोड बा — करंट मिलते ही बत्ती जरावै!"),
+        ("arjun", "ओकरा साथे एक छोटा resistor — ताकि LED सुरक्षित रहै!"),
+    ],
+    "ep03-transistor": [
+        ("arjun", "अब आवै सबसे ज़रूरी हीरो — ट्रांजिस्टर!"),
+        ("meera", "ई अइसन स्विच बा, जे करंट से ना, गेट के वोल्टेज से कंट्रोल होवै!"),
+        ("arjun", "गेट पर वोल्टेज देल त — करंट चालू माने ऑन; वोल्टेज हटावल त — बंद!"),
+    ],
+    "ep03-bits": [
+        ("arjun", "ऑन माने वन, ऑफ़ माने ज़ीरो — बस एही कंप्यूटर के भाषा बा!"),
+        ("meera", "अरबों अइसन स्विच मिल के फोटो, वीडियो आ AI चलावै!"),
+    ],
+    "ep03-next": [
+        ("meera", "LED उल्टा लगा देल त जलेगी कि ना? कमेंट कर!"),
+        ("arjun", "नेक्स्ट: लॉजिक गेट्स — ज़ीरो-वन से फैसला कइसे होवै!"),
+    ],
+}
 
 
 def build_lang(lang: str):
@@ -602,9 +644,13 @@ def build_lang(lang: str):
         scene_start = total_frames / FPS
 
         lines = []
-        for speaker_key, hi, en, bn in narr["lines"]:
+        if lang in ("mag", "bho"):
+            say_lines = MAG_LINES[scene_id]
+        else:
+            say_lines = [(speaker_key, {"hi": hi, "en": en, "bn": bn}[lang])
+                         for speaker_key, hi, en, bn in narr["lines"]]
+        for speaker_key, say in say_lines:
             speaker = SPEAKERS[speaker_key]
-            say = {"hi": hi, "en": en, "bn": bn}[lang]
             vk = "F" if speaker_key == "meera" else "M"
             arr = synth(lang, say, vk, tts_holder)
             lines.append({"speaker": speaker_key, "say": say, "pcm": arr,
@@ -707,7 +753,7 @@ def build_lang(lang: str):
 
 
 def main(argv):
-    langs = argv or ["hi", "en", "bn"]
+    langs = argv or ["hi", "en", "bn", "mag"]
     for lang in langs:
         if lang not in LANG_KEY:
             raise SystemExit(f"unknown language: {lang}")

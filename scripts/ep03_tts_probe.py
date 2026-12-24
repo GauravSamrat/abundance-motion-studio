@@ -111,8 +111,9 @@ SCENES = [
 ]
 
 
-def synth_hi(say: str, voice: str, tts_holder: dict, speed: float = 1.05) -> np.ndarray:
-    params = f"supertonic3|{voice}|hi|steps=12|speed={speed}|{say}"
+def synth_hi(say: str, voice: str, tts_holder: dict, speed: float = 1.05,
+             cache_lang: str = "hi") -> np.ndarray:
+    params = f"supertonic3|{voice}|{cache_lang}|steps=12|speed={speed}|{say}"
     key = hashlib.sha1(params.encode("utf-8")).hexdigest()[:16]
     raw = CACHE / f"{key}_{voice}.wav"
     if not raw.is_file():
@@ -161,6 +162,11 @@ def synth_edge(lang: str, text: str, voice_key: str, tts_holder: dict) -> np.nda
 def synth(lang: str, say: str, voice_key: str, tts_holder: dict) -> np.ndarray:
     if lang == "hi":
         return synth_hi(say, "F1" if voice_key == "F" else "M1", tts_holder)
+    if lang in ("mag", "bho"):
+        # Magahi/Bhojpuri: Devanagari text, Hindi Supertonic voice (a little faster
+        # so the longer dialect lines fit the locked 77s slots).
+        return synth_hi(say, "F1" if voice_key == "F" else "M1", tts_holder,
+                        speed=1.10, cache_lang=lang)
     return synth_edge(lang, say, voice_key, tts_holder)
 
 
