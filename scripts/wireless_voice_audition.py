@@ -53,7 +53,7 @@ SCENE_LINES: list[tuple[int, float, str]] = [
     (6, 7.0, "एक myth clear करें। Wi-Fi नहीं, Bluetooth नहीं। बिजली हवा में नहीं उड़ रही। ये magnetic field का काम है।"),
     (7, 7.0, "Coil में AC बनती है, पर battery को DC चाहिए। Phone का circuit AC को DC में बदल देता है।"),
     (8, 7.0, "Coils सही align हों, तो charging बेहतर होती है। Phone खिसके, तो charging घट सकती है। कुछ energy heat बनती है।"),
-    (9, 9.0, "तो ये है induction! आपका charger कौन सा है, तार वाला या बिना तार वाला? तार वाला 1, बिना तार 2! Next, induction cooktop!"),
+    (9, 9.0, "तो ये है इंडक्शन! आपका charger कौन सा — तार वाला 1, बिना तार 2? पसंद आई तो like करो, subscribe करो! अगली video जल्दी आ रही है!"),
 ]
 
 # ------------------------------------------------------------------ candidates
@@ -78,7 +78,6 @@ _KOKORO_WORDS = {
     "magnetic": "मैग्नेटिक",
     "charging": "चार्जिंग",
     "charger": "चार्जर",
-    "cooktop": "कुकटॉप",
     "battery": "बैटरी",
     "circuit": "सर्किट",
     "current": "करंट",
@@ -101,9 +100,10 @@ _KOKORO_WORDS = {
     "power": "पावर",
     "myth": "मिथ",
     "heat": "हीट",
-    "Next": "नेक्स्ट",
-    "wire": "वायर",
-    "plug": "प्लग",
+    "subscribe": "सब्सक्राइब",
+    "video": "वीडियो",
+    "Like": "लाइक",
+    "like": "लाइक",
     "Pad": "पैड",
     "pad": "पैड",
     "AC": "एसी",

@@ -30,6 +30,7 @@ SCENE 8 [0.00s - 7.00s] wireless-align (ad_scene) speed=1.05
   [2.92-5.08s] Kokoro hf_alpha: Phone खिसके, तो charging घट सकती है।
   [5.20-6.85s] Kokoro hf_alpha: कुछ energy heat बनती है।
 SCENE 9 [0.00s - 9.00s] wireless-vote (ad_scene) speed=1.05
-  [0.30-1.76s] Kokoro hf_alpha: तो ये है induction!
-  [2.00-5.29s] Kokoro hf_alpha: आपका charger कौन सा है, तार वाला या बिना तार वाला?
-  [5.53-8.29s] Kokoro hf_alpha: तार वाला 1, बिना तार 2! Next, induction cooktop!
+  [0.11-1.46s] Kokoro hf_alpha: तो ये है induction!
+  [1.62-4.66s] Kokoro hf_alpha: आपका charger कौन सा — तार वाला 1, बिना तार 2?
+  [4.80-6.88s] Kokoro hf_alpha: पसंद आई तो like करो, subscribe करो!
+  [6.96-8.79s] Kokoro hf_alpha: अगली video जल्दी आ रही है!

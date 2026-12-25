@@ -20,7 +20,7 @@ Keys (output into assets/images/wireless/):
     S6  card_wifi card_bluetooth card_air cross card_field
     S7  chip_circuit battery_capsule battery_full wave_dc arrow_right
     S8  phone_coil_top phone_coil_tilt heat_waves chip_heat
-    S9  cooktop_card chip_vote1 chip_vote2
+    S9  chip_vote1 chip_vote2 chip_subscribe like_heart like_ring like_spark
     text kicker (Devanagari kickers) subtitles (per-line cards) sub_pill
 
 Run:
@@ -1028,52 +1028,109 @@ def make_heat_chip():
 
 
 # ============================================================ S9 assets
-def make_chulha_card():
-    """Modern induction cooktop card (black glass hob + steel pan + steam)."""
-    W, H = 640, 360
+def _heart_pts(cx, cy, s, n=260):
+    """Parametric heart outline -> 2x pixel points (top lobes first, tip last)."""
+    pts = []
+    for i in range(n):
+        t = 2.0 * math.pi * i / n
+        x = cx + s * 16.0 * math.sin(t) ** 3
+        y = cy - s * (13.0 * math.cos(t) - 5.0 * math.cos(2 * t)
+                      - 2.0 * math.cos(3 * t) - math.cos(4 * t))
+        pts.append((sc(x), sc(y)))
+    return pts
+
+
+def _heart_mask(size, cx, cy, s):
+    mask = Image.new("L", size, 0)
+    ImageDraw.Draw(mask).polygon(_heart_pts(cx, cy, s), fill=255)
+    return mask
+
+
+def make_like_heart():
+    """Glossy coral-red Like heart (CTA), white rim + soft glow + spec highlights."""
+    W = H = 260
+    cx, cy, s = 130, 114, 6.4
     img = new_image(W, H)
-    layer(img, lambda d: rrect(d, 16, 24, 632, 356, 38, fill=rgba((4, 14, 40), 120)), blur=16)
-    grad_rrect(img, 8, 8, 632, 344, 36, (255, 255, 255), (222, 236, 255), outline=TEAL, width=5)
-    rrect(ImageDraw.Draw(img), 22, 22, 618, 330, 26, outline=rgba((150, 180, 230)), width=2.5)
-    # cooktop body (black glass, perspective-free top view)
-    layer(img, lambda d: rrect(d, 46, 104, 352, 314, 34, fill=rgba((4, 14, 40), 120)), blur=12)
-    grad_rrect(img, 42, 94, 348, 306, 32, (26, 38, 74), (8, 14, 34), outline=(110, 140, 220), width=5)
+    # soft dark halo so the heart pops on navy / teal / pad rim
+    layer(img, lambda d: d.polygon(_heart_pts(cx, cy + 8, s * 1.02), fill=rgba((8, 12, 44), 130)),
+          blur=12)
+    # white rim with a faint warm glow
+    layer(img, lambda d: d.polygon(_heart_pts(cx, cy, s * 1.075), fill=rgba(WHITE, 235)), blur=3.5)
     d = ImageDraw.Draw(img)
-    rrect(d, 58, 110, 332, 290, 22, outline=rgba((70, 100, 180), 150), width=2.5)
-    # glowing induction ring
-    layer(img, lambda dd: ell(dd, 195, 202, 102, 62, outline=rgba(CYAN, 220), width=16), blur=9)
-    layer(img, lambda dd: ell(dd, 195, 202, 74, 44, outline=rgba(GOLD, 190), width=12), blur=7)
+    d.polygon(_heart_pts(cx, cy, s * 1.075), fill=rgba(WHITE))
+    # vertical rosy gradient fill, clipped to the heart shape
+    top, bot = (255, 128, 112), (228, 36, 92)
+    grad = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ga = np.zeros((img.height, img.width, 4), dtype=np.uint8)
+    ys = np.linspace(0.0, 1.0, img.height, dtype=np.float32)[:, None]
+    for k in range(3):
+        ga[:, :, k] = (top[k] * (1.0 - ys) + bot[k] * ys).astype(np.uint8)
+    ga[:, :, 3] = 255
+    grad = Image.fromarray(ga, "RGBA")
+    mask = _heart_mask(img.size, cx, cy, s)
+    grad.putalpha(mask)
+    img.alpha_composite(grad)
+    # gloss layers clipped to the heart
+    gloss = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    gd = ImageDraw.Draw(gloss)
+    gd.ellipse((sc(cx - 86), sc(cy - 56), sc(cx + 8), sc(cy - 8)), fill=rgba(WHITE, 150))
+    gd.ellipse((sc(cx - 68), sc(cy - 44), sc(cx - 26), sc(cy - 28)), fill=rgba(WHITE, 235))
+    gd.ellipse((sc(cx + 44), sc(cy - 30), sc(cx + 78), sc(cy + 12)), fill=rgba(WHITE, 70))
+    gloss = gloss.filter(ImageFilter.GaussianBlur(sc(5)))
+    gloss.putalpha(Image.composite(gloss.getchannel("A"), Image.new("L", img.size, 0), mask))
+    img.alpha_composite(gloss)
+    save_image(img, "like_heart.png", (W * 2, H * 2))
+
+
+def make_like_ring():
+    """Tap ripple ring that expands from the heart like a like-button press."""
+    W = H = 300
+    img = new_image(W, H)
+    layer(img, lambda d: ell(d, 150, 150, 112, 112, outline=rgba(WHITE, 210), width=10), blur=6)
     d = ImageDraw.Draw(img)
-    ell(d, 195, 202, 100, 60, outline=rgba(CYAN), width=10)
-    ell(d, 195, 202, 74, 44, outline=rgba(GOLD), width=8)
-    ell(d, 195, 202, 46, 28, outline=rgba(BLUE_LIGHT), width=6)
-    # touch controls
-    for x, col in ((84, PARROT), (112, CYAN)):
-        ell(d, x, 270, 7, 7, fill=rgba(col))
-    rrect(d, 138, 263, 214, 277, 7, fill=rgba((110, 136, 200)))
-    rrect(d, 238, 262, 302, 278, 8, fill=rgba((44, 66, 124)), outline=rgba(WHITE, 120), width=2)
-    # steel pan
-    layer(img, lambda dd: ell(dd, 195, 176, 76, 44, fill=rgba((4, 10, 28), 150)), blur=10)
-    grad_rrect(img, 64, 170, 326, 226, 26, (206, 220, 240), (104, 124, 160), outline=(24, 34, 66), width=5)
+    ell(d, 150, 150, 112, 112, outline=rgba(WHITE, 245), width=8)
+    ell(d, 150, 150, 126, 126, outline=rgba((255, 196, 206), 130), width=4)
+    ell(d, 150, 150, 98, 98, outline=rgba((255, 214, 222), 110), width=3)
+    save_image(img, "like_ring.png", (W * 2, H * 2))
+
+
+def make_like_spark():
+    """Small 4-point sparkle for the heart pop."""
+    W = H = 120
+    img = new_image(W, H)
+    layer(img, lambda d: star4(d, 60, 60, 44, rgba(WHITE, 220)), blur=7)
     d = ImageDraw.Draw(img)
-    ell(d, 195, 170, 131, 36, fill=rgba((232, 240, 252)), outline=rgba((24, 34, 66)), width=5)
-    ell(d, 195, 172, 112, 26, fill=rgba((150, 170, 204)), outline=rgba((90, 110, 150)), width=3)
-    layer(img, lambda dd: ell(dd, 195, 168, 96, 17, fill=rgba((255, 150, 90), 170)), blur=7)
+    star4(d, 60, 60, 38, rgba(WHITE))
+    star4(d, 60, 60, 15, rgba(GOLD_LIGHT))
+    save_image(img, "like_spark.png", (W * 2, H * 2))
+
+
+def make_subscribe_chip():
+    """Glossy gold Subscribe button (bell icon + SUBSCRIBE) for the CTA."""
+    W, H = 520, 120
+    img = new_image(W, H)
+    layer(img, lambda d: rrect(d, 12, 22, W - 8, H - 4, 54, fill=rgba((4, 10, 34), 150)), blur=12)
+    layer(img, lambda d: rrect(d, 8, 8, W - 8, H - 18, 52, outline=rgba(GOLD_LIGHT, 200), width=10),
+          blur=8)
+    grad_rrect(img, 4, 4, W - 8, H - 18, 52, (255, 238, 158), (255, 196, 52),
+               outline=GOLD_DEEP, width=4.5)
+    # inner top gloss
+    layer(img, lambda d: rrect(d, 26, 12, W - 30, 48, 24, fill=rgba(WHITE, 105)), blur=6)
     d = ImageDraw.Draw(img)
-    rrect(d, 318, 186, 364, 208, 10, fill=rgba((44, 58, 96)), outline=rgba((20, 30, 60)), width=4)
-    # steam
-    for sx in (150, 195, 240):
-        pts = wavy(sx, 138, 36, 9, 1.6, 26)
-        layer(img, lambda dd, pts=pts: line(dd, pts, rgba(CYAN, 200), 8), blur=2.5)
-        line(ImageDraw.Draw(img), pts, rgba(WHITE, 220), 4)
-    # right side text
-    d = ImageDraw.Draw(img)
-    ptext(d, 488, 136, "INDUCTION", 36, NAVY)
-    paste_gdi(img, "बिना आग!", 488, 212, 54, "#087E8B")
-    for i, x in enumerate((410, 472, 534, 596)):
-        col = [GOLD, CYAN, TEAL, PARROT][i]
-        ell(d, x - 36, 280, 8, 8, fill=rgba(col))
-    save_image(img, "chulha_card.png", (round(W * 2), round(H * 2)))
+    # bell disc
+    ell(d, 64, 53, 38, 38, fill=rgba(NAVY), outline=rgba(WHITE), width=4)
+    ell(d, 57, 43, 9, 7, fill=rgba(WHITE, 46))
+    ell(d, 64, 37, 4, 4, fill=rgba(WHITE))                       # bell knob
+    poly(d, [(48, 60), (50, 48), (64, 43), (78, 48), (80, 60)], rgba(WHITE))
+    rrect(d, 46, 58, 82, 64, 3, fill=rgba(WHITE))
+    ell(d, 64, 68, 5, 5, fill=rgba(GOLD))                        # clapper
+    # notification dot
+    ell(d, 94, 24, 12, 12, fill=rgba(HEAT), outline=rgba(WHITE), width=3.5)
+    # label
+    d.text((round(sc(122)), round(sc(55))), "SUBSCRIBE", font=pfont(52), fill=rgba(NAVY), anchor="lm")
+    # little play/arrow chevron on the right
+    poly(d, [(468, 42), (486, 53), (468, 64), (468, 57), (474, 53), (468, 49)], rgba(NAVY))
+    save_image(img, "chip_subscribe.png", (W * 2, H * 2))
 
 
 def make_vote_chips():
@@ -1095,6 +1152,12 @@ def render_gdi(text: str, pixel_size: float = 110, color: str = "#18243B",
                weight: str = "bold", family: str = "Nirmala UI",
                line_height: float = 1.28) -> Image.Image:
     """Shape Devanagari + Latin on Windows GDI+ and return a trimmed RGBA image."""
+    if os.name != "nt":
+        raise SystemExit(
+            "GDI text shaping needs Windows PowerShell (Nirmala UI).\n"
+            "All baked PNGs are committed in assets/images/wireless/, so on Colab/Linux "
+            "just run scripts/build_wireless.py -- do not run make_wireless_assets.py there.\n"
+            "To regenerate kickers/subtitles, run this script on a Windows PC.")
     with tempfile.TemporaryDirectory(prefix="ams_wireless_gdi_") as td:
         out = Path(td) / "t.png"
         spec = {
@@ -1149,7 +1212,7 @@ KICKERS = {
     "kicker_phone_coil": ("SECOND COIL", 116, "#087E8B"),          # S5 light
     "kicker_battery_dc": ("CONVERSION COMPLETE", 96, "#FFFFFF"),   # S7 dark
     "kicker_tedha_dheema": ("ALIGN TO CHARGE", 104, "#6B2434"),    # S8 light
-    "kicker_next_chulha": ("NEXT: INDUCTION COOKTOP", 82, "#FFFFFF"),  # S9 dark
+    "kicker_so_induction": ("SO, THIS IS INDUCTION", 96, "#FFFFFF"),  # S9 dark (recap)
 }
 
 SUB_LINES = {
@@ -1172,8 +1235,9 @@ SUB_LINES = {
     "s8_2": "Phone खिसके, तो charging\nघट सकती है।",
     "s8_3": "कुछ energy heat बनती है।",
     "s9_1": "तो ये है induction!",
-    "s9_2": "आपका charger कौन सा है?\nतार वाला या बिना तार वाला?",
-    "s9_3": "तार वाला 1, बिना तार 2!\nNext: induction cooktop!",
+    "s9_2": "आपका charger कौन सा है —\nतार वाला 1, बिना तार 2?",
+    "s9_3": "पसंद आई तो\nlike करो, subscribe करो!",
+    "s9_4": "अगली video जल्दी आ रही है!",
 }
 
 
@@ -1261,8 +1325,11 @@ MAKERS = {
     "heat_waves": make_heat_waves,
     "chip_heat": make_heat_chip,
     # S9
-    "chulha_card": make_chulha_card,
     "vote_chips": make_vote_chips,
+    "like_heart": make_like_heart,
+    "like_ring": make_like_ring,
+    "like_spark": make_like_spark,
+    "chip_subscribe": make_subscribe_chip,
     # text
     "kicker": make_kicker,
     "subtitles": make_subtitles,

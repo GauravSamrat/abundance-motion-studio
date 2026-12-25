@@ -147,11 +147,12 @@ SCENES = [
         "transition": {"type": "dissolve", "duration": 0.25},
     },
     {
-        "id": "wireless-vote", "target": 9.0, "lead": 0.14, "tail": 0.55, "gaps": [0.24, 0.24],
-        "offset_cap": 0.30,
+        "id": "wireless-vote", "target": 9.0, "lead": 0.08, "tail": 0.18, "gaps": [0.16, 0.14, 0.08],
+        "offset_cap": 0.24,
         "lines": [("kabir", "तो ये है induction!"),
-                  ("kabir", "आपका charger कौन सा है, तार वाला या बिना तार वाला?"),
-                  ("kabir", "तार वाला 1, बिना तार 2! Next, induction cooktop!")],
+                  ("kabir", "आपका charger कौन सा — तार वाला 1, बिना तार 2?"),
+                  ("kabir", "पसंद आई तो like करो, subscribe करो!"),
+                  ("kabir", "अगली video जल्दी आ रही है!")],
         "transition": None,
     },
 ]
@@ -849,14 +850,20 @@ def scene_align(t, times):
 # ------------------------------------------------------------------- Scene 9
 def scene_vote(t, times):
     dur = t["dur"]
-    l2, l3 = times["l2"], times["l3"]
+    l2, l3, l4 = times["l2"], times["l3"], times["l4"]
     d2 = max(0.8, times["e2"] - l2)
-    tv2 = round(l2 + 0.46 * d2, 3)          # "बिना तार दो!" chip lands
-    t_loop = dur - 0.62                     # final loop-back window to hero
-    out_end = min(dur - 0.42, max(times["e3"] + 0.12, t_loop))
-    out_end = round(max(out_end, l3 + 0.45), 3)
-    out_start = round(out_end - 0.24, 3)
-    t_h = round(min(out_end + 0.02, dur - 0.5), 3)
+    tv2 = round(l2 + 0.42 * d2, 3)          # "2" vote chip lands on "बिना तार 2"
+    cta = round(l3 - 0.06, 3)               # like/subscribe beat starts
+    # like-button taps: double-beat pulse of the heart at the right rail,
+    # each followed by an expanding ripple + sparkle (same rhythm as the SFX)
+    beats = [round(cta + 1.00 + 0.80 * k, 3) for k in range(8)
+             if cta + 1.00 + 0.80 * k < dur - 0.56]
+    HX, HY, HB = 978, 1168, 252             # heart centre + resting width
+    h_seq = [(cta, 30), (cta + 0.16, 316), (cta + 0.28, 238), (cta + 0.42, 264), (cta + 0.58, HB)]
+    for tb in beats:
+        h_seq += [(round(tb - 0.02, 3), HB), (round(tb + 0.10, 3), HB + 52),
+                  (round(tb + 0.22, 3), HB - 8), (round(tb + 0.34, 3), HB + 16),
+                  (round(tb + 0.48, 3), HB)]
     els = [
         bg_photo(A + "bg_vote.png", dur, zoom_to=1.14, focal_from=0.50, focal_to=0.52),
         asset_photo(A + "pulse_ring.png", 260, 547.5, 560, 560, kf={
@@ -864,42 +871,71 @@ def scene_vote(t, times):
             "x": [[0.95, 260], [1.65, 50]], "y": [[0.95, 537.5], [1.65, 327.5]],
             "opacity": [[0.95, 0.0], [1.03, 0.9], [1.35, 0.5], [1.7, 0.0]]}),
         *hero_elements(0.26, dur, charge_fade_t=0.50),
-        # recap headline (L1)
+        # recap kicker + headline (L1)
+        fit_asset(A + "kicker_so_induction.png", 540, 160, 640, start=0.12, end=round(l2 + 0.02, 3), kf={
+            "opacity": [[0.12, 0.0], [0.26, 1.0], [round(l2 - 0.16, 3), 1.0], [round(l2 + 0.02, 3), 0.0]],
+            "y": [[0.12, 172], [0.26, 160]]}),
         ad_text("2 COILS.", y=270, size=108, colour=WHITE, start=0.02, fade=0.10, slide_y=0,
-                tracking=1.2, font=EXTRA, end=round(l2 + 0.10, 3),
-                kf={"opacity": [[0.02, 0.0], [0.12, 1.0], [round(l2 - 0.12, 3), 1.0], [round(l2 + 0.08, 3), 0.0]],
+                tracking=1.2, font=EXTRA, end=round(l2 + 0.06, 3),
+                kf={"opacity": [[0.02, 0.0], [0.12, 1.0], [round(l2 - 0.14, 3), 1.0], [round(l2 + 0.04, 3), 0.0]],
                     "size": [[0.02, 108], [0.14, 116], [0.30, 108]]}),
         ad_text("1 FIELD.", y=384, size=108, colour=GOLD, start=0.14, fade=0.12, slide_y=0,
-                tracking=1.2, font=EXTRA, end=round(l2 + 0.10, 3),
-                kf={"opacity": [[0.14, 0.0], [0.26, 1.0], [round(l2 - 0.12, 3), 1.0], [round(l2 + 0.08, 3), 0.0]],
+                tracking=1.2, font=EXTRA, end=round(l2 + 0.06, 3),
+                kf={"opacity": [[0.14, 0.0], [0.26, 1.0], [round(l2 - 0.14, 3), 1.0], [round(l2 + 0.04, 3), 0.0]],
                     "size": [[0.14, 108], [0.26, 116], [0.42, 108]]}),
     ]
-    # vote chips in the headline zone (L2)
+    # vote chips in the headline zone (L2): 1 = wired, 2 = wireless
     c1s = round(l2 + 0.02, 3)
-    dim = [[round(l3 - 0.20, 3), 1.0], [round(l3 - 0.02, 3), 0.0]]
-    els.append(fit_asset(A + "chip_vote1.png", 292, 322, 390, start=c1s, end=round(l3 - 0.02, 3), kf={
+    dim = [[round(cta - 0.24, 3), 1.0], [round(cta - 0.04, 3), 0.0]]
+    els.append(fit_asset(A + "chip_vote1.png", 292, 322, 390, start=c1s, end=round(cta - 0.02, 3), kf={
         **ckf(292, 322, [(c1s, 300), (c1s + 0.18, 406), (c1s + 0.32, 390)], 124 / 460),
         "opacity": [[c1s, 0.0], [round(c1s + 0.10, 3), 1.0]] + dim}))
-    els.append(fit_asset(A + "chip_vote2.png", 788, 322, 390, start=tv2, end=round(l3 - 0.02, 3), kf={
+    els.append(fit_asset(A + "chip_vote2.png", 788, 322, 390, start=tv2, end=round(cta - 0.02, 3), kf={
         **ckf(788, 322, [(tv2, 300), (tv2 + 0.18, 420), (tv2 + 0.32, 390),
                          (tv2 + 0.62, 404), (tv2 + 0.88, 390)], 124 / 460),
         "opacity": [[tv2, 0.0], [round(tv2 + 0.10, 3), 1.0]] + dim}))
-    # next-episode teaser (L3) popping over the hero
-    k3 = round(l3 - 0.04, 3)
-    els.append(fit_asset(A + "kicker_next_chulha.png", 540, 800, 680, start=k3, end=out_end, kf={
-        "opacity": [[k3, 0.0], [round(l3 + 0.12, 3), 1.0], [out_start, 1.0], [out_end, 0.0]],
-        "y": [[k3, 812], [round(l3 + 0.12, 3), 800]]}))
-    els.append(fit_asset(A + "chulha_card.png", 540, 1092, 620, start=round(k3 + 0.02, 3), end=out_end, kf={
-        **ckf(540, 1092, [(k3 + 0.02, 460), (k3 + 0.22, 652), (k3 + 0.40, 620)], 360 / 640),
-        "opacity": [[round(k3 + 0.02, 3), 0.0], [round(l3 + 0.12, 3), 1.0], [out_start, 1.0], [out_end, 0.0]]}))
-    # final beat: back to the hero frame + S1 headline so the loop is clean
-    for text, yy, col, dly in (("NO WIRE.", 270, WHITE, 0.0), ("CHARGING?", 384, GOLD, 0.05)):
-        th = round(t_h + dly, 3)
-        els.append(ad_text(text, y=yy, size=108, colour=col, start=th, fade=0.16, slide_y=0,
-                           tracking=1.2, font=EXTRA,
-                           kf={"opacity": [[th, 0.0], [round(th + 0.18, 3), 1.0]],
-                               "size": [[th, 108], [round(th + 0.14, 3), 115], [round(th + 0.30, 3), 108]]}))
-    els += subtitle_elements(times, ["s9_1", "s9_2", "s9_3"], y=SUB_Y_HERO, max_w=900, pill=False)
+    # CTA headline (L3): LIKED IT? / SUBSCRIBE!  (holds to the loop point)
+    els.append(ad_text("LIKED IT?", y=270, size=108, colour=WHITE, start=cta, fade=0.12, slide_y=0,
+                       tracking=1.2, font=EXTRA,
+                       kf={"opacity": [[cta, 0.0], [round(cta + 0.14, 3), 1.0]],
+                           "size": [[cta, 96], [round(cta + 0.14, 3), 115], [round(cta + 0.30, 3), 108]]}))
+    els.append(ad_text("SUBSCRIBE!", y=384, size=108, colour=GOLD, start=round(cta + 0.06, 3), fade=0.12,
+                       slide_y=0, tracking=1.2, font=EXTRA,
+                       kf={"opacity": [[round(cta + 0.06, 3), 0.0], [round(cta + 0.20, 3), 1.0]],
+                           "size": [[round(cta + 0.06, 3), 94], [round(cta + 0.20, 3), 116],
+                                    [round(cta + 0.36, 3), 108]]}))
+    # gold Subscribe button pops, then pulses again on "अगली video जल्दी आ रही है!"
+    s_in = round(cta + 0.28, 3)
+    sub_seq = [(s_in, 260), (s_in + 0.16, 472), (s_in + 0.30, 430), (s_in + 0.44, 446),
+               (s_in + 0.58, 438), (round(l4 - 0.02, 3), 438), (round(l4 + 0.14, 3), 476),
+               (round(l4 + 0.30, 3), 430), (round(l4 + 0.44, 3), 446), (round(l4 + 0.58, 3), 438)]
+    if l4 + 1.06 < dur - 0.10:
+        sub_seq += [(round(l4 + 1.06, 3), 438), (round(l4 + 1.20, 3), 468), (round(l4 + 1.36, 3), 438)]
+    els.append(fit_asset(A + "chip_subscribe.png", 540, 1464, 438, start=s_in, kf={
+        **ckf(540, 1464, sub_seq, 120 / 520),
+        "opacity": [[s_in, 0.0], [round(s_in + 0.10, 3), 1.0]]}))
+    # like heart at the right rail (near YouTube's like button) + tap ripples
+    r0 = round(cta + 0.06, 3)
+    els.append(asset_photo(A + "like_ring.png", round(HX - 125, 1), round(HY - 125, 1), 250, 250,
+                           start=r0, end=round(cta + 0.74, 3),
+                           kf={**ckf(HX, HY, [(r0, 200), (round(cta + 0.70, 3), 620)], 1.0),
+                               "opacity": [[r0, 0.0], [round(cta + 0.16, 3), 0.9],
+                                           [round(cta + 0.70, 3), 0.0]]}))
+    for tb in beats:
+        els.append(asset_photo(A + "like_ring.png", round(HX - 125, 1), round(HY - 125, 1), 250, 250,
+                               start=tb, end=round(tb + 0.64, 3),
+                               kf={**ckf(HX, HY, [(tb, 250), (round(tb + 0.62, 3), 740)], 1.0),
+                                   "opacity": [[tb, 0.0], [round(tb + 0.10, 3), 0.92],
+                                               [round(tb + 0.62, 3), 0.0]]}))
+        for sx, sy, bw, dly in ((1082, 1058, 74, 0.0), (886, 1078, 52, 0.06)):
+            tp = round(tb + dly, 3)
+            els.append(fit_asset(A + "like_spark.png", sx, sy, bw, start=tp, end=round(tp + 0.46, 3), kf={
+                **ckf(sx, sy, [(tp, 8), (tp + 0.10, bw), (tp + 0.30, bw * 0.55), (tp + 0.44, 10)], 1.0),
+                "opacity": [[tp, 0.0], [tp + 0.06, 1.0], [tp + 0.34, 0.85], [tp + 0.44, 0.0]]}))
+    els.append(fit_asset(A + "like_heart.png", HX, HY, HB, start=cta, kf={
+        **ckf(HX, HY, h_seq, 1.0),
+        "opacity": [[cta, 0.0], [round(cta + 0.10, 3), 1.0]]}))
+    els += subtitle_elements(times, ["s9_1", "s9_2", "s9_3", "s9_4"], y=SUB_Y_HERO, max_w=900, pill=False)
     return "ad_scene", {
         "background": "#087E8B", "background_bottom": "#0B1F4B",
         "seed": 1409, "elements": els,
@@ -974,16 +1010,24 @@ def build_cues(abs_times: list[dict]) -> dict:
     add("whoosh", s8["start"] + s8["l2"] + 0.26, 0.55)
     add("pop", s8["start"] + s8["l3"] + 0.08, 0.5)
     add("twinkle", s8["start"] + s8["l3"] + 0.10, 0.38)
-    # S9 hero returns, vote chips land, cooktop teaser, loop-back sweep
+    # S9 hero returns, recap + vote chips, then like/subscribe CTA
     add("impact", s9["start"], 0.62)
     add("pop", s9["start"] + 0.30, 0.52)
     add("pop", s9["start"] + s9["l2"] + 0.02, 0.62)
     d2b = max(0.8, s9["e2"] - s9["l2"])
-    add("pop", s9["start"] + s9["l2"] + 0.46 * d2b, 0.68)
-    add("blip", s9["start"] + s9["l2"] + 0.46 * d2b + 0.12, 0.45)
-    add("pop", s9["start"] + s9["l3"] - 0.04, 0.6)
-    add("twinkle", s9["start"] + s9["l3"] + 0.10, 0.8)
-    add("whoosh", 59.62, 0.55)
+    add("pop", s9["start"] + s9["l2"] + 0.42 * d2b, 0.68)
+    add("blip", s9["start"] + s9["l2"] + 0.42 * d2b + 0.12, 0.45)
+    cta_b = s9["start"] + s9["l3"] - 0.06
+    add("pop", cta_b, 0.60)
+    add("twinkle", cta_b + 0.10, 0.80)
+    add("pop", cta_b + 0.28, 0.55)
+    add("blip", cta_b + 0.44, 0.45)
+    add("pop", s9["start"] + s9["l4"] + 0.06, 0.52)
+    add("twinkle", s9["start"] + s9["l4"] + 0.16, 0.62)
+    tb = 1.00
+    while tb < s9["dur"] - 0.56:
+        add("blip", cta_b + tb, 0.40)
+        tb += 0.80
     # Transitions ride in just before each cut (peak lands on the cut)
     for cut, g in ((3.0, 0.62), (9.0, 0.5), (16.0, 0.62), (23.0, 0.62),
                    (30.0, 0.62), (37.0, 0.5), (44.0, 0.62), (51.0, 0.62)):
