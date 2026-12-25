@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMS Studio v2</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="titlebar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">A</span>
+    <div><b>Abundance Motion Studio</b><small>3D Lab &middot; v2</small></div>
+  </div>
+  <div class="project-wrap">
+    <input id="projectName" class="project-name" value="My First 3D Scene" title="Project name (project ka naam)" aria-label="Project name">
+    <span id="dirtyDot" class="dirty" title="Unsaved changes (save karna baaki hai)" hidden></span>
+  </div>
+  <span class="spacer"></span>
+  <button id="saveBtn" class="btn" title="Save project (Ctrl+S)">Save</button>
+  <div class="theme-wrap">
+    <button id="themeBtn" class="btn" title="Theme and accent color" aria-haspopup="true" aria-expanded="false">&#9680; Theme</button>
+    <div id="themePop" class="popover" hidden>
+      <div class="pop-row">
+        <b>Mode</b>
+        <div class="seg" id="modeSeg">
+          <button data-mode="dark" title="Dark theme">Dark</button>
+          <button data-mode="light" title="Light theme">Light</button>
+          <button data-mode="auto" title="Follow system setting">Auto</button>
+        </div>
+      </div>
+      <div class="pop-row">
+        <b>Accent color</b>
+        <input id="accentPick" type="color" value="#4f8cff" title="Pick any accent color">
+      </div>
+      <div id="presets" class="presets"></div>
+      <div class="pop-row small">Button text contrast <span id="contrastBadge" class="badge">AA</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="workspace">
+  <aside class="panel left">
+    <div class="panel-head"><b>Create</b><span class="muted">Add shape</span></div>
+    <div class="add-grid" id="addBar">
+      <button class="btn add" data-add="line" title="Add a line (rekha)">&#9472; Line</button>
+      <button class="btn add" data-add="circle" title="Add a circle (vritt)">&#9711; Circle</button>
+      <button class="btn add" data-add="sphere" title="Add a sphere (gola)">&#9679; Sphere</button>
+      <button class="btn add" data-add="cube" title="Add a cube (ghan)">&#9632; Cube</button>
+    </div>
+    <div class="panel-head sub"><b>Objects</b><span id="objCount" class="muted">0</span></div>
+    <ul id="objectList" class="object-list"></ul>
+    <div class="hint">Select an object to edit it in the Inspector.</div>
+  </aside>
+
+  <section class="panel viewer">
+    <div class="viewer-bar">
+      <button id="renderBtn" class="btn primary" title="Render Preview (R)">&#9654; Render Preview</button>
+      <label class="frame-label" title="Current frame (frame number)">Frame
+        <input id="frameNum" type="number" min="0" max="100000" value="0">
+      </label>
+      <input id="frameRange" class="frame-range" type="range" min="0" max="24" value="0" title="Timeline frame slider">
+      <span id="fpsLabel" class="muted">24 fps</span>
+      <span class="spacer"></span>
+      <span id="resLabel" class="muted">640 &times; 360</span>
+    </div>
+    <div class="stage" id="stage">
+      <img id="preview" alt="Rendered preview" hidden>
+      <div id="placeholder" class="placeholder">Add a shape, then press <b>Render Preview</b> (R).</div>
+    </div>
+    <div id="status" class="status" role="status">Ready.</div>
+  </section>
+
+  <aside class="panel right">
+    <div class="panel-head"><b>Inspector</b><span id="selName" class="muted">No selection</span></div>
+    <div id="inspector" class="inspector"></div>
+  </aside>
+</main>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
