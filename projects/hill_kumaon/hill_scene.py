@@ -5,13 +5,19 @@ Optional: --seed 7  --frame 140 (single still)  --blend scene.blend
           --samples 24 --scale 0.5 (override timeline values)
 1 unit is about 100 m (stylised: trees are oversized so they read)."""
 import bpy, bmesh, sys, os, json, math, random, argparse, time
-from mathutils import Vector, noise
+from mathutils import Vector, Quaternion, noise
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import motion as HM   # shared deterministic motion evaluator (same formulas as motion.js)
+from cabin import build_cabin
 
 R = 10.0          # hill radius
 TREELINE = 2.45   # z of the upper forest limit [bosque = forest]
 HAZE = (0.28, 0.42, 0.66)
 FALL_TH = 2 * math.pi * 0.79   # waterfall angle (south rim) [cascada = waterfall]
 SUN_AZ, SUN_EL = -65.0, 19.0   # same azimuth convention as the camera [sol = sun]
+SUN_SOCKETS = []      # material sockets whose vector follows the sun (far peaks, billows)
+SKY_SUN_SOCKETS = []  # world sky azimuth sockets
 
 # All look knobs live here. A timeline may override any of them with a "hill": {...} block
 # (the Studio sliders map 1:1 to these keys). Defaults = look-dev v3.
@@ -32,18 +38,50 @@ PARAMS = {
 }
 P = dict(PARAMS)
 
+# Ownership: the top-level timeline owns camera/render/exposure (fov, drift, exposure,
+# fstop, dof, motion_blur, cloud_level); the "hill" block owns the world (seed, radius,
+# sun_*, snow, densities, waterfall). Old top-level world copies are read only as fallback.
+CAMERA_OWNED = ("fov", "drift", "exposure", "fstop", "dof", "motion_blur", "cloud_level")
+LEGACY_FALLBACK = ("exposure", "waterfall", "fov", "drift", "fstop", "cloud_level")
+
 def apply_params(tl, cli_seed=None):
-    """Merge timeline 'hill' block over PARAMS. Legacy top-level keys still honoured."""
+    """Merge timeline 'hill' block over PARAMS, then top-level camera/render keys win."""
     global P, R, TREELINE, SUN_AZ, SUN_EL
     P = dict(PARAMS)
-    for k in ("exposure", "waterfall", "fov", "drift"):
-        if k in tl: P[k] = tl[k]
-    P.update(tl.get("hill") or {})
+    hill = dict(tl.get("hill") or {})
+    for k in LEGACY_FALLBACK:             # legacy top-level world copies: fallback only
+        if k in tl and k not in hill:
+            hill[k] = tl[k]
+    P.update(hill)
+    for k in CAMERA_OWNED:                # camera / render / exposure owned by top level
+        if k in tl:
+            P[k] = tl[k]
     sp = dict(PARAMS["species"]); sp.update(P.get("species") or {}); P["species"] = sp
     if cli_seed is not None: P["seed"] = cli_seed
     R = float(P["radius"]); TREELINE = float(P["treeline"])
     SUN_AZ, SUN_EL = float(P["sun_az"]), float(P["sun_el"])
     return P
+
+def motion_timeline(tl):
+    """Timeline as the shared evaluator sees it (CLI/merged params folded into 'hill')."""
+    mtl = dict(tl)
+    hill = dict(tl.get("hill") or {})
+    hill.update(seed=int(P["seed"]), radius=float(P["radius"]),
+                sun_az=float(P["sun_az"]), sun_el=float(P["sun_el"]),
+                sun_energy=float(P["sun_energy"]), waterfall=bool(P["waterfall"]))
+    mtl["hill"] = hill
+    return mtl
+
+def motion_states(tl):
+    """Evaluate every frame once; everything animated in the scene comes from here."""
+    mtl = motion_timeline(tl)
+    n = max(1, int(tl.get("frames", 240)))
+    states = [HM.evaluate(f, mtl) for f in range(n)]
+    seen = []
+    for w in states[0].get("warnings", []):
+        if w not in seen:
+            seen.append(w); print("MOTION WARNING:", w)
+    return states
 
 def args():
     a = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
@@ -551,6 +589,7 @@ def waterfall(surf, z_end, rng):
     put(nt, b.inputs["Alpha"], math_(nt, "MULTIPLY", ramp01(nt, streak, 0.35, 0.65), at.outputs["Fac"]))
     o = node(nt, "ShaderNodeOutputMaterial"); nt.links.new(b.outputs[0], o.inputs[0])
     if hasattr(water, "blend_method"): water.blend_method = "BLEND"
+    objs = []
     for k in range(5):
         off = side * rng.uniform(-0.14, 0.14)
         w = rng.uniform(0.018, 0.045)
@@ -574,7 +613,10 @@ def waterfall(surf, z_end, rng):
             faces.append((2 * j, 2 * j + 1, 2 * j + 3, 2 * j + 2))
         me = bpy.data.meshes.new("fall"); me.from_pydata(verts, [], faces); me.materials.append(water)
         me.attributes.new("fade", "FLOAT", "POINT").data.foreach_set("value", fade)
-        bpy.context.scene.collection.objects.link(bpy.data.objects.new("fall%d" % k, me))
+        ob = bpy.data.objects.new("fall%d" % k, me)
+        bpy.context.scene.collection.objects.link(ob)
+        objs.append(ob)
+    return objs
 
 # ---------------- backdrop, cloud sea, sky, light ----------------
 def emit_mat(name, color_fn, alpha_fn=None):
@@ -636,6 +678,7 @@ def far_range(sun):
             sp = node(nt, "ShaderNodeSeparateXYZ"); put(nt, sp.inputs[0], g.outputs["Position"])
             dot = node(nt, "ShaderNodeVectorMath", operation="DOT_PRODUCT")
             put(nt, dot.inputs[0], g.outputs["True Normal"]); dot.inputs[1].default_value = sun
+            SUN_SOCKETS.append(dot.inputs[1])
             lit = ramp01(nt, dot.outputs["Value"], 0.0, 0.45)
             n = noise_tex(nt, g.outputs["Position"], 0.09, 8.0)
             zz = math_(nt, "ADD", sp.outputs["Z"], math_(nt, "MULTIPLY", math_(nt, "SUBTRACT", n, 0.5), wobble))
@@ -682,6 +725,8 @@ def far_range(sun):
 def cloud_sea(z):
     cc = float(P.get("cloud_cover", 0.5))
     shift = (0.5 - cc) * 0.45            # more cover => lower noise threshold
+    root = bpy.data.objects.new("cloud_drift", None)
+    bpy.context.scene.collection.objects.link(root)
     for k, (dz, cover) in enumerate(((0.0, 0.40), (1.6, 0.50))):
         cover = clamp(cover + shift, 0.05, 0.95)
         def col(nt, g):
@@ -697,13 +742,16 @@ def cloud_sea(z):
         ob = mesh_from_bm(bm, "cloud%d" % k, [emit_mat("cloud%d" % k, col, alpha)])
         ob.location.z = z + dz
         bpy.context.scene.collection.objects.link(ob)
+        ob.parent = root
         if hasattr(ob, "visible_shadow"): ob.visible_shadow = False
+    return root
 
 def billows(z, sun, rng):
     """Soft cumulus far outside the camera orbit, to break the flat horizon."""
     def col(nt, g):
         dot = node(nt, "ShaderNodeVectorMath", operation="DOT_PRODUCT")
         put(nt, dot.inputs[0], g.outputs["Normal"]); dot.inputs[1].default_value = sun
+        SUN_SOCKETS.append(dot.inputs[1])
         return mix(nt, ramp01(nt, dot.outputs["Value"], -0.3, 0.8), (0.25, 0.35, 0.57), (0.90, 0.68, 0.54))
     def alpha(nt, g):
         lw = node(nt, "ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.5
@@ -719,6 +767,8 @@ def billows(z, sun, rng):
             v.co *= 1.0 + 0.6 * noise.noise(v.co * 2.1 + Vector((k * 7.0, 0, 0)))
         for f in bm.faces: f.smooth = True
         protos.append(mesh_from_bm(bm, "billow%d" % k, [mat]).data)
+    root = bpy.data.objects.new("billow_root", None)
+    bpy.context.scene.collection.objects.link(root)
     for c in range(34):
         a, rad = rng.uniform(0, 6.283), rng.uniform(80, 145)
         size = rng.uniform(4, 10)
@@ -729,9 +779,13 @@ def billows(z, sun, rng):
                            rad * math.sin(a) + rng.uniform(-1, 1) * size, z + s * 0.25)
             ob.scale = (s, s, s * rng.uniform(0.38, 0.6))
             bpy.context.scene.collection.objects.link(ob)
+            ob.parent = root
             if hasattr(ob, "visible_shadow"): ob.visible_shadow = False
+    return root
 
-def sky_and_sun():
+def sky_and_sun(states):
+    su0 = states[0]["sun"]
+    az0, el0 = float(su0["az"]), float(su0["el"])
     w = bpy.data.worlds.new("sky"); bpy.context.scene.world = w; w.use_nodes = True
     nt = w.node_tree; nt.nodes.clear()
     tc = node(nt, "ShaderNodeTexCoord")
@@ -739,9 +793,10 @@ def sky_and_sun():
     sp = node(nt, "ShaderNodeSeparateXYZ"); put(nt, sp.inputs[0], gen)
     z = sp.outputs["Z"]
     # 1 = looking toward the sun azimuth, 0 = looking away from it
-    sun_h = Vector((math.sin(math.radians(SUN_AZ)), -math.cos(math.radians(SUN_AZ)), 0.0))
+    sun_h = Vector((math.sin(math.radians(az0)), -math.cos(math.radians(az0)), 0.0))
     dot = node(nt, "ShaderNodeVectorMath", operation="DOT_PRODUCT")
     put(nt, dot.inputs[0], gen); dot.inputs[1].default_value = sun_h
+    SKY_SUN_SOCKETS.append(dot.inputs[1])
     sunw = ramp01(nt, dot.outputs["Value"], -0.25, 1.0)
     # warm golden horizon toward the sun, cool blue-grey away from it; fades to blue zenith
     horizon = mix(nt, sunw, (0.36, 0.50, 0.74), (1.05, 0.60, 0.27))
@@ -764,8 +819,8 @@ def sky_and_sun():
         l.angle = math.radians(0.53); l.use_shadow = shadow
         ob = bpy.data.objects.new(name, l); bpy.context.scene.collection.objects.link(ob)
         ob.rotation_euler = (-vec).to_track_quat("-Z", "Y").to_euler()
-    s = direction(SUN_AZ, SUN_EL)
-    sun("sun", s, float(P.get("sun_energy", 6.0)), (1.0, 0.66, 0.40), True)
+    s = Vector(su0["direction"])
+    sun("sun", s, float(su0["energy"]), tuple(su0["color"]), True)
     # fake cloud-sea bounce so the underside is readable [luz = light]
     sun("bounce", Vector((0.4, -0.3, -0.85)).normalized(), 2.7, (0.70, 0.78, 1.0), False)
     return s
@@ -790,48 +845,150 @@ def perched_ledge(rng):
         bpy.context.scene.collection.objects.link(ob)
 
 # ---------------- camera [camara] ----------------
-def interp(keys, f):
-    """Monotone cubic (no overshoot) through (frame, value) pairs."""
-    if f <= keys[0][0]: return keys[0][1]
-    if f >= keys[-1][0]: return keys[-1][1]
-    sl = [(b[1] - a[1]) / (b[0] - a[0]) for a, b in zip(keys, keys[1:])]
-    m = [sl[0]] + [0.0 if a * b <= 0 else 2 * a * b / (a + b) for a, b in zip(sl, sl[1:])] + [sl[-1]]
-    i = next(i for i in range(len(keys) - 1) if keys[i][0] <= f <= keys[i + 1][0])
-    (x0, y0), (x1, y1) = keys[i], keys[i + 1]
-    h = x1 - x0; t = (f - x0) / h
-    return ((2*t**3 - 3*t*t + 1) * y0 + (t**3 - 2*t*t + t) * h * m[i]
-            + (-2*t**3 + 3*t*t) * y1 + (t**3 - t*t) * h * m[i + 1])
-
-def camera_path(tl, seed):
-    keys = sorted(tl["camera_keys"], key=lambda k: k["f"])
-    base = tl.get("target", [0, 0, 1])
-    ch = {n: [(k["f"], k[n]) for k in keys] for n in ("az", "el", "dist")}
-    tg = [[(k["f"], k.get("target", base)[i]) for k in keys] for i in range(3)]
-    drift = float(P.get("drift", 1.0)); fps = tl["fps"]
-    path = []
-    for f in range(tl["frames"]):
-        s = f / fps + seed * 0.37
-        az = interp(ch["az"], f) + drift * 0.35 * math.sin(s * 1.3)
-        el = interp(ch["el"], f) + drift * 0.30 * math.sin(s * 1.9 + 1.0)
-        d = interp(ch["dist"], f)
-        t = Vector([interp(c, f) for c in tg])
-        path.append((t + direction(az, el) * d, t))
-    return path
-
-def build_camera(tl, path):
+def build_camera(states, tl):
+    """Camera from the shared evaluator: position, continuous Euler, lens, focus, fstop."""
     cam = bpy.data.cameras.new("cam"); ob = bpy.data.objects.new("cam", cam)
     sc = bpy.context.scene; sc.collection.objects.link(ob); sc.camera = ob
     cam.sensor_width = 36
-    cam.lens = 18 / math.tan(math.radians(P.get("fov", 36)) / 2)   # fov = horizontal degrees
     cam.clip_end = 1000
-    cam.dof.use_dof = tl.get("dof", True)
-    cam.dof.aperture_fstop = tl.get("fstop", 0.5)    # tiny number because 1 unit = 100 m
-    for f, (p, t) in enumerate(path):
-        ob.location = p
-        ob.rotation_euler = (t - p).to_track_quat("-Z", "Y").to_euler()
+    cam.dof.use_dof = bool(tl.get("dof", True))
+    prev_euler = None
+    for f, st in enumerate(states):
+        c = st["camera"]
+        ob.location = c["position"]
+        qx, qy, qz, qw = c["quaternion"]          # evaluator [x,y,z,w] -> Blender (w,x,y,z)
+        q = Quaternion((qw, qx, qy, qz))
+        e = q.to_euler("XYZ", prev_euler) if prev_euler is not None else q.to_euler("XYZ")
+        prev_euler = e.copy()
+        ob.rotation_euler = e
         ob.keyframe_insert("location", frame=f); ob.keyframe_insert("rotation_euler", frame=f)
-        cam.dof.focus_distance = (t - p).length - 3.0
+        cam.lens = 18.0 / math.tan(math.radians(c["fov"]) / 2.0)   # fov = horizontal degrees
+        cam.keyframe_insert("lens", frame=f)
+        cam.clip_start = c["near_clip"]
+        cam.dof.aperture_fstop = c["fstop"]
+        cam.dof.keyframe_insert("aperture_fstop", frame=f)
+        cam.dof.focus_distance = c["focus_distance"]
         cam.dof.keyframe_insert("focus_distance", frame=f)
+    return ob
+
+def animate_sun(states):
+    """Keyframe sun light + sky azimuth + far-peak/billow lighting when sun keys animate."""
+    first = states[0]["sun"]
+    varies = any(abs(s["sun"]["az"] - first["az"]) > 1e-6 or abs(s["sun"]["el"] - first["el"]) > 1e-6
+                 or abs(s["sun"]["energy"] - first["energy"]) > 1e-6 for s in states)
+    if not varies:
+        return
+    sun_ob = bpy.data.objects.get("sun")
+    for f, st in enumerate(states):
+        su = st["sun"]
+        d = Vector(su["direction"])
+        if sun_ob is not None:
+            sun_ob.rotation_euler = (-d).to_track_quat("-Z", "Y").to_euler()
+            sun_ob.keyframe_insert("rotation_euler", frame=f)
+            sun_ob.data.energy = float(su["energy"]); sun_ob.data.color = tuple(su["color"])
+            sun_ob.data.keyframe_insert("energy", frame=f); sun_ob.data.keyframe_insert("color", frame=f)
+        hv = Vector((math.sin(math.radians(su["az"])), -math.cos(math.radians(su["az"])), 0.0))
+        for sock in SKY_SUN_SOCKETS:
+            sock.default_value = hv; sock.keyframe_insert("default_value", frame=f)
+        for sock in SUN_SOCKETS:
+            sock.default_value = d; sock.keyframe_insert("default_value", frame=f)
+
+def animate_env(states, cloud_root=None, billow_root=None, fall_objs=None):
+    """Cloud drift offset, billows go-and-return turn, waterfall scroll from evaluator."""
+    fall_root = None
+    if fall_objs:
+        fall_root = bpy.data.objects.new("waterfall_scroll", None)
+        bpy.context.scene.collection.objects.link(fall_root)
+        for ob in fall_objs:
+            ob.parent = fall_root
+    for f, st in enumerate(states):
+        c = st["env"]["clouds"]
+        if cloud_root is not None:
+            cloud_root.location = (c["offset"][0], c["offset"][1], 0.0)
+            cloud_root.keyframe_insert("location", frame=f)
+        b = st["env"]["billows"]
+        if billow_root is not None:
+            billow_root.rotation_euler = (0.0, 0.0, math.radians(b["rotation_deg"]))
+            billow_root.keyframe_insert("rotation_euler", frame=f)
+        if fall_root is not None:
+            fall_root.location = (0.0, 0.0, st["env"]["waterfall"]["scroll_z"])
+            fall_root.keyframe_insert("location", frame=f)
+
+# ---------------- optional motion objects (birds, prayer flags) ----------------
+def _emit_color(name, color):
+    m, nt = new_mat(name)
+    em = node(nt, "ShaderNodeEmission")
+    em.inputs["Color"].default_value = (float(color[0]), float(color[1]), float(color[2]), 1.0)
+    o = node(nt, "ShaderNodeOutputMaterial"); nt.links.new(em.outputs[0], o.inputs[0])
+    return m
+
+def _mesh_obj(name, verts, faces, mat, parent):
+    me = bpy.data.meshes.new(name); me.from_pydata(verts, [], faces); me.materials.append(mat)
+    ob = bpy.data.objects.new(name, me); bpy.context.scene.collection.objects.link(ob)
+    ob.parent = parent
+    return ob
+
+def _box_verts(sx, sy, sz):
+    x, y, z = sx * 0.5, sy * 0.5, sz * 0.5
+    return [(-x, -y, -z), (x, -y, -z), (x, y, -z), (-x, y, -z),
+            (-x, -y, z), (x, -y, z), (x, y, z), (-x, y, z)]
+
+BOX_FACES = [(0, 1, 2, 3), (4, 7, 6, 5), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)]
+
+def build_motion_objects(states):
+    """Birds (orbit/bob + two flapping wings) and flag strings (hinged flags), from state."""
+    sc = bpy.context.scene
+    first = states[0]["objects"]
+    for oi, o0 in enumerate(first):
+        otype = o0.get("type")
+        if otype == "bird":
+            root = bpy.data.objects.new("bird%s" % o0["id"], None); sc.collection.objects.link(root)
+            root.empty_display_size = 0.3
+            mat = _emit_color("bird_mat", (0.045, 0.045, 0.05))
+            _mesh_obj("bird%s_body" % o0["id"], _box_verts(0.55, 0.10, 0.08), BOX_FACES, mat, root)
+            wings = []
+            for sgn in (1.0, -1.0):
+                wv = [(0.16, 0.0, 0.0), (-0.22, sgn * 0.62, 0.0), (-0.05, sgn * 0.50, 0.0),
+                      (-0.30, sgn * 0.42, 0.0), (-0.20, 0.0, 0.0)]
+                wf = [(0, 1, 2), (0, 2, 4), (4, 2, 3)]
+                wings.append((sgn, _mesh_obj("bird%s_wing%s" % (o0["id"], "L" if sgn > 0 else "R"),
+                                             wv, wf, mat, root)))
+            for f, st in enumerate(states):
+                o = st["objects"][oi]
+                root.location = o["location"]; root.scale = o["scale"]
+                root.rotation_euler = tuple(math.radians(v) for v in o["rotation_deg"])
+                root.keyframe_insert("location", frame=f); root.keyframe_insert("rotation_euler", frame=f)
+                root.keyframe_insert("scale", frame=f)
+                flap = math.radians(o.get("flap_deg", 0.0))
+                for sgn, w in wings:
+                    w.rotation_euler = (sgn * flap, 0.0, 0.0)
+                    w.keyframe_insert("rotation_euler", frame=f)
+        elif otype in ("flags", "flag_string", "prayer_flags"):
+            root = bpy.data.objects.new("flags%s" % o0["id"], None); sc.collection.objects.link(root)
+            root.empty_display_size = 0.3
+            count = len(o0.get("flags") or [])
+            spacing = float(o0.get("spacing", 0.3))
+            hinges, mats = [], {}
+            for i in range(count):
+                col = o0["flags"][i]["color"]
+                key = tuple(round(c, 4) for c in col)
+                if key not in mats:
+                    mats[key] = _emit_color("flag_%s_%d" % (o0["id"], len(mats)), col)
+                h = bpy.data.objects.new("flags%s_hinge%d" % (o0["id"], i), None)
+                sc.collection.objects.link(h); h.parent = root
+                h.location = (0.0, i * spacing, 0.0)
+                fv = [(0.0, -0.11, 0.0), (0.0, 0.11, 0.0), (0.0, 0.11, -0.30), (0.0, -0.11, -0.30)]
+                _mesh_obj("flags%s_cloth%d" % (o0["id"], i), fv, [(0, 1, 2, 3)], mats[key], h)
+                hinges.append(h)
+            for f, st in enumerate(states):
+                o = st["objects"][oi]
+                root.location = o["location"]; root.scale = o["scale"]
+                root.rotation_euler = tuple(math.radians(v) for v in o["rotation_deg"])
+                root.keyframe_insert("location", frame=f); root.keyframe_insert("rotation_euler", frame=f)
+                root.keyframe_insert("scale", frame=f)
+                for h, fl in zip(hinges, o.get("flags") or []):
+                    h.rotation_euler = (0.0, math.radians(fl["hinge_deg"]), 0.0)
+                    h.keyframe_insert("rotation_euler", frame=f)
 
 # ---------------- render ----------------
 def try_set(obj, attr, *values):
@@ -842,7 +999,7 @@ def try_set(obj, attr, *values):
             pass
     return False
 
-def setup_render(tl, engine):
+def setup_render(tl, engine, states):
     sc = bpy.context.scene
     res = tl.get("resolution", [1280, 720])
     if isinstance(res, str): res = [int(v) for v in res.lower().split("x")]
@@ -879,12 +1036,14 @@ def setup_render(tl, engine):
         ee.taa_render_samples = tl.get("eevee_samples", 16)
         for attr, v in (("use_gtao", True), ("use_soft_shadows", True), ("shadow_cascade_size", "2048")):
             if hasattr(ee, attr): try_set(ee, attr, v)
-    if tl.get("motion_blur", False):
-        sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.35
     vs = sc.view_settings
     try_set(vs, "view_transform", "AgX", "Filmic")
     try_set(vs, "look", "AgX - Medium High Contrast", "Medium High Contrast")
-    vs.exposure = P.get("exposure", 0.2)
+    sc.render.motion_blur_shutter = 0.35
+    sc.render.use_motion_blur = any(bool(st["camera"]["motion_blur"]) for st in states)
+    for f, st in enumerate(states):        # exposure follows the evaluator
+        vs.exposure = st["camera"]["exposure"]
+        vs.keyframe_insert("exposure", frame=f)
 
 def main():
     global OFF
@@ -898,20 +1057,25 @@ def main():
     rng = random.Random(seed)   # [semilla = seed]
     OFF = Vector((rng.uniform(-50, 50), rng.uniform(-50, 50), rng.uniform(-50, 50)))
     for ob in list(bpy.data.objects): bpy.data.objects.remove(ob, do_unlink=True)
-    path = camera_path(tl, seed)
-    cloud_z = min(-20.0, min(p.z for p, _ in path) - 5.0)   # always below the camera
+    SUN_SOCKETS.clear(); SKY_SUN_SOCKETS.clear()
+    states = motion_states(tl)                          # one pure evaluation per frame
+    cloud_z = float(states[0]["env"]["clouds"]["level"])
     fall = bool(P.get("waterfall", False))
     hill, rim, lip, bottom, surf = build_hill([top_material(), under_material()], fall)
+    build_cabin(surf)
     scatter(hill, rng, rim, lip)
     roots(lip, rng)
-    if fall: waterfall(surf, max(cloud_z, bottom + 1.0), rng)   # never hangs below the island
-    sun = sky_and_sun()
+    fall_objs = waterfall(surf, max(cloud_z, bottom + 1.0), rng) if fall else []   # never below island
+    sun = sky_and_sun(states)
     if P.get("far_peaks", True): far_range(sun)
-    cloud_sea(cloud_z)
-    billows(cloud_z, sun, rng)
+    cloud_root = cloud_sea(cloud_z)
+    billow_root = billows(cloud_z, sun, rng)
     perched_ledge(rng)
-    build_camera(tl, path)
-    setup_render(tl, a.engine or tl.get("engine", "EEVEE"))
+    build_camera(states, tl)
+    animate_sun(states)
+    animate_env(states, cloud_root, billow_root, fall_objs)
+    build_motion_objects(states)
+    setup_render(tl, a.engine or tl.get("engine", "EEVEE"), states)
     out = os.path.abspath(a.out); os.makedirs(out, exist_ok=True)
     if a.blend: bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(a.blend))
     sc = bpy.context.scene
