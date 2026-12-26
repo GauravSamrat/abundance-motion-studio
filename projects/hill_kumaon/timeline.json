@@ -1,0 +1,24 @@
+{
+  "fps": 24,
+  "frames": 240,
+  "resolution": [1280, 720],
+  "scale": 1.0,
+  "engine": "CYCLES",
+  "samples": 96,
+  "fov": 36,
+  "target": [0, 0, -0.6],
+  "drift": 1.0,
+  "dof": true,
+  "fstop": 0.5,
+  "exposure": 0.2,
+  "waterfall": false,
+  "camera_keys": [
+    {"f": 0,   "az": 0,   "el": 12,  "dist": 45},
+    {"f": 55,  "az": 85,  "el": 7,   "dist": 43},
+    {"f": 100, "az": 160, "el": -12, "dist": 42, "target": [0, 0, -0.8]},
+    {"f": 140, "az": 215, "el": -34, "dist": 45, "target": [0, 0, -1.8]},
+    {"f": 165, "az": 250, "el": -28, "dist": 45, "target": [0, 0, -1.6]},
+    {"f": 205, "az": 310, "el": 8,   "dist": 44},
+    {"f": 239, "az": 360, "el": 12,  "dist": 45}
+  ]
+}
