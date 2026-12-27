@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "production_id": "time_machine_ch1_75s",
+  "revision": "v2_demonstration",
+  "fps": 24,
+  "frame_rule": "frame = round(t_s * 24) + 1; end of range is inclusive",
+  "rig": {
+    "source": "projects/time_machine_ch1/integration/tt_rig.py",
+    "name_pattern": "<cast>_Rig",
+    "bones_total": 20,
+    "deform_bones": 19,
+    "pose_bones": ["root", "hips", "spine", "chest", "neck", "head", "shoulder.L", "upper_arm.L", "forearm.L", "hand.L", "shoulder.R", "upper_arm.R", "forearm.R", "hand.R", "thigh.L", "shin.L", "foot.L", "thigh.R", "shin.R", "foot.R"],
+    "type": "FK only; Euler XYZ, baked every frame; no IK, no constraints, no finger bones, no facial/jaw/lip bones, no shape-key animation driver",
+    "conventions": {
+      "up_bones": "rx > 0 leans/nods forward; ry > 0 turns toward +X (character's left / screen-right when facing camera); rz > 0 tilts toward +X.",
+      "down_limbs": "thigh rx = -hip_flexion; shin rx = +knee_flexion; foot rx = hip_flexion - knee_flexion keeps the sole flat.",
+      "arms": "upper_arm rx < 0 swings forward; upper_arm rz = -side * angle abducts outward (L is side -1, R is side +1); forearm rx < 0 bends the elbow forward/up.",
+      "naming": "Project convention: .L is at -X, .R is at +X. The glass lives in hand.R."
+    }
+  },
+  "global_rules": {
+    "staging": "All six characters remain seated for frames 1–1800. No entry, exit, walking, standing or chair changes. The Psychologist presses the lever from his chair with a forward lean; nobody rises at the end.",
+    "root": "Each rig root stays at its calibrated anchor from character_placements.json for the whole scene; root yaw equals root_yaw_deg and never changes. The only allowed root motion is +/-0.006 m vertical/side settle on reactions; no X/Y drift after frame 1.",
+    "root_z": "Calibrated in previz/calibration.json with each cast's own variant: lowest boot vertex = rug top 0.020 m. Values: time_traveller -0.3628, filby -0.3145, psychologist -0.4147, narrator -0.3763, editor -0.3608, medical_man -0.3548.",
+    "breathing": "Always on: 3.6 s period (same cadence as tt_motion.py), chest rx = 0.7*sin, spine rx = 0.3*sin, shoulder.L rz = +0.6*sin, shoulder.R rz = -0.6*sin (degrees). Phase varies per character so the group does not move in unison.",
+    "head_tracking": "Listeners turn neck/head toward the active speaker or the model only: neck ry = 0.25*yaw, head ry = 0.55*yaw, head rx = 0.65*pitch, head rz = 0.10*yaw (same blend as tt_motion.py). Max yaw +/-18 deg; movement 0.4–0.7 s ease.",
+    "hands": "The right arm keeps its calibrated hold (see pose_profiles.per_cast_variants[*].hold) except for the listed deltas. Only the Psychologist lets go of his glass (37.0–38.2 s). The left hand is the free gesture hand.",
+    "lip_sync": "None. The rig has no jaw/lip bones; dialogue is carried by voices and body/head reactions.",
+    "baking": "Evaluate every cue analytically into per-frame Euler rotations and root transforms, then keyframe LINEAR like tt_motion.bake_animation. No runtime handlers."
+  },
+  "pose_profiles": {
+    "seated_base": {
+      "description": "Base seated pose. Validated on the Time Traveller in the v1 feasibility test and used as the base for all six in the v2 previz.",
+      "thigh.L": [-85.0, 0.0, 0.0], "thigh.R": [-85.0, 0.0, 0.0],
+      "shin.L": [85.0, 0.0, 0.0], "shin.R": [85.0, 0.0, 0.0],
+      "foot.L": [0.0, 0.0, 0.0], "foot.R": [0.0, 0.0, 0.0],
+      "spine": [2.0, 0.0, 0.0], "chest": [1.0, 0.0, 0.0],
+      "upper_arm.L": [-18.0, -8.0, -24.0], "upper_arm.R": [-18.0, 8.0, 24.0],
+      "forearm.L": [-62.0, 0.0, 0.0], "forearm.R": [-62.0, 0.0, 0.0],
+      "hand.L": [-4.0, 0.0, 0.0], "hand.R": [-4.0, 0.0, 0.0]
+    },
+    "seated_glass_R": {
+      "description": "Right-arm delta from seated_base that lifts the hand to lower-chest height for a held glass. Calibrated and rendered on all six presets in previz v2 with the glass rigidly bone-parented to hand.R (origin = palm point 0.42 along hand.R + palm offset - (0,0,grip_z), upright or tilted at rest).",
+      "delta_from_seated_base": {
+        "upper_arm.R": [-6.0, 0.0, 3.0],
+        "forearm.R": [-26.0, 0.0, 0.0],
+        "hand.R": [-6.0, 0.0, 0.0]
+      },
+      "status": "validated_in_previz_v2_all_six"
+    },
+    "per_cast_variants": {
+      "note": "Each sitter's idle pose = seated_base + seated_glass_R + pose_delta below, with legs replaced outright. hold = {type, grip_z_m, palm_offset_local_m, tilt_deg}. Values are the ones rendered in previz/stills. Cue deltas are additive on top of these idle poses.",
+      "time_traveller": {
+        "label": "host_leaning_in_open_hand",
+        "pose_delta": {"spine": [7.0, 0.0, 0.0], "chest": [3.0, 0.0, 0.0], "neck": [2.0, -4.0, 0.0], "head": [3.0, -10.0, 2.0], "upper_arm.L": [-16.0, 0.0, 12.0], "forearm.L": [-8.0, 0.0, 0.0], "hand.L": [-10.0, 0.0, 0.0], "upper_arm.R": [-4.0, 0.0, 2.0], "forearm.R": [-10.0, 0.0, 0.0], "hand.R": [-4.0, 0.0, 0.0]},
+        "legs_deg": {"thigh.L": -84.0, "thigh.R": -84.0, "shin.L": 84.0, "shin.R": 84.0},
+        "root_yaw_offset_deg": -4.0, "seat_shift_local_m": [-0.02, -0.02],
+        "hold": {"type": "stem_high", "grip_z_m": 0.055, "palm_offset_local_m": [0.0, 0.0, 0.0], "tilt_deg": [0.0, 0.0, 0.0]}
+      },
+      "filby": {
+        "label": "sceptic_leaning_back_armrest",
+        "pose_delta": {"spine": [-5.0, 0.0, 0.0], "chest": [-2.0, 0.0, 0.0], "neck": [-1.0, 6.0, 0.0], "head": [-3.0, 16.0, 3.0], "upper_arm.L": [4.0, 0.0, 6.0], "forearm.L": [18.0, 0.0, 0.0], "hand.L": [4.0, 0.0, 0.0], "upper_arm.R": [-4.0, 0.0, 3.0], "forearm.R": [-16.0, 0.0, 0.0], "hand.R": [-6.0, 0.0, 0.0]},
+        "legs_deg": {"thigh.L": -86.0, "thigh.R": -86.0, "shin.L": 86.0, "shin.R": 86.0},
+        "root_yaw_offset_deg": 6.0, "seat_shift_local_m": [0.02, 0.02],
+        "hold": {"type": "bowl_side", "grip_z_m": 0.110, "palm_offset_local_m": [0.030, 0.0, 0.0], "tilt_deg": [0.0, 0.0, 0.0]}
+      },
+      "psychologist": {
+        "label": "eager_leaning_forward_stem_low",
+        "pose_delta": {"spine": [6.0, 0.0, 0.0], "chest": [3.0, 0.0, 0.0], "neck": [2.0, 5.0, 0.0], "head": [4.0, 12.0, -2.0], "upper_arm.L": [-2.0, 0.0, 8.0], "forearm.L": [-4.0, 0.0, 0.0], "hand.L": [2.0, 0.0, 0.0], "upper_arm.R": [2.0, 0.0, 0.0], "forearm.R": [12.0, 0.0, 0.0], "hand.R": [2.0, 0.0, 0.0]},
+        "legs_deg": {"thigh.L": -88.0, "thigh.R": -88.0, "shin.L": 88.0, "shin.R": 88.0},
+        "root_yaw_offset_deg": 4.0, "seat_shift_local_m": [0.015, -0.025],
+        "hold": {"type": "stem_low", "grip_z_m": 0.055, "palm_offset_local_m": [0.0, 0.0, 0.0], "tilt_deg": [0.0, 0.0, 0.0]}
+      },
+      "narrator": {
+        "label": "observer_relaxed_base_cradle",
+        "pose_delta": {"spine": [-4.0, 0.0, 0.0], "chest": [-2.0, 0.0, 0.0], "neck": [1.0, 6.0, 0.0], "head": [1.0, 14.0, -3.0], "upper_arm.L": [4.0, 0.0, 8.0], "forearm.L": [16.0, 0.0, 0.0], "hand.L": [4.0, 0.0, 0.0], "upper_arm.R": [3.0, 0.0, 0.0], "forearm.R": [14.0, 0.0, 0.0], "hand.R": [0.0, 0.0, 0.0]},
+        "legs_deg": {"thigh.L": -87.0, "thigh.R": -87.0, "shin.L": 87.0, "shin.R": 87.0},
+        "root_yaw_offset_deg": 5.0, "seat_shift_local_m": [-0.015, 0.015],
+        "hold": {"type": "base_cradle", "grip_z_m": 0.006, "palm_offset_local_m": [0.0, 0.0, 0.0], "tilt_deg": [2.0, 0.0, 0.0]}
+      },
+      "editor": {
+        "label": "elder_peering_bowl_side_low_tilted",
+        "pose_delta": {"spine": [8.0, 0.0, 0.0], "chest": [4.0, 0.0, 0.0], "neck": [2.0, 4.0, 0.0], "head": [3.0, 10.0, -4.0], "upper_arm.L": [-6.0, 0.0, 12.0], "forearm.L": [-10.0, 0.0, 0.0], "hand.L": [-4.0, 0.0, 0.0], "upper_arm.R": [-2.0, 0.0, 1.0], "forearm.R": [-12.0, 0.0, 0.0], "hand.R": [-4.0, 0.0, 0.0]},
+        "legs_deg": {"thigh.L": -86.0, "thigh.R": -86.0, "shin.L": 86.0, "shin.R": 86.0},
+        "root_yaw_offset_deg": 4.0, "seat_shift_local_m": [0.0, -0.02],
+        "hold": {"type": "bowl_side", "grip_z_m": 0.105, "palm_offset_local_m": [0.028, 0.0, 0.0], "tilt_deg": [-5.0, 0.0, 0.0]}
+      },
+      "medical_man": {
+        "label": "stout_upright_stem_high",
+        "pose_delta": {"spine": [-2.0, 0.0, 0.0], "chest": [0.0, 0.0, 0.0], "neck": [0.0, -6.0, 0.0], "head": [-1.0, -14.0, -2.0], "upper_arm.L": [2.0, 0.0, 12.0], "forearm.L": [4.0, 0.0, 0.0], "hand.L": [2.0, 0.0, 0.0], "upper_arm.R": [-6.0, 0.0, 2.0], "forearm.R": [-20.0, 0.0, 0.0], "hand.R": [-6.0, 0.0, 0.0]},
+        "legs_deg": {"thigh.L": -85.0, "thigh.R": -85.0, "shin.L": 85.0, "shin.R": 85.0},
+        "root_yaw_offset_deg": -5.0, "seat_shift_local_m": [-0.01, 0.01],
+        "hold": {"type": "stem_high", "grip_z_m": 0.055, "palm_offset_local_m": [0.0, 0.0, 0.0], "tilt_deg": [0.0, 0.0, 0.0]}
+      }
+    }
+  },
+  "prop_states": {
+    "miniature_time_machine": {
+      "on_table": {"start_s": 0.0, "end_s": 41.45},
+      "spin": {"start_s": 41.45, "end_s": 43.30, "note": "swings round on the table top, accelerating; smear/blur optional"},
+      "ghost": {"start_s": 42.30, "end_s": 43.30, "note": "opacity 1 -> 0 or scale-out to nothing while still spinning"},
+      "gone": {"start_s": 43.30, "end_s": 75.0}
+    },
+    "lever": {"rest": {"start_s": 0.0, "end_s": 41.30}, "pressed": {"start_s": 41.30, "end_s": 75.0}},
+    "psychologist_glass": {
+      "in_hand": {"start_s": 0.0, "end_s": 38.15},
+      "set_down_transition": {"start_s": 37.0, "end_s": 38.15, "note": "right hand lowers the glass to the table spot; the prop stays bone-parented to hand.R until 38.15 s, then switches to a static world parent on the table (single prop-state switch)."},
+      "on_table": {"start_s": 38.15, "end_s": 75.0, "table_spot_m": [-0.12, 1.44, 0.712]}
+    },
+    "lamp_flames": {"normal": {"start_s": 0.0, "end_s": 41.50}, "jump": {"start_s": 41.50, "end_s": 42.00}, "settle": {"start_s": 42.00, "end_s": 44.60}, "note": "set lighting/flicker only; the approved plate has flat emission shading and no cast shadows, so the jump must come from lamp/flame objects and light intensity, not shadows."}
+  },
+  "cues": [
+    {
+      "id": "A01", "start_s": 0.0, "end_s": 6.6, "beats": ["B1"], "type": "ensemble_idle",
+      "cast": ["time_traveller", "filby", "psychologist", "narrator", "editor", "medical_man"],
+      "description": "Everyone holds their own idle variant (leaning in, lounging back, peering, upright); breathing on; small appreciative glances toward the fire and the little machine. The Narrator's voice-over sits over the still tableau.",
+      "keys": [
+        {"t_s": 0.0, "target": "all", "action": "per_cast_variants idle pose, breathing on"},
+        {"t_s": 2.2, "target": "narrator", "ease_s": 0.5, "delta": {"head_rx": 2.0, "spine_rx": 1.0}},
+        {"t_s": 4.6, "target": "time_traveller", "ease_s": 0.6, "delta": {"spine_rx": 1.5, "head_rx": 1.0}},
+        {"t_s": 6.2, "target": "time_traveller", "ease_s": 0.45, "delta": {"upper_arm.L_rx": -8.0, "upper_arm.L_rz": 6.0, "forearm.L_rx": -6.0}}
+      ]
+    },
+    {
+      "id": "A02", "start_s": 6.6, "end_s": 14.9, "beats": ["B2"], "speaker": "time_traveller", "type": "present_model",
+      "description": "On 'This little affair is only a model' the Time Traveller's open left hand turns palm-up toward the model on the table, then lifts on 'travel through time'. The guests lean in; the Medical Man shifts first.",
+      "keys": [
+        {"t_s": 6.7, "target": "time_traveller", "ease_s": 0.5, "delta": {"upper_arm.L_rx": -14.0, "upper_arm.L_rz": 14.0, "forearm.L_rx": -4.0, "hand.L_rx": -8.0}},
+        {"t_s": 8.4, "target": "time_traveller", "ease_s": 0.4, "delta": {"upper_arm.L_rx": -4.0, "hand.L_rx": 6.0}},
+        {"t_s": 11.6, "target": "time_traveller", "ease_s": 0.45, "delta": {"upper_arm.L_rx": -6.0, "forearm.L_rx": -6.0, "hand.L_rx": -6.0, "spine_rx": 1.5}},
+        {"t_s": 13.4, "target": "time_traveller", "ease_s": 0.55, "delta": {"upper_arm.L_rx": 2.0, "forearm.L_rx": 4.0, "hand.L_rx": 2.0, "spine_rx": -1.0}},
+        {"t_s": 7.4, "target": "medical_man", "ease_s": 0.7, "delta": {"spine_rx": 3.0, "head_rx": 3.0}},
+        {"t_s": 7.6, "target": "psychologist", "ease_s": 0.7, "delta": {"spine_rx": 2.0, "head_ry": 2.0}},
+        {"t_s": 8.2, "target": "filby", "ease_s": 0.7, "delta": {"head_rz": 3.0, "head_rx": -1.5}},
+        {"t_s": 8.4, "target": "editor", "ease_s": 0.8, "delta": {"spine_rx": 2.5, "head_rx": 1.5}},
+        {"t_s": 7.8, "target": "narrator", "ease_s": 0.8, "delta": {"head_ry": 2.0}}
+      ]
+    },
+    {
+      "id": "A03", "start_s": 14.9, "end_s": 20.0, "beats": ["B3"], "speaker": "time_traveller", "type": "proud_retort_and_peer",
+      "description": "The Time Traveller lifts his chin on 'It took two years to make'. The Medical Man bends toward the model with a grudging nod; Filby's brow lifts and he flicks a glance at the host; the host's left hand settles near the white lever.",
+      "keys": [
+        {"t_s": 14.9, "target": "time_traveller", "ease_s": 0.45, "delta": {"spine_rx": -2.0, "chest_rx": -1.0, "head_rx": -3.0, "upper_arm.L_rx": -5.0, "upper_arm.L_rz": 8.0, "forearm.L_rx": -3.0}},
+        {"t_s": 17.6, "target": "time_traveller", "ease_s": 0.5, "delta": {"head_rx": 2.0, "spine_rx": 1.0, "upper_arm.L_rx": -6.0, "forearm.L_rx": -4.0}},
+        {"t_s": 15.4, "target": "medical_man", "ease_s": 0.6, "delta": {"spine_rx": 4.0, "chest_rx": 1.5, "neck_rx": 2.0, "head_rx": 5.0}},
+        {"t_s": 16.4, "target": "medical_man", "ease_s": 0.3, "delta": {"head_rx": 4.0}},
+        {"t_s": 17.2, "target": "medical_man", "ease_s": 0.4, "delta": {"head_rx": -2.0, "spine_rx": 1.0}},
+        {"t_s": 16.0, "target": "filby", "ease_s": 0.45, "delta": {"head_rx": 2.5, "head_rz": -2.0}},
+        {"t_s": 17.8, "target": "filby", "ease_s": 0.5, "delta": {"head_rx": -1.0, "head_rz": 2.0}},
+        {"t_s": 18.4, "target": "psychologist", "ease_s": 0.6, "delta": {"spine_rx": 2.0, "head_ry": -2.0}},
+        {"t_s": 18.6, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": -2.0}}
+      ]
+    },
+    {
+      "id": "A04", "start_s": 20.0, "end_s": 27.4, "beats": ["B4"], "speaker": "time_traveller", "type": "explain_two_levers",
+      "description": "The Time Traveller marks the nearer white lever with his open left hand on 'this lever', then the second lever on 'this other'. The Psychologist's head follows the hand; Filby narrows his gaze; the Narrator leans to see.",
+      "keys": [
+        {"t_s": 20.2, "target": "time_traveller", "ease_s": 0.45, "delta": {"spine_rx": 2.0, "chest_rx": 1.0, "upper_arm.L_rx": -14.0, "upper_arm.L_rz": 14.0, "forearm.L_rx": -2.0, "hand.L_rx": -8.0}},
+        {"t_s": 21.4, "target": "time_traveller", "ease_s": 0.4, "delta": {"upper_arm.L_rz": -10.0, "forearm.L_rx": -4.0}},
+        {"t_s": 23.4, "target": "time_traveller", "ease_s": 0.45, "delta": {"upper_arm.L_rx": -8.0, "upper_arm.L_rz": 16.0, "hand.L_rx": 4.0}},
+        {"t_s": 24.8, "target": "time_traveller", "ease_s": 0.4, "delta": {"upper_arm.L_rx": -16.0, "upper_arm.L_rz": 6.0, "forearm.L_rx": -6.0, "hand.L_rx": -6.0}},
+        {"t_s": 26.6, "target": "time_traveller", "ease_s": 0.5, "delta": {"upper_arm.L_rx": 4.0, "forearm.L_rx": 4.0, "hand.L_rx": 4.0, "spine_rx": -1.0}},
+        {"t_s": 21.4, "target": "psychologist", "ease_s": 0.6, "delta": {"head_ry": 3.0, "head_rx": 2.0}},
+        {"t_s": 24.8, "target": "psychologist", "ease_s": 0.6, "delta": {"head_ry": -4.0}},
+        {"t_s": 21.6, "target": "filby", "ease_s": 0.6, "delta": {"head_rx": 2.0, "spine_rx": 1.0}},
+        {"t_s": 23.8, "target": "narrator", "ease_s": 0.6, "delta": {"spine_rx": 1.5, "head_rx": 2.0}},
+        {"t_s": 22.0, "target": "medical_man", "ease_s": 0.7, "delta": {"head_ry": 2.0}}
+      ]
+    },
+    {
+      "id": "A05", "start_s": 27.4, "end_s": 35.0, "beats": ["B5"], "speaker": "time_traveller", "type": "warning_and_invitation_turn",
+      "description": "The Time Traveller sits up for the warning, turns his palm out to the guests, then opens it toward the model on 'disappear'. Filby straightens; the Medical Man lifts his chin; the Editor leans in. At 34.4–35.0 the host turns to the Psychologist and raises his left hand palm-up, inviting him.",
+      "keys": [
+        {"t_s": 27.6, "target": "time_traveller", "ease_s": 0.45, "delta": {"spine_rx": 3.0, "chest_rx": 1.0, "upper_arm.L_rx": -10.0, "upper_arm.L_rz": 10.0, "forearm.L_rx": -4.0, "hand.L_rx": -8.0, "head_rx": -2.0}},
+        {"t_s": 29.6, "target": "time_traveller", "ease_s": 0.45, "delta": {"upper_arm.L_rx": 2.0, "hand.L_rx": 4.0, "head_ry": -3.0}},
+        {"t_s": 31.6, "target": "time_traveller", "ease_s": 0.45, "delta": {"upper_arm.L_rx": -10.0, "upper_arm.L_rz": 4.0, "forearm.L_rx": -6.0, "hand.L_rx": -6.0}},
+        {"t_s": 33.4, "target": "time_traveller", "ease_s": 0.45, "delta": {"upper_arm.L_rx": 4.0, "hand.L_rx": 4.0, "spine_rx": -1.0}},
+        {"t_s": 34.5, "target": "time_traveller", "ease_s": 0.5, "delta": {"neck_ry": -6.0, "head_ry": -12.0, "head_rz": 2.0, "upper_arm.L_rx": -12.0, "upper_arm.L_rz": 12.0, "forearm.L_rx": -6.0, "hand.L_rx": -8.0}},
+        {"t_s": 28.2, "target": "filby", "ease_s": 0.65, "delta": {"spine_rx": 5.0, "chest_rx": 1.5, "head_rx": 2.0}},
+        {"t_s": 30.8, "target": "filby", "ease_s": 0.5, "delta": {"spine_rx": 1.0, "head_ry": 2.0}},
+        {"t_s": 28.6, "target": "medical_man", "ease_s": 0.6, "delta": {"head_rx": -2.0, "spine_rx": 1.0}},
+        {"t_s": 29.0, "target": "editor", "ease_s": 0.7, "delta": {"spine_rx": 3.5, "head_rx": 2.0}},
+        {"t_s": 28.4, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": 2.0, "spine_rx": 1.0}},
+        {"t_s": 30.2, "target": "psychologist", "ease_s": 0.6, "delta": {"spine_rx": 2.0, "head_ry": 3.0}},
+        {"t_s": 34.5, "target": "psychologist", "ease_s": 0.5, "delta": {"head_ry": -4.0, "head_rx": 1.0}}
+      ]
+    },
+    {
+      "id": "A06", "start_s": 35.0, "end_s": 41.0, "beats": ["B6"], "speaker": "time_traveller", "type": "lend_me_your_hand",
+      "description": "The Psychologist hesitates, sets his glass on the table (37.0–38.2), straightens, then leans far forward and extends his right hand toward the white lever (39.0–40.6). The Time Traveller nods once and sits back.",
+      "keys": [
+        {"t_s": 35.0, "target": "time_traveller", "ease_s": 0.4, "delta": {"upper_arm.L_rx": -6.0, "upper_arm.L_rz": 6.0, "forearm.L_rx": -4.0, "hand.L_rx": -6.0}},
+        {"t_s": 38.3, "target": "time_traveller", "ease_s": 0.35, "delta": {"head_rx": 6.0}},
+        {"t_s": 38.9, "target": "time_traveller", "ease_s": 0.4, "delta": {"head_rx": -6.0}},
+        {"t_s": 40.4, "target": "time_traveller", "ease_s": 0.6, "delta": {"spine_rx": -3.0, "chest_rx": -1.0, "upper_arm.L_rx": 6.0, "upper_arm.L_rz": -6.0, "forearm.L_rx": 4.0, "hand.L_rx": 4.0}},
+        {"t_s": 35.1, "target": "psychologist", "ease_s": 0.5, "delta": {"head_ry": 3.0, "head_rx": -2.0}},
+        {"t_s": 37.0, "target": "psychologist", "ease_s": 0.3, "delta": {"head_ry": 0.0, "head_rx": 3.0}},
+        {"t_s": 37.2, "target": "psychologist", "ease_s": 0.55, "delta": {"spine_rx": 4.0, "chest_rx": 2.0, "upper_arm.R_rx": 4.0, "upper_arm.R_rz": -3.0, "forearm.R_rx": 26.0, "hand.R_rx": 8.0}},
+        {"t_s": 38.15, "target": "psychologist", "ease_s": 0.45, "delta": {"spine_rx": -2.0, "upper_arm.R_rx": 6.0, "forearm.R_rx": -4.0, "hand.R_rx": -4.0}},
+        {"t_s": 39.0, "target": "psychologist", "ease_s": 0.6, "delta": {"spine_rx": 8.0, "chest_rx": 3.0, "neck_rx": 2.0, "head_rx": 2.0, "upper_arm.R_rx": -32.0, "upper_arm.R_rz": 2.0, "forearm.R_rx": 52.0, "hand.R_rx": -6.0, "hand.R_rz": 4.0}},
+        {"t_s": 40.2, "target": "psychologist", "ease_s": 0.35, "delta": {"hand.R_rx": 2.0, "forearm.R_rx": -2.0}},
+        {"t_s": 40.6, "target": "psychologist", "ease_s": 0.3, "delta": {"hand.R_rx": -2.0, "forearm.R_rx": 2.0}}
+      ]
+    },
+    {
+      "id": "A07", "start_s": 41.0, "end_s": 46.2, "beats": ["B7"], "type": "press_and_vanish",
+      "description": "The forefinger presses (41.3–41.5); the machine swings, ghosts and is gone by 43.3. All six flinch and freeze; silence to 44.6. The Psychologist withdraws his hand and bends to peer under the table edge; the Medical Man stares at the empty table top.",
+      "keys": [
+        {"t_s": 41.3, "target": "psychologist", "ease_s": 0.12, "delta": {"forearm.R_rx": 4.0, "hand.R_rx": 4.0, "spine_rx": 1.0}},
+        {"t_s": 41.5, "target": "psychologist", "ease_s": 0.3, "delta": {"spine_rx": -3.0, "neck_rx": -2.0, "head_rx": -5.0}},
+        {"t_s": 42.3, "target": "psychologist", "ease_s": 0.5, "delta": {"head_ry": 2.0, "head_rx": 1.0}},
+        {"t_s": 44.6, "target": "psychologist", "ease_s": 0.8, "delta": {"upper_arm.R_rx": 26.0, "forearm.R_rx": -30.0, "hand.R_rx": 4.0, "spine_rx": -2.0}},
+        {"t_s": 45.4, "target": "psychologist", "ease_s": 0.6, "delta": {"spine_rx": 9.0, "neck_rx": 4.0, "head_rx": 12.0, "head_rz": -4.0}},
+        {"t_s": 46.0, "target": "psychologist", "ease_s": 0.4, "delta": {"spine_rx": -2.0, "head_rx": -4.0}},
+        {"t_s": 41.5, "target": "time_traveller", "ease_s": 0.35, "delta": {"spine_rx": -2.0, "chest_rx": -1.0, "neck_rx": -2.0, "head_rx": -4.0}},
+        {"t_s": 42.8, "target": "time_traveller", "ease_s": 0.6, "delta": {"head_ry": -3.0}},
+        {"t_s": 44.0, "target": "time_traveller", "ease_s": 0.8, "delta": {"head_ry": 2.0}},
+        {"t_s": 41.5, "target": "filby", "ease_s": 0.3, "delta": {"spine_rx": 3.0, "chest_rx": 1.0, "neck_rx": -2.0, "head_rx": -5.0}},
+        {"t_s": 42.4, "target": "filby", "ease_s": 0.6, "delta": {"spine_rx": -2.0, "head_rx": 2.0}},
+        {"t_s": 43.6, "target": "filby", "ease_s": 0.5, "delta": {"spine_rx": 1.0}},
+        {"t_s": 41.5, "target": "medical_man", "ease_s": 0.35, "delta": {"spine_rx": -3.0, "neck_rx": -2.0, "head_rx": -4.0}},
+        {"t_s": 42.6, "target": "medical_man", "ease_s": 0.6, "delta": {"spine_rx": 4.0, "head_rx": 4.0}},
+        {"t_s": 43.8, "target": "medical_man", "ease_s": 0.5, "delta": {"head_rx": 2.0, "spine_rx": 1.0}},
+        {"t_s": 41.5, "target": "editor", "ease_s": 0.4, "delta": {"spine_rx": -2.0, "head_rx": -3.0}},
+        {"t_s": 42.6, "target": "editor", "ease_s": 0.6, "delta": {"spine_rx": 2.5, "head_rx": 2.0}},
+        {"t_s": 41.5, "target": "narrator", "ease_s": 0.4, "delta": {"spine_rx": 2.0, "neck_rx": -1.5, "head_rx": -3.0}},
+        {"t_s": 42.8, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": -3.0}},
+        {"t_s": 44.2, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": 2.0}}
+      ]
+    },
+    {
+      "id": "A08", "start_s": 46.2, "end_s": 48.6, "beats": ["B8"], "speaker": "filby", "type": "oath_and_turn",
+      "description": "Filby says his line from the lean-back (no wind-up), then sinks back an inch. The Medical Man straightens and turns his head to the Time Traveller, chin down.",
+      "keys": [
+        {"t_s": 46.2, "target": "filby", "ease_s": 0.35, "delta": {"head_rx": 2.0, "spine_rx": 1.0}},
+        {"t_s": 47.0, "target": "filby", "ease_s": 0.25, "delta": {"head_ry": 3.0}},
+        {"t_s": 47.35, "target": "filby", "ease_s": 0.25, "delta": {"head_ry": -3.0}},
+        {"t_s": 47.7, "target": "filby", "ease_s": 0.45, "delta": {"head_ry": 0.0, "head_rx": -1.0, "spine_rx": -2.0, "chest_rx": -1.0}},
+        {"t_s": 47.7, "target": "medical_man", "ease_s": 0.5, "delta": {"spine_rx": -4.0, "chest_rx": -1.0, "neck_ry": -5.0, "head_ry": -12.0, "head_rx": 3.0, "neck_rx": 1.0}},
+        {"t_s": 47.8, "target": "psychologist", "ease_s": 0.6, "delta": {"head_ry": 3.0, "spine_rx": -2.0}},
+        {"t_s": 47.8, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": -3.0}},
+        {"t_s": 47.8, "target": "editor", "ease_s": 0.6, "delta": {"head_ry": 2.0, "head_rx": 2.0}},
+        {"t_s": 47.8, "target": "time_traveller", "ease_s": 0.6, "delta": {"neck_ry": 2.0, "head_ry": 4.0, "head_rx": 1.0}}
+      ]
+    },
+    {
+      "id": "A09", "start_s": 48.6, "end_s": 57.0, "beats": ["B9"], "speaker": "medical_man", "type": "challenge_and_nod",
+      "description": "The Medical Man leans into the firelight for his challenge, left palm turning up on 'are you in earnest'. The Narrator glances between him and the host; the Psychologist straightens. At 56.2–57.0 the Time Traveller meets the Medical Man's eyes and nods once.",
+      "keys": [
+        {"t_s": 48.8, "target": "medical_man", "ease_s": 0.5, "delta": {"spine_rx": 5.0, "chest_rx": 2.0, "neck_rx": 2.0, "head_rx": 1.0, "head_ry": 2.0}},
+        {"t_s": 49.4, "target": "medical_man", "ease_s": 0.45, "delta": {"upper_arm.L_rx": -10.0, "upper_arm.L_rz": 6.0, "forearm.L_rx": -8.0, "hand.L_rx": -8.0}},
+        {"t_s": 51.6, "target": "medical_man", "ease_s": 0.4, "delta": {"upper_arm.L_rx": 4.0, "hand.L_rx": 4.0}},
+        {"t_s": 52.4, "target": "medical_man", "ease_s": 0.45, "delta": {"upper_arm.L_rx": -10.0, "hand.L_rx": -8.0, "spine_rx": 2.0}},
+        {"t_s": 55.0, "target": "medical_man", "ease_s": 0.5, "delta": {"upper_arm.L_rx": 4.0, "hand.L_rx": 4.0, "spine_rx": -1.0}},
+        {"t_s": 49.2, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": 6.0}},
+        {"t_s": 52.6, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": -2.0}},
+        {"t_s": 49.6, "target": "psychologist", "ease_s": 0.6, "delta": {"spine_rx": -2.0, "head_ry": 2.0}},
+        {"t_s": 50.0, "target": "filby", "ease_s": 0.6, "delta": {"head_ry": -4.0, "spine_rx": 1.0}},
+        {"t_s": 50.2, "target": "editor", "ease_s": 0.7, "delta": {"head_ry": -3.0}},
+        {"t_s": 56.3, "target": "time_traveller", "ease_s": 0.3, "delta": {"head_rx": 7.0, "neck_rx": 2.0}},
+        {"t_s": 56.75, "target": "time_traveller", "ease_s": 0.3, "delta": {"head_rx": -6.0, "neck_rx": -2.0}}
+      ]
+    },
+    {
+      "id": "A10", "start_s": 57.0, "end_s": 68.7, "beats": ["B10"], "speaker": "time_traveller", "type": "certainly_big_machine_ambition",
+      "description": "On 'Certainly' the glass lifts a little. On 'nearly finished in there' the host turns and tips his glass toward the corridor side (off-frame right) and back. On 'a journey on my own account' his left hand closes into a loose fist. The guests watch: the Medical Man frowns, Filby's head lifts, the Psychologist's eyes drop to the bare table.",
+      "keys": [
+        {"t_s": 57.1, "target": "time_traveller", "ease_s": 0.4, "delta": {"spine_rx": 2.0, "forearm.R_rx": -8.0, "hand.R_rx": -3.0, "head_rx": 2.0}},
+        {"t_s": 58.4, "target": "time_traveller", "ease_s": 0.4, "delta": {"forearm.R_rx": 5.0, "hand.R_rx": 2.0, "spine_rx": -1.0}},
+        {"t_s": 60.0, "target": "time_traveller", "ease_s": 0.55, "delta": {"neck_ry": 7.0, "head_ry": 15.0, "head_rz": 3.0, "upper_arm.R_rz": 4.0, "hand.R_rz": -6.0}},
+        {"t_s": 62.0, "target": "time_traveller", "ease_s": 0.55, "delta": {"neck_ry": -7.0, "head_ry": -15.0, "head_rz": -3.0, "upper_arm.R_rz": -4.0, "hand.R_rz": 6.0}},
+        {"t_s": 63.6, "target": "time_traveller", "ease_s": 0.5, "delta": {"spine_rx": 2.0, "chest_rx": 1.0, "head_rx": 1.0}},
+        {"t_s": 65.2, "target": "time_traveller", "ease_s": 0.6, "delta": {"upper_arm.L_rx": -10.0, "upper_arm.L_rz": 8.0, "forearm.L_rx": -6.0, "hand.L_rx": 10.0}},
+        {"t_s": 67.8, "target": "time_traveller", "ease_s": 0.5, "delta": {"upper_arm.L_rx": 4.0, "forearm.L_rx": 3.0, "hand.L_rx": -5.0}},
+        {"t_s": 60.2, "target": "medical_man", "ease_s": 0.6, "delta": {"head_rx": 3.0, "spine_rx": 1.0}},
+        {"t_s": 61.8, "target": "filby", "ease_s": 0.6, "delta": {"head_rx": 3.0, "head_ry": 3.0, "spine_rx": 2.0}},
+        {"t_s": 65.4, "target": "filby", "ease_s": 0.6, "delta": {"head_rx": 1.0}},
+        {"t_s": 61.0, "target": "psychologist", "ease_s": 0.7, "delta": {"head_rx": 6.0, "head_ry": 2.0, "spine_rx": -1.0}},
+        {"t_s": 66.4, "target": "psychologist", "ease_s": 0.7, "delta": {"head_rx": -6.0, "head_ry": -2.0}},
+        {"t_s": 60.6, "target": "narrator", "ease_s": 0.7, "delta": {"head_ry": 3.0}},
+        {"t_s": 64.0, "target": "narrator", "ease_s": 0.7, "delta": {"head_ry": -2.0}},
+        {"t_s": 60.4, "target": "editor", "ease_s": 0.8, "delta": {"spine_rx": 1.5}}
+      ]
+    },
+    {
+      "id": "A11", "start_s": 68.7, "end_s": 75.0, "beats": ["B11"], "speaker": "time_traveller", "type": "invitation_and_group_hold",
+      "description": "The Time Traveller tips his glass toward the corridor side again and offers them the real machine. The guests lean forward in their chairs and exchange glances; nobody rises. Hold all six seated to the straight cut.",
+      "keys": [
+        {"t_s": 68.9, "target": "time_traveller", "ease_s": 0.5, "delta": {"neck_ry": 5.0, "head_ry": 11.0, "head_rz": 2.0, "upper_arm.R_rz": 4.0, "hand.R_rz": -6.0, "upper_arm.L_rx": -8.0, "upper_arm.L_rz": 10.0, "forearm.L_rx": -5.0, "hand.L_rx": -8.0}},
+        {"t_s": 71.8, "target": "time_traveller", "ease_s": 0.6, "delta": {"neck_ry": -5.0, "head_ry": -9.0, "head_rz": -1.0, "upper_arm.R_rz": -3.0, "hand.R_rz": 4.0, "spine_rx": 1.5}},
+        {"t_s": 73.4, "target": "time_traveller", "ease_s": 0.7, "delta": {"upper_arm.L_rx": 2.0, "forearm.L_rx": 2.0, "hand.L_rx": 6.0}},
+        {"t_s": 69.2, "target": "filby", "ease_s": 0.6, "delta": {"spine_rx": 4.0, "chest_rx": 1.0, "head_ry": 2.0}},
+        {"t_s": 72.8, "target": "filby", "ease_s": 0.6, "delta": {"head_ry": -8.0, "head_rz": -2.0}},
+        {"t_s": 69.2, "target": "medical_man", "ease_s": 0.6, "delta": {"spine_rx": 4.0, "head_rx": 2.0}},
+        {"t_s": 72.8, "target": "medical_man", "ease_s": 0.6, "delta": {"head_ry": 6.0, "spine_rx": 1.0}},
+        {"t_s": 69.2, "target": "psychologist", "ease_s": 0.6, "delta": {"spine_rx": 4.0, "head_rx": -2.0}},
+        {"t_s": 73.0, "target": "psychologist", "ease_s": 0.6, "delta": {"head_ry": -6.0, "head_rx": 1.0}},
+        {"t_s": 69.4, "target": "editor", "ease_s": 0.7, "delta": {"spine_rx": 3.0, "head_rx": 2.0}},
+        {"t_s": 73.2, "target": "editor", "ease_s": 0.6, "delta": {"head_ry": 6.0}},
+        {"t_s": 69.4, "target": "narrator", "ease_s": 0.7, "delta": {"spine_rx": 2.0, "head_ry": 3.0}},
+        {"t_s": 73.4, "target": "narrator", "ease_s": 0.6, "delta": {"head_ry": -3.0}}
+      ]
+    }
+  ],
+  "stillness_and_reaction_rules": {
+    "range": "All cue deltas are additive to the per-cast idle pose (seated_base + seated_glass_R + per_cast_variants[cast]) within the listed time window; overlapping cues add together.",
+    "gesture_hold": "Except where a target key returns a limb, gestures hold from their peak key until the next key on that target.",
+    "no_large_moves": "Spine/chest lean never exceeds 15 deg total (idle lean plus cue delta); head yaw never exceeds 24 deg total; hand and forearm never cross the body centre line except the Psychologist's right arm reaching forward for the lever.",
+    "no_walking": "No root translation in X/Y after frame 1; no foot lift; both soles stay flat. No standing, no rising.",
+    "silence_window": "41.5–46.2 s: no gesture peaks; only breathing, the frozen forefinger and the Psychologist's slow withdraw-and-peer (44.6–46.2).",
+    "reaction_priority": "If the Psychologist's lever reach or glass set-down fails preview on the thin_adult_male outfit (the coat front is bulky), reduce the forward spine lean first and move the table spot toward him; do not add new arm rigs. Filby's Cane stays hidden in previz (no seated weight in tt_rig)."
+  },
+  "validation": {
+    "cue_count": 11,
+    "coverage_s": [0.0, 75.0],
+    "speaker_cues_cover_lines": true,
+    "status": "planned_not_baked",
+    "idle_pose_validated_for": ["time_traveller", "filby", "psychologist", "narrator", "editor", "medical_man"],
+    "note": "Idle poses and held-glass holds were calibrated and rendered in previz v2 (previz/calibration.json). Cue deltas, the glass set-down, the reach, the lever press, the vanish and the miniature props are still planned and not baked or previewed."
+  }
+}

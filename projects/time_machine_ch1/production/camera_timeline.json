@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "production_id": "time_machine_ch1_75s",
+  "revision": "v2_demonstration",
+  "status": "planned_not_previz_rendered",
+  "camera": {
+    "existing_object": "MainCam",
+    "type": "One 9:16 camera. Each shot is a hard-cut segment with one fixed lens and keyed location/look-at motion; no zooms inside a shot, no dissolves or fades.",
+    "sensor_fit": "VERTICAL",
+    "sensor_height_mm": 36.0,
+    "shift_y": 0.012,
+    "approved_wide": {
+      "lens_mm": 31.0,
+      "location_m": [0.0, -4.5, 1.3],
+      "look_at_m": [0.0, 4.0, 1.3],
+      "rotation_euler_deg": [90.0, 0.0, 0.0],
+      "source": "assets/background/build_scene.py setup_camera(); the only framing rendered and approved so far (previz master_wide)."
+    },
+    "aim_rule": "look_at target -> dx,dy,dz from camera; yaw = -atan2(dx, dy); pitch = atan2(dz, hypot(dx, dy)); rotation_euler_deg = [90 + pitch, 0, yaw]. Same convention as previz look_at().",
+    "coordinate_system": "metres; +X screen-right, +Y away from camera into the room, +Z up. Character head centres measured in previz/calibration.json; demonstration table planned at (0.0, 1.48), top 0.71 m."
+  },
+  "format": {
+    "fps": 24,
+    "runtime_s": 75.0,
+    "frames": 1800,
+    "frame_rule": "shot frames = [round(start_s*24)+1, round(end_s*24)]; contiguous because the next shot starts at round(end_s*24)+1",
+    "aspect": "9:16",
+    "preview_resolution": [540, 960],
+    "cut_style": "Straight cuts on shot boundaries; no dissolves or fades."
+  },
+  "guardrails": {
+    "location_x_m": [-3.0, 3.0],
+    "location_y_m": [-5.4, 1.2],
+    "location_z_m": [0.85, 2.0],
+    "look_at_x_m": [-2.0, 2.0],
+    "look_at_y_m": [0.5, 4.0],
+    "look_at_z_m": [0.7, 1.75],
+    "lens_mm": [24.0, 70.0],
+    "no_zoom_within_shot": true,
+    "static_wide_exception": "S01 uses the approved 31 mm master framing exactly (location [0,-4.5,1.3], rotation [90,0,0]).",
+    "reason": "Every other shot is a deliberate closer or moving camera built around the seated staging and the demonstration table. Keys keep the camera in front of the seating arc (y <= 1.2) and above 0.85 m so no key enters the cast or the set."
+  },
+  "shots": [
+    {
+      "id": "S01", "name": "After-Dinner Tableau", "start_s": 0.0, "end_s": 6.6, "frames": [1, 158], "beats": ["B1"], "line_ids": ["L01"],
+      "framing": "wide", "movement": "static", "lens_mm": 31.0,
+      "subjects": ["ensemble", "demonstration_table", "fireplace"],
+      "purpose": "Establish the room, the six distinct seated poses and the little machine on the table before any word is spoken; the Narrator's line sits over a still tableau.",
+      "composition": "Approved wide master, identical to previz master_wide.png. All six guests, the fire, lily lamps and the model on the table are visible; the Time Traveller leans in at foreground right, Filby lounges at foreground left.",
+      "keys": [
+        {"t_s": 0.0, "location_m": [0.0, -4.5, 1.3], "look_at_m": [0.0, 4.0, 1.3], "ease": "hold"},
+        {"t_s": 6.6, "location_m": [0.0, -4.5, 1.3], "look_at_m": [0.0, 4.0, 1.3], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S02", "name": "The Little Affair Is Only a Model", "start_s": 6.6, "end_s": 14.9, "frames": [159, 358], "beats": ["B2"], "line_ids": ["L02"],
+      "framing": "two_shot", "movement": "push_in", "lens_mm": 45.0,
+      "subjects": ["time_traveller", "miniature_time_machine"],
+      "purpose": "Put host and model in one frame for the first reveal: his open left hand presents the machine on 'This little affair is only a model'.",
+      "composition": "Medium two-shot from the Time Traveller's side of the table: the model on the table at screen-left, the Time Traveller at screen-right, fire glow between them; the Psychologist and Filby edge the frame. Slow push-in of about 0.3 m keeps both in frame as he leans forward.",
+      "keys": [
+        {"t_s": 6.6, "location_m": [0.20, -2.30, 1.22], "look_at_m": [0.58, 1.20, 1.08], "ease": "ease_in_out"},
+        {"t_s": 14.0, "location_m": [0.26, -2.02, 1.21], "look_at_m": [0.60, 1.20, 1.09], "ease": "ease_in_out"},
+        {"t_s": 14.9, "location_m": [0.27, -1.97, 1.21], "look_at_m": [0.60, 1.20, 1.09], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S03", "name": "Two Years to Make", "start_s": 14.9, "end_s": 20.0, "frames": [359, 480], "beats": ["B3"], "line_ids": ["L03"],
+      "framing": "insert", "movement": "tilt_up", "lens_mm": 65.0,
+      "subjects": ["miniature_time_machine", "demonstration_table"],
+      "purpose": "Show the craft the line is boasting about and plant the white lever in the audience's mind; the tilt up from saddle to levers leads the eye to where the Psychologist's finger will go.",
+      "composition": "Close insert of the model on the table from slightly above table height (camera 0.09 m lower than in S07 to feel hand-held). Tilt up from the saddle and twisted bar to the two white levers; the Psychologist's and Time Traveller's hands may enter at the top of frame near 19.3 s.",
+      "keys": [
+        {"t_s": 14.9, "location_m": [0.34, 0.42, 1.06], "look_at_m": [0.0, 1.48, 0.80], "ease": "ease_in_out"},
+        {"t_s": 17.6, "location_m": [0.34, 0.42, 1.06], "look_at_m": [0.0, 1.48, 0.87], "ease": "ease_in_out"},
+        {"t_s": 20.0, "location_m": [0.34, 0.42, 1.06], "look_at_m": [0.0, 1.48, 0.86], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S04", "name": "The Lever That Sends It Gliding", "start_s": 20.0, "end_s": 27.4, "frames": [481, 658], "beats": ["B4"], "line_ids": ["L04"],
+      "framing": "medium_close_up", "movement": "push_in", "lens_mm": 50.0,
+      "subjects": ["time_traveller"],
+      "purpose": "Stay on the explainer as he marks the two levers; the slow push-in makes the explanation feel like a confidence rather than a lecture.",
+      "composition": "Medium close-up of the Time Traveller from the table side (camera at his front-left), head and raised glass in frame, his left hand gesturing low toward the table at frame-left. Fire glow rims his right side.",
+      "keys": [
+        {"t_s": 20.0, "location_m": [-0.10, -0.70, 1.24], "look_at_m": [1.08, 1.00, 1.20], "ease": "ease_in_out"},
+        {"t_s": 27.0, "location_m": [0.08, -0.42, 1.23], "look_at_m": [1.10, 1.00, 1.20], "ease": "ease_in_out"},
+        {"t_s": 27.4, "location_m": [0.10, -0.38, 1.23], "look_at_m": [1.10, 1.00, 1.20], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S05", "name": "The Guests Listen", "start_s": 27.4, "end_s": 35.0, "frames": [659, 840], "beats": ["B5"], "line_ids": ["L05"],
+      "framing": "medium", "movement": "track", "lens_mm": 50.0,
+      "subjects": ["filby", "psychologist", "editor", "medical_man"],
+      "purpose": "On 'It will vanish ... and disappear' read the sceptics' faces: Filby straightening, the Medical Man narrowing his eyes, the Psychologist leaning in. The lateral truck and pan hand the shot from Filby to the Psychologist, the man the host will call on next.",
+      "composition": "Medium from camera-left of the arc, looking across Filby (foreground left) to the Psychologist (centre) with the Editor and Medical Man soft behind. Slow lateral truck of about 0.55 m to camera-right with a small pan right, landing on the Psychologist as he leans forward.",
+      "keys": [
+        {"t_s": 27.4, "location_m": [-1.78, -1.60, 1.28], "look_at_m": [-1.05, 1.55, 1.12], "ease": "ease_in_out"},
+        {"t_s": 31.2, "location_m": [-1.46, -1.60, 1.28], "look_at_m": [-0.85, 1.78, 1.14], "ease": "ease_in_out"},
+        {"t_s": 35.0, "location_m": [-1.16, -1.60, 1.28], "look_at_m": [-0.62, 1.90, 1.16], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S06", "name": "Lend Me Your Hand", "start_s": 35.0, "end_s": 41.0, "frames": [841, 984], "beats": ["B6"], "line_ids": ["L06"],
+      "framing": "two_shot", "movement": "pan", "lens_mm": 35.0,
+      "subjects": ["time_traveller", "psychologist", "demonstration_table"],
+      "purpose": "Pass the agency of the trick from host to guest in one unbroken move: the line lands on the Time Traveller's open hand, then the pan follows to the Psychologist setting down his glass, leaning in and raising his forefinger to the lever.",
+      "composition": "Loose two-shot across the table from the front of the room (35 mm). Opens biased to the Time Traveller at screen-right with his palm offered; pan left toward the Psychologist at screen-left, the table and the little machine staying between them; a small push-in of about 0.2 m tightens as the forefinger reaches the lever.",
+      "keys": [
+        {"t_s": 35.0, "location_m": [0.42, -2.05, 1.25], "look_at_m": [0.88, 1.05, 1.16], "ease": "ease_in_out"},
+        {"t_s": 37.2, "location_m": [0.34, -1.98, 1.25], "look_at_m": [0.60, 1.30, 1.08], "ease": "ease_in_out"},
+        {"t_s": 39.4, "location_m": [0.22, -1.90, 1.24], "look_at_m": [-0.12, 1.62, 1.00], "ease": "ease_in_out"},
+        {"t_s": 41.0, "location_m": [0.20, -1.86, 1.24], "look_at_m": [-0.08, 1.58, 0.98], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S07", "name": "The Machine Vanishes", "start_s": 41.0, "end_s": 46.2, "frames": [985, 1109], "beats": ["B7"], "line_ids": [],
+      "framing": "insert", "movement": "tilt_up", "lens_mm": 65.0,
+      "subjects": ["miniature_time_machine", "psychologist", "filby", "medical_man"],
+      "purpose": "Make the disappearance undeniable and then carry the shock to the faces. The insert holds on the lever and the model (no cut-away trickery), pushes in a breath as the model ghosts away, stays on the bare tabletop for the silence, then tilts up to the stunned circle.",
+      "composition": "High-angle 65 mm insert on the model and the white lever, same camera family as S03. Static while the forefinger lands (41.0-41.5), slow push-in of 0.10 m during the spin and ghost-fade, hold on the empty table top 43.4-44.6, then tilt up about 10 deg and a touch left to the Psychologist's face and the Medical Man beyond.",
+      "keys": [
+        {"t_s": 41.0, "location_m": [0.34, 0.42, 1.06], "look_at_m": [0.0, 1.48, 0.86], "ease": "hold"},
+        {"t_s": 41.5, "location_m": [0.34, 0.42, 1.06], "look_at_m": [0.0, 1.48, 0.86], "ease": "ease_in_out"},
+        {"t_s": 43.4, "location_m": [0.30, 0.56, 1.04], "look_at_m": [0.0, 1.48, 0.88], "ease": "hold"},
+        {"t_s": 44.6, "location_m": [0.30, 0.56, 1.04], "look_at_m": [0.0, 1.48, 0.88], "ease": "ease_in_out"},
+        {"t_s": 46.2, "location_m": [0.30, 0.56, 1.04], "look_at_m": [-0.25, 1.80, 1.22], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S08", "name": "Well, I'm Damned", "start_s": 46.2, "end_s": 48.6, "frames": [1110, 1166], "beats": ["B8"], "line_ids": ["L07"],
+      "framing": "close_up", "movement": "static", "lens_mm": 65.0,
+      "subjects": ["filby"],
+      "purpose": "The sceptic's first crack: hold on Filby for the oath with no camera help, so the line lands as his reaction, not the film's punchline.",
+      "composition": "Close-up of Filby from his front-right, using the previz cast_filby sightline (camera near [0.34, -0.12, 1.22], aimed at his head). Head and shoulders, the lean-back in his posture still visible; the room falls dark behind him.",
+      "keys": [
+        {"t_s": 46.2, "location_m": [0.34, -0.12, 1.22], "look_at_m": [-1.34, 1.04, 1.21], "ease": "hold"},
+        {"t_s": 48.6, "location_m": [0.34, -0.12, 1.22], "look_at_m": [-1.34, 1.04, 1.21], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S09", "name": "Are You in Earnest?", "start_s": 48.6, "end_s": 57.0, "frames": [1167, 1368], "beats": ["B9"], "line_ids": ["L08"],
+      "framing": "medium_close_up", "movement": "push_in", "lens_mm": 55.0,
+      "subjects": ["medical_man"],
+      "purpose": "Give the challenge to the most empirical guest, framed slightly from above so he seems to be weighing the host; the slow push-in adds pressure without a cut.",
+      "composition": "Medium close-up of the Medical Man in the rear-right chair, camera raised (z about 1.8 m) to clear the centre chairs, on the previz cast_medical_man sightline. He leans forward into frame as he speaks; the dark fireplace stone sits behind him.",
+      "keys": [
+        {"t_s": 48.6, "location_m": [1.20, 0.55, 1.78], "look_at_m": [1.14, 2.70, 1.24], "ease": "ease_in_out"},
+        {"t_s": 56.2, "location_m": [1.19, 0.90, 1.80], "look_at_m": [1.14, 2.72, 1.23], "ease": "ease_in_out"},
+        {"t_s": 57.0, "location_m": [1.19, 0.95, 1.80], "look_at_m": [1.14, 2.72, 1.23], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S10", "name": "Certainly. A Journey on My Own Account", "start_s": 57.0, "end_s": 68.7, "frames": [1369, 1649], "beats": ["B10"], "line_ids": ["L09"],
+      "framing": "medium_close_up", "movement": "arc", "lens_mm": 50.0,
+      "subjects": ["time_traveller"],
+      "purpose": "Reveal the ambition behind the trick. A very slow arc around the Time Traveller changes the fire glow on his face and brings the circle into the edge of frame as he tips his glass toward the corridor and closes his left hand on 'a journey on my own account'.",
+      "composition": "Medium close-up of the Time Traveller from his front, arcing about 0.9 m to camera-left over 11.7 s (about 24 deg around him), from a near-frontal view to the previz cast_time_traveller three-quarter view; head, raised glass and the cabinet/curtain behind him. Slight push-in of about 0.1 m.",
+      "keys": [
+        {"t_s": 57.0, "location_m": [0.05, -0.85, 1.26], "look_at_m": [1.14, 0.98, 1.22], "ease": "ease_in_out"},
+        {"t_s": 62.5, "location_m": [-0.22, -0.60, 1.28], "look_at_m": [1.15, 0.94, 1.24], "ease": "ease_in_out"},
+        {"t_s": 68.2, "location_m": [-0.46, -0.28, 1.30], "look_at_m": [1.16, 0.90, 1.26], "ease": "ease_in_out"},
+        {"t_s": 68.7, "location_m": [-0.48, -0.25, 1.30], "look_at_m": [1.16, 0.90, 1.26], "ease": "hold"}
+      ]
+    },
+    {
+      "id": "S11", "name": "Would You Like to See the Time Machine Itself?", "start_s": 68.7, "end_s": 75.0, "frames": [1650, 1800], "beats": ["B11"], "line_ids": ["L10"],
+      "framing": "wide", "movement": "dolly_out", "lens_mm": 35.0,
+      "subjects": ["ensemble", "time_traveller", "demonstration_table"],
+      "purpose": "Open the film back out to the whole room as the invitation is made: the camera leaves the host's face and retreats to the group, so the last image is six seated guests, the bare table and the fire, with the corridor to the laboratory waiting off-frame right. This is the hand-off to the next location.",
+      "composition": "Starts as a medium close-up of the Time Traveller (about 2.9 m away, 35 mm) and pulls straight back about 3.1 m while panning to the room centre, ending on the approved wide composition recomputed for 35 mm (camera further back than the 31 mm master so the framing matches). The pull-back lands at about 74.2 s and holds to the straight cut at 75.0 s.",
+      "keys": [
+        {"t_s": 68.7, "location_m": [0.45, -1.90, 1.30], "look_at_m": [1.10, 0.95, 1.22], "ease": "ease_in_out"},
+        {"t_s": 72.9, "location_m": [0.08, -4.30, 1.30], "look_at_m": [0.20, 2.60, 1.24], "ease": "ease_in_out"},
+        {"t_s": 74.2, "location_m": [0.0, -5.05, 1.30], "look_at_m": [0.0, 4.0, 1.30], "ease": "hold"},
+        {"t_s": 75.0, "location_m": [0.0, -5.05, 1.30], "look_at_m": [0.0, 4.0, 1.30], "ease": "hold"}
+      ]
+    }
+  ],
+  "coverage": {
+    "shot_count": 11,
+    "contiguous_coverage": true,
+    "total_duration_s": 75.0,
+    "frame_count": 1800,
+    "movement_mix": {"static": 2, "push_in": 3, "tilt_up": 2, "track": 1, "pan": 1, "arc": 1, "dolly_out": 1},
+    "framing_mix": {"wide": 2, "two_shot": 2, "medium_close_up": 3, "medium": 1, "insert": 2, "close_up": 1},
+    "lens_range_mm": [31.0, 65.0]
+  },
+  "validation": {
+    "previz_rendered": ["S01 (static 31 mm master = previz master_wide.png)"],
+    "previz_reference_only": "S06/S08/S09/S10 share the direction and lens family of the previz cast close-ups, but the previz close-ups render one sitter at a time; full-scene occlusion, the demonstration table and the props are not yet previz-rendered.",
+    "not_yet_previz_rendered": ["S02", "S03", "S04", "S05", "S06", "S07", "S08", "S09", "S10", "S11"],
+    "notes": "All keys are planned positions. Preview shots in the order S01, S07, S02, S11 first: they carry the story and test the table, the props and the widest moves."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "test": "seated_fk_pose_on_existing_rig",
+  "status": "feasible_with_limits",
+  "input_blend": "projects/time_machine_ch1/integration/output/time_traveller_room_test.blend",
+  "blend_modified_on_disk": false,
+  "character": "time_traveller",
+  "rig": "TimeTraveller_Rig",
+  "chair": "chair_front_right",
+  "pose_profile": "seated_base",
+  "pose_deg": {
+    "thigh.L": [
+      -85.0,
+      0.0,
+      0.0
+    ],
+    "thigh.R": [
+      -85.0,
+      0.0,
+      0.0
+    ],
+    "shin.L": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "shin.R": [
+      85.0,
+      0.0,
+      0.0
+    ],
+    "foot.L": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "foot.R": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "spine": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "chest": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "upper_arm.L": [
+      -18.0,
+      -8.0,
+      -24.0
+    ],
+    "upper_arm.R": [
+      -18.0,
+      8.0,
+      24.0
+    ],
+    "forearm.L": [
+      -62.0,
+      0.0,
+      0.0
+    ],
+    "forearm.R": [
+      -62.0,
+      0.0,
+      0.0
+    ],
+    "hand.L": [
+      -4.0,
+      0.0,
+      0.0
+    ],
+    "hand.R": [
+      -4.0,
+      0.0,
+      0.0
+    ]
+  },
+  "placement": {
+    "chair_location_m": [
+      1.23,
+      0.95,
+      0.0
+    ],
+    "chair_yaw_deg": -52.0,
+    "hip_local_y_m": 0.085,
+    "root_location_m": [
+      1.2869,
+      0.9945,
+      -0.3699
+    ],
+    "root_yaw_deg": -52.0
+  },
+  "measurements_m": {
+    "seat_top_z": 0.4378,
+    "hip_joint_z": 0.5271,
+    "knee_joint_z": 0.5116,
+    "ankle_joint_z": 0.1062,
+    "hip_above_seat": 0.0893,
+    "boot_min_z": 0.02,
+    "boot_min_minus_ground": 0.0,
+    "trousers_min_z": 0.1029,
+    "coat_min_z": 0.336,
+    "knee_world": [
+      0.9209,
+      0.8238,
+      0.5116
+    ],
+    "ankle_world": [
+      0.9383,
+      0.8438,
+      0.1062
+    ]
+  },
+  "render": {
+    "performed": true,
+    "still": "projects/time_machine_ch1/production/feasibility/time_traveller_sitting_front_right.png",
+    "resolution": [
+      540,
+      960
+    ],
+    "samples": 8,
+    "engine": "CYCLES"
+  },
+  "observations": [
+    "At 540x960 the pose reads as seated in the approved front-right armchair; head and torso sit clear of the chair back.",
+    "After grounding the boots on the rug top, the root sits about 0.37 m below standing height; hip joints sit about 0.09 m above the cushion top.",
+    "Hands rest over the lap around the trouser top; this test has no held prop.",
+    "Continuous-tube knees and hips show mild stylised pinching at 85 degrees, acceptable for the 9:16 wide/medium framing but not for close-ups.",
+    "No IK, leg collision or cloth solve exists: every seated character needs its own calibrated root height and pose."
+  ],
+  "validated": [
+    "time_traveller seated_base in chair_front_right",
+    "boots grounded on rug top (z=0.020 m)"
+  ],
+  "not_validated": [
+    "the other five character presets",
+    "holding a glass prop in hand",
+    "sit-down / stand-up transitions",
+    "torso lean beyond about 10 degrees or crossed legs",
+    "lip sync or finger pointing (no face/finger bones on the rig)"
+  ],
+  "verdict": "Use the seated FK pose for the 9:16 master framing; calibrate each preset and keep close-ups off knees and hands."
+}

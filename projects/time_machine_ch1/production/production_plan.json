@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "production_id": "time_machine_ch1_75s",
+  "revision": "v2_demonstration",
+  "title": "The Time Machine — The Model Vanishes (Ch. I opening & Ch. II)",
+  "source": {
+    "author": "H. G. Wells",
+    "work": "The Time Machine",
+    "chapter": "Chapter I (opening sentence) and Chapter II (miniature Time Machine demonstration to the invitation to see the big machine)",
+    "supplied_pdf_found": false,
+    "verification_text": "Project Gutenberg eBook #35, Chapter I opening and Chapter II (https://www.gutenberg.org/cache/epub/35/pg35.txt)",
+    "script_file": "projects/time_machine_ch1/production/script.md",
+    "dialogue_source_of_truth": "script.md"
+  },
+  "status": "draft_for_approval",
+  "gates": {
+    "audio_generation_allowed": false,
+    "final_render_allowed": false,
+    "required_before_audio": "user approval of script.md and this plan",
+    "required_before_final_render": "approved script, approved previz (six seated variants + held-glass holds + demonstration props), measured narration WAVs, locked audio mix, shot-level previz"
+  },
+  "format": {
+    "runtime_s": 75.0,
+    "fps": 24,
+    "frames": 1800,
+    "frame_time_rule": "frame = round(time_s * 24) + 1; frame 1 is t=0.000, frame 1800 is t=74.958",
+    "aspect": "9:16",
+    "preview_resolution": [540, 960],
+    "final_resolution_target": [2160, 3840],
+    "delivery": "vertical preview MP4 (H.264 + AAC) after approval"
+  },
+  "locations": {
+    "drawing_room": {
+      "role": "primary and only built location for the 75 s",
+      "status": "existing_approved_plate",
+      "builder": "projects/time_machine_ch1/assets/background/build_scene.py",
+      "notes": "All six characters stay seated here for the whole scene; approved architecture, fireplace, rug, lamps and armchairs are untouched."
+    },
+    "laboratory": {
+      "role": "next planned location — the destination of the final invitation and the footstep sound bridge",
+      "status": "planned_not_built",
+      "order": 2,
+      "notes": "Not modelled, not dressed, not previz-rendered in this milestone. Needs its own location brief (big machine in nickel, ivory and rock crystal; lamp-lit corridor transition) before any asset work. A corridor link is implied by sound only; the Drawing Room has no door geometry and none is added."
+    }
+  },
+  "assets_reused": {
+    "background_builder": "projects/time_machine_ch1/assets/background/build_scene.py",
+    "background_config": "projects/time_machine_ch1/assets/background/scene_config.json",
+    "character_generator": "projects/time_machine_ch1/characters/generator/human_generator.py",
+    "rig_module": "projects/time_machine_ch1/integration/tt_rig.py",
+    "motion_reference": "projects/time_machine_ch1/integration/tt_motion.py",
+    "feasibility_base_blend": "projects/time_machine_ch1/integration/output/time_traveller_room_test.blend",
+    "previz_builder": "projects/time_machine_ch1/production/tools/build_seated_previz.py",
+    "previz_blend": "projects/time_machine_ch1/production/previz/seated_previz.blend",
+    "audio_pipeline": [
+      "VOICE.md",
+      "src/tts.py",
+      "src/narration.py",
+      "src/audio.py",
+      "src/audio_timeline.py",
+      "src/sound_effects.py"
+    ],
+    "protected_rule": "Approved background, character generator/presets and character assets are read-only; scene dressing, per-cast pose variants, glass holds and props are applied in memory / in the previz folder only."
+  },
+  "new_props_planned": {
+    "miniature_time_machine": {
+      "status": "planned_not_modelled",
+      "description": "Brass-and-ivory model with a twisted bar, a saddle and two small white levers; about 0.28 m long and 0.24 m high including the saddle; must read clearly in the 65 mm insert.",
+      "needs": ["model mesh with spin-friendly pivot", "ghost/fade material or scale-out rig", "lever part that can flip"]
+    },
+    "demonstration_table": {
+      "status": "planned_not_modelled",
+      "description": "Small round table in the inner arc in front of the Psychologist, reusing the approved build_side_table() proportions where possible; top about 0.71 m high.",
+      "placement_to_preview": {"x_m": 0.0, "y_m": 1.48},
+      "note": "Position must be previewed against the approved wide before modelling; it must not hide the fire."
+    },
+    "glass_set_down": {
+      "status": "calibrated_in_previz_as_hold_only",
+      "description": "At 37.0–38.2 s the Psychologist lowers his glass and releases it on the demonstration table; the prop is then static on the table for the rest of the scene. The reverse split (release hand -> table parent) is a single planned prop-state switch, not yet animated."
+    }
+  },
+  "cast": {
+    "narrator": {
+      "display_name": "The Narrator",
+      "role": "onlooker and opening voice-over",
+      "preset": "master_human",
+      "asset": "projects/time_machine_ch1/characters/assets/master_human/master_human.blend",
+      "speaks": true,
+      "voice": {"provider": "espeak-ng", "language": "english", "voice": "default", "speed": 142, "pitch": 46, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}}
+    },
+    "time_traveller": {
+      "display_name": "The Time Traveller",
+      "role": "host, demonstrator and principal speaker",
+      "preset": "time_traveller",
+      "asset": "projects/time_machine_ch1/characters/assets/time_traveller/time_traveller.blend",
+      "speaks": true,
+      "voice": {"provider": "espeak-ng", "language": "english", "voice": "male", "speed": 154, "pitch": 55, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}}
+    },
+    "filby": {
+      "display_name": "Filby",
+      "role": "sceptical guest; red/auburn-haired, breaks the silence after the machine vanishes",
+      "preset": "shorter_adult_male",
+      "asset": "projects/time_machine_ch1/characters/assets/shorter_adult_male/shorter_adult_male.blend",
+      "speaks": true,
+      "voice": {"provider": "espeak-ng", "language": "english", "voice": "male", "speed": 150, "pitch": 38, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}}
+    },
+    "medical_man": {
+      "display_name": "The Medical Man",
+      "role": "stout, empirical guest who challenges the demonstration",
+      "preset": "heavy_adult_male",
+      "asset": "projects/time_machine_ch1/characters/assets/heavy_adult_male/heavy_adult_male.blend",
+      "speaks": true,
+      "voice": {"provider": "espeak-ng", "language": "english", "voice": "male", "speed": 140, "pitch": 34, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}}
+    },
+    "psychologist": {
+      "display_name": "The Psychologist",
+      "role": "guest who sets down his glass and presses the lever at the Time Traveller's invitation; silent",
+      "preset": "thin_adult_male",
+      "asset": "projects/time_machine_ch1/characters/assets/thin_adult_male/thin_adult_male.blend",
+      "speaks": false,
+      "voice": null
+    },
+    "editor": {
+      "display_name": "The Editor",
+      "role": "silent listener who leans in to watch the demonstration",
+      "preset": "heart_face_inventor",
+      "asset": "projects/time_machine_ch1/characters/assets/heart_face_inventor/heart_face_inventor.blend",
+      "speaks": false,
+      "voice": null
+    }
+  },
+  "beats": [
+    {
+      "id": "B1", "start_s": 0.0, "end_s": 6.6, "title": "After-dinner tableau", "script_section": "Beat 1",
+      "summary": "Fire, lily lamps, bubbling glasses and six seated guests in distinct relaxed poses; the miniature Time Machine stands on the demonstration table in the inner arc. The Narrator opens over the room.",
+      "line_ids": ["L01"],
+      "source_anchor": "Chapter I opening: 'The Time Traveller ... was expounding a recondite matter to us.' (parenthetical removed)"
+    },
+    {
+      "id": "B2", "start_s": 6.6, "end_s": 14.9, "title": "This little affair is only a model", "script_section": "Beat 2",
+      "summary": "The Time Traveller presents the miniature as a model and as his plan for a machine to travel through time; guests lean in.",
+      "line_ids": ["L02"],
+      "source_anchor": "'This little affair ... is only a model. It is my plan for a machine to travel through time.' (verbatim)"
+    },
+    {
+      "id": "B3", "start_s": 14.9, "end_s": 20.0, "title": "It took two years to make", "script_section": "Beat 3",
+      "summary": "The host's proud retort; the Medical Man cranes forward to peer at the model and Filby's scepticism sharpens.",
+      "line_ids": ["L03"],
+      "source_anchor": "'It took two years to make,' retorted the Time Traveller. (verbatim)"
+    },
+    {
+      "id": "B4", "start_s": 20.0, "end_s": 27.4, "title": "The lever that sends it gliding into the future", "script_section": "Beat 4",
+      "summary": "The Time Traveller identifies the white lever that sends the machine into the future and the second lever that reverses the motion.",
+      "line_ids": ["L04"],
+      "source_anchor": "'Now I want you clearly to understand that this lever, being pressed over, sends the machine gliding into the future, and this other reverses the motion.' (framing clause dropped)"
+    },
+    {
+      "id": "B5", "start_s": 27.4, "end_s": 35.0, "title": "It will vanish, pass into future Time, and disappear", "script_section": "Beat 5",
+      "summary": "The Time Traveller announces what he is about to do; the guests' scepticism turns to attention, and he turns to the Psychologist.",
+      "line_ids": ["L05"],
+      "source_anchor": "'Presently I am going to press the lever, and off the machine will go. It will vanish, pass into future Time, and disappear.' (clause dropped)"
+    },
+    {
+      "id": "B6", "start_s": 35.0, "end_s": 41.0, "title": "Lend me your hand", "script_section": "Beat 6",
+      "summary": "At the Time Traveller's invitation the Psychologist sets his glass on the table, leans in and extends his forefinger to the lever from his chair.",
+      "line_ids": ["L06"],
+      "source_anchor": "'No,' he said suddenly. 'Lend me your hand.' And turning to the Psychologist, he took that individual's hand ... and told him to put out his forefinger. (staged seated; no physical hand-hold)"
+    },
+    {
+      "id": "B7", "start_s": 41.0, "end_s": 46.2, "title": "The machine vanishes", "script_section": "Beat 7",
+      "summary": "The lever turns; a breath of wind, the lamp flames jump, the model swings round, becomes a ghost of glittering brass and ivory and is gone. Silence; the table is bare; the Psychologist peers under the table edge.",
+      "line_ids": [],
+      "source_anchor": "'We all saw the lever turn ... There was a breath of wind, and the lamp flame jumped ... it was gone — vanished! Save for the lamp the table was bare. Everyone was silent for a minute.'"
+    },
+    {
+      "id": "B8", "start_s": 46.2, "end_s": 48.6, "title": "Filby's oath", "script_section": "Beat 8",
+      "summary": "Filby breaks the silence; the Medical Man turns to the Time Traveller.",
+      "line_ids": ["L07"],
+      "source_anchor": "'Then Filby said he was damned.' (reported sentence rendered as direct speech)"
+    },
+    {
+      "id": "B9", "start_s": 48.6, "end_s": 57.0, "title": "Are you in earnest about this?", "script_section": "Beat 9",
+      "summary": "The Medical Man challenges him: does he seriously believe the machine has travelled into time? The Time Traveller meets his eyes and nods.",
+      "line_ids": ["L08"],
+      "source_anchor": "'Look here,' said the Medical Man, 'are you in earnest about this? Do you seriously believe that that machine has travelled into time?' (verbatim)"
+    },
+    {
+      "id": "B10", "start_s": 57.0, "end_s": 68.7, "title": "The big machine in the laboratory", "script_section": "Beat 10",
+      "summary": "The Time Traveller answers 'Certainly', then reveals that a big machine is nearly finished in the laboratory and that he means to have a journey on his own account; he tips his glass toward the corridor side.",
+      "line_ids": ["L09"],
+      "source_anchor": "'Certainly,' said the Time Traveller ... 'What is more, I have a big machine nearly finished in there' — he indicated the laboratory — 'and when that is put together I mean to have a journey on my own account.' (verbatim)"
+    },
+    {
+      "id": "B11", "start_s": 68.7, "end_s": 75.0, "title": "Would you like to see the Time Machine itself?", "script_section": "Beat 11",
+      "summary": "The Time Traveller invites the circle to see the real machine; the guests lean in; first footsteps and chair sounds rise under the last line, carrying the cut toward the laboratory (next location, not built).",
+      "line_ids": ["L10"],
+      "source_anchor": "'Would you like to see the Time Machine itself?' asked the Time Traveller. And therewith, taking the lamp in his hand, he led the way down the long, draughty corridor to his laboratory."
+    }
+  ],
+  "lines": [
+    {"id": "L01", "speaker": "narrator", "beat": "B1", "start_s": 2.2, "end_s": 6.2, "window_s": 4.0, "words": 10, "words_per_min": 150.0},
+    {"id": "L02", "speaker": "time_traveller", "beat": "B2", "start_s": 6.6, "end_s": 14.0, "window_s": 7.4, "words": 18, "words_per_min": 145.9},
+    {"id": "L03", "speaker": "time_traveller", "beat": "B3", "start_s": 14.9, "end_s": 17.3, "window_s": 2.4, "words": 6, "words_per_min": 150.0},
+    {"id": "L04", "speaker": "time_traveller", "beat": "B4", "start_s": 20.0, "end_s": 27.0, "window_s": 7.0, "words": 17, "words_per_min": 145.7},
+    {"id": "L05", "speaker": "time_traveller", "beat": "B5", "start_s": 27.4, "end_s": 34.4, "window_s": 7.0, "words": 17, "words_per_min": 145.7},
+    {"id": "L06", "speaker": "time_traveller", "beat": "B6", "start_s": 35.0, "end_s": 37.0, "window_s": 2.0, "words": 4, "words_per_min": 120.0},
+    {"id": "L07", "speaker": "filby", "beat": "B8", "start_s": 46.2, "end_s": 47.7, "window_s": 1.5, "words": 3, "words_per_min": 120.0},
+    {"id": "L08", "speaker": "medical_man", "beat": "B9", "start_s": 48.6, "end_s": 56.2, "window_s": 7.6, "words": 19, "words_per_min": 150.0},
+    {"id": "L09", "speaker": "time_traveller", "beat": "B10", "start_s": 57.0, "end_s": 68.2, "window_s": 11.2, "words": 29, "words_per_min": 155.4},
+    {"id": "L10", "speaker": "time_traveller", "beat": "B11", "start_s": 68.7, "end_s": 72.9, "window_s": 4.2, "words": 9, "words_per_min": 128.6}
+  ],
+  "narration_requirements": {
+    "provider": "espeak-ng",
+    "provider_reason": "Installed locally at C:/Program Files/eSpeak NG/espeak-ng.exe and supported by src/tts.py; Kokoro model files are absent and no model download is authorised.",
+    "language": "english",
+    "accent_note": "src/tts.py selects eSpeak language 'en' (British English default).",
+    "speaking_roles": 4,
+    "lines": 10,
+    "words": 132,
+    "sum_of_speech_windows_s": 54.3,
+    "words_per_min_window_range": [120.0, 155.4],
+    "wav_format": {"sample_rate": 48000, "channels": 1, "encoding": "PCM16 WAV"},
+    "generation_mode": "one WAV per line, then grouped per speaker; dialogue text is read from script.md by line ID",
+    "planned_voice_dir": "projects/time_machine_ch1/production/audio/voice/",
+    "processing": {"eq": true, "compression": true, "normalize": true, "limit": true},
+    "sync_rule": "After generation, measure each WAV with load_wav/ffprobe and replace the planned window with the actual duration. Place each line at its start_s; if actual exceeds end_s, flag the conflict and re-approve timing rather than speeding the voice above 155 wpm.",
+    "overlap_rule": "No dialogue lines overlap; minimum planned gap is 0.4 s (L01 end 6.20 s to L02 start 6.60 s)."
+  },
+  "scope_notes": {
+    "drawing_room_only": "The 75 s stays in the existing Drawing Room. The Laboratory is the next planned location only (see locations.laboratory); it is not built, dressed or previz-rendered here.",
+    "all_seated_on_screen": "All six characters remain seated for frames 1–1800. Nobody stands, walks, enters or leaves on screen. The Psychologist presses the lever from his chair with a forward lean; the invitation is played on a seated hold.",
+    "footsteps_sound_only": "Footsteps exist only in the sound track: a short footstep/chair sound bridge (audio_timeline sfx_footsteps, 73.10–75.00 s, crossing the cut) implies the group leaving for the laboratory. No walking animation is planned.",
+    "new_props": "Miniature Time Machine and small demonstration table are planned new props (see new_props_planned); the held-glass and glass-set-down states reuse the approved side-table glass geometry.",
+    "source_trimming": "L02, L03, L06, L08, L09 and L10 are verbatim Chapter II speech (tags/stage directions dropped). L04 drops the framing clause 'Now I want you clearly to understand that'; L05 drops ', and off the machine will go'; L01 drops the parenthetical '(for so it will be convenient to speak of him)'. L07 renders 'Then Filby said he was damned' as the direct line 'Well, I'm damned.'",
+    "what_changed_from_v1": "v1 was a seated Chapter I geometry debate with no props (9 beats, 11 lines, 142 words, 5 static-31mm shots). v2 keeps the same six seated guests and Drawing Room, and replaces the dialogue and visual plan with the Chapter II miniature-machine demonstration, the disappearance, the guests' reactions and the laboratory invitation (11 beats, 10 lines, 132 words, 11 shots from the same MainCam).",
+    "not_in_this_milestone": ["audio generation", "footstep SFX synthesis", "final MP4", "animation bake", "modelling the miniature Time Machine / demonstration table", "building the Laboratory", "world-space camera previz for shots S02–S11"]
+  },
+  "related_files": {
+    "script": "projects/time_machine_ch1/production/script.md",
+    "character_placements": "projects/time_machine_ch1/production/character_placements.json",
+    "camera_timeline": "projects/time_machine_ch1/production/camera_timeline.json",
+    "animation_cues": "projects/time_machine_ch1/production/animation_cues.json",
+    "audio_timeline": "projects/time_machine_ch1/production/audio_timeline.json",
+    "sitting_feasibility": "projects/time_machine_ch1/production/feasibility/sitting_feasibility.json",
+    "seated_previz_calibration": "projects/time_machine_ch1/production/previz/calibration.json",
+    "validator": "projects/time_machine_ch1/production/tools/validate_plan.py"
+  },
+  "sitting_feasibility": {
+    "status": "feasible_with_limits",
+    "report": "projects/time_machine_ch1/production/feasibility/sitting_feasibility.json",
+    "still": "projects/time_machine_ch1/production/feasibility/time_traveller_sitting_front_right.png",
+    "validated_profile": "time_traveller / seated_base / chair_front_right (v1 test)",
+    "recommendation": "Superseded for casting by the six-character seated previz in previz/calibration.json; the original feasibility report is kept unchanged as the first calibration of the Time Traveller."
+  },
+  "seated_previz": {
+    "status": "rendered_for_review",
+    "report": "projects/time_machine_ch1/production/previz/calibration.json",
+    "blend": "projects/time_machine_ch1/production/previz/seated_previz.blend",
+    "tool": "projects/time_machine_ch1/production/tools/build_seated_previz.py",
+    "stills": [
+      "projects/time_machine_ch1/production/previz/stills/master_wide.png",
+      "projects/time_machine_ch1/production/previz/stills/cast_time_traveller.png",
+      "projects/time_machine_ch1/production/previz/stills/cast_filby.png",
+      "projects/time_machine_ch1/production/previz/stills/cast_psychologist.png",
+      "projects/time_machine_ch1/production/previz/stills/cast_narrator.png",
+      "projects/time_machine_ch1/production/previz/stills/cast_editor.png",
+      "projects/time_machine_ch1/production/previz/stills/cast_medical_man.png"
+    ],
+    "render": {"engine": "CYCLES", "samples": 8, "resolution": [540, 960]},
+    "result": "All six presets rig, sit and hold a glass in the approved room; boots rest on the rug top (0.020 m) for every sitter; no torso vertex enters the glass radius; the glass follows the right hand. Each sitter has a distinct posture variant and one of five natural glass holds across four hold types (stem high for the Time Traveller and Medical Man, bowl side for Filby, stem low for the Psychologist, base cradle for the Narrator, tilted bowl side for the Editor).",
+    "not_yet_done": ["animation bake", "glass set-down prop-state switch", "miniature machine and demonstration-table props", "world-space previz for the 11 camera shots", "any audio"]
+  }
+}

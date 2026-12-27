@@ -1,0 +1,655 @@
+{
+  "schema": 1,
+  "test": "validate_miniature_demo_previz",
+  "status": "PASS",
+  "checks_run": 76,
+  "errors": 0,
+  "thresholds": {
+    "glass_down_xy_err_m": 0.006,
+    "glass_down_foot_abs_m": 0.004,
+    "glass_down_up_z_min": 0.99,
+    "finger_press_max_err_m": 0.01,
+    "trajectory_finger_max_err_m": 0.01,
+    "trajectory_glass_clearance_min_m": 0.003,
+    "trajectory_table_clearance_min_m": 0.012,
+    "trajectory_model_clearance_min_m": 0.01,
+    "model_length_m": [
+      0.25,
+      0.3
+    ],
+    "model_width_m": [
+      0.12,
+      0.18
+    ],
+    "model_height_m": [
+      0.2,
+      0.25
+    ],
+    "model_table_gap_abs_m": 0.003,
+    "lever_travel_min_m": 0.05,
+    "lever_press_deg": 55.0,
+    "spin_total_deg": 1530.0,
+    "ghost_alpha_gone": 0.0,
+    "min_stills": 24,
+    "protected_file_count": 44,
+    "expected_gone_frame": 1040,
+    "expected_glass_swap_frame": 917,
+    "demo_scope_shots": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07"
+    ],
+    "guard_loc_x": [
+      -3.0,
+      3.0
+    ],
+    "guard_loc_y": [
+      -5.4,
+      1.2
+    ],
+    "guard_loc_z": [
+      0.85,
+      2.0
+    ],
+    "guard_look_x": [
+      -2.0,
+      2.0
+    ],
+    "guard_look_y": [
+      0.5,
+      4.0
+    ],
+    "guard_look_z": [
+      0.7,
+      1.75
+    ],
+    "guard_lens": [
+      24.0,
+      70.0
+    ]
+  },
+  "failed": [],
+  "checks": [
+    {
+      "check": "status_rendered_for_review",
+      "ok": true,
+      "detail": "rendered_for_review"
+    },
+    {
+      "check": "calibration_used",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "check": "frames_1_1109_at_24fps",
+      "ok": true,
+      "detail": {
+        "frames": [
+          1,
+          1109
+        ],
+        "fps": 24
+      }
+    },
+    {
+      "check": "shots_in_scope_S01_S07",
+      "ok": true,
+      "detail": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "check": "time_range_0_46.2",
+      "ok": true,
+      "detail": [
+        0.0,
+        46.2
+      ]
+    },
+    {
+      "check": "blender_4_2",
+      "ok": true,
+      "detail": "4.2.18 LTS"
+    },
+    {
+      "check": "glass_setdown_xy_err_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0001,
+        "limit_le": 0.006
+      }
+    },
+    {
+      "check": "glass_setdown_foot_abs_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0002,
+        "limit_le": 0.004
+      }
+    },
+    {
+      "check": "glass_setdown_upright_up_z",
+      "ok": true,
+      "detail": {
+        "value": 1.0,
+        "limit_ge": 0.99
+      }
+    },
+    {
+      "check": "glass_on_table_after_38.15",
+      "ok": true,
+      "detail": false
+    },
+    {
+      "check": "held_glass_min_up_z_before_setdown",
+      "ok": true,
+      "detail": {
+        "value": 0.9993,
+        "limit_ge": 0.9
+      }
+    },
+    {
+      "check": "held_glass_foot_not_below_table_before_setdown",
+      "ok": true,
+      "detail": {
+        "value": -0.0055,
+        "limit_ge": -0.006
+      }
+    },
+    {
+      "check": "held_glass_rows_sampled_before_setdown",
+      "ok": true,
+      "detail": [
+        36.5,
+        37.208,
+        37.583,
+        37.958
+      ]
+    },
+    {
+      "check": "finger_on_lever_max_err_m_41.10_41.46",
+      "ok": true,
+      "detail": {
+        "value": 0.0084,
+        "limit_le": 0.01
+      }
+    },
+    {
+      "check": "press_rows_cover_arc",
+      "ok": true,
+      "detail": [
+        41.208,
+        41.333,
+        41.333,
+        41.375,
+        41.417,
+        41.458
+      ]
+    },
+    {
+      "check": "lever_rotates_0_to_55",
+      "ok": true,
+      "detail": {
+        "first": 0.0,
+        "last": 55.0
+      }
+    },
+    {
+      "check": "lever_stays_pressed_after_41.45",
+      "ok": true,
+      "detail": "checked 41.6-46.1"
+    },
+    {
+      "check": "trajectory_finger_err_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0085,
+        "limit_le": 0.01
+      }
+    },
+    {
+      "check": "trajectory_finger_err_within_press_arc",
+      "ok": true,
+      "detail": {
+        "max_err_m": 0.0085,
+        "at_s": 41.292
+      }
+    },
+    {
+      "check": "trajectory_hand_static_glass_clearance_after_release",
+      "ok": true,
+      "detail": {
+        "value": 0.0035,
+        "limit_ge": 0.003
+      }
+    },
+    {
+      "check": "trajectory_hand_table_clearance_after_release",
+      "ok": true,
+      "detail": {
+        "value": 0.025,
+        "limit_ge": 0.012
+      }
+    },
+    {
+      "check": "trajectory_hand_model_body_clearance_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0172,
+        "limit_ge": 0.01
+      }
+    },
+    {
+      "check": "hold_phase_hand_above_table_top_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0255,
+        "limit_ge": 0.02
+      }
+    },
+    {
+      "check": "trajectory_covers_release_to_press",
+      "ok": true,
+      "detail": [
+        38.208,
+        41.458
+      ]
+    },
+    {
+      "check": "model_length_m",
+      "ok": true,
+      "detail": {
+        "value": 0.2575,
+        "range": [
+          0.25,
+          0.3
+        ]
+      }
+    },
+    {
+      "check": "model_width_m",
+      "ok": true,
+      "detail": {
+        "value": 0.1584,
+        "range": [
+          0.12,
+          0.18
+        ]
+      }
+    },
+    {
+      "check": "model_height_m",
+      "ok": true,
+      "detail": {
+        "value": 0.22,
+        "range": [
+          0.2,
+          0.25
+        ]
+      }
+    },
+    {
+      "check": "model_sits_on_table_gap_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0,
+        "limit_le": 0.003
+      }
+    },
+    {
+      "check": "model_materials_present",
+      "ok": true,
+      "detail": [
+        "demo_brass_dark_form",
+        "demo_brass_form",
+        "demo_crystal_glow",
+        "demo_ivory_form",
+        "demo_lever_white_glow",
+        "demo_nickel_form",
+        "demo_saddle_form"
+      ]
+    },
+    {
+      "check": "model_mesh_part_count",
+      "ok": true,
+      "detail": 44
+    },
+    {
+      "check": "model_has_twist_brass_ivory_saddle_dial_two_white_levers",
+      "ok": true,
+      "detail": {
+        "missing": [],
+        "part_count": 30
+      }
+    },
+    {
+      "check": "table_top_radius_m",
+      "ok": true,
+      "detail": 0.28
+    },
+    {
+      "check": "table_top_z_m",
+      "ok": true,
+      "detail": 0.713
+    },
+    {
+      "check": "table_base_grounded_in_floor",
+      "ok": true,
+      "detail": {
+        "table_min_z": 0.0,
+        "room_floor_z": 0.02
+      }
+    },
+    {
+      "check": "table_centre_matches_plan_xy",
+      "ok": true,
+      "detail": {
+        "x_min": -0.283,
+        "x_max": 0.283
+      }
+    },
+    {
+      "check": "lever_press_deg_55",
+      "ok": true,
+      "detail": 55.0
+    },
+    {
+      "check": "lever_pad_travel_m",
+      "ok": true,
+      "detail": {
+        "value": 0.0631,
+        "limit_ge": 0.05
+      }
+    },
+    {
+      "check": "lever_arm_pivot_in_front_of_deck",
+      "ok": true,
+      "detail": [
+        -0.045,
+        -0.058,
+        0.03
+      ]
+    },
+    {
+      "check": "lever_chain_two_white_levers",
+      "ok": true,
+      "detail": "future + reverse pivots, grip material demo_lever_white_glow"
+    },
+    {
+      "check": "lever_moves_down_and_forward",
+      "ok": true,
+      "detail": {
+        "rest": [
+          -0.015,
+          1.4061,
+          0.8095
+        ],
+        "pressed": [
+          -0.015,
+          1.3584,
+          0.7681
+        ]
+      }
+    },
+    {
+      "check": "spin_total_deg",
+      "ok": true,
+      "detail": 1530.0
+    },
+    {
+      "check": "spin_window_41.45_43.30",
+      "ok": true,
+      "detail": [
+        41.45,
+        43.3
+      ]
+    },
+    {
+      "check": "ghost_alpha_1_before_42.30",
+      "ok": true,
+      "detail": 1.0
+    },
+    {
+      "check": "ghost_alpha_monotonic_fade",
+      "ok": true,
+      "detail": {
+        "42.60": 0.784,
+        "42.90": 0.352,
+        "43.10": 0.104
+      }
+    },
+    {
+      "check": "ghost_alpha_zero_from_43.30",
+      "ok": true,
+      "detail": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "check": "model_gone_hide_frame",
+      "ok": true,
+      "detail": 1040
+    },
+    {
+      "check": "glass_swap_hide_frame",
+      "ok": true,
+      "detail": 917
+    },
+    {
+      "check": "bake_all_six_rigs_animated",
+      "ok": true,
+      "detail": {
+        "time_traveller": 13,
+        "filby": 8,
+        "psychologist": 16,
+        "narrator": 7,
+        "editor": 5,
+        "medical_man": 7
+      }
+    },
+    {
+      "check": "plan_beat_B7_matches_demo_window",
+      "ok": true,
+      "detail": {
+        "B7": [
+          41.0,
+          46.2
+        ]
+      }
+    },
+    {
+      "check": "plan_revision_v2",
+      "ok": true,
+      "detail": "v2_demonstration"
+    },
+    {
+      "check": "stills_count",
+      "ok": true,
+      "detail": 26
+    },
+    {
+      "check": "all_still_files_present",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "all_still_files_non_trivial",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "every_scope_shot_has_stills",
+      "ok": true,
+      "detail": {
+        "S01": 2,
+        "S02": 3,
+        "S03": 2,
+        "S04": 2,
+        "S05": 3,
+        "S06": 4,
+        "S07": 10
+      }
+    },
+    {
+      "check": "shot_ids_match_times",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "check": "contact_sheet_present",
+      "ok": true,
+      "detail": 1223932
+    },
+    {
+      "check": "blend_saved",
+      "ok": true,
+      "detail": {
+        "path": "C:/abundance india/abundance-motion-studio/projects/time_machine_ch1/production/demo/demo_previz.blend",
+        "bytes": 2809937
+      }
+    },
+    {
+      "check": "protected_files_unchanged",
+      "ok": true,
+      "detail": true
+    },
+    {
+      "check": "protected_file_count",
+      "ok": true,
+      "detail": 44
+    },
+    {
+      "check": "read_only_plan_production_plan.json",
+      "ok": true,
+      "detail": "56f4fda7e53534af"
+    },
+    {
+      "check": "read_only_plan_camera_timeline.json",
+      "ok": true,
+      "detail": "c603b194d2e4adc0"
+    },
+    {
+      "check": "read_only_plan_character_placements.json",
+      "ok": true,
+      "detail": "3dcf4fb724da75f3"
+    },
+    {
+      "check": "read_only_plan_animation_cues.json",
+      "ok": true,
+      "detail": "73870762a0214bd0"
+    },
+    {
+      "check": "read_only_plan_audio_timeline.json",
+      "ok": true,
+      "detail": "34591ecb4800b2fd"
+    },
+    {
+      "check": "read_only_plan_script.md",
+      "ok": true,
+      "detail": "43a23197ff54ec75"
+    },
+    {
+      "check": "camera_S01_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 31.0,
+        "keys": 2
+      }
+    },
+    {
+      "check": "camera_S02_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 45.0,
+        "keys": 3
+      }
+    },
+    {
+      "check": "camera_S03_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 65.0,
+        "keys": 3
+      }
+    },
+    {
+      "check": "camera_S04_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 50.0,
+        "keys": 3
+      }
+    },
+    {
+      "check": "camera_S05_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 50.0,
+        "keys": 3
+      }
+    },
+    {
+      "check": "camera_S06_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 35.0,
+        "keys": 4
+      }
+    },
+    {
+      "check": "camera_S07_within_guardrails",
+      "ok": true,
+      "detail": {
+        "lens_mm": 65.0,
+        "keys": 5
+      }
+    },
+    {
+      "check": "S08_static_reference_unchanged",
+      "ok": true,
+      "detail": "S08 keys identical"
+    },
+    {
+      "check": "camera_timeline_11_shots",
+      "ok": true,
+      "detail": 11
+    },
+    {
+      "check": "cues_A01_A11_present",
+      "ok": true,
+      "detail": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07",
+        "A08",
+        "A09",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "check": "demo_covers_beats_B1_B7_only",
+      "ok": true,
+      "detail": "B8-B11 (S08-S11) not in this milestone"
+    }
+  ],
+  "input_hashes": {
+    "demo_report.json": "a95e34f59ca72a34",
+    "pose_calibration.json": "c666532652a96442"
+  }
+}

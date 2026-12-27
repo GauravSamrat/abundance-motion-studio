@@ -17,6 +17,7 @@
     <span id="dirtyDot" class="dirty" title="Unsaved changes (save karna baaki hai)" hidden></span>
   </div>
   <span class="spacer"></span>
+  <a class="btn" href="/hill" style="text-decoration:none;display:inline-flex;align-items:center" title="Hill Kumaon timeline preview">Hill Kumaon</a>
   <button id="saveBtn" class="btn" title="Save project (Ctrl+S)">Save</button>
   <div class="theme-wrap">
     <button id="themeBtn" class="btn" title="Theme and accent color" aria-haspopup="true" aria-expanded="false">&#9680; Theme</button>
@@ -77,6 +78,24 @@
   </aside>
 </main>
 
+<section id="tmTimelinePanel" style="margin:12px;padding:12px;background:#111622;border:1px solid #263044;border-radius:8px;color:#e5e7eb;">
+  <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+    <b>Time Machine Ch1 — Production Timeline (00:00 – 00:08)</b>
+    <span id="tmStatusText" class="muted">Loading...</span>
+  </div>
+  <div id="tmSeconds" style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;"></div>
+  <div style="display:grid;grid-template-columns:1fr 320px;gap:12px;align-items:start;">
+    <div id="tmShots" style="display:flex;flex-direction:column;gap:6px;"></div>
+    <div>
+      <video id="tmPlayer" controls style="width:100%;max-height:240px;background:#000;border-radius:6px;" hidden></video>
+      <div id="tmPlayerEmpty" class="muted" style="padding:16px;border:1px dashed #334155;border-radius:6px;text-align:center;">
+        Render Shot 1 from 00:00 to start contiguous playback.
+      </div>
+    </div>
+  </div>
+</section>
+
 <script type="module" src="/app.js"></script>
+<script type="module" src="/tm_timeline.js"></script>
 </body>
 </html>

@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "production_id": "time_machine_ch1_75s",
+  "revision": "v2_demonstration",
+  "status": "planned_not_generated",
+  "gate": "Do not generate audio until script.md and the production JSON files are approved.",
+  "format": {
+    "duration_s": 75.0,
+    "sample_rate": 48000,
+    "stem_encoding": "mono PCM16 WAV",
+    "mix_encoding": "mono PCM16 WAV (final MP4 encodes AAC)",
+    "frame_sync": "24 fps; audio starts at t=0.000 on frame 1"
+  },
+  "pipeline": {
+    "existing_voice": "VOICE.md + src/narration.py + src/tts.py (espeak-ng provider, 48 kHz mono)",
+    "existing_mix": "src/audio.py + src/audio_timeline.py (mix_tracks, duck_music, save_wav)",
+    "existing_sfx_helper": "src/sound_effects.py (whoosh, impact, riser, wind, rain, digital_pulse only)",
+    "voice_settings_ref": "projects/time_machine_ch1/production/production_plan.json#/cast and #/narration_requirements",
+    "script_ref": "projects/time_machine_ch1/production/script.md",
+    "no_downloads": true,
+    "no_paid_services": true
+  },
+  "tracks": [
+    {"id": "voice_narrator", "kind": "voice", "path": "projects/time_machine_ch1/production/audio/stems/voice_narrator.wav", "lines": ["L01"], "gain_db": 0.0, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}, "ducked_by": []},
+    {"id": "voice_time_traveller", "kind": "voice", "path": "projects/time_machine_ch1/production/audio/stems/voice_time_traveller.wav", "lines": ["L02", "L03", "L04", "L05", "L06", "L09", "L10"], "gain_db": 0.0, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}, "ducked_by": []},
+    {"id": "voice_filby", "kind": "voice", "path": "projects/time_machine_ch1/production/audio/stems/voice_filby.wav", "lines": ["L07"], "gain_db": 0.0, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}, "ducked_by": []},
+    {"id": "voice_medical_man", "kind": "voice", "path": "projects/time_machine_ch1/production/audio/stems/voice_medical_man.wav", "lines": ["L08"], "gain_db": 0.0, "processing": {"eq": true, "compression": true, "normalize": true, "limit": true}, "ducked_by": []},
+    {"id": "music_underscore", "kind": "music", "path": "projects/time_machine_ch1/production/audio/stems/music_underscore.wav", "gain_db": -13.0, "duck_gain": 0.42, "duck_threshold": 0.015, "duck_attack_s": 0.08, "duck_release_s": 0.35, "ducked_by": ["voice_narrator", "voice_time_traveller", "voice_filby", "voice_medical_man"], "note": "Conceptual single music bed. The studio has no per-track sidechain and no fade automation; the 41.0–43.4 s drop-out must be composed into the bed itself."},
+    {"id": "ambience_room_fire_clock", "kind": "ambience", "path": "projects/time_machine_ch1/production/audio/stems/ambience_room_fire_clock.wav", "gain_db": -24.0, "duck_gain": 0.78, "duck_threshold": 0.015, "duck_attack_s": 0.10, "duck_release_s": 0.45, "ducked_by": ["voice_narrator", "voice_time_traveller", "voice_filby", "voice_medical_man"], "note": "kind=ambience is a planning label only; the studio's validate_audio() accepts roles music|narration|sfx only and has no dedicated ambience generator (see capability report)."},
+    {"id": "sfx_spots", "kind": "sfx", "path": "projects/time_machine_ch1/production/audio/stems/sfx_spots.wav", "gain_db": -14.0, "duck_gain": 1.0, "ducked_by": [], "note": "Set-down glass, lever click, breath of wind, lamp flutter, model whir, ghost shimmer, chair creaks."},
+    {"id": "sfx_footsteps", "kind": "sfx", "path": "projects/time_machine_ch1/production/audio/stems/sfx_footsteps.wav", "gain_db": -12.0, "duck_gain": 1.0, "ducked_by": [], "note": "NEW in v2. Footsteps and chair sounds as the group leaves for the laboratory (73.10–75.00 s, under and after the last line; no speech overlap). Off-screen sound bridge only: nobody walks on screen. The studio has no footstep generator; these need local deterministic synthesis (soft low thump + floorboard tick + short room tail) or recorded-free assets under the same no-download rule."}
+  ],
+  "dialogue_events": [
+    {"line_id": "L01", "speaker": "narrator", "stem": "voice_narrator", "wav": "projects/time_machine_ch1/production/audio/voice/L01_narrator.wav", "start_s": 2.2, "planned_window_s": 4.0, "planned_end_s": 6.2, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L02", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L02_time_traveller.wav", "start_s": 6.6, "planned_window_s": 7.4, "planned_end_s": 14.0, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L03", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L03_time_traveller.wav", "start_s": 14.9, "planned_window_s": 2.4, "planned_end_s": 17.3, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L04", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L04_time_traveller.wav", "start_s": 20.0, "planned_window_s": 7.0, "planned_end_s": 27.0, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L05", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L05_time_traveller.wav", "start_s": 27.4, "planned_window_s": 7.0, "planned_end_s": 34.4, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L06", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L06_time_traveller.wav", "start_s": 35.0, "planned_window_s": 2.0, "planned_end_s": 37.0, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L07", "speaker": "filby", "stem": "voice_filby", "wav": "projects/time_machine_ch1/production/audio/voice/L07_filby.wav", "start_s": 46.2, "planned_window_s": 1.5, "planned_end_s": 47.7, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L08", "speaker": "medical_man", "stem": "voice_medical_man", "wav": "projects/time_machine_ch1/production/audio/voice/L08_medical_man.wav", "start_s": 48.6, "planned_window_s": 7.6, "planned_end_s": 56.2, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L09", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L09_time_traveller.wav", "start_s": 57.0, "planned_window_s": 11.2, "planned_end_s": 68.2, "actual_duration_s": null, "actual_end_s": null},
+    {"line_id": "L10", "speaker": "time_traveller", "stem": "voice_time_traveller", "wav": "projects/time_machine_ch1/production/audio/voice/L10_time_traveller.wav", "start_s": 68.7, "planned_window_s": 4.2, "planned_end_s": 72.9, "actual_duration_s": null, "actual_end_s": null}
+  ],
+  "music_cues": [
+    {"id": "MC01", "start_s": 0.0, "end_s": 6.6, "title": "Lamplight", "direction": "Original 60 BPM D-minor chamber pad; warm, unhurried, low volume; no melody lead.", "peak_dbfs": -20.0},
+    {"id": "MC02", "start_s": 6.6, "end_s": 20.0, "title": "The Little Affair", "direction": "A curious little celesta-like figure (four notes, D-F-E-A) enters with the model; light, proud, never comic. Softens under the Medical Man's peer at 15.4 s.", "peak_dbfs": -19.0},
+    {"id": "MC03", "start_s": 20.0, "end_s": 35.0, "title": "The Lever", "direction": "Low D pulse (half notes) and a thin ticking upper string enter at 20.0 s; grows by one layer at 27.4 s as the warning begins; no percussion hit.", "peak_dbfs": -18.0},
+    {"id": "MC04", "start_s": 35.0, "end_s": 41.0, "title": "Lend Me Your Hand", "direction": "The pulse thins to a single held A over a D pedal, suspended and quiet; a slow rise through the reach (39.0-41.0 s), cut to silence on the press at 41.0 s.", "peak_dbfs": -20.0},
+    {"id": "MC05", "start_s": 41.0, "end_s": 46.2, "title": "The Vanish", "direction": "Composed silence from 41.0 s so the lever, the wind and the flame play dry. A barely audible high D harmonic enters at 43.4 s on the empty table and holds through the silence; a low D swells in from 45.4 s into MC06.", "peak_dbfs": -26.0},
+    {"id": "MC06", "start_s": 46.2, "end_s": 57.0, "title": "Damned / In Earnest", "direction": "Low strings return softly under Filby's oath; an uneasy repeated note under the Medical Man's challenge (48.6-56.2 s), rising a step by 56.6 s and holding suspended into MC07.", "peak_dbfs": -18.0},
+    {"id": "MC07", "start_s": 57.0, "end_s": 68.7, "title": "A Journey on My Own Account", "direction": "Fullest cue: a slow rising three-note motif in D minor over the pad; a small lift at 'nearly finished in there' (60.0 s), a second swell on 'a journey on my own account' (65.2-67.6 s), then a breath of near-silence at 68.4 s.", "peak_dbfs": -16.0},
+    {"id": "MC08", "start_s": 68.7, "end_s": 75.0, "title": "The Invitation", "direction": "Resolves to an open D-A fifth with a rising grace at the question (68.7-70.0 s); holds the fifth unresolved and fades from 73.2 s to silence by 75.0 s, handing the cut to the footsteps and the next location.", "peak_dbfs": -18.0}
+  ],
+  "ambience_cues": [
+    {"id": "AMB01", "start_s": 0.0, "end_s": 75.0, "components": ["soft fireplace crackle and low roar", "quiet Victorian room tone", "mantel clock tick at 1 Hz, low level"], "fade_in_s": 0.35, "fade_out_s": 0.8, "peak_dbfs": -24.0, "generation": "local deterministic synthesis with fixed seeds; no external samples", "notes": "The clock tick pauses perceptually under the 41.5-46.2 s silence because the music is out; do not add a special filter automation."}
+  ],
+  "sfx_cues": [
+    {"id": "SFX01", "start_s": 37.9, "duration_s": 0.30, "name": "glass_set_down_soft", "peak_dbfs": -22.0, "note": "Psychologist's glass foot meets the demonstration table at about 38.1 s (crystal tap + faint wood contact); source: soft glass clink (local synthesis)."},
+    {"id": "SFX02", "start_s": 41.3, "duration_s": 0.22, "name": "lever_click", "peak_dbfs": -16.0, "note": "Small mechanical click/tick of the white lever turning over; dry, close, no reverb tail."},
+    {"id": "SFX03", "start_s": 41.45, "duration_s": 1.05, "name": "breath_of_wind", "peak_dbfs": -20.0, "note": "A breath of wind across the room (novel: 'There was a breath of wind'); can be built from src/sound_effects wind() with a short envelope and low gain."},
+    {"id": "SFX04", "start_s": 41.5, "duration_s": 0.55, "name": "lamp_flame_flutter", "peak_dbfs": -22.0, "note": "Soft whoomp/flutter of the lily-lamp flames jumping; pairs with the lamp_flames prop state."},
+    {"id": "SFX05", "start_s": 41.45, "duration_s": 1.85, "name": "model_spin_whir", "peak_dbfs": -21.0, "note": "Tiny metallic rising whir of the model swinging round (41.45-43.3 s); a short pitched whoosh/riser from src/sound_effects is the nearest existing generator."},
+    {"id": "SFX06", "start_s": 42.3, "duration_s": 1.25, "name": "ghost_shimmer_out", "peak_dbfs": -24.0, "note": "Glittering descending shimmer as the model thins to nothing; ends by 43.55 s."},
+    {"id": "SFX07", "start_s": 47.7, "duration_s": 0.45, "name": "armchair_creak_soft", "peak_dbfs": -26.0, "note": "Filby sinks back an inch after his oath."},
+    {"id": "SFX08", "start_s": 45.3, "duration_s": 0.7, "name": "chair_creak_peer", "peak_dbfs": -28.0, "note": "The Psychologist leans to look under the table edge during the silence; very soft."}
+  ],
+  "footstep_cues": [
+    {
+      "id": "FT01", "start_s": 73.10, "end_s": 75.0, "stem": "sfx_footsteps", "name": "footsteps_group_exit", "peak_dbfs": -20.0,
+      "direction": "First footsteps and chair sounds rise under the very end of the last line and cross the cut toward the laboratory (off-screen; nobody walks on screen). Interior, close-miked Victorian floorboards: soft heel-toe thump, a short dry floorboard tick, tiny room tail, no musical reverb.",
+      "steps": [
+        {"t_s": 73.15, "who": "time_traveller", "gain_db": 0.0, "note": "turns and steps off, nearest to camera, slightly right of centre"},
+        {"t_s": 73.75, "who": "time_traveller", "gain_db": -1.0},
+        {"t_s": 74.35, "who": "time_traveller", "gain_db": -2.0},
+        {"t_s": 74.90, "who": "time_traveller", "gain_db": -3.0},
+        {"t_s": 73.45, "who": "chair_shift_group", "gain_db": -8.0, "note": "upholstery and frame creaks as the guests lean forward / start to rise"},
+        {"t_s": 74.60, "who": "guests_first_steps", "gain_db": -7.0, "note": "two or three softer, slightly farther steps from Filby and the Medical Man"},
+        {"t_s": 74.95, "who": "guests_first_steps", "gain_db": -8.0}
+      ],
+      "carry_over_steps_next_scene": [
+        {"t_s": 75.25, "who": "time_traveller", "gain_db": -3.0, "note": "for the Laboratory scene head; not inside this 75.0 s mix"},
+        {"t_s": 75.65, "who": "guests", "gain_db": -7.0, "note": "for the Laboratory scene head; not inside this 75.0 s mix"}
+      ],
+      "sync_rule": "First step lands at 73.15 s, after L10 ends at 72.90 s, so no footstep fights a syllable. The stem inside this mix runs 73.10-75.00 s and ends on the decay of the 74.90 s step.",
+      "generation": "No footstep generator exists in src/sound_effects.py; synthesise locally with fixed seeds (low sine thump ~70-110 Hz with fast decay + band-limited noise tick + short floorboard resonance), or use free recorded assets if the no-download rule is relaxed."
+    }
+  ],
+  "mix": {
+    "output_wav": "projects/time_machine_ch1/production/audio/mix/time_machine_ch1_mix.wav",
+    "target_integrated_lufs": -16.0,
+    "target_true_peak_dbtp": -1.5,
+    "voice_priority": "All four voice stems sit forward; music and ambience duck via existing duck_music() (music only) settings above; sfx_spots never overlaps a spoken syllable; sfx_footsteps begins after the last line.",
+    "bus_order": ["voice_narrator", "voice_time_traveller", "voice_filby", "voice_medical_man", "music_underscore", "ambience_room_fire_clock", "sfx_spots", "sfx_footsteps"],
+    "sum_to_75s": true,
+    "fade_out_s": 0.25,
+    "note": "Fade out only the music/ambience tail at 74.75-75.00 s; steps at 74.90 s decay naturally to the cut. Final visual cut is straight at 75.0 s."
+  },
+  "sync_policy": {
+    "no_audio_generated_yet": true,
+    "planned_windows_only": true,
+    "on_generation": [
+      "Synthesize each line separately from script.md with the speaker's settings in production_plan.json.",
+      "Measure actual WAV duration with load_wav()/ffprobe and write actual_duration_s and actual_end_s into this file.",
+      "Anchor each line at start_s. If actual_end_s exceeds planned_end_s by more than 0.15 s, stop and flag the line for re-approval; do not speed the voice past 155 wpm.",
+      "Build per-speaker voice stems, render music/ambience/sfx/footsteps stems, then mix with the listed gains and ducking.",
+      "Verify the final mix duration is 75.000 s at 48 kHz and check loudness/true peak before muxing (measurement is manual: the studio has no LUFS/true-peak meter)."
+    ]
+  },
+  "validation": {
+    "planned_dialogue_line_count": 10,
+    "speaking_roles": 4,
+    "stems_planned": 8,
+    "voice_stems": 4,
+    "music_cues": 8,
+    "ambience_cues": 1,
+    "sfx_cues": 8,
+    "footstep_cues": 1,
+    "footstep_events_in_mix": 7,
+    "assets_existing_now": 0,
+    "status": "planned_only"
+  }
+}

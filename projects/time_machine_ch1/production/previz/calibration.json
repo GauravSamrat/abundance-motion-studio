@@ -1,0 +1,1758 @@
+{
+  "schema": 1,
+  "test": "six_character_seated_previz_and_held_glass_calibration",
+  "status": "rendered_for_review",
+  "blender": "4.2.18 LTS",
+  "input": {
+    "room_builder": "abundance-motion-studio/projects/time_machine_ch1/assets/background/build_scene.py",
+    "room_config": "abundance-motion-studio/projects/time_machine_ch1/assets/background/scene_config.json",
+    "rig_module": "abundance-motion-studio/projects/time_machine_ch1/integration/tt_rig.py",
+    "placements": "projects/time_machine_ch1/production/character_placements.json",
+    "pose_profiles": "projects/time_machine_ch1/production/animation_cues.json"
+  },
+  "in_memory_overlay": {
+    "visibility.side_tables": false,
+    "added_chairs": [
+      "chair_center_left",
+      "chair_center_right"
+    ],
+    "held_glass": "one rigid prop per sitter, joined from approved side-table glass parts, bone-parented to hand.R",
+    "cane": "hidden (Filby)"
+  },
+  "constants": {
+    "ground_z_m": 0.02,
+    "hip_local_y_m": 0.085,
+    "seat_top_local_m": 0.515,
+    "glass_height_m": 0.215,
+    "glass_bowl_radius_m": 0.05,
+    "glass_stem_grip_z_m": 0.055
+  },
+  "cast": {
+    "time_traveller": {
+      "cast_id": "time_traveller",
+      "display_name": "The Time Traveller",
+      "preset": "time_traveller",
+      "chair_id": "chair_front_right",
+      "rig": "time_traveller__Rig",
+      "pose_profile": "seated_glass_R+host_leaning_in_open_hand",
+      "variant": {
+        "label": "host_leaning_in_open_hand",
+        "pose_delta_deg": {
+          "spine": [
+            7.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            2.0,
+            -4.0,
+            0.0
+          ],
+          "head": [
+            3.0,
+            -10.0,
+            2.0
+          ],
+          "upper_arm.L": [
+            -16.0,
+            0.0,
+            12.0
+          ],
+          "forearm.L": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            -4.0,
+            0.0,
+            2.0
+          ],
+          "forearm.R": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "hand.R": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        "legs_deg": {
+          "thigh.L": -84.0,
+          "thigh.R": -84.0,
+          "shin.L": 84.0,
+          "shin.R": 84.0
+        },
+        "root_yaw_offset_deg": -4.0,
+        "seat_shift_local_m": [
+          -0.02,
+          -0.02
+        ],
+        "hold": {
+          "type": "stem_high",
+          "grip_z_m": 0.055,
+          "palm_offset_local_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pose_deg": {
+        "thigh.L": [
+          -84.0,
+          0.0,
+          0.0
+        ],
+        "thigh.R": [
+          -84.0,
+          0.0,
+          0.0
+        ],
+        "shin.L": [
+          84.0,
+          0.0,
+          0.0
+        ],
+        "shin.R": [
+          84.0,
+          0.0,
+          0.0
+        ],
+        "foot.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "foot.R": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spine": [
+          9.0,
+          0.0,
+          0.0
+        ],
+        "chest": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "upper_arm.L": [
+          -34.0,
+          -8.0,
+          -12.0
+        ],
+        "upper_arm.R": [
+          -28.0,
+          8.0,
+          29.0
+        ],
+        "forearm.L": [
+          -70.0,
+          0.0,
+          0.0
+        ],
+        "forearm.R": [
+          -98.0,
+          0.0,
+          0.0
+        ],
+        "hand.L": [
+          -14.0,
+          0.0,
+          0.0
+        ],
+        "hand.R": [
+          -14.0,
+          0.0,
+          0.0
+        ],
+        "neck": [
+          2.0,
+          -4.0,
+          0.0
+        ],
+        "head": [
+          3.0,
+          -10.0,
+          2.0
+        ]
+      },
+      "hold_tuning": {},
+      "placement": {
+        "root_location_m": [
+          1.2631,
+          0.9974,
+          -0.3628
+        ],
+        "root_yaw_deg": -56.0,
+        "seat_top_z_m": 0.4378,
+        "hip_joint_world_m": [
+          1.2226,
+          1.0792,
+          0.5342
+        ],
+        "hip_above_seat_m": 0.0965
+      },
+      "grounding": {
+        "boot_min_z_m": 0.02,
+        "boot_min_minus_rug_top_m": 0.0,
+        "boot_max_z_m": 0.16704,
+        "coat_min_z_m": 0.3408
+      },
+      "glass": {
+        "prop": "GlassProp_time_traveller",
+        "parent_bone": "hand.R",
+        "follows_forearm_test_moved_m": 0.02809,
+        "origin_world_m": [
+          1.0231,
+          0.6359,
+          0.9031
+        ],
+        "top_world_z_m": 1.1181,
+        "palm_world_m": [
+          1.0231,
+          0.6359,
+          0.9581
+        ],
+        "wrist_world_m": [
+          1.051,
+          0.6764,
+          0.9207
+        ],
+        "fingertip_world_m": [
+          0.9846,
+          0.58,
+          1.0096
+        ],
+        "elbow_world_m": [
+          1.2078,
+          0.867,
+          0.7738
+        ],
+        "shoulder_world_m": [
+          1.3242,
+          0.8035,
+          1.0238
+        ],
+        "torso_axis_clearance_m": 0.2191,
+        "torso_verts_inside_glass_radius": 0,
+        "torso_verts_inside_bowl_band": 0,
+        "clearance_ok": true
+      },
+      "parts": [
+        "Body",
+        "Boots",
+        "Brow_L",
+        "Brow_R",
+        "Coat",
+        "CravatPin",
+        "Cuffs",
+        "Ear_L",
+        "Ear_R",
+        "Eye_L",
+        "Eye_R",
+        "FacialHair",
+        "Hair",
+        "Head",
+        "Lash_L",
+        "Lash_R",
+        "Mouth",
+        "Neckwear",
+        "Nose",
+        "Nostrils",
+        "PocketWatch",
+        "Sleeves",
+        "Trousers"
+      ],
+      "rig_name": "time_traveller__Rig",
+      "closeup_camera": {
+        "location_m": [
+          -0.38,
+          -0.362,
+          1.298
+        ],
+        "target_m": [
+          1.078,
+          0.777,
+          1.198
+        ],
+        "lens_mm": 50.0,
+        "view_yaw_deg": -52.0,
+        "rotation_euler_deg": [
+          86.906,
+          0.0,
+          -52.0
+        ]
+      }
+    },
+    "filby": {
+      "cast_id": "filby",
+      "display_name": "Filby",
+      "preset": "shorter_adult_male",
+      "chair_id": "chair_front_left",
+      "rig": "filby__Rig",
+      "pose_profile": "seated_glass_R+sceptic_leaning_back_armrest",
+      "variant": {
+        "label": "sceptic_leaning_back_armrest",
+        "pose_delta_deg": {
+          "spine": [
+            -5.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            -1.0,
+            6.0,
+            0.0
+          ],
+          "head": [
+            -3.0,
+            16.0,
+            3.0
+          ],
+          "upper_arm.L": [
+            4.0,
+            0.0,
+            6.0
+          ],
+          "forearm.L": [
+            18.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            -4.0,
+            0.0,
+            3.0
+          ],
+          "forearm.R": [
+            -16.0,
+            0.0,
+            0.0
+          ],
+          "hand.R": [
+            -6.0,
+            0.0,
+            0.0
+          ]
+        },
+        "legs_deg": {
+          "thigh.L": -86.0,
+          "thigh.R": -86.0,
+          "shin.L": 86.0,
+          "shin.R": 86.0
+        },
+        "root_yaw_offset_deg": 6.0,
+        "seat_shift_local_m": [
+          0.02,
+          0.02
+        ],
+        "hold": {
+          "type": "bowl_side",
+          "grip_z_m": 0.11,
+          "palm_offset_local_m": [
+            0.03,
+            0.0,
+            0.0
+          ],
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pose_deg": {
+        "thigh.L": [
+          -86.0,
+          0.0,
+          0.0
+        ],
+        "thigh.R": [
+          -86.0,
+          0.0,
+          0.0
+        ],
+        "shin.L": [
+          86.0,
+          0.0,
+          0.0
+        ],
+        "shin.R": [
+          86.0,
+          0.0,
+          0.0
+        ],
+        "foot.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "foot.R": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spine": [
+          -3.0,
+          0.0,
+          0.0
+        ],
+        "chest": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "upper_arm.L": [
+          -14.0,
+          -8.0,
+          -18.0
+        ],
+        "upper_arm.R": [
+          -28.0,
+          8.0,
+          30.0
+        ],
+        "forearm.L": [
+          -44.0,
+          0.0,
+          0.0
+        ],
+        "forearm.R": [
+          -104.0,
+          0.0,
+          0.0
+        ],
+        "hand.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hand.R": [
+          -16.0,
+          0.0,
+          0.0
+        ],
+        "neck": [
+          -1.0,
+          6.0,
+          0.0
+        ],
+        "head": [
+          -3.0,
+          16.0,
+          3.0
+        ]
+      },
+      "hold_tuning": {},
+      "placement": {
+        "root_location_m": [
+          -1.2899,
+          1.0183,
+          -0.3145
+        ],
+        "root_yaw_deg": 58.0,
+        "seat_top_z_m": 0.4378,
+        "hip_joint_world_m": [
+          -1.3487,
+          0.9447,
+          0.4437
+        ],
+        "hip_above_seat_m": 0.0059
+      },
+      "grounding": {
+        "boot_min_z_m": 0.02,
+        "boot_min_minus_rug_top_m": 0.0,
+        "boot_max_z_m": 0.15163,
+        "coat_min_z_m": 0.2106
+      },
+      "glass": {
+        "prop": "GlassProp_filby",
+        "parent_bone": "hand.R",
+        "follows_forearm_test_moved_m": 0.02032,
+        "origin_world_m": [
+          -0.951,
+          1.0612,
+          0.8588
+        ],
+        "top_world_z_m": 1.0738,
+        "palm_world_m": [
+          -0.9785,
+          1.0635,
+          0.9805
+        ],
+        "wrist_world_m": [
+          -1.0073,
+          1.0601,
+          0.9334
+        ],
+        "fingertip_world_m": [
+          -0.9389,
+          1.0683,
+          1.0455
+        ],
+        "elbow_world_m": [
+          -1.1596,
+          1.0734,
+          0.7386
+        ],
+        "shoulder_world_m": [
+          -1.2022,
+          1.2175,
+          0.9301
+        ],
+        "torso_axis_clearance_m": 0.2011,
+        "torso_verts_inside_glass_radius": 0,
+        "torso_verts_inside_bowl_band": 0,
+        "clearance_ok": true
+      },
+      "parts": [
+        "AgeLines",
+        "Body",
+        "Boots",
+        "Brow_L",
+        "Brow_R",
+        "Cane",
+        "Coat",
+        "Cuffs",
+        "Ear_L",
+        "Ear_R",
+        "Eye_L",
+        "Eye_R",
+        "FacialHair",
+        "FlatCap",
+        "Hair",
+        "Head",
+        "Lash_L",
+        "Lash_R",
+        "Mouth",
+        "Neckwear",
+        "Nose",
+        "Nostrils",
+        "Sleeves",
+        "Trousers"
+      ],
+      "accessory_note": "Cane hidden: tt_rig has no seated hand/floor weight for it (generic fallback binds it to the chest).",
+      "closeup_camera": {
+        "location_m": [
+          0.313,
+          -0.089,
+          1.224
+        ],
+        "target_m": [
+          -1.145,
+          1.05,
+          1.124
+        ],
+        "lens_mm": 50.0,
+        "view_yaw_deg": 52.0,
+        "rotation_euler_deg": [
+          86.906,
+          0.0,
+          52.0
+        ]
+      }
+    },
+    "psychologist": {
+      "cast_id": "psychologist",
+      "display_name": "The Psychologist",
+      "preset": "thin_adult_male",
+      "chair_id": "chair_center_left",
+      "rig": "psychologist__Rig",
+      "pose_profile": "seated_glass_R+eager_leaning_forward_stem_low",
+      "variant": {
+        "label": "eager_leaning_forward_stem_low",
+        "pose_delta_deg": {
+          "spine": [
+            6.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            2.0,
+            5.0,
+            0.0
+          ],
+          "head": [
+            4.0,
+            12.0,
+            -2.0
+          ],
+          "upper_arm.L": [
+            -2.0,
+            0.0,
+            8.0
+          ],
+          "forearm.L": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "forearm.R": [
+            12.0,
+            0.0,
+            0.0
+          ],
+          "hand.R": [
+            2.0,
+            0.0,
+            0.0
+          ]
+        },
+        "legs_deg": {
+          "thigh.L": -88.0,
+          "thigh.R": -88.0,
+          "shin.L": 88.0,
+          "shin.R": 88.0
+        },
+        "root_yaw_offset_deg": 4.0,
+        "seat_shift_local_m": [
+          0.015,
+          -0.025
+        ],
+        "hold": {
+          "type": "stem_low",
+          "grip_z_m": 0.055,
+          "palm_offset_local_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pose_deg": {
+        "thigh.L": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "thigh.R": [
+          -88.0,
+          0.0,
+          0.0
+        ],
+        "shin.L": [
+          88.0,
+          0.0,
+          0.0
+        ],
+        "shin.R": [
+          88.0,
+          0.0,
+          0.0
+        ],
+        "foot.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "foot.R": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spine": [
+          8.0,
+          0.0,
+          0.0
+        ],
+        "chest": [
+          4.0,
+          0.0,
+          0.0
+        ],
+        "upper_arm.L": [
+          -20.0,
+          -8.0,
+          -16.0
+        ],
+        "upper_arm.R": [
+          -22.0,
+          8.0,
+          27.0
+        ],
+        "forearm.L": [
+          -66.0,
+          0.0,
+          0.0
+        ],
+        "forearm.R": [
+          -76.0,
+          0.0,
+          0.0
+        ],
+        "hand.L": [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        "hand.R": [
+          -8.0,
+          0.0,
+          0.0
+        ],
+        "neck": [
+          2.0,
+          5.0,
+          0.0
+        ],
+        "head": [
+          4.0,
+          12.0,
+          -2.0
+        ]
+      },
+      "hold_tuning": {},
+      "placement": {
+        "root_location_m": [
+          -0.52,
+          2.0326,
+          -0.4147
+        ],
+        "root_yaw_deg": 18.0,
+        "seat_top_z_m": 0.4378,
+        "hip_joint_world_m": [
+          -0.6048,
+          2.0181,
+          0.5322
+        ],
+        "hip_above_seat_m": 0.0944
+      },
+      "grounding": {
+        "boot_min_z_m": 0.02,
+        "boot_min_minus_rug_top_m": 0.0,
+        "boot_max_z_m": 0.17019,
+        "coat_min_z_m": 0.4592
+      },
+      "glass": {
+        "prop": "GlassProp_psychologist",
+        "parent_bone": "hand.R",
+        "follows_forearm_test_moved_m": 0.03142,
+        "origin_world_m": [
+          -0.3086,
+          1.6331,
+          0.723
+        ],
+        "top_world_z_m": 0.938,
+        "palm_world_m": [
+          -0.3086,
+          1.6331,
+          0.778
+        ],
+        "wrist_world_m": [
+          -0.3314,
+          1.6912,
+          0.769
+        ],
+        "fingertip_world_m": [
+          -0.2771,
+          1.5528,
+          0.7903
+        ],
+        "elbow_world_m": [
+          -0.4356,
+          1.9706,
+          0.7344
+        ],
+        "shoulder_world_m": [
+          -0.3347,
+          2.0428,
+          1.0032
+        ],
+        "torso_axis_clearance_m": 0.1174,
+        "torso_verts_inside_glass_radius": 0,
+        "torso_verts_inside_bowl_band": 0,
+        "clearance_ok": true
+      },
+      "parts": [
+        "Body",
+        "Boots",
+        "Brow_L",
+        "Brow_R",
+        "Coat",
+        "Cuffs",
+        "Ear_L",
+        "Ear_R",
+        "Eye_L",
+        "Eye_R",
+        "FacialHair",
+        "Hair",
+        "Head",
+        "Lash_L",
+        "Lash_R",
+        "Mouth",
+        "Neckwear",
+        "Nose",
+        "Nostrils",
+        "Sleeves",
+        "Spectacles",
+        "Trousers"
+      ],
+      "closeup_camera": {
+        "location_m": [
+          0.059,
+          -0.029,
+          1.205
+        ],
+        "target_m": [
+          -0.388,
+          1.766,
+          1.105
+        ],
+        "lens_mm": 50.0,
+        "view_yaw_deg": 14.0,
+        "rotation_euler_deg": [
+          86.906,
+          0.0,
+          14.0
+        ]
+      }
+    },
+    "narrator": {
+      "cast_id": "narrator",
+      "display_name": "The Narrator",
+      "preset": "master_human",
+      "chair_id": "chair_center_right",
+      "rig": "narrator__Rig",
+      "pose_profile": "seated_glass_R+observer_relaxed_base_cradle",
+      "variant": {
+        "label": "observer_relaxed_base_cradle",
+        "pose_delta_deg": {
+          "spine": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            1.0,
+            6.0,
+            0.0
+          ],
+          "head": [
+            1.0,
+            14.0,
+            -3.0
+          ],
+          "upper_arm.L": [
+            4.0,
+            0.0,
+            8.0
+          ],
+          "forearm.L": [
+            16.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            3.0,
+            0.0,
+            0.0
+          ],
+          "forearm.R": [
+            14.0,
+            0.0,
+            0.0
+          ],
+          "hand.R": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "legs_deg": {
+          "thigh.L": -87.0,
+          "thigh.R": -87.0,
+          "shin.L": 87.0,
+          "shin.R": 87.0
+        },
+        "root_yaw_offset_deg": 5.0,
+        "seat_shift_local_m": [
+          -0.015,
+          0.015
+        ],
+        "hold": {
+          "type": "base_cradle",
+          "grip_z_m": 0.006,
+          "palm_offset_local_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tilt_deg": [
+            2.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pose_deg": {
+        "thigh.L": [
+          -87.0,
+          0.0,
+          0.0
+        ],
+        "thigh.R": [
+          -87.0,
+          0.0,
+          0.0
+        ],
+        "shin.L": [
+          87.0,
+          0.0,
+          0.0
+        ],
+        "shin.R": [
+          87.0,
+          0.0,
+          0.0
+        ],
+        "foot.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "foot.R": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spine": [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        "chest": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "upper_arm.L": [
+          -14.0,
+          -8.0,
+          -16.0
+        ],
+        "upper_arm.R": [
+          -21.0,
+          8.0,
+          27.0
+        ],
+        "forearm.L": [
+          -46.0,
+          0.0,
+          0.0
+        ],
+        "forearm.R": [
+          -74.0,
+          0.0,
+          0.0
+        ],
+        "hand.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hand.R": [
+          -10.0,
+          0.0,
+          0.0
+        ],
+        "neck": [
+          1.0,
+          6.0,
+          0.0
+        ],
+        "head": [
+          1.0,
+          14.0,
+          -3.0
+        ]
+      },
+      "hold_tuning": {},
+      "placement": {
+        "root_location_m": [
+          0.5282,
+          2.0656,
+          -0.3763
+        ],
+        "root_yaw_deg": -9.0,
+        "seat_top_z_m": 0.4378,
+        "hip_joint_world_m": [
+          0.4397,
+          2.0917,
+          0.5037
+        ],
+        "hip_above_seat_m": 0.066
+      },
+      "grounding": {
+        "boot_min_z_m": 0.02,
+        "boot_min_minus_rug_top_m": 0.0,
+        "boot_max_z_m": 0.16506,
+        "coat_min_z_m": 0.3184
+      },
+      "glass": {
+        "prop": "GlassProp_narrator",
+        "parent_bone": "hand.R",
+        "follows_forearm_test_moved_m": 0.02967,
+        "origin_world_m": [
+          0.5633,
+          1.6646,
+          0.8677
+        ],
+        "top_world_z_m": 1.0827,
+        "palm_world_m": [
+          0.5633,
+          1.6646,
+          0.8737
+        ],
+        "wrist_world_m": [
+          0.569,
+          1.7207,
+          0.8507
+        ],
+        "fingertip_world_m": [
+          0.5555,
+          1.5872,
+          0.9055
+        ],
+        "elbow_world_m": [
+          0.6036,
+          1.9843,
+          0.7589
+        ],
+        "shoulder_world_m": [
+          0.7248,
+          2.0602,
+          0.9961
+        ],
+        "torso_axis_clearance_m": 0.2549,
+        "torso_verts_inside_glass_radius": 0,
+        "torso_verts_inside_bowl_band": 0,
+        "clearance_ok": true
+      },
+      "parts": [
+        "Body",
+        "Boots",
+        "Brow_L",
+        "Brow_R",
+        "Coat",
+        "Cuffs",
+        "Ear_L",
+        "Ear_R",
+        "Eye_L",
+        "Eye_R",
+        "Hair",
+        "Head",
+        "Lash_L",
+        "Lash_R",
+        "Mouth",
+        "Neckwear",
+        "Nose",
+        "Nostrils",
+        "Sleeves",
+        "Trousers"
+      ],
+      "closeup_camera": {
+        "location_m": [
+          0.104,
+          0.082,
+          1.272
+        ],
+        "target_m": [
+          0.552,
+          1.877,
+          1.172
+        ],
+        "lens_mm": 50.0,
+        "view_yaw_deg": -14.0,
+        "rotation_euler_deg": [
+          86.906,
+          0.0,
+          -14.0
+        ]
+      }
+    },
+    "editor": {
+      "cast_id": "editor",
+      "display_name": "The Editor",
+      "preset": "heart_face_inventor",
+      "chair_id": "chair_rear_left",
+      "rig": "editor__Rig",
+      "pose_profile": "seated_glass_R+elder_peering_bowl_side_low_tilted",
+      "variant": {
+        "label": "elder_peering_bowl_side_low_tilted",
+        "pose_delta_deg": {
+          "spine": [
+            8.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            2.0,
+            4.0,
+            0.0
+          ],
+          "head": [
+            3.0,
+            10.0,
+            -4.0
+          ],
+          "upper_arm.L": [
+            -6.0,
+            0.0,
+            12.0
+          ],
+          "forearm.L": [
+            -10.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            -2.0,
+            0.0,
+            1.0
+          ],
+          "forearm.R": [
+            -12.0,
+            0.0,
+            0.0
+          ],
+          "hand.R": [
+            -4.0,
+            0.0,
+            0.0
+          ]
+        },
+        "legs_deg": {
+          "thigh.L": -86.0,
+          "thigh.R": -86.0,
+          "shin.L": 86.0,
+          "shin.R": 86.0
+        },
+        "root_yaw_offset_deg": 4.0,
+        "seat_shift_local_m": [
+          0.0,
+          -0.02
+        ],
+        "hold": {
+          "type": "bowl_side",
+          "grip_z_m": 0.105,
+          "palm_offset_local_m": [
+            0.028,
+            0.0,
+            0.0
+          ],
+          "tilt_deg": [
+            -5.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pose_deg": {
+        "thigh.L": [
+          -86.0,
+          0.0,
+          0.0
+        ],
+        "thigh.R": [
+          -86.0,
+          0.0,
+          0.0
+        ],
+        "shin.L": [
+          86.0,
+          0.0,
+          0.0
+        ],
+        "shin.R": [
+          86.0,
+          0.0,
+          0.0
+        ],
+        "foot.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "foot.R": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spine": [
+          10.0,
+          0.0,
+          0.0
+        ],
+        "chest": [
+          5.0,
+          0.0,
+          0.0
+        ],
+        "upper_arm.L": [
+          -24.0,
+          -8.0,
+          -12.0
+        ],
+        "upper_arm.R": [
+          -26.0,
+          8.0,
+          28.0
+        ],
+        "forearm.L": [
+          -72.0,
+          0.0,
+          0.0
+        ],
+        "forearm.R": [
+          -100.0,
+          0.0,
+          0.0
+        ],
+        "hand.L": [
+          -8.0,
+          0.0,
+          0.0
+        ],
+        "hand.R": [
+          -14.0,
+          0.0,
+          0.0
+        ],
+        "neck": [
+          2.0,
+          4.0,
+          0.0
+        ],
+        "head": [
+          3.0,
+          10.0,
+          -4.0
+        ]
+      },
+      "hold_tuning": {},
+      "placement": {
+        "root_location_m": [
+          -1.1407,
+          2.7512,
+          -0.3608
+        ],
+        "root_yaw_deg": 26.0,
+        "seat_top_z_m": 0.4378,
+        "hip_joint_world_m": [
+          -1.2255,
+          2.7229,
+          0.5
+        ],
+        "hip_above_seat_m": 0.0622
+      },
+      "grounding": {
+        "boot_min_z_m": 0.02,
+        "boot_min_minus_rug_top_m": 0.0,
+        "boot_max_z_m": 0.1619,
+        "coat_min_z_m": 0.3169
+      },
+      "glass": {
+        "prop": "GlassProp_editor",
+        "parent_bone": "hand.R",
+        "follows_forearm_test_moved_m": 0.02692,
+        "origin_world_m": [
+          -0.8041,
+          2.4709,
+          0.7808
+        ],
+        "top_world_z_m": 0.9958,
+        "palm_world_m": [
+          -0.8298,
+          2.47,
+          0.8968
+        ],
+        "wrist_world_m": [
+          -0.8646,
+          2.5037,
+          0.8621
+        ],
+        "fingertip_world_m": [
+          -0.7818,
+          2.4235,
+          0.9448
+        ],
+        "elbow_world_m": [
+          -1.0268,
+          2.6882,
+          0.7259
+        ],
+        "shoulder_world_m": [
+          -0.9439,
+          2.7745,
+          0.9755
+        ],
+        "torso_axis_clearance_m": 0.225,
+        "torso_verts_inside_glass_radius": 0,
+        "torso_verts_inside_bowl_band": 0,
+        "clearance_ok": true
+      },
+      "parts": [
+        "AgeLines",
+        "Body",
+        "Boots",
+        "Brow_L",
+        "Brow_R",
+        "Coat",
+        "CravatPin",
+        "Cuffs",
+        "Ear_L",
+        "Ear_R",
+        "Eye_L",
+        "Eye_R",
+        "FacialHair",
+        "Hair",
+        "Head",
+        "Lash_L",
+        "Lash_R",
+        "Mouth",
+        "Neckwear",
+        "Nose",
+        "Nostrils",
+        "PocketWatch",
+        "Sleeves",
+        "Spectacles",
+        "Trousers"
+      ],
+      "closeup_camera": {
+        "location_m": [
+          -0.753,
+          0.847,
+          1.827
+        ],
+        "target_m": [
+          -0.931,
+          2.538,
+          1.107
+        ],
+        "lens_mm": 50.0,
+        "view_yaw_deg": 6.0,
+        "rotation_euler_deg": [
+          67.046,
+          0.0,
+          6.0
+        ]
+      }
+    },
+    "medical_man": {
+      "cast_id": "medical_man",
+      "display_name": "The Medical Man",
+      "preset": "heavy_adult_male",
+      "chair_id": "chair_rear_right",
+      "rig": "medical_man__Rig",
+      "pose_profile": "seated_glass_R+stout_upright_stem_high",
+      "variant": {
+        "label": "stout_upright_stem_high",
+        "pose_delta_deg": {
+          "spine": [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            -6.0,
+            0.0
+          ],
+          "head": [
+            -1.0,
+            -14.0,
+            -2.0
+          ],
+          "upper_arm.L": [
+            2.0,
+            0.0,
+            12.0
+          ],
+          "forearm.L": [
+            4.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            -6.0,
+            0.0,
+            2.0
+          ],
+          "forearm.R": [
+            -20.0,
+            0.0,
+            0.0
+          ],
+          "hand.R": [
+            -6.0,
+            0.0,
+            0.0
+          ]
+        },
+        "legs_deg": {
+          "thigh.L": -85.0,
+          "thigh.R": -85.0,
+          "shin.L": 85.0,
+          "shin.R": 85.0
+        },
+        "root_yaw_offset_deg": -5.0,
+        "seat_shift_local_m": [
+          -0.01,
+          0.01
+        ],
+        "hold": {
+          "type": "stem_high",
+          "grip_z_m": 0.055,
+          "palm_offset_local_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tilt_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pose_deg": {
+        "thigh.L": [
+          -85.0,
+          0.0,
+          0.0
+        ],
+        "thigh.R": [
+          -85.0,
+          0.0,
+          0.0
+        ],
+        "shin.L": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "shin.R": [
+          85.0,
+          0.0,
+          0.0
+        ],
+        "foot.L": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "foot.R": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spine": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "chest": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "upper_arm.L": [
+          -16.0,
+          -8.0,
+          -12.0
+        ],
+        "upper_arm.R": [
+          -30.0,
+          8.0,
+          29.0
+        ],
+        "forearm.L": [
+          -58.0,
+          0.0,
+          0.0
+        ],
+        "forearm.R": [
+          -108.0,
+          0.0,
+          0.0
+        ],
+        "hand.L": [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        "hand.R": [
+          -16.0,
+          0.0,
+          0.0
+        ],
+        "neck": [
+          0.0,
+          -6.0,
+          0.0
+        ],
+        "head": [
+          -1.0,
+          -14.0,
+          -2.0
+        ]
+      },
+      "hold_tuning": {},
+      "placement": {
+        "root_location_m": [
+          1.1424,
+          2.7781,
+          -0.3548
+        ],
+        "root_yaw_deg": -27.0,
+        "seat_top_z_m": 0.4378,
+        "hip_joint_world_m": [
+          1.0586,
+          2.8341,
+          0.5082
+        ],
+        "hip_above_seat_m": 0.0705
+      },
+      "grounding": {
+        "boot_min_z_m": 0.02,
+        "boot_min_minus_rug_top_m": 0.0,
+        "boot_max_z_m": 0.16389,
+        "coat_min_z_m": 0.4353
+      },
+      "glass": {
+        "prop": "GlassProp_medical_man",
+        "parent_bone": "hand.R",
+        "follows_forearm_test_moved_m": 0.0258,
+        "origin_world_m": [
+          1.206,
+          2.428,
+          1.0005
+        ],
+        "top_world_z_m": 1.2155,
+        "palm_world_m": [
+          1.206,
+          2.428,
+          1.0555
+        ],
+        "wrist_world_m": [
+          1.1996,
+          2.4577,
+          1.0033
+        ],
+        "fingertip_world_m": [
+          1.2149,
+          2.3869,
+          1.1275
+        ],
+        "elbow_world_m": [
+          1.1986,
+          2.6268,
+          0.7807
+        ],
+        "shoulder_world_m": [
+          1.3432,
+          2.6837,
+          1.0071
+        ],
+        "torso_axis_clearance_m": 0.1847,
+        "torso_verts_inside_glass_radius": 0,
+        "torso_verts_inside_bowl_band": 0,
+        "clearance_ok": true
+      },
+      "parts": [
+        "AgeLines",
+        "Body",
+        "Boots",
+        "Brow_L",
+        "Brow_R",
+        "Coat",
+        "Cuffs",
+        "Ear_L",
+        "Ear_R",
+        "Eye_L",
+        "Eye_R",
+        "FacialHair",
+        "Hair",
+        "Head",
+        "Lash_L",
+        "Lash_R",
+        "Mouth",
+        "Neckwear",
+        "Nose",
+        "Nostrils",
+        "PocketWatch",
+        "Sleeves",
+        "Trousers"
+      ],
+      "closeup_camera": {
+        "location_m": [
+          1.175,
+          0.999,
+          1.824
+        ],
+        "target_m": [
+          1.175,
+          2.599,
+          1.244
+        ],
+        "lens_mm": 50.0,
+        "view_yaw_deg": 0.0,
+        "rotation_euler_deg": [
+          70.074,
+          0.0,
+          -0.0
+        ]
+      }
+    }
+  },
+  "render": {
+    "performed": true,
+    "samples": 8,
+    "resolution": [
+      540,
+      960
+    ],
+    "engine": "CYCLES",
+    "stills_seconds": {
+      "master_wide": 5.74,
+      "cast_time_traveller": 3.54,
+      "cast_filby": 3.2,
+      "cast_psychologist": 3.9,
+      "cast_narrator": 3.6,
+      "cast_editor": 3.74,
+      "cast_medical_man": 3.82
+    },
+    "blend": "abundance-motion-studio/projects/time_machine_ch1/production/previz/seated_previz.blend",
+    "blend_bytes": 2189956
+  },
+  "protected_files_unchanged": true,
+  "protected_file_count": 44,
+  "protected_hashes_sha256": {
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/heart_face_inventor/heart_face_inventor.blend": "444fc4cfd31e65c5cd6237383d4dc8148f6fc260834094ebff1ec50e9af1bcce",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/heart_face_inventor/heart_face_inventor.glb": "0426dcccb42dd7bc414ecefe10bd6dc7b7586c4720324795106bd67bc9371061",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/heart_face_inventor/build_info.json": "d39f8ee4f3a768254e53e1682799dd3560ac992400522f303d5096b7b5ae4721",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/presets/heart_face_inventor.json": "a88dd76f9aec4729991870afb2459b1dce775bf1ce55f8e2ed1be8ef5ebed42e",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/heavy_adult_male/heavy_adult_male.blend": "a7ca04b0fe1f4cb1e3c09305f02df3198f70e5c6d8605e33691e4150d8fd68c4",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/heavy_adult_male/heavy_adult_male.glb": "6bbfcb352eee0db4f8df044a4849dd699a41ca12a33a86a8aca3685bffb9a570",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/heavy_adult_male/build_info.json": "54de94000b15ff6ad24aabe9a84a16f253ad61b99974426a1c063c50d0d32d8d",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/presets/heavy_adult_male.json": "f5fa632140e277c62507c619bd7b466e301ccb01e606227bead6596cc9c520a7",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/master_human/master_human.blend": "ec04e58cdbf1175d14bb9007b7600acd7987efe9c318881bbda8e2e26853df1d",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/master_human/master_human.glb": "175158b5833d18c280287d903a0e5a9871c73d32e22bf8989ef66ad1aefc8bcd",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/master_human/build_info.json": "85a1372a0f064ca2288f7545534472596ab4a6df164be301f29f80b0e2142345",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/presets/master_human.json": "1e09d782f0379108874fd1e7b06cdd7a9f02f46279d7f184d120f825cd1198eb",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/shorter_adult_male/shorter_adult_male.blend": "2a2acde7462a268160e05fadf0d6fcef1d5181c7f9ed758afaa283cfd7079273",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/shorter_adult_male/shorter_adult_male.glb": "b675374d1c891bde10c216f729c490bb14220ed0c9673bbd45301dc777a28781",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/shorter_adult_male/build_info.json": "1ba5ab25427cc3d0d89802a07f6d5712eda215036bee44eeb7f175723665d51b",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/presets/shorter_adult_male.json": "023c43375231e447159da411caeedaea81080b89f2a3d925b94f90b8d4af891c",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/thin_adult_male/thin_adult_male.blend": "6535fcb4e96d26888b1c079c962688a8c41713c35002fdef575bfb95cd75a2dd",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/thin_adult_male/thin_adult_male.glb": "8f79e7559487775c0aaad240247c0462ea677b7e381ad5c04f84a4fc93332303",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/thin_adult_male/build_info.json": "81201c0b4e557ce925118562927d18f2c84b699369ec6bcdf9b2631b74d22815",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/presets/thin_adult_male.json": "9283bfc9c557a521943ac8ebbc41a1fba71546f8851e0fa22593a32f25a03efa",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/time_traveller/time_traveller.blend": "27e61eae91857273ac3c1c4a2f8a893317288f86c5f24b80832b9f883c0c856b",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/time_traveller/time_traveller.glb": "928c5b1133f59709f7d6c86aa82cce19885cc1cfc33f30ead98ec7da2b3ccf66",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/assets/time_traveller/build_info.json": "1dd3cc562f1062ba96bfe63bd4db4cb828ae4b9562012fc70fca24711e873edd",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/presets/time_traveller.json": "3d0ffdf721716e8708a19020ffba50e4ca450271873dca9f504e0c73800258d2",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/geom_utils.py": "3af60d70a429b6bbb3c5fdef2f77061f818d0d9dfcab0448910a49c17b0488dd",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/human_generator.py": "062ec8937d1ef4be670be2461fa769b4fb7d87e5ff4ee51101a105d6546a320d",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model.py": "ed67effaddfa6a7b97b068e667d739c2d044fc5d0c68e1aee0c1ba0421befc1f",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model_accessories.py": "dee84b5d4813947cd0d3baa0c2aa074fdfb2cecf1b62b542001c0eb4fdd8ddb6",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model_body.py": "63561ec26d02483eded59e5fe7df5161dce82dd545ced64268c982688ebc1354",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model_clothes.py": "483dac7e7e933486b874b6710b195846a00201c300d49b315ef369f636c0b5bb",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model_face.py": "f0727eae0516e7c194cbf20b13d1238f9960bd1890ddd420b2348048e5335582",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model_hair.py": "a153cbc7d215ed5c50c7096eebd57b8e94a8b4ef1c2e9fcb8e80e9a891b38fa2",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/model_head.py": "7c9667b54e3aeda5ba447b2a8b400cc1249fb2a6baa3017dacddb7af9a2ed212",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/params.py": "42366c6cad0f165e81333ecd64f544c0936389710e2a5df6f925bbdf7ffd90f5",
+    "abundance-motion-studio/projects/time_machine_ch1/characters/generator/shapekeys.py": "606d4de5d4779727265edfbe3ce5dea6a1f99a6781008ee1c7927a68450c0d94",
+    "abundance-motion-studio/projects/time_machine_ch1/assets/background/build_scene.py": "995e037b89a481667add897f0044521d4a03e49749a39530e24988bd7cfb308a",
+    "abundance-motion-studio/projects/time_machine_ch1/assets/background/scene_config.json": "700e7ce1ffb728d8914fe0ede18fcbb28297cf8ae966e0b98344bb2b21cadbeb",
+    "abundance-motion-studio/projects/time_machine_ch1/assets/background/README.md": "08b54f27e9980f3af2279b566d051a57ad83b3d7da2dae269c5baaeff7ec514f",
+    "abundance-motion-studio/projects/time_machine_ch1/integration/tt_rig.py": "4c203fe512855e1ee757dc311c964432c3f21f63eaaf0186a2d87b6e2f43f651",
+    "abundance-motion-studio/projects/time_machine_ch1/integration/tt_motion.py": "9b4d418dcc0420a5bbd0abeaca4f5fa3c05371869161561370e4f626c4f17422",
+    "abundance-motion-studio/projects/time_machine_ch1/integration/build_integration.py": "b95c411311a4d6dcf2f96c6bec4e5a7d6cbd14f71924702ba9bb417ef7635d6c",
+    "abundance-motion-studio/projects/time_machine_ch1/integration/output/time_traveller_room_test.blend": "b1155e508c02f52725ad02be8650f18e45a51e0b27446f9d0cb9afa17d510bbd",
+    "abundance-motion-studio/projects/time_machine_ch1/production/feasibility/sitting_feasibility.json": "064659c5225150fb4917127d2b53cd2c624b456ee29869946307544ad58ccdb3",
+    "abundance-motion-studio/projects/time_machine_ch1/production/feasibility/time_traveller_sitting_front_right.png": "0c0d0890605270f0532c29f422f35bf478f3d4fcd3375daa922c23872ff596c3"
+  },
+  "wall_seconds": 32.74
+}
