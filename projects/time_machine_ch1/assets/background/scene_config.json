@@ -1,18 +1,49 @@
 {
-  "resolution": [2160, 3840],
-  "samples": 64,
   "engine": "CYCLES",
-  "freestyle": true,
+  "modes": {
+    "preview": { "resolution": [540, 960], "samples": 8 },
+    "final": { "resolution": [2160, 3840], "samples": 64 }
+  },
+  "output": {
+    "directory": "output",
+    "preview_name": "tm_room_preview.png",
+    "final_name": "tm_room_final.png",
+    "save_blend": true
+  },
+  "visibility": {
+    "fireplace": true,
+    "chairs": true,
+    "side_tables": true,
+    "curtains": true,
+    "lamps": true,
+    "rug": true
+  },
+  "outlines": { "enabled": true, "width_px_at_2160": 4.5, "color": "#1c0f0a" },
+  "lighting": {
+    "fire_pool_radius": 3.3,
+    "lamp_pool_radius": 0.85,
+    "shadow_strength": 1.0
+  },
   "palette": {
-    "walls": [0.78, 0.72, 0.65],
-    "floor": [0.35, 0.3, 0.25],
-    "rug": [0.65, 0.45, 0.25],
-    "fireplace": [0.15, 0.1, 0.08],
-    "curtains": [0.4, 0.35, 0.3],
-    "chairs": [0.85, 0.45, 0.35],
-    "lamp_silver": [0.88, 0.86, 0.84],
-    "lamp_glow": [1.0, 0.6, 0.2],
-    "shadow_blue_violet": [0.2, 0.25, 0.35],
-    "shadow_brown": [0.15, 0.08, 0.02]
+    "wallpaper": "#8a4a2e",
+    "wallpaper_motif": "#a4633a",
+    "wood": "#6b3a22",
+    "wood_light": "#8a5030",
+    "floor": "#5a3320",
+    "ceiling": "#8d5d40",
+    "stone": "#b59a7c",
+    "firebox": "#1e1210",
+    "chair": "#a8452a",
+    "curtain": "#6e2a26",
+    "rug": "#8c3b28",
+    "rug_accent": "#c98a45",
+    "silver": "#cfccc6",
+    "bulb": "#ffe7ab",
+    "flame_outer": "#d94b16",
+    "flame_mid": "#f7941d",
+    "flame_core": "#ffdf7a",
+    "drink": "#e0a02c",
+    "glass": "#f0d9a8",
+    "shadow_tint": "#6c68ae"
   }
 }

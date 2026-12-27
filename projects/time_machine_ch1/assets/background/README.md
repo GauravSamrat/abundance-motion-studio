@@ -1,132 +1,121 @@
-# Time Machine Chapter 1 — Victorian After-Dinner Room
+# The Time Machine, Chapter 1: Victorian after-dinner room
 
-**Render-ready Blender scene generation package.**  
-This package produces a Blender project and a Python script that builds the scene
-procedurally. Rendering is performed in Google Colab using a Blender 4.2 binary;
-no local Blender install is required.
+One empty background plate, 2160 × 3840 (9:16), for an animated adaptation of
+H. G. Wells' novel. `build_scene.py` builds the room procedurally in Blender and
+renders it. No external assets or Python packages.
 
-## Folder layout
+## Scene and visual direction
 
-```
-projects/time_machine_ch1/assets/background/
-├── build_scene.py      <- Complete scene-generation script (Blender 4.x headless)
-├── README.md           <- This file
-├── scene_config.json   <- Editable settings (resolution, palette, etc.)
-└── requirements.txt    <- (optional — see below)
-```
+- Carved fireplace with stone surround, layered flames, fender and hearth.
+- Silver lily-shaped electric lamps (two wall pairs, two on the mantel). No gas
+  lamps or candles.
+- Wallpaper, wood panelling, cornice, ceiling beams, tied-back curtains, plank
+  floor, patterned rug, one plain landscape.
+- Four adjustable armchairs, two side tables, glasses with bubbles.
+- Central floor left open for characters; lower fifth is plain floor.
+- Flat colour, two tones per material (lit and blue-violet-tinted shadow), dark
+  Freestyle ink lines. No characters or text.
 
-## Quick Colab workflow
+The novel does not name this room or describe its layout. The wallpaper, chairs,
+picture and curtains are art-direction choices.
 
-1. **Upload the folder**  
-   In Colab's **Files** pane, upload `build_scene.py` and `scene_config.json`
-   (or the whole `projects/time_machine_ch1/assets/background/` folder) to
-   `/content/`.
+Lighting is stylised: materials are emission shaders that choose lit or shadow
+in the shader. Walls, floor and ceiling use distance from the fire and lamps;
+furniture uses surface direction. There are no Blender lamps and no cast shadows.
 
-2. **Start Blender**  
-   Run **Cell 1** below to verify the Blender binary and make it available.
+## Version
 
-   ```python
-   # Cell 1 — Verify Blender binary
-   import os
-   BLENDER = "/content/blender-4.2.18-linux-x64/blender"
-   print("Blender exists:", os.path.exists(BLENDER))
-   # If missing, upload `blender-4.2.18-linux-x64.tar.xz` from the official
-   # Blender downloads page and extract it so the path is correct.
-   ```
+Target: Blender 4.2.18 LTS, Linux x64, headless, CPU.
 
-3. **Run the scene builder**  
-   Run **Cell 2** to build and render the Victorian room.
+## Folder structure
 
-   ```python
-   # Cell 2 — Build and render the scene
-   import bpy
-   import importlib
-   # Make sure the script directory is on the Python path
-   import sys
-   script_path = "/content/background/build_scene.py"
-   if script_path not in sys.path:
-       sys.path.insert(0, os.path.dirname(script_path))
+    projects/time_machine_ch1/assets/background/
+    ├── build_scene.py
+    ├── scene_config.json
+    └── README.md
 
-   # The build() function is the entry point; it renders a single 2160×3840 PNG.
-   from build_scene import build
-   build()          # renders to output/tm_scene.png (overwrites if present)
-   print("Render complete → output/tm_scene.png")
-   ```
+## Google Colab setup
 
-   The script creates a full `output/tm_scene.png` at 2160 × 3840 pixels
-   (vertical 9:16). It also writes a `.blend` project file in the same directory
-   if you wish to inspect or tweak it locally.
+Upload `build_scene.py` and `scene_config.json` to `/content/background/`.
+Run each block in its own cell. Do not `import bpy` in the Colab notebook.
 
-4. **(Optional) Re-render with different settings**  
-   Edit `scene_config.json` to change resolution, samples, or colour palette
-   before running Cell 2 again. The script reads this JSON if present; otherwise
-   it uses the hard‑coded defaults (see the "Config overrides" section below).
+    !wget -nc -q https://download.blender.org/release/Blender4.2/blender-4.2.18-linux-x64.tar.xz -P /content
+    !tar -xf /content/blender-4.2.18-linux-x64.tar.xz -C /content
+    !/content/blender-4.2.18-linux-x64/blender --version
 
-## scene_config.json (optional)
+If Blender reports a missing shared library:
 
-```json
-{
-  "resolution": [2160, 3840],
-  "samples": 64,
-  "engine": "CYCLES",
-  "freestyle": true,
-  "palette": {
-    "walls": [0.78, 0.72, 0.65],
-    "floor": [0.35, 0.3, 0.25],
-    "rug": [0.65, 0.45, 0.25],
-    "fireplace": [0.15, 0.1, 0.08],
-    "curtains": [0.4, 0.35, 0.3],
-    "chairs": [0.85, 0.45, 0.35],
-    "lamp_silver": [0.88, 0.86, 0.84],
-    "lamp_glow": [1.0, 0.6, 0.2],
-    "shadow_blue_violet": [0.2, 0.25, 0.35],
-    "shadow_brown": [0.15, 0.08, 0.02]
-  }
-}
-```
+    !apt-get -qq install -y libxi6 libxrender1 libxfixes3 libxkbcommon0 libsm6 libxxf86vm1
 
-The script currently reads this file if it exists in the same directory; you
-can override any hard‑coded colour or sample count by adding keys that match the
-internal variable names (see `build_scene.py` comments).
+## Preview render (540 × 960, up to 8 samples)
 
-## requirements.txt
+    !/content/blender-4.2.18-linux-x64/blender -b --factory-startup --python-exit-code 1 \
+        -P /content/background/build_scene.py -- \
+        --config /content/background/scene_config.json --mode preview
 
-No external Python packages are needed beyond `bpy` (Blender's bundled Python).
-If you install Blender 4.2 in Colab, the runtime already includes everything
-required. No `pip` install is necessary for the script itself.
+## Final render (2160 × 3840, up to 64 samples)
+
+    !/content/blender-4.2.18-linux-x64/blender -b --factory-startup --python-exit-code 1 \
+        -P /content/background/build_scene.py -- \
+        --config /content/background/scene_config.json --mode final
+
+`--python-exit-code 1` makes a script error fail the cell.
+`--out /path/file.png` overrides the output path.
 
 ## Output
 
-- `/content/output/tm_scene.png` — final render, 2160 × 3840, vertical 9:16,
-  cinematic hand-drawn 2D cartoon appearance with firm dark ink outlines,
-  flat colours and one hard-edged shadow tone per surface.
-  (The script writes to this Colab-specific path; the `output/` directory is
-   created automatically under the Colab session root.)
-- `tm_scene.blend` — the Blender project file, written to the script's
-  directory (`/content/background/tm_scene.blend`) for inspection or local
-  tweaking.
+With the default config, in `/content/background/output/`:
 
-## Stylistic notes
+| Mode | Image | Blender project |
+|---|---|---|
+| preview | `tm_room_preview.png` | `tm_room_preview.blend` |
+| final | `tm_room_final.png` | `tm_room_final.blend` |
 
-- **Toon / cel shading**: Materials use Principled BSDF with low roughness and a
-  single shadow tint mixed in; no specular highlight simulation.
-- **Freestyle outlines**: Enabled globally; line width 2.0, dark ink style.
-- **Shadow palette**: Warm amber / burnt orange surfaces cast shadows tinted
-  muted blue‑violet or deep brown, never black — this is the defining “flat‑
-  colour + one hard-edged shadow” look.
-- **No photorealism**: Colours are deliberately desaturated and flat; lighting
-  is stylised to reinforce the cartoon aesthetic.
-- **No characters**: The scene contains furniture, fireplace, curtains, and
-  decorative objects only.
+To view: `from IPython.display import Image; Image("/content/background/output/tm_room_preview.png", width=400)`
 
-## Troubleshooting
+Colab storage is temporary. Download the files you want to keep.
 
-- **Render takes too long / fails**: Reduce `--samples` to 16 or 32 in
-  `scene_config.json` or the Colab cell.
-- **Outlines too faint**: Increase `ls.line_width` in the script (around line
-  `enable_freestyle()`).
-- **Colours look washed out**: Ensure `scene.cycles.use_denoising = False` (the
-  script sets this automatically).
-- **Missing Blender binary**: The Colab cells assume Blender 4.2.18 Linux x64;
-  upload and extract the official archive if the binary is not at the expected
-  path.
+## Configuration (`scene_config.json`)
+
+All keys are required; unknown or missing section keys stop the script.
+
+| Key | Effect |
+|---|---|
+| `engine` | `CYCLES` (tested) or `EEVEE` (untested; needs a GPU in Colab) |
+| `modes.*.resolution` | `[width, height]`. The framing is designed for 9:16 |
+| `modes.*.samples` | Sample ceiling. Cycles stops early on flat areas |
+| `output.directory` | Relative to the config file, or absolute |
+| `output.preview_name`, `final_name` | Must differ, so preview cannot replace final |
+| `output.save_blend` | Also save the `.blend` |
+| `visibility.*` | Show or hide fireplace, chairs, side tables (with glasses), curtains, lamps, rug |
+| `outlines.enabled`, `color` | Ink lines |
+| `outlines.width_px_at_2160` | Line width, scaled with resolution (minimum 0.8 px) |
+| `lighting.fire_pool_radius` | Size of the warm area around the fire, in metres. Applies even if the fireplace is hidden |
+| `lighting.lamp_pool_radius` | Lit area around each lamp |
+| `lighting.shadow_strength` | 0 = no shadow tone, 1 = full |
+| `palette.*` | sRGB hex colours; `shadow_tint` colours every shadow |
+
+## Validation status
+
+Executed with the Blender **4.2.0** Python module (`bpy`) on Linux, CPU,
+Cycles. This is not the 4.2.18 program.
+
+Passed:
+
+- `build_scene.py` byte-compiles; `scene_config.json` parses.
+- Preview render, 540 × 960.
+- Final render, 2160 × 3840 (117 s on one CPU core). Preview file unchanged by it.
+- Each `visibility` switch off, outlines off and shadow strength 0 each rendered
+  and changed the image (run before a last re-check of both modes).
+- Unknown config key, identical output names, and a preview `--out` using the
+  final file name were each rejected.
+- Visual inspection of both images.
+
+Not executed: the 4.2.18 binary, the `blender -b` command lines, the Colab
+cells (including the download URL), EEVEE, GPU rendering, and Windows or macOS.
+
+## Limitations
+
+- Characters placed over this flat plate will sit in front of everything,
+  including chairs. For seating, render chairs as separate transparent layers.
+- The front chairs sit close to the frame edges; a camera push-in will crop them.
