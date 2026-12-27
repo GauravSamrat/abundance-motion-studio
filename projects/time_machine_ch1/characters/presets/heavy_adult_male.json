@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "heavy_adult_male",
+  "label": "The Innkeeper",
+  "description": "Heavy adult male: round face, full chestnut beard, wine waistcoat with rolled shirt sleeves, pocket watch.",
+  "body": {
+    "height": 0.47,
+    "width": 0.72,
+    "weight": 0.90,
+    "shoulder_width": 0.66,
+    "chest_size": 0.72,
+    "waist_size": 0.88,
+    "arm_length": 0.48,
+    "leg_length": 0.46,
+    "hand_size": 0.62,
+    "foot_size": 0.60,
+    "neck_thickness": 0.74
+  },
+  "face": {
+    "shape": "round",
+    "forehead_height": 0.44,
+    "forehead_width": 0.56,
+    "jaw_width": 0.68,
+    "jaw_shape": 0.58,
+    "chin_size": 0.58,
+    "chin_shape": 0.62,
+    "cheekbone_prominence": 0.62,
+    "nose_length": 0.42,
+    "nose_width": 0.62,
+    "nose_bridge": 0.52,
+    "nose_tip": 0.68,
+    "eye_size": 0.42,
+    "eye_shape": 0.44,
+    "eye_spacing": 0.54,
+    "eye_position": 0.48,
+    "eyebrow_shape": 0.44,
+    "ear_size": 0.55,
+    "ear_position": 0.46,
+    "mouth_width": 0.50,
+    "lip_fullness": 0.58,
+    "lip_shape": 0.62
+  },
+  "appearance": {
+    "skin_tone": "ruddy",
+    "hair": "slick_back",
+    "hair_colour": "chestnut",
+    "facial_hair": "full_beard",
+    "eye_colour": "dark_brown",
+    "age": 0.56,
+    "clothing": "waistcoat_shirt",
+    "colours": {
+      "waistcoat": "#7a343c",
+      "lapel": "#a04c54",
+      "shirt": "#eadcc0",
+      "cravat": "#b9863d",
+      "trousers": "#352f3c",
+      "boots": "#392620",
+      "accent": "#e0ad52"
+    },
+    "accessories": ["pocket_watch"]
+  }
+}

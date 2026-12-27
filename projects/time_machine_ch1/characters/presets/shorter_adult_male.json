@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "name": "shorter_adult_male",
+  "label": "The Coachman",
+  "description": "Shorter, stocky adult male: square jaw, handlebar moustache, flat cap, rust overcoat and cane.",
+  "body": {
+    "height": 0.16,
+    "width": 0.56,
+    "weight": 0.58,
+    "shoulder_width": 0.70,
+    "chest_size": 0.62,
+    "waist_size": 0.58,
+    "arm_length": 0.38,
+    "leg_length": 0.32,
+    "hand_size": 0.52,
+    "foot_size": 0.54,
+    "neck_thickness": 0.62
+  },
+  "face": {
+    "shape": "square",
+    "forehead_height": 0.46,
+    "forehead_width": 0.54,
+    "jaw_width": 0.80,
+    "jaw_shape": 0.84,
+    "chin_size": 0.64,
+    "chin_shape": 0.82,
+    "cheekbone_prominence": 0.58,
+    "nose_length": 0.46,
+    "nose_width": 0.58,
+    "nose_bridge": 0.56,
+    "nose_tip": 0.62,
+    "eye_size": 0.48,
+    "eye_shape": 0.52,
+    "eye_spacing": 0.52,
+    "eye_position": 0.48,
+    "eyebrow_shape": 0.40,
+    "ear_size": 0.48,
+    "ear_position": 0.50,
+    "mouth_width": 0.52,
+    "lip_fullness": 0.48,
+    "lip_shape": 0.54
+  },
+  "appearance": {
+    "skin_tone": "tan",
+    "hair": "tousled",
+    "hair_colour": "auburn",
+    "facial_hair": "handlebar",
+    "eye_colour": "green",
+    "age": 0.50,
+    "clothing": "overcoat",
+    "colours": {
+      "jacket": "#7b4a35",
+      "lapel": "#966045",
+      "waistcoat": "#5f6752",
+      "cravat": "#3d5d67",
+      "trousers": "#39343f",
+      "boots": "#33241f",
+      "accent": "#d4a24c",
+      "hat": "#754532"
+    },
+    "accessories": ["flat_cap", "cane"]
+  }
+}

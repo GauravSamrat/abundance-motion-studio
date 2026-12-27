@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "time_traveller",
+  "label": "The Time Traveller",
+  "description": "First flagship preset: oval face, Victorian side-parted hair, moustache, plum frock coat and brass waistcoat.",
+  "body": {
+    "height": 0.55,
+    "width": 0.47,
+    "weight": 0.46,
+    "shoulder_width": 0.52,
+    "chest_size": 0.50,
+    "waist_size": 0.46,
+    "arm_length": 0.53,
+    "leg_length": 0.52,
+    "hand_size": 0.50,
+    "foot_size": 0.50,
+    "neck_thickness": 0.50
+  },
+  "face": {
+    "shape": "oval",
+    "forehead_height": 0.55,
+    "forehead_width": 0.52,
+    "jaw_width": 0.46,
+    "jaw_shape": 0.42,
+    "chin_size": 0.48,
+    "chin_shape": 0.45,
+    "cheekbone_prominence": 0.55,
+    "nose_length": 0.58,
+    "nose_width": 0.38,
+    "nose_bridge": 0.62,
+    "nose_tip": 0.42,
+    "eye_size": 0.50,
+    "eye_shape": 0.52,
+    "eye_spacing": 0.50,
+    "eye_position": 0.50,
+    "eyebrow_shape": 0.48,
+    "ear_size": 0.50,
+    "ear_position": 0.50,
+    "mouth_width": 0.45,
+    "lip_fullness": 0.42,
+    "lip_shape": 0.48
+  },
+  "appearance": {
+    "skin_tone": "light",
+    "hair": "victorian",
+    "hair_colour": "dark_brown",
+    "facial_hair": "moustache",
+    "eye_colour": "hazel",
+    "age": 0.40,
+    "clothing": "frock_coat",
+    "colours": {
+      "jacket": "#4b2d46",
+      "lapel": "#6b3e5a",
+      "waistcoat": "#b8843f",
+      "cravat": "#7a2f3c",
+      "trousers": "#322f3e",
+      "boots": "#3a2723",
+      "accent": "#d9a64c"
+    },
+    "accessories": ["pocket_watch", "cravat_pin"]
+  }
+}

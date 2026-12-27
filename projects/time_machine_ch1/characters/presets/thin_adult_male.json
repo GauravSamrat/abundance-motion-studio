@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "thin_adult_male",
+  "label": "The Scholar",
+  "description": "Thin, tall adult male: long face, pointed goatee, round spectacles, sage tweed suit.",
+  "body": {
+    "height": 0.63,
+    "width": 0.34,
+    "weight": 0.16,
+    "shoulder_width": 0.42,
+    "chest_size": 0.32,
+    "waist_size": 0.25,
+    "arm_length": 0.62,
+    "leg_length": 0.64,
+    "hand_size": 0.55,
+    "foot_size": 0.46,
+    "neck_thickness": 0.36
+  },
+  "face": {
+    "shape": "long",
+    "forehead_height": 0.62,
+    "forehead_width": 0.40,
+    "jaw_width": 0.36,
+    "jaw_shape": 0.32,
+    "chin_size": 0.55,
+    "chin_shape": 0.38,
+    "cheekbone_prominence": 0.64,
+    "nose_length": 0.68,
+    "nose_width": 0.30,
+    "nose_bridge": 0.70,
+    "nose_tip": 0.34,
+    "eye_size": 0.46,
+    "eye_shape": 0.56,
+    "eye_spacing": 0.44,
+    "eye_position": 0.53,
+    "eyebrow_shape": 0.64,
+    "ear_size": 0.58,
+    "ear_position": 0.55,
+    "mouth_width": 0.40,
+    "lip_fullness": 0.36,
+    "lip_shape": 0.45
+  },
+  "appearance": {
+    "skin_tone": "fair",
+    "hair": "side_part",
+    "hair_colour": "chestnut",
+    "facial_hair": "goatee",
+    "eye_colour": "steel_blue",
+    "age": 0.46,
+    "clothing": "tweed_suit",
+    "colours": {
+      "jacket": "#596552",
+      "lapel": "#73816b",
+      "waistcoat": "#a57b4d",
+      "cravat": "#7d3431",
+      "trousers": "#3f3a3a",
+      "boots": "#3a2923",
+      "accent": "#d6a24a"
+    },
+    "accessories": ["round_spectacles"]
+  }
+}

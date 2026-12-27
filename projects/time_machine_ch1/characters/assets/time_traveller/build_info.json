@@ -1,0 +1,384 @@
+{
+  "name": "time_traveller",
+  "label": "The Time Traveller",
+  "blender_version": "4.2.18 LTS",
+  "preset": {
+    "schema": 1,
+    "name": "time_traveller",
+    "label": "The Time Traveller",
+    "description": "First flagship preset: oval face, Victorian side-parted hair, moustache, plum frock coat and brass waistcoat.",
+    "body": {
+      "height": 0.55,
+      "width": 0.47,
+      "weight": 0.46,
+      "shoulder_width": 0.52,
+      "chest_size": 0.5,
+      "waist_size": 0.46,
+      "arm_length": 0.53,
+      "leg_length": 0.52,
+      "hand_size": 0.5,
+      "foot_size": 0.5,
+      "neck_thickness": 0.5
+    },
+    "face": {
+      "shape": "oval",
+      "forehead_height": 0.55,
+      "forehead_width": 0.52,
+      "jaw_width": 0.46,
+      "jaw_shape": 0.42,
+      "chin_size": 0.48,
+      "chin_shape": 0.45,
+      "cheekbone_prominence": 0.55,
+      "nose_length": 0.58,
+      "nose_width": 0.38,
+      "nose_bridge": 0.62,
+      "nose_tip": 0.42,
+      "eye_size": 0.5,
+      "eye_shape": 0.52,
+      "eye_spacing": 0.5,
+      "eye_position": 0.5,
+      "eyebrow_shape": 0.48,
+      "ear_size": 0.5,
+      "ear_position": 0.5,
+      "mouth_width": 0.45,
+      "lip_fullness": 0.42,
+      "lip_shape": 0.48
+    },
+    "appearance": {
+      "skin_tone": "#e3b690",
+      "hair": "victorian",
+      "hair_colour": "#33211b",
+      "facial_hair": "moustache",
+      "eye_colour": "#6f5730",
+      "age": 0.4,
+      "clothing": "frock_coat",
+      "colours": {
+        "jacket": "#4b2d46",
+        "lapel": "#6b3e5a",
+        "waistcoat": "#b8843f",
+        "cravat": "#7a2f3c",
+        "trousers": "#322f3e",
+        "boots": "#3a2723",
+        "accent": "#d9a64c"
+      },
+      "accessories": [
+        "pocket_watch",
+        "cravat_pin"
+      ]
+    }
+  },
+  "height_m": 1.784,
+  "parts": {
+    "Head": {
+      "verts": 1122,
+      "faces": 1160,
+      "materials": [
+        "skin"
+      ]
+    },
+    "Nose": {
+      "verts": 86,
+      "faces": 96,
+      "materials": [
+        "skin"
+      ]
+    },
+    "Nostrils": {
+      "verts": 84,
+      "faces": 100,
+      "materials": [
+        "nostril"
+      ]
+    },
+    "Eye_L": {
+      "verts": 60,
+      "faces": 56,
+      "materials": [
+        "eye_white",
+        "iris",
+        "pupil",
+        "highlight"
+      ]
+    },
+    "Lash_L": {
+      "verts": 68,
+      "faces": 72,
+      "materials": [
+        "ink"
+      ]
+    },
+    "Brow_L": {
+      "verts": 18,
+      "faces": 8,
+      "materials": [
+        "hair"
+      ]
+    },
+    "Eye_R": {
+      "verts": 60,
+      "faces": 56,
+      "materials": [
+        "eye_white",
+        "iris",
+        "pupil",
+        "highlight"
+      ]
+    },
+    "Lash_R": {
+      "verts": 68,
+      "faces": 72,
+      "materials": [
+        "ink"
+      ]
+    },
+    "Brow_R": {
+      "verts": 18,
+      "faces": 8,
+      "materials": [
+        "hair"
+      ]
+    },
+    "Body": {
+      "verts": 1452,
+      "faces": 1644,
+      "materials": [
+        "skin"
+      ]
+    },
+    "Ear_L": {
+      "verts": 148,
+      "faces": 170,
+      "materials": [
+        "skin",
+        "ear_inner"
+      ]
+    },
+    "Ear_R": {
+      "verts": 148,
+      "faces": 170,
+      "materials": [
+        "skin",
+        "ear_inner"
+      ]
+    },
+    "Mouth": {
+      "verts": 65,
+      "faces": 36,
+      "materials": [
+        "lip",
+        "mouth_line"
+      ]
+    },
+    "Hair": {
+      "verts": 657,
+      "faces": 688,
+      "materials": [
+        "hair",
+        "hair_hi"
+      ]
+    },
+    "FacialHair": {
+      "verts": 244,
+      "faces": 260,
+      "materials": [
+        "hair"
+      ]
+    },
+    "Coat": {
+      "verts": 744,
+      "faces": 750,
+      "materials": [
+        "jacket",
+        "shirt",
+        "waistcoat",
+        "lapel",
+        "accent"
+      ]
+    },
+    "Sleeves": {
+      "verts": 220,
+      "faces": 240,
+      "materials": [
+        "jacket"
+      ]
+    },
+    "Cuffs": {
+      "verts": 100,
+      "faces": 120,
+      "materials": [
+        "shirt"
+      ]
+    },
+    "Neckwear": {
+      "verts": 184,
+      "faces": 186,
+      "materials": [
+        "shirt",
+        "cravat"
+      ]
+    },
+    "Trousers": {
+      "verts": 284,
+      "faces": 308,
+      "materials": [
+        "trousers"
+      ]
+    },
+    "Boots": {
+      "verts": 588,
+      "faces": 672,
+      "materials": [
+        "boots",
+        "sole"
+      ]
+    },
+    "PocketWatch": {
+      "verts": 142,
+      "faces": 156,
+      "materials": [
+        "gold"
+      ]
+    },
+    "CravatPin": {
+      "verts": 42,
+      "faces": 50,
+      "materials": [
+        "gold"
+      ]
+    }
+  },
+  "object_count": 23,
+  "total_verts": 6602,
+  "total_faces": 7078,
+  "shape_keys": {
+    "Head": [
+      "shape_round",
+      "shape_square",
+      "shape_long",
+      "shape_heart",
+      "forehead_height",
+      "forehead_width",
+      "jaw_width",
+      "jaw_shape",
+      "chin_size",
+      "chin_shape",
+      "cheekbone_prominence",
+      "age"
+    ],
+    "Nose": [
+      "nose_length",
+      "nose_width",
+      "nose_bridge",
+      "nose_tip"
+    ],
+    "Nostrils": [
+      "nose_length",
+      "nose_width",
+      "nose_bridge",
+      "nose_tip"
+    ],
+    "Eye_L": [
+      "eye_size",
+      "eye_shape",
+      "eye_spacing",
+      "eye_position"
+    ],
+    "Lash_L": [
+      "eye_size",
+      "eye_shape",
+      "eye_spacing",
+      "eye_position"
+    ],
+    "Brow_L": [
+      "eyebrow_shape",
+      "eye_size",
+      "eye_shape",
+      "eye_spacing",
+      "eye_position"
+    ],
+    "Eye_R": [
+      "eye_size",
+      "eye_shape",
+      "eye_spacing",
+      "eye_position"
+    ],
+    "Lash_R": [
+      "eye_size",
+      "eye_shape",
+      "eye_spacing",
+      "eye_position"
+    ],
+    "Brow_R": [
+      "eyebrow_shape",
+      "eye_size",
+      "eye_shape",
+      "eye_spacing",
+      "eye_position"
+    ],
+    "Body": [
+      "height",
+      "width",
+      "weight",
+      "shoulder_width",
+      "chest_size",
+      "waist_size",
+      "arm_length",
+      "leg_length",
+      "hand_size",
+      "foot_size",
+      "neck_thickness"
+    ],
+    "Ear_L": [
+      "ear_size",
+      "ear_position"
+    ],
+    "Ear_R": [
+      "ear_size",
+      "ear_position"
+    ],
+    "Mouth": [
+      "mouth_width",
+      "lip_fullness",
+      "lip_shape",
+      "nose_length"
+    ]
+  },
+  "shape_key_total": 65,
+  "palette": {
+    "skin": "#e3b690",
+    "skin_line": "#a97b67",
+    "lip": "#bc7b6c",
+    "ear_inner": "#ba866e",
+    "nostril": "#3a2020",
+    "mouth_line": "#2b171b",
+    "hair": "#33211b",
+    "hair_hi": "#5e4734",
+    "eye_white": "#f6efe2",
+    "iris": "#6f5730",
+    "pupil": "#1e171d",
+    "highlight": "#fff9ee",
+    "ink": "#1c1420",
+    "gold": "#d8a54c",
+    "sole": "#21171b",
+    "cane": "#3a241b",
+    "jacket": "#4b2d46",
+    "lapel": "#6b3e5a",
+    "waistcoat": "#b8843f",
+    "shirt": "#eee3cc",
+    "cravat": "#7a2f3c",
+    "trousers": "#322f3e",
+    "boots": "#3a2723",
+    "accent": "#d9a64c",
+    "hat": "#3c2a35"
+  },
+  "renders": {
+    "preview": "preview.png",
+    "portrait": "portrait.png"
+  },
+  "files": {
+    "blend": "time_traveller.blend",
+    "glb": "time_traveller.glb",
+    "glb_bytes": 974324
+  },
+  "seconds": 13.38
+}
