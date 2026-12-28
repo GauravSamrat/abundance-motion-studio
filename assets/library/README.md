@@ -28,3 +28,8 @@ Filesystem-first, no database. One folder per asset: `assets/library/<id>/`.
 - `src/rig2d.py` — cutout renderer: `render(character_dir, pose, expression, transform,
   canvas_size, background)` and `pose_sheet(...)`. Pillow only.
 - `scripts/make_sample_character.py` — rebuilds `chr_sample_01` deterministically.
+- `scripts/make_khatpat_characters.py` — rebuilds the Khatpat originals `chr_ratta_01`
+  (three floating indigo/cream slate tiers with cyan displays) and `chr_khurach_01`
+  (rust-orange original species with dark mask, oversized pincer claws and curled tail).
+  Run `py -3.11 scripts/make_khatpat_characters.py [ratta|khurach]`; deterministic.
+  Tests: `tests/test_khatpat_characters.py`.

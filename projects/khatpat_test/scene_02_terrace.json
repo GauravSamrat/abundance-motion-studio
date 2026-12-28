@@ -1,0 +1,312 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Khatpat | Scene 02 - Test on the Terrace",
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "output": "khatpat_scene_02_terrace.mp4"
+  },
+  "brand": {
+    "background": "#070B26",
+    "foreground": "#F5EEDD",
+    "accent": "#FFD9A0"
+  },
+  "scenes": [
+    {
+      "id": "khatpat_scene_02_terrace",
+      "template": "ad_scene",
+      "duration": 5.0,
+      "background": "#070B26",
+      "background_bottom": "#2A2550",
+      "seed": 47,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/library/env_khatpat_terrace_02/bg.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "focal_x": 0.5,
+          "focal_y": 0.45,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.08
+              ],
+              [
+                2.5,
+                1.04
+              ],
+              [
+                5.0,
+                1.0
+              ]
+            ],
+            "focal_y": [
+              [
+                0.0,
+                0.48
+              ],
+              [
+                5.0,
+                0.42
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.03,
+            "saturation": 1.05,
+            "temperature": -0.02
+          },
+          "grain": 0.035,
+          "vignette": 0.28,
+          "seed": 17
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_ratta_01",
+          "pose": "cheer",
+          "expression": "delighted",
+          "x": 760,
+          "y": 1170,
+          "scale": 1.22,
+          "start": 0.1,
+          "in": 0.5,
+          "out": 0.35,
+          "ease": "smoothstep",
+          "keyframes": {
+            "y": [
+              [
+                0.1,
+                1200
+              ],
+              [
+                1.1,
+                1136
+              ],
+              [
+                2.1,
+                1172
+              ],
+              [
+                3.1,
+                1128
+              ],
+              [
+                4.1,
+                1170
+              ],
+              [
+                5.1,
+                1200
+              ]
+            ],
+            "rotation": [
+              [
+                0.1,
+                2.5
+              ],
+              [
+                2.6,
+                -2.5
+              ],
+              [
+                5.1,
+                2.5
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "path": "assets/library/prop_khatpat_orb_01/orb.png",
+          "x": 400,
+          "y": 1235,
+          "width": 280,
+          "height": 342,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "start": 0.2,
+          "in": 0.4,
+          "keyframes": {
+            "zoom": [
+              [
+                0.2,
+                1.02
+              ],
+              [
+                1.0,
+                1.12
+              ],
+              [
+                1.8,
+                1.03
+              ],
+              [
+                2.6,
+                1.14
+              ],
+              [
+                3.4,
+                1.03
+              ],
+              [
+                4.2,
+                1.12
+              ],
+              [
+                5.0,
+                1.04
+              ]
+            ]
+          },
+          "grain": 0.0,
+          "vignette": 0.0
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_khurach_01",
+          "pose": "excited",
+          "expression": "happy",
+          "x": 360,
+          "y": 1620,
+          "scale": 1.28,
+          "start": 0.3,
+          "in": 0.45,
+          "out": 0.35,
+          "ease": "smoothstep",
+          "keyframes": {
+            "y": [
+              [
+                0.3,
+                1624
+              ],
+              [
+                0.7,
+                1578
+              ],
+              [
+                1.1,
+                1624
+              ],
+              [
+                1.9,
+                1624
+              ],
+              [
+                2.3,
+                1574
+              ],
+              [
+                2.7,
+                1624
+              ],
+              [
+                3.5,
+                1624
+              ],
+              [
+                3.9,
+                1578
+              ],
+              [
+                4.3,
+                1624
+              ]
+            ],
+            "rotation": [
+              [
+                0.3,
+                -2.5
+              ],
+              [
+                2.3,
+                2.0
+              ],
+              [
+                4.3,
+                -2.5
+              ]
+            ],
+            "x": [
+              [
+                0.3,
+                360
+              ],
+              [
+                2.3,
+                380
+              ],
+              [
+                4.3,
+                360
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "KHATPAT  ·  EPISODE 01  ·  SCENE 02",
+          "x": 84,
+          "y": 126,
+          "size": 28,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#FFD9A0",
+          "align": "left",
+          "start": 0.0,
+          "in": 0.45
+        },
+        {
+          "kind": "text",
+          "text": "Test on the\nTerrace",
+          "x": 80,
+          "y": 176,
+          "size": 92,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1.0,
+          "colour": "#F5E5C3",
+          "align": "left",
+          "max_width": 800,
+          "start": 0.05,
+          "in": 0.55
+        },
+        {
+          "kind": "text",
+          "text": "Same characters, new place. The orb finally wakes up.",
+          "x": 84,
+          "y": 420,
+          "size": 34,
+          "family": "sans",
+          "weight": "regular",
+          "leading": 1.22,
+          "colour": "#D8D6F5",
+          "align": "left",
+          "max_width": 540,
+          "start": 0.4,
+          "in": 0.6
+        },
+        {
+          "kind": "text",
+          "text": "Scene 2  ·  same chr_ratta_01 + chr_khurach_01, zero rebuilds",
+          "x": 84,
+          "y": 1812,
+          "size": 30,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 1.5,
+          "colour": "#E9D9C2",
+          "align": "left",
+          "start": 0.8,
+          "in": 0.6
+        }
+      ]
+    }
+  ]
+}

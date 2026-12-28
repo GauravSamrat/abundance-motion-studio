@@ -1,0 +1,268 @@
+{
+  "uss_version": "0.1",
+  "project": {
+    "name": "Khatpat | Scene 01 - The Lab Bench Experiment",
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "output": "khatpat_scene_01_lab.mp4"
+  },
+  "brand": {
+    "background": "#0B252B",
+    "foreground": "#F5EEDD",
+    "accent": "#3CE9F4"
+  },
+  "scenes": [
+    {
+      "id": "khatpat_scene_01_lab",
+      "template": "ad_scene",
+      "duration": 5.0,
+      "background": "#0B252B",
+      "background_bottom": "#16474C",
+      "seed": 31,
+      "elements": [
+        {
+          "kind": "photo",
+          "path": "assets/library/env_khatpat_lab_01/bg.png",
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920,
+          "focal_x": 0.5,
+          "focal_y": 0.55,
+          "keyframes": {
+            "zoom": [
+              [
+                0.0,
+                1.0
+              ],
+              [
+                2.5,
+                1.035
+              ],
+              [
+                5.0,
+                1.07
+              ]
+            ]
+          },
+          "grade": {
+            "exposure": 1.0,
+            "contrast": 1.04,
+            "saturation": 1.04,
+            "temperature": 0.02
+          },
+          "grain": 0.03,
+          "vignette": 0.22,
+          "seed": 11
+        },
+        {
+          "kind": "photo",
+          "path": "assets/library/prop_khatpat_orb_01/orb.png",
+          "x": 300,
+          "y": 1203,
+          "width": 300,
+          "height": 367,
+          "focal_x": 0.5,
+          "focal_y": 0.5,
+          "start": 0.6,
+          "in": 0.5,
+          "keyframes": {
+            "zoom": [
+              [
+                0.6,
+                1.0
+              ],
+              [
+                2.2,
+                1.05
+              ],
+              [
+                3.8,
+                1.0
+              ]
+            ]
+          },
+          "grain": 0.0,
+          "vignette": 0.0
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_ratta_01",
+          "pose": "lecture",
+          "expression": "confident",
+          "x": 330,
+          "y": 1140,
+          "scale": 1.25,
+          "start": 0.1,
+          "in": 0.5,
+          "out": 0.35,
+          "ease": "smoothstep",
+          "keyframes": {
+            "y": [
+              [
+                0.1,
+                1168
+              ],
+              [
+                1.3,
+                1128
+              ],
+              [
+                2.5,
+                1158
+              ],
+              [
+                3.7,
+                1126
+              ],
+              [
+                4.9,
+                1160
+              ]
+            ],
+            "rotation": [
+              [
+                0.1,
+                -2.0
+              ],
+              [
+                2.5,
+                2.0
+              ],
+              [
+                4.9,
+                -2.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "rig",
+          "asset": "chr_khurach_01",
+          "pose": "tinker",
+          "expression": "focus",
+          "x": 660,
+          "y": 1600,
+          "scale": 1.3,
+          "start": 0.3,
+          "in": 0.45,
+          "out": 0.35,
+          "ease": "smoothstep",
+          "keyframes": {
+            "y": [
+              [
+                0.3,
+                1612
+              ],
+              [
+                0.9,
+                1586
+              ],
+              [
+                1.5,
+                1612
+              ],
+              [
+                2.1,
+                1586
+              ],
+              [
+                2.7,
+                1612
+              ],
+              [
+                3.3,
+                1586
+              ],
+              [
+                3.9,
+                1612
+              ],
+              [
+                4.5,
+                1586
+              ],
+              [
+                5.1,
+                1612
+              ]
+            ],
+            "rotation": [
+              [
+                0.3,
+                2.0
+              ],
+              [
+                2.7,
+                -1.5
+              ],
+              [
+                5.1,
+                2.0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "text": "KHATPAT  ·  EPISODE 01  ·  SCENE 01",
+          "x": 84,
+          "y": 126,
+          "size": 28,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 7,
+          "colour": "#3CE9F4",
+          "align": "left",
+          "start": 0.0,
+          "in": 0.45
+        },
+        {
+          "kind": "text",
+          "text": "The Lab Bench\nExperiment",
+          "x": 80,
+          "y": 176,
+          "size": 92,
+          "family": "serif",
+          "weight": "bold",
+          "leading": 1.0,
+          "colour": "#F5E5C3",
+          "align": "left",
+          "max_width": 800,
+          "start": 0.05,
+          "in": 0.55
+        },
+        {
+          "kind": "text",
+          "text": "Ratta predicts. Khurach cannot stop tinkering.",
+          "x": 84,
+          "y": 420,
+          "size": 34,
+          "family": "sans",
+          "weight": "regular",
+          "leading": 1.22,
+          "colour": "#CFE7E3",
+          "align": "left",
+          "max_width": 560,
+          "start": 0.4,
+          "in": 0.6
+        },
+        {
+          "kind": "text",
+          "text": "Scene 1  ·  characters loaded from assets/library/",
+          "x": 84,
+          "y": 1812,
+          "size": 30,
+          "family": "sans",
+          "weight": "bold",
+          "tracking": 1.5,
+          "colour": "#E9D9C2",
+          "align": "left",
+          "start": 0.8,
+          "in": 0.6
+        }
+      ]
+    }
+  ]
+}

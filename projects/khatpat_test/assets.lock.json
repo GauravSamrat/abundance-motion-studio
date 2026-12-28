@@ -1,0 +1,32 @@
+{
+  "schema": "khatpat.asset_lock/1",
+  "created": "2026-12-29",
+  "generator": "scripts/make_khatpat_scenes.py",
+  "assets": {
+    "chr_ratta_01": {
+      "type": "character",
+      "version": "1.0.0",
+      "sha256": "50638455fa6792cec9a71317a6aca62390404c3f5181a7c8950f065080b3609a"
+    },
+    "chr_khurach_01": {
+      "type": "character",
+      "version": "1.0.0",
+      "sha256": "70526b70f26b0f175df48f22004ee4c8475544819ae3e4abe6d9f082ad112cf2"
+    },
+    "env_khatpat_lab_01": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "d9e2c4edccad4174953b75f6cc139cdf23fd3092bdc63ce0e42762fd02d01408"
+    },
+    "env_khatpat_terrace_02": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "568dcac6a7642b25fb22c98fd26128ab07200c6527998252ab15f345537ebe85"
+    },
+    "prop_khatpat_orb_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "fdf9883624d927ad5ef43ef5656f820b1bb08b45069739367bc98e654f4bbaa7"
+    }
+  }
+}

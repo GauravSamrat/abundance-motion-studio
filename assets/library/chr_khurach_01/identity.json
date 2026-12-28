@@ -1,0 +1,36 @@
+{
+  "schema": "ams.identity/1",
+  "character_id": "chr_khurach_01",
+  "summary": "Khurach: a small, compact rust-orange original species with a dark facial mask, two oversized expressive front claws and a distinctive curled segmented tail.",
+  "traits": {
+    "form": "compact pebble-pod body, two large pincer claws, three-segment curled tail, two stub feet, single rounded crest fin",
+    "face": "dark visor-like facial mask with warm cream eyes; no snout, ears, whiskers or fur",
+    "personality": "curious, mischievous, brave, impatient; opens things to discover how they work",
+    "species": "original fictional species (Khatpat universe); not a fox, cat, dog or other animal"
+  },
+  "palette": {
+    "rust_highlight": "#EE8A4C",
+    "rust": "#C9562A",
+    "rust_deep": "#8E3418",
+    "amber": "#F2A55F",
+    "belly": "#F6BE85",
+    "claw_tip": "#FFE2BE",
+    "mask": "#2A1A23",
+    "mask_highlight": "#4B303D",
+    "eye": "#FFE9C4",
+    "ink": "#3A1810"
+  },
+  "proportions": {
+    "body": "300 x 270",
+    "claw": "200 x 200 each (palm + two open pincer fingers)",
+    "tail": "180 x 210 shared space, three chained layers",
+    "total_height_units": 270
+  },
+  "invariants": [
+    "compact rust-orange body with lighter segmented belly plate",
+    "dark visor-like mask with warm cream eyes",
+    "two oversized front pincer claws (pale tips), larger than the feet",
+    "three-segment curled tail behind the body",
+    "no ears, snout, whiskers, fur, or familiar-animal silhouette"
+  ]
+}

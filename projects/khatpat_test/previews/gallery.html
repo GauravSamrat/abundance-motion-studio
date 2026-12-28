@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khatpat · M3 Preview Gallery</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #0d1020; color: #f5eedd; }
+  header { padding: 26px 32px 10px; }
+  h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: .5px; }
+  header p { margin: 0; color: #b9c4e6; max-width: 900px; line-height: 1.5; }
+  section { padding: 18px 32px 8px; }
+  h2 { font-size: 19px; margin: 8px 0 12px; color: #a6f7fb; font-weight: 600; }
+  .row { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+  .card { background: #171b33; border: 1px solid #2a3058; border-radius: 14px; padding: 12px; }
+  .card h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+  .card p { margin: 8px 0 0; font-size: 13px; color: #b9c4e6; line-height: 1.45; max-width: 340px; }
+  .poster img { width: 340px; height: auto; display: block; border-radius: 8px; }
+  video { width: 340px; height: auto; display: block; border-radius: 8px; background: #000; }
+  .sheet img { width: 700px; max-width: 100%; display: block; border-radius: 8px; }
+  .frames img { width: 230px; border-radius: 6px; display: block; }
+  .frames { gap: 10px; }
+  .note { font-size: 13px; color: #ffd9a0; margin-top: 10px; }
+  a { color: #3ce9f4; }
+</style>
+</head>
+<body>
+<header>
+  <h1>KHATPAT · M3 Preview Gallery</h1>
+  <p>Same two characters, two different scenes. Ratta and Khurach are loaded from <code>assets/library/</code> only — nothing is redrawn per scene. Both clips below are real Motion Studio renders (720×1280, 24 fps, 5 s, 120 frames, ~31 s each on this PC).</p>
+</header>
+
+<section>
+  <h2>1 · Rendered scenes (draft)</h2>
+  <div class="row">
+    <div class="card">
+      <h3>Scene 1 · The Lab Bench Experiment</h3>
+      <video src="../output/scene_01/khatpat_scene_01_lab.mp4" poster="../previews/scene_01/preview.png" controls loop muted playsinline></video>
+      <p>Ratta = <b>lecture / confident</b> (indigo tiers, warm bench light). Khurach = <b>tinker / focus</b>, hovering over the orb on the bench.</p>
+    </div>
+    <div class="card">
+      <h3>Scene 2 · Test on the Terrace</h3>
+      <video src="../output/scene_02/khatpat_scene_02_terrace.mp4" poster="../previews/scene_02/preview.png" controls loop muted playsinline></video>
+      <p>Ratta = <b>cheer / delighted</b> against the moon. Khurach = <b>excited / happy</b>, orb pulsing in front of him. Night palette, string lights.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>2 · Character pose sheets (all 6 poses × 6 expressions)</h2>
+  <div class="row">
+    <div class="card sheet">
+      <h3>Ratta · chr_ratta_01</h3>
+      <img src="../../../assets/library/chr_ratta_01/renders/pose_sheet.png" alt="Ratta pose sheet">
+      <p>Three floating slate tiers, indigo + warm cream trim, cyan display glyphs (eyes / mouth waveform / core). Poses: neutral, curious, lecture, think, startled, cheer.</p>
+    </div>
+    <div class="card sheet">
+      <h3>Khurach · chr_khurach_01</h3>
+      <img src="../../../assets/library/chr_khurach_01/renders/pose_sheet.png" alt="Khurach pose sheet">
+      <p>Compact rust-orange pod, dark visor mask, two oversized open pincer claws, three-segment curled tail, small crest fin. Poses: neutral, curious, tinker, excited, sneaky, startled.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>3 · Frames from the actual MP4s (motion check)</h2>
+  <div class="row frames">
+    <div class="card"><img src="frames/s1_early.png" alt="Scene 1 early"><p>Scene 1 · 0.6 s</p></div>
+    <div class="card"><img src="frames/s1_mid.png" alt="Scene 1 mid"><p>Scene 1 · 2.4 s</p></div>
+    <div class="card"><img src="frames/s2_early.png" alt="Scene 2 early"><p>Scene 2 · 0.6 s</p></div>
+    <div class="card"><img src="frames/s2_mid.png" alt="Scene 2 mid"><p>Scene 2 · 2.4 s</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>4 · Creative questions for the director</h2>
+  <div class="card" style="max-width: 980px">
+    <p><b>Q1 · Khurach's silhouette:</b> current version reads as a friendly crab/pebble creature with pincers held up like hands. Keep this, or want a more angular / more mischievous redesign (e.g. narrower mask, bigger one-sided claw)?</p>
+    <p><b>Q2 · Ratta's face:</b> the display glyphs are deliberately non-human (no mouth on top tier; eyes / waveform / core split across tiers). Keep this abstract AI read, or give the top tier a single unified face screen?</p>
+    <p><b>Q3 · Scene look:</b> Scene 1 is warm teal + amber lamp lab; Scene 2 is indigo night terrace with a pale moon halo behind Ratta. Happy with these two environments and the title treatment, or want a different mood for the series?</p>
+    <p><b>Q4 · Voices (M5, heads-up):</b> should the narrator be a warm female Hindi voice and Ratta/Khurach two clearly different male voices, or do you want a female voice for one character? I will audition real Supertonic samples before locking.</p>
+  </div>
+  <p class="note">Aapka feedback milte hi main isi direction ko final karke M4 (Movie Studio integration) aage badhaunga — yeh sab art choices backward-compatible hain aur generator se dobara regenerate ho sakte hain.</p>
+</section>
+</body>
+</html>

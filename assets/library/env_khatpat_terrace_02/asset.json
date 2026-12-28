@@ -1,0 +1,32 @@
+{
+  "schema": "ams.asset/1",
+  "id": "env_khatpat_terrace_02",
+  "type": "environment",
+  "version": "1.0.0",
+  "name": "Khatpat Night Terrace",
+  "tags": [
+    "environment",
+    "background",
+    "terrace",
+    "khatpat"
+  ],
+  "asset_class": "photo",
+  "provenance": {
+    "origin": "procedural",
+    "generator": "scripts/make_khatpat_scenes.py",
+    "model": null,
+    "prompt": null,
+    "seed": null,
+    "source": null,
+    "created": "2026-12-29"
+  },
+  "licence": {
+    "name": "AMS Original - Khatpat (Abundance India)",
+    "commercial_use": true,
+    "attribution_required": false,
+    "notes": "Original art drawn procedurally inside AMS; no third-party assets."
+  },
+  "files": {
+    "photo": "bg.png"
+  }
+}

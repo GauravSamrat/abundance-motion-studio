@@ -1,0 +1,129 @@
+{
+  "schema": "ams.poses/1",
+  "poses": {
+    "neutral": {
+      "expression": "neutral",
+      "root": {
+        "rotation": 0.0
+      },
+      "parts": {}
+    },
+    "curious": {
+      "expression": "curious",
+      "root": {
+        "rotation": -2.0
+      },
+      "parts": {
+        "tier_top": {
+          "rotation": -7.0,
+          "offset": [
+            0,
+            -6
+          ]
+        },
+        "tier_mid": {
+          "rotation": 2.0,
+          "offset": [
+            0,
+            -2
+          ]
+        },
+        "tier_bottom": {
+          "rotation": -1.0
+        }
+      }
+    },
+    "lecture": {
+      "expression": "confident",
+      "root": {
+        "rotation": 2.0
+      },
+      "parts": {
+        "tier_top": {
+          "rotation": 5.0
+        },
+        "tier_mid": {
+          "rotation": -3.0
+        },
+        "tier_bottom": {
+          "rotation": 1.0
+        }
+      }
+    },
+    "think": {
+      "expression": "thinking",
+      "root": {
+        "rotation": -1.0
+      },
+      "parts": {
+        "tier_top": {
+          "rotation": -6.0,
+          "offset": [
+            0,
+            -2
+          ]
+        },
+        "tier_mid": {
+          "rotation": 3.0,
+          "offset": [
+            -8,
+            0
+          ]
+        },
+        "tier_bottom": {
+          "rotation": 0.0
+        }
+      }
+    },
+    "startled": {
+      "expression": "surprised",
+      "root": {
+        "rotation": -3.0
+      },
+      "parts": {
+        "tier_top": {
+          "rotation": -5.0,
+          "offset": [
+            0,
+            -12
+          ]
+        },
+        "tier_mid": {
+          "rotation": -4.0,
+          "offset": [
+            0,
+            -6
+          ]
+        },
+        "tier_bottom": {
+          "rotation": 4.0
+        }
+      }
+    },
+    "cheer": {
+      "expression": "delighted",
+      "root": {
+        "rotation": 3.0
+      },
+      "parts": {
+        "tier_top": {
+          "rotation": 4.0,
+          "offset": [
+            0,
+            -4
+          ]
+        },
+        "tier_mid": {
+          "rotation": -2.0,
+          "offset": [
+            0,
+            -10
+          ]
+        },
+        "tier_bottom": {
+          "rotation": -1.0
+        }
+      }
+    }
+  }
+}

@@ -350,6 +350,7 @@ def _draw_rig(canvas: Image.Image, element: Mapping[str, Any], t: float,
         "scale": _prop(element, "scale", t, 1.55) * scale,
         "rotation": _prop(element, "rotation", t, 0.0),
         "opacity": alpha,
+        "flip_x": bool(element.get("flip_x", False)),
     }
     frame = rig2d.render(asset_dir, pose=element.get("pose", "neutral"),
                          expression=element.get("expression"),

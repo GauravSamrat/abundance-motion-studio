@@ -1,0 +1,175 @@
+{
+  "schema": "ams.rig/1",
+  "space": {
+    "units": "rig_px",
+    "origin": "root at body bottom centre"
+  },
+  "parts": [
+    {
+      "id": "foot_l",
+      "file": "layers/foot.png",
+      "parent": "root",
+      "pivot": [
+        35,
+        28
+      ],
+      "offset": [
+        -56,
+        -6
+      ],
+      "z": 8
+    },
+    {
+      "id": "foot_r",
+      "file": "layers/foot_r.png",
+      "parent": "root",
+      "pivot": [
+        35,
+        28
+      ],
+      "offset": [
+        56,
+        -6
+      ],
+      "z": 9
+    },
+    {
+      "id": "tail_base",
+      "file": "layers/tail_base.png",
+      "parent": "body",
+      "pivot": [
+        16,
+        188
+      ],
+      "offset": [
+        88,
+        -39
+      ],
+      "z": 12
+    },
+    {
+      "id": "tail_mid",
+      "file": "layers/tail_mid.png",
+      "parent": "tail_base",
+      "pivot": [
+        72,
+        160
+      ],
+      "offset": [
+        56,
+        -28
+      ],
+      "z": 13
+    },
+    {
+      "id": "tail_tip",
+      "file": "layers/tail_tip.png",
+      "parent": "tail_mid",
+      "pivot": [
+        118,
+        112
+      ],
+      "offset": [
+        46,
+        -48
+      ],
+      "z": 14
+    },
+    {
+      "id": "body",
+      "file": "layers/body.png",
+      "parent": "root",
+      "pivot": [
+        150,
+        245
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 30
+    },
+    {
+      "id": "claw_l",
+      "file": "layers/claw_upper.png",
+      "parent": "body",
+      "pivot": [
+        152,
+        155
+      ],
+      "offset": [
+        -58,
+        -53
+      ],
+      "z": 40
+    },
+    {
+      "id": "claw_r",
+      "file": "layers/claw_upper_r.png",
+      "parent": "body",
+      "pivot": [
+        48,
+        155
+      ],
+      "offset": [
+        58,
+        -53
+      ],
+      "z": 42
+    }
+  ],
+  "slots": {
+    "eyes": {
+      "parent": "body",
+      "pivot": [
+        150,
+        245
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 34,
+      "variants": {
+        "open": {
+          "file": "layers/eyes_open.png"
+        },
+        "curious": {
+          "file": "layers/eyes_curious.png"
+        },
+        "happy": {
+          "file": "layers/eyes_happy.png"
+        },
+        "squint": {
+          "file": "layers/eyes_squint.png"
+        },
+        "wide": {
+          "file": "layers/eyes_wide.png"
+        },
+        "wink": {
+          "file": "layers/eyes_wink.png"
+        }
+      }
+    }
+  },
+  "expressions": {
+    "open": {
+      "eyes": "open"
+    },
+    "curious": {
+      "eyes": "curious"
+    },
+    "happy": {
+      "eyes": "happy"
+    },
+    "focus": {
+      "eyes": "squint"
+    },
+    "surprised": {
+      "eyes": "wide"
+    },
+    "sly": {
+      "eyes": "wink"
+    }
+  }
+}

@@ -14,7 +14,8 @@ from PIL import Image, ImageDraw, ImageFont
 import library
 
 RESAMPLE = Image.Resampling.BICUBIC
-DEFAULT_TRANSFORM = {"x": 540.0, "y": 1700.0, "scale": 1.55, "rotation": 0.0, "opacity": 1.0}
+DEFAULT_TRANSFORM = {"x": 540.0, "y": 1700.0, "scale": 1.55, "rotation": 0.0, "opacity": 1.0,
+                     "flip_x": False}
 
 
 class RigError(ValueError):
@@ -37,6 +38,10 @@ def _local_matrix(rotation, pivot, offset):
 def _root_matrix(transform):
     c, s = _cos_sin(transform["rotation"])
     scale = transform["scale"]
+    if transform.get("flip_x"):
+        # Mirror horizontally around the rig root, then rotate and scale.
+        return (-scale * c, -scale * s, transform["x"],
+                -scale * s, scale * c, transform["y"])
     return (scale * c, -scale * s, transform["x"],
             scale * s, scale * c, transform["y"])
 
@@ -75,7 +80,11 @@ def _normalise_transform(transform):
         raise RigError("transform.scale must be positive")
     if not 0.0 <= merged["opacity"] <= 1.0:
         raise RigError("transform.opacity must be within 0..1")
-    return {key: float(merged[key]) for key in DEFAULT_TRANSFORM}
+    if not isinstance(merged["flip_x"], bool):
+        raise RigError("transform.flip_x must be true or false")
+    out = {key: float(merged[key]) for key in ("x", "y", "scale", "rotation", "opacity")}
+    out["flip_x"] = merged["flip_x"]
+    return out
 
 
 def _entries(asset, pose_name, expression):

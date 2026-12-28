@@ -1,0 +1,181 @@
+{
+  "schema": "ams.rig/1",
+  "space": {
+    "units": "rig_px",
+    "origin": "root at bottom tier bottom centre"
+  },
+  "parts": [
+    {
+      "id": "tier_bottom",
+      "file": "layers/tier_bottom.png",
+      "parent": "root",
+      "pivot": [
+        210,
+        136
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 10
+    },
+    {
+      "id": "tier_mid",
+      "file": "layers/tier_mid.png",
+      "parent": "root",
+      "pivot": [
+        162,
+        120
+      ],
+      "offset": [
+        0,
+        -154
+      ],
+      "z": 20
+    },
+    {
+      "id": "tier_top",
+      "file": "layers/tier_top.png",
+      "parent": "root",
+      "pivot": [
+        118,
+        110
+      ],
+      "offset": [
+        0,
+        -288
+      ],
+      "z": 30
+    }
+  ],
+  "slots": {
+    "core": {
+      "parent": "tier_bottom",
+      "pivot": [
+        210,
+        136
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 14,
+      "variants": {
+        "steady": {
+          "file": "layers/core_steady.png"
+        },
+        "pulse": {
+          "file": "layers/core_pulse.png"
+        },
+        "think": {
+          "file": "layers/core_think.png"
+        },
+        "alert": {
+          "file": "layers/core_alert.png"
+        },
+        "sparkle": {
+          "file": "layers/core_sparkle.png"
+        }
+      }
+    },
+    "mouth": {
+      "parent": "tier_mid",
+      "pivot": [
+        162,
+        120
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 24,
+      "variants": {
+        "neutral": {
+          "file": "layers/mouth_neutral.png"
+        },
+        "smile": {
+          "file": "layers/mouth_smile.png"
+        },
+        "talk": {
+          "file": "layers/mouth_talk.png"
+        },
+        "flat": {
+          "file": "layers/mouth_flat.png"
+        },
+        "oh": {
+          "file": "layers/mouth_oh.png"
+        },
+        "wobble": {
+          "file": "layers/mouth_wobble.png"
+        },
+        "excited": {
+          "file": "layers/mouth_excited.png"
+        }
+      }
+    },
+    "eyes": {
+      "parent": "tier_top",
+      "pivot": [
+        118,
+        110
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "z": 34,
+      "variants": {
+        "neutral": {
+          "file": "layers/eyes_neutral.png"
+        },
+        "curious": {
+          "file": "layers/eyes_curious.png"
+        },
+        "happy": {
+          "file": "layers/eyes_happy.png"
+        },
+        "confident": {
+          "file": "layers/eyes_confident.png"
+        },
+        "surprised": {
+          "file": "layers/eyes_surprised.png"
+        },
+        "scanning": {
+          "file": "layers/eyes_scanning.png"
+        }
+      }
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "eyes": "neutral",
+      "mouth": "neutral",
+      "core": "steady"
+    },
+    "curious": {
+      "eyes": "curious",
+      "mouth": "oh",
+      "core": "think"
+    },
+    "confident": {
+      "eyes": "confident",
+      "mouth": "smile",
+      "core": "pulse"
+    },
+    "thinking": {
+      "eyes": "scanning",
+      "mouth": "flat",
+      "core": "think"
+    },
+    "surprised": {
+      "eyes": "surprised",
+      "mouth": "oh",
+      "core": "alert"
+    },
+    "delighted": {
+      "eyes": "happy",
+      "mouth": "excited",
+      "core": "sparkle"
+    }
+  }
+}
