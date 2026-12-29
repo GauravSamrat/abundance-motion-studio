@@ -1,0 +1,296 @@
+{
+  "schema": "khatpat.episode/1",
+  "episode": "Abundance Future Ep 3",
+  "title": "Patthar se Chip?",
+  "language": "hi",
+  "target": {"width": 1080, "height": 1920, "fps": 30, "duration_seconds": 110.0, "aspect": "9:16"},
+  "preview": {"width": 720, "height": 1280, "fps": 24, "profile": "draft"},
+  "budget": "Rs 0 - offline / local tools only",
+  "logline": "Khurach pops a chip out of a dead remote. Ratta is sure it is silicon, but when Khurach asks where silicon comes from, the two follow a white stone from a flowerpot to quartz, a furnace, a crystal and finally a wafer.",
+  "learning_outcome": "Silica in natural materials such as quartz contains the silicon that chips are made from, but it must be separated and purified in factories.",
+  "arc": {"ratta": "from 'mujhe sab pata hai' to enjoying finding out", "khurach": "stops pulling things apart for a moment and looks"},
+  "accuracy_guardrails": [
+    "Silicon is made industrially from quartz or quartzite; the show never says beach sand turns into a chip.",
+    "The furnace uses carbon and very high heat; the result is not yet chip grade and is refined much further.",
+    "The black package is not one lump of silicon; a small silicon die sits inside it.",
+    "Not every white stone is quartz. Ratta's scanner identifies this one and a small caption says so."
+  ],
+  "characters": {
+    "ratta": {"asset": "chr_ratta_01", "speaker": "spk_ratta", "voice_style": "bright, polite, quick, slightly too sure"},
+    "khurach": {"asset": "chr_khurach_01", "speaker": "spk_khurach", "voice_style": "small, short words, chirps and grunts"}
+  },
+  "assets": {
+    "environments": {
+      "lab": "env_khatpat_lab_01",
+      "terrace": "env_khatpat_terrace_02",
+      "inside_quartz": "env_ep03_inside_quartz_01",
+      "factory": "env_ep03_factory_01",
+      "cleanroom": "env_ep03_cleanroom_01"
+    },
+    "props": {
+      "remote": "prop_ep03_remote_01",
+      "chip": "prop_ep03_chip_01",
+      "batteries": "prop_ep03_battery_01",
+      "sand": "prop_ep03_sand_01",
+      "quartz": "prop_ep03_quartz_01",
+      "flowerpot": "prop_ep03_flowerpot_01",
+      "lattice": "prop_ep03_lattice_01",
+      "silicon_lump": "prop_ep03_silicon_lump_01",
+      "wafer": "prop_ep03_wafer_01",
+      "copper_wire": "prop_ep03_copper_wire_01"
+    }
+  },
+  "segments": [
+    {
+      "id": "S1", "start": 0.0, "end": 3.0, "scene": "lab", "title": "Flying chip", "hook": "B - flying chip",
+      "background": "env_khatpat_lab_01",
+      "action": "Claw pries the dead remote; the chip pops out and flies straight into the lens. Ratta panics. Hard cut.",
+      "camera": "close; chip scales 0.3 -> 3 toward the lens in 0.5 s; frame shake 6 px",
+      "cast": [
+        {"character": "chr_ratta_01", "position": "left", "x": 330, "y": 1160, "scale": 1.24, "facing": "right", "pose": "startled", "expression": "surprised"},
+        {"character": "chr_khurach_01", "position": "right", "x": 720, "y": 1480, "scale": 1.28, "facing": "left", "pose": "tinker", "expression": "focus"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_remote_01", "role": "midground", "x": 520, "y": 1330, "width": 360},
+        {"asset": "prop_ep03_chip_01", "role": "foreground", "x": 600, "y": 1280, "width": 300, "animation": "pop from remote then scale to lens at 0.5 s"}
+      ],
+      "dialogue": [
+        {"id": "R1", "speaker": "spk_ratta", "at": 0.25, "speed": 1.45, "delivery": "Alarmed, stress patthar",
+         "devanagari": "खुरच! तुमने पत्थर का रिश्तेदार उड़ा दिया!",
+         "roman": "Khurach! Tumne patthar ka rishtedaar uda diya!"}
+      ],
+      "sfx": ["chip pop", "whoosh", "short frame shake"]
+    },
+    {
+      "id": "S2", "start": 3.0, "end": 12.0, "scene": "lab", "title": "Mujhe sab pata hai",
+      "background": "env_khatpat_lab_01",
+      "action": "Khurach peels the chip off the lens. Ratta rises, proud. Two removed batteries lie beside the dead remote.",
+      "camera": "medium two-shot, eye level; background slow zoom 1.00 -> 1.06",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "right", "x": 700, "y": 1480, "scale": 1.28, "facing": "left", "pose": "curious", "expression": "curious"},
+        {"character": "chr_ratta_01", "position": "left", "x": 330, "y": 1120, "scale": 1.24, "facing": "right", "pose": "lecture", "expression": "confident", "animation": "floats up 40 px while boasting"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_remote_01", "role": "midground", "x": 520, "y": 1360, "width": 300},
+        {"asset": "prop_ep03_battery_01", "role": "midground", "x": 740, "y": 1560, "width": 180},
+        {"asset": "prop_ep03_chip_01", "role": "foreground", "x": 640, "y": 1320, "width": 120}
+      ],
+      "dialogue": [
+        {"id": "K1", "speaker": "spk_khurach", "at": 0.4, "delivery": "Small, puzzled", "devanagari": "पत्थर?", "roman": "Patthar?"},
+        {"id": "R2", "speaker": "spk_ratta", "at": 1.6, "delivery": "Smug; pause before last line",
+         "devanagari": "रिलैक्स। यह चिप है। इसमें सिलिकॉन होता है। मुझे सब पता है।",
+         "roman": "Relax. Yeh chip hai. Isme silicon hota hai. Mujhe sab pata hai."}
+      ],
+      "sfx": ["lens squeak", "proud chime"]
+    },
+    {
+      "id": "S3", "start": 12.0, "end": 21.0, "scene": "lab", "title": "Silicon aata kahan se?",
+      "background": "env_khatpat_lab_01",
+      "action": "Khurach tilts his head and stares. Ratta's screen scans. Three dots appear over Ratta; music stops for 1 s before 'Woh...'. Wipe to terrace.",
+      "camera": "alternate close-ups: Khurach curious, Ratta think",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "right", "x": 690, "y": 1400, "scale": 1.34, "facing": "left", "pose": "curious", "expression": "curious", "animation": "head tilt, hold 0.5 s"},
+        {"character": "chr_ratta_01", "position": "left", "x": 350, "y": 1080, "scale": 1.28, "facing": "right", "pose": "think", "expression": "thinking", "animation": "holds completely still"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_chip_01", "role": "foreground", "x": 560, "y": 1600, "width": 130}
+      ],
+      "dialogue": [
+        {"id": "K2", "speaker": "spk_khurach", "at": 0.5, "delivery": "Slow, sincere", "devanagari": "सिलिकॉन… आता कहाँ से?", "roman": "Silicon... aata kahan se?"},
+        {"id": "R3", "speaker": "spk_ratta", "at": 3.0, "delivery": "Instant", "devanagari": "ईज़ी। सिलिका से!", "roman": "Easy. Silica se!"},
+        {"id": "K3", "speaker": "spk_khurach", "at": 4.8, "delivery": "Same rhythm as K2", "devanagari": "सिलिका… कहाँ से?", "roman": "Silica... kahan se?"},
+        {"id": "R4", "speaker": "spk_ratta", "at": 7.2, "delivery": "Deflated, then brave", "devanagari": "वो… चलो देखते हैं।", "roman": "Woh... chalo dekhte hain."}
+      ],
+      "sfx": ["scan beep", "three thought dots", "music stop before R4"]
+    },
+    {
+      "id": "S4", "start": 21.0, "end": 30.0, "scene": "terrace", "title": "Ret, zor se dabao",
+      "background": "env_khatpat_terrace_02",
+      "action": "Terrace. Khurach dumps a heap of sand at centre. Ratta cheers, game-show host energy.",
+      "camera": "wide shot; sand heap pops in at centre with a 3-frame squash",
+      "cast": [
+        {"character": "chr_ratta_01", "position": "right", "x": 760, "y": 1120, "scale": 1.22, "facing": "left", "pose": "cheer", "expression": "delighted"},
+        {"character": "chr_khurach_01", "position": "left", "x": 360, "y": 1560, "scale": 1.28, "facing": "right", "pose": "excited", "expression": "happy"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_sand_01", "role": "midground", "x": 500, "y": 1360, "width": 380, "animation": "pop in with 3-frame squash"}
+      ],
+      "dialogue": [
+        {"id": "R5", "speaker": "spk_ratta", "at": 1.0, "delivery": "Game-show host",
+         "devanagari": "रेत! बहुत सी रेत में सिलिका होता है। ज़ोर से दबाओ… चिप रेडी!",
+         "roman": "Ret! Bahut si ret mein silica hota hai. Zor se dabao... chip ready!"}
+      ],
+      "sfx": ["sand whoosh"]
+    },
+    {
+      "id": "S5", "start": 30.0, "end": 39.0, "scene": "terrace", "title": "Prediction fail",
+      "background": "env_khatpat_terrace_02",
+      "action": "Khurach squeezes the sand. Grains burst onto Ratta's display. Silence. Ratta looks startled, then thinks.",
+      "camera": "push in on claws (scale all elements 1.0 -> 1.25)",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 390, "y": 1560, "scale": 1.28, "facing": "right", "pose": "tinker", "expression": "focus", "animation": "3-frame jitter with claw pose swaps"},
+        {"character": "chr_ratta_01", "position": "right", "x": 740, "y": 1120, "scale": 1.22, "facing": "left", "pose": "startled", "expression": "surprised", "animation": "drops 60 px then settles; grains stick to display"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_sand_01", "role": "foreground", "x": 470, "y": 1330, "width": 300, "animation": "sand-burst sprite 0.6 s"}
+      ],
+      "dialogue": [
+        {"id": "K4", "speaker": "spk_khurach", "at": 4.5, "delivery": "Flat", "devanagari": "चिप?", "roman": "Chip?"},
+        {"id": "R6", "speaker": "spk_ratta", "at": 6.8, "delivery": "Tiny", "devanagari": "…प्रेडिक्शन फ़ेल।", "roman": "...Prediction fail."}
+      ],
+      "sfx": ["sand squeeze", "grains burst", "1.2 s near silence"]
+    },
+    {
+      "id": "S6", "start": 39.0, "end": 50.0, "scene": "terrace", "title": "Quartz!",
+      "background": "env_khatpat_terrace_02",
+      "action": "Khurach digs in a flowerpot and lifts a white stone to the moon. It glints. Ratta scans it.",
+      "camera": "low angle faked by placing Khurach high (y 1200) with the moon behind the stone; glint sprite and scan line",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 390, "y": 1240, "scale": 1.30, "facing": "right", "pose": "excited", "expression": "happy"},
+        {"character": "chr_ratta_01", "position": "right", "x": 770, "y": 1120, "scale": 1.22, "facing": "left", "pose": "curious", "expression": "curious"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_flowerpot_01", "role": "foreground", "x": 220, "y": 1560, "width": 320},
+        {"asset": "prop_ep03_quartz_01", "role": "midground", "x": 420, "y": 1040, "width": 220, "animation": "lifted by Khurach; glint + scan line"}
+      ],
+      "captions": [
+        {"kind": "note", "at": 5.5, "duration": 3.0, "text": "Har safed patthar quartz nahi hota"}
+      ],
+      "dialogue": [
+        {"id": "K5", "speaker": "spk_khurach", "at": 1.5, "delivery": "Delighted", "devanagari": "ओए!", "roman": "Oye!"},
+        {"id": "R7", "speaker": "spk_ratta", "at": 4.0, "delivery": "Real wonder; stress quartz",
+         "devanagari": "रुको… यह क्वार्ट्ज़ है! यह लगभग पूरा सिलिका है।",
+         "roman": "Ruko... yeh quartz hai! Yeh lagbhag poora silica hai."}
+      ],
+      "sfx": ["stone glint", "scanner ping"]
+    },
+    {
+      "id": "S7", "start": 50.0, "end": 61.0, "scene": "inside_quartz", "title": "Si aur O, kas ke jude",
+      "background": "env_ep03_inside_quartz_01",
+      "action": "Dive into the stone: silicon and oxygen balls locked together. Khurach pulls from both sides; bonds stretch 10 px and snap back.",
+      "camera": "inside the quartz lattice; dissolve in/out",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 250, "y": 1580, "scale": 1.15, "facing": "right", "pose": "tinker", "expression": "focus"},
+        {"character": "chr_ratta_01", "position": "right", "x": 810, "y": 1060, "scale": 1.10, "facing": "left", "pose": "lecture", "expression": "confident"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_lattice_01", "role": "midground", "x": 180, "y": 620, "width": 720}
+      ],
+      "captions": [
+        {"kind": "note", "at": 0.6, "duration": 3.0, "text": "Simplified model"}
+      ],
+      "dialogue": [
+        {"id": "R8", "speaker": "spk_ratta", "at": 1.0, "delivery": "Clear, unhurried",
+         "devanagari": "सिलिकॉन और ऑक्सीजन, कस के जुड़े हुए। हाथ से नहीं खुलेंगे।",
+         "roman": "Silicon aur oxygen, kas ke jude hue. Haath se nahi khulenge."},
+        {"id": "K6", "speaker": "spk_khurach", "at": 8.5, "delivery": "Effort", "devanagari": "न्न्न्घ!", "roman": "Nnnngh!"}
+      ],
+      "sfx": ["crystalline chime", "bond stretch creak"]
+    },
+    {
+      "id": "S8", "start": 61.0, "end": 72.0, "scene": "factory", "title": "Carbon aur bahut tez garmi",
+      "background": "env_ep03_factory_01",
+      "action": "Toy-like factory cutaway with a furnace window. Quartz chunks and black carbon drop in; 'O' leaves joined to carbon. Characters stay small behind a safety rail and never touch anything.",
+      "camera": "cutaway furnace with electrodes and orange glow; slide left",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 280, "y": 1600, "scale": 0.92, "facing": "right", "pose": "curious", "expression": "curious"},
+        {"character": "chr_ratta_01", "position": "right", "x": 800, "y": 1160, "scale": 0.92, "facing": "left", "pose": "lecture", "expression": "confident"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_quartz_01", "role": "midground", "x": 300, "y": 700, "width": 140},
+        {"asset": "prop_ep03_silicon_lump_01", "role": "midground", "x": 560, "y": 900, "width": 180}
+      ],
+      "captions": [
+        {"kind": "note", "at": 0.6, "duration": 4.0, "text": "Factory process - simplified"}
+      ],
+      "dialogue": [
+        {"id": "R9", "speaker": "spk_ratta", "at": 1.0, "delivery": "Storytelling, not lecturing",
+         "devanagari": "फ़ैक्ट्री में कार्बन और बहुत तेज़ गर्मी, ऑक्सीजन को अलग करते हैं।",
+         "roman": "Factory mein carbon aur bahut tez garmi, oxygen ko alag karte hain."}
+      ],
+      "sfx": ["furnace hum", "carbon drop", "gas vent"]
+    },
+    {
+      "id": "S9", "start": 72.0, "end": 81.0, "scene": "factory", "title": "Abhi nahi!",
+      "background": "env_ep03_factory_01",
+      "action": "A silver-grey lump appears. Khurach grabs it and starts polishing fast; a '99%?' gauge appears, then a longer bar filling with many 9s. Ratta blocks him.",
+      "camera": "factory bench close-up",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 350, "y": 1460, "scale": 1.22, "facing": "right", "pose": "tinker", "expression": "focus"},
+        {"character": "chr_ratta_01", "position": "right", "x": 760, "y": 1100, "scale": 1.22, "facing": "left", "pose": "lecture", "expression": "confident", "animation": "blocks Khurach"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_silicon_lump_01", "role": "midground", "x": 470, "y": 1330, "width": 200}
+      ],
+      "dialogue": [
+        {"id": "K7", "speaker": "spk_khurach", "at": 0.5, "delivery": "Triumphant", "devanagari": "चिप!", "roman": "Chip!"},
+        {"id": "R10", "speaker": "spk_ratta", "at": 1.6, "delivery": "Stress bahut, bahut",
+         "devanagari": "अभी नहीं! चिप को चाहिए बहुत, बहुत शुद्ध सिलिकॉन। रगड़ने से नहीं होगा!",
+         "roman": "Abhi nahi! Chip ko chahiye bahut, bahut shuddh silicon. Ragadne se nahi hoga!"}
+      ],
+      "sfx": ["metal rub", "gauge beep"]
+    },
+    {
+      "id": "S10", "start": 81.0, "end": 92.0, "scene": "cleanroom", "title": "Crystal, wafer, chips",
+      "background": "env_ep03_cleanroom_01",
+      "action": "Cool white clean room. A crystal rises with a moving highlight, then three wafer discs fan out. Khurach watches from behind glass, sly. Step icons flash: wafer -> patterns -> cut -> package. Fade to black.",
+      "camera": "clean-room product shot; slow rotation suggested by moving highlight",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 300, "y": 1610, "scale": 1.08, "facing": "right", "pose": "sneaky", "expression": "sly"},
+        {"character": "chr_ratta_01", "position": "right", "x": 790, "y": 1100, "scale": 1.18, "facing": "left", "pose": "lecture", "expression": "confident"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_wafer_01", "role": "midground", "x": 360, "y": 760, "width": 380, "animation": "three wafers fan out; step icons flash"}
+      ],
+      "dialogue": [
+        {"id": "R11", "speaker": "spk_ratta", "at": 1.0, "delivery": "Rhythmic; sharp at end",
+         "devanagari": "फिर क्रिस्टल, पतली वेफ़र, और बहुत सारे स्टेप्स। तब बनते हैं चिप्स। छूना मत!",
+         "roman": "Phir crystal, patli wafer, aur bahut saare steps. Tab bante hain chips. Chhoona mat!"}
+      ],
+      "sfx": ["clean-room hum", "wafer shimmer"]
+    },
+    {
+      "id": "S11", "start": 92.0, "end": 100.0, "scene": "terrace", "title": "Patthar se chip",
+      "background": "env_khatpat_terrace_02",
+      "action": "Terrace, calm two-shot with a slow push. Stone in one claw, chip in the other. A dotted arrow passes through three icons: stone -> silicon -> wafer/chip.",
+      "camera": "calm two-shot, slow push in",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 360, "y": 1540, "scale": 1.28, "facing": "right", "pose": "excited", "expression": "happy"},
+        {"character": "chr_ratta_01", "position": "right", "x": 760, "y": 1120, "scale": 1.22, "facing": "left", "pose": "cheer", "expression": "delighted"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_quartz_01", "role": "foreground", "x": 240, "y": 1280, "width": 190},
+        {"asset": "prop_ep03_chip_01", "role": "foreground", "x": 760, "y": 1380, "width": 140}
+      ],
+      "dialogue": [
+        {"id": "K8", "speaker": "spk_khurach", "at": 0.8, "delivery": "Awe", "devanagari": "पत्थर… से चिप!", "roman": "Patthar... se chip!"},
+        {"id": "R12", "speaker": "spk_ratta", "at": 3.0, "delivery": "Warm",
+         "devanagari": "पत्थर से सिलिकॉन। और सिलिकॉन से, बड़ी मेहनत के बाद, चिप।",
+         "roman": "Patthar se silicon. Aur silicon se, badi mehnat ke baad, chip."}
+      ],
+      "sfx": ["gentle chime"]
+    },
+    {
+      "id": "S12", "start": 100.0, "end": 110.0, "scene": "terrace", "title": "Card: SILICON hi kyun?",
+      "background": "env_khatpat_terrace_02",
+      "action": "A copper wire enters frame from below. Ratta confident, then thinking; Khurach sly. Card 'SILICON hi kyun?' over the last 3 s, music cut at 108.5 s.",
+      "camera": "terrace two-shot; end card over last 3 s",
+      "cast": [
+        {"character": "chr_khurach_01", "position": "left", "x": 360, "y": 1560, "scale": 1.28, "facing": "right", "pose": "sneaky", "expression": "sly"},
+        {"character": "chr_ratta_01", "position": "right", "x": 760, "y": 1120, "scale": 1.22, "facing": "left", "pose": "lecture", "expression": "confident", "pose_timeline": [[2.6, "think", "thinking"], [4.4, "think", "thinking"]], "animation": "confident -> thinking when copper appears"}
+      ],
+      "props": [
+        {"asset": "prop_ep03_copper_wire_01", "role": "foreground", "x": 380, "y": 1500, "width": 420, "animation": "enters from below at 0.5 s"}
+      ],
+      "captions": [
+        {"kind": "card", "at": 7.0, "duration": 3.0, "text": "SILICON hi kyun?"}
+      ],
+      "dialogue": [
+        {"id": "R13", "speaker": "spk_ratta", "at": 0.5, "delivery": "Proud", "devanagari": "अब मुझे सच में पता है।", "roman": "Ab mujhe sach mein pata hai."},
+        {"id": "K9", "speaker": "spk_khurach", "at": 2.6, "delivery": "Innocent", "devanagari": "यह क्यों नहीं?", "roman": "Yeh kyun nahi?"},
+        {"id": "R14", "speaker": "spk_ratta", "at": 4.4, "delivery": "Trails off", "devanagari": "कॉपर? क्योंकि… उम्म…", "roman": "Copper? Kyunki... umm..."}
+      ],
+      "sfx": ["wire boing", "music cut at 108.5 s"]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "khatpat.asset_lock/1",
+  "created": "2026-12-29",
+  "generator": "projects/ep03_patthar_se_chip/tools/make_ep03_scenes.py",
+  "assets": {
+    "chr_khurach_01": {
+      "type": "character",
+      "version": "1.0.0",
+      "sha256": "6eba2edabe3bde166c2aa3eb5651a63e0111ccb0f53dc745b87e149dbf751aaa"
+    },
+    "chr_ratta_01": {
+      "type": "character",
+      "version": "1.0.0",
+      "sha256": "50638455fa6792cec9a71317a6aca62390404c3f5181a7c8950f065080b3609a"
+    },
+    "env_ep03_cleanroom_01": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "e44c55c64a56bb65d8ada666237ef07a1777b7bedcaa9d978647eee7eba062e9"
+    },
+    "env_ep03_factory_01": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "5243d3488ce7fbdc11f666d7e1eace959309518c3d8cfd54458151b067ed104f"
+    },
+    "env_ep03_inside_quartz_01": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "36e559914a21bdf9e1f505a8b211f4b689673da5bd8ad598269962727411b77d"
+    },
+    "env_khatpat_lab_01": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "d9e2c4edccad4174953b75f6cc139cdf23fd3092bdc63ce0e42762fd02d01408"
+    },
+    "env_khatpat_terrace_02": {
+      "type": "environment",
+      "version": "1.0.0",
+      "sha256": "568dcac6a7642b25fb22c98fd26128ab07200c6527998252ab15f345537ebe85"
+    },
+    "prop_ep03_battery_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "8bec0f93983b2e9ad903dff01d6ee63624d8332652d2d4aeaa115de7c8a5c80b"
+    },
+    "prop_ep03_caption_plate_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "51481ec02777e4e129fbf2dd25a1e07022ac40bf07536ecde5266840ca922da5"
+    },
+    "prop_ep03_card_plate_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "b34f97112f02420890c30cfb8d82db0531bafe1442b90a19048546c9e5f3330a"
+    },
+    "prop_ep03_chip_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "16e35ebe175892997d04f1186f2da5811ccef0dc243832c3aafe2841432a7082"
+    },
+    "prop_ep03_copper_wire_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "19855590a22541d592a1a051c74254266c07e94914f9f3f98f683cc20aac567e"
+    },
+    "prop_ep03_factory_rail_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "fe77e7279c3c46a4bf61f12981221261ce7bd35446e215eccdf54107003eaaaf"
+    },
+    "prop_ep03_flowerpot_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "2dac001a657f1b860f5013539fe37c9812f2841a37c786e94ef99843edd969d1"
+    },
+    "prop_ep03_glass_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "939a03a3e3d74f3848afe83ad23df6dc3469722a9c81289e3dea5f593f4affaa"
+    },
+    "prop_ep03_lattice_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "67e9f4ed3da374ff1ad23ccc8cde0774bc002d3048c2d17405a5b286fb2b2442"
+    },
+    "prop_ep03_quartz_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "5c5bbe7b6f01c3614ff5c2d2786fbbdb5e206293c9f066c3f8416a1d61283ddf"
+    },
+    "prop_ep03_remote_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "f08deb33fc6e5298f3fa8df35f3c387a20fb140c526aa19fe7aaf0d1a7875761"
+    },
+    "prop_ep03_sand_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "57f7e4ca99118a7c1734c57746ba35001d9c47e5bb049fb126f71c9a708c0a42"
+    },
+    "prop_ep03_scanline_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "a7482ca320ebef2e97f1e1b4aadfdc93281ea249df3732d8bd9fd4d6aa29c8bb"
+    },
+    "prop_ep03_silicon_lump_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "f427bb2c9ff47c841412a46a428ea9fe720001a2e56fb222d70ccd915032b6d1"
+    },
+    "prop_ep03_wafer_01": {
+      "type": "product",
+      "version": "1.0.0",
+      "sha256": "70d5663b9da6bea8e81cb93bf6ce3585397c1ad427b09284de8c6102e10630c9"
+    }
+  }
+}

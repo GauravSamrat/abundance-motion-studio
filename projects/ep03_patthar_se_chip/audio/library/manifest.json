@@ -1,0 +1,725 @@
+{
+  "manifest_version": 1,
+  "assets": [
+    {
+      "asset_id": "ast_33570e633d254992a3e8ef7d9da98067",
+      "job_id": "voice_ce8d519da35248eaa20c81fe92a8f683",
+      "request_asset_id": null,
+      "filename": "ast_33570e633d254992a3e8ef7d9da98067__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "खुरच! तुमने पत्थर का रिश्तेदार उड़ा दिया!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:14:25Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 4.388571428571429,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "b2ae2a05a039e2f79ccf32137cdc050de7bb26b7bce2d7f01b5dfde17456b248"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_d0f456d039244fda9a7274d8c9c52831",
+      "job_id": "voice_e1a042dc210e447d80d79151d86cb66d",
+      "request_asset_id": null,
+      "filename": "ast_d0f456d039244fda9a7274d8c9c52831__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "पत्थर?",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:14:32Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.3235374149659864,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "35553daeda0c93ee40fd281e70b1396612941152118dd86a5d9a6a1cca886441"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_0759ca2a4c0b426daf9956378f20858e",
+      "job_id": "voice_7afeee5df40946b2a1f44c7b7b8e96eb",
+      "request_asset_id": null,
+      "filename": "ast_0759ca2a4c0b426daf9956378f20858e__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "रिलैक्स। यह चिप है। इसमें सिलिकॉन होता है। मुझे सब पता है।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:14:45Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 4.73687074829932,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "5320a39b01a940dedad46d49f132286d23a800390f71eaa8dbb1c706469b688c"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_6271613272dc4416a49bc210f27ae70b",
+      "job_id": "voice_743d8d58f0334033bac15a33f86de0c5",
+      "request_asset_id": null,
+      "filename": "ast_6271613272dc4416a49bc210f27ae70b__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "सिलिकॉन… आता कहाँ से?",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:14:59Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.36843537414966,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "cdf81f4d3a4226bf4f130e5ede2e7baf815d1b1f4a47424dff775419d1e6ca30"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_f75b9aae3a834f23a1bf6e694932a663",
+      "job_id": "voice_9acef3e87988432ba44563db0e03407b",
+      "request_asset_id": null,
+      "filename": "ast_f75b9aae3a834f23a1bf6e694932a663__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "ईज़ी। सिलिका से!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:07Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.811156462585034,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "aa5b5ff35a137e1f60bdb6223adc5c5322ce23fd9232cc3ceb658b3d9b8bb16a"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_bb7334286cc24047a3f16dd9506ed454",
+      "job_id": "voice_03f0c7741b854cc38c4c64e4775e8710",
+      "request_asset_id": null,
+      "filename": "ast_bb7334286cc24047a3f16dd9506ed454__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "सिलिका… कहाँ से?",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:14Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.020136054421769,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "d54530322424e42151b5a9a4cf04b0a5ac62b81214600f0ad9e351f0058d1d22"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_05ebe49c6ac54ed7baf58d3caff7fc29",
+      "job_id": "voice_7774a0e3e4814d9981ef38c9f5b35776",
+      "request_asset_id": null,
+      "filename": "ast_05ebe49c6ac54ed7baf58d3caff7fc29__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "वो… चलो देखते हैं।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:20Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.2291156462585033,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "9af863b272a6caed1658261655aecbc8277956fabcfcfddf4373a186b5b36830"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_edf86fc0f7ed4080973d43c2ede80fd5",
+      "job_id": "voice_6a1a2b002c76425fa6b0192229f53f44",
+      "request_asset_id": null,
+      "filename": "ast_edf86fc0f7ed4080973d43c2ede80fd5__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "रेत! बहुत सी रेत में सिलिका होता है। ज़ोर से दबाओ… चिप रेडी!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:37Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 5.990748299319728,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "8f7eb4513fe4c1d346d85b0cbe5f28809af308656edb2371199d71c420c39a67"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_885729d67a2f4d3fb814e902de96c489",
+      "job_id": "voice_0f0186dc7b4343e4a5d5b5cff1bdc25e",
+      "request_asset_id": null,
+      "filename": "ast_885729d67a2f4d3fb814e902de96c489__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "चिप?",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:39Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.253877551020408,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "88d5d4f81fc38c973efff9bd656169eca8314bbfa7c9166001b59751b419a874"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_1fa4ae2861d74d29aeb82926971d7c57",
+      "job_id": "voice_803799be067b46149e6afeca59dcb34c",
+      "request_asset_id": null,
+      "filename": "ast_1fa4ae2861d74d29aeb82926971d7c57__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "…प्रेडिक्शन फ़ेल।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:41Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.159455782312925,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "712a3363a847f6fe88ac0b37b1182be9e888f774aba80956341f0e8f737dadf8"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_06cdca7c4d2c49778e32946b10b83e13",
+      "job_id": "voice_637b542a54ca4544bfe8d411111bb214",
+      "request_asset_id": null,
+      "filename": "ast_06cdca7c4d2c49778e32946b10b83e13__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "ओए!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:43Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.253877551020408,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "f9f0e901bd55703513df32832d728bc4ef855812163b52d442f061b8ad119a65"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_5ba46a4c79a64662bb501bfc0e2759d6",
+      "job_id": "voice_241c9e4a3e1348d39cacd481e8d837ba",
+      "request_asset_id": null,
+      "filename": "ast_5ba46a4c79a64662bb501bfc0e2759d6__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "रुको… यह क्वार्ट्ज़ है! यह लगभग पूरा सिलिका है।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:47Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 5.085170068027211,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "4ffe898dcefe527be58805e6ee8d53e522bcc37c7b4a0cd2cef10b6c11b0cde4"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_41865b1df975467084bdb1e7e1e3f79d",
+      "job_id": "voice_121801aa0a29442782c59cc3f9614f0b",
+      "request_asset_id": null,
+      "filename": "ast_41865b1df975467084bdb1e7e1e3f79d__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "सिलिकॉन और ऑक्सीजन, कस के जुड़े हुए। हाथ से नहीं खुलेंगे।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:50Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 5.154829931972789,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "a70706c90e38c141eed800fa7f2d29ea6289f25c88276285ec405c3163229c63"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_b05672114f9144cca05761505f6af5d1",
+      "job_id": "voice_6a5ef74318294ab29fa0efe08dce48ba",
+      "request_asset_id": null,
+      "filename": "ast_b05672114f9144cca05761505f6af5d1__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "न्न्न्घ!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:52Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.3235374149659864,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "e0921ed296a12630c362b8270f968a50a2601e0b680ad0cd9b0886d79b429abb"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_be7a522fe9624171bf6b410dd7cf2ca8",
+      "job_id": "voice_f934d0f4410d4ae4a532f9d27ec78157",
+      "request_asset_id": null,
+      "filename": "ast_be7a522fe9624171bf6b410dd7cf2ca8__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "फ़ैक्ट्री में कार्बन और बहुत तेज़ गर्मी, ऑक्सीजन को अलग करते हैं।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:56Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 5.363809523809524,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "b57b169985f0ec378f451b7a66d0b0490be52b9895b6c4c1b0af2cf630998892"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_9445468109164ca0b981f56a19ea456e",
+      "job_id": "voice_6636e1dfc7774e368aa3b64307ac6dc8",
+      "request_asset_id": null,
+      "filename": "ast_9445468109164ca0b981f56a19ea456e__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "चिप!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:15:58Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.3235374149659864,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "c37964d5af8320becafc586fee964d5c26aca8f43e56a9ed23cbc28daf50dc3a"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_fe9cea03fa65464796535ca262cc4dec",
+      "job_id": "voice_91b383fd97b841959d08bbdb76721452",
+      "request_asset_id": null,
+      "filename": "ast_fe9cea03fa65464796535ca262cc4dec__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "अभी नहीं! चिप को चाहिए बहुत, बहुत शुद्ध सिलिकॉन। रगड़ने से नहीं होगा!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:02Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 6.6873469387755105,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "90f91827cd96a9777c4b20e273209b996d0b2afcc2733a9b6b05e638edb4a2e0"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_d1515a9e0afa46aca30e010c24d9d10e",
+      "job_id": "voice_78ae3dbd54424a0ba0208e4843157e4d",
+      "request_asset_id": null,
+      "filename": "ast_d1515a9e0afa46aca30e010c24d9d10e__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "फिर क्रिस्टल, पतली वेफ़र, और बहुत सारे स्टेप्स। तब बनते हैं चिप्स। छूना मत!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:06Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 6.617687074829932,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "d521ab5f1308c476fad07315dada284cc9bf02c57bbe7bdad23c3d4dc3538dce"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_799562ea2b6447038a9b9f1c5771c045",
+      "job_id": "voice_35382becf8b248f68a11bca020520f2a",
+      "request_asset_id": null,
+      "filename": "ast_799562ea2b6447038a9b9f1c5771c045__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "पत्थर… से चिप!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:07Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.089795918367347,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "a1808953d9e617493b4292dc72e7be992a4a28dce64625965e0d370449c520c1"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_2e8bcf4defe44ee18033f292fd488075",
+      "job_id": "voice_5608c86d88bc4f45b5826d06dcc87134",
+      "request_asset_id": null,
+      "filename": "ast_2e8bcf4defe44ee18033f292fd488075__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "पत्थर से सिलिकॉन। और सिलिकॉन से, बड़ी मेहनत के बाद, चिप।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:11Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 4.876190476190477,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "ea5b70e2e01284d4d0102d4cf65accf2b4ab1ef4313cf4679c191137c777c0d7"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_bc36cb73dd014080befc4aeb0b5fb551",
+      "job_id": "voice_fd9179f40a3640a5b68b8285dccd9d8e",
+      "request_asset_id": null,
+      "filename": "ast_bc36cb73dd014080befc4aeb0b5fb551__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "अब मुझे सच में पता है।",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:12Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.020136054421769,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "91ffb7014e0fb0a5c62dd4347ea33bdb86c873ae590c991309430e267131fdb3"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_9fd32d1163d6497c9eaec4edb0c6f97b",
+      "job_id": "voice_ab1db1ba3c0743e59c3e9c5952a1d866",
+      "request_asset_id": null,
+      "filename": "ast_9fd32d1163d6497c9eaec4edb0c6f97b__voice_M4_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "यह क्यों नहीं?",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:13Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 1.4628571428571429,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "7317d82388883743b019fe58bc9d7b3f8985ae98cbac3fa304efc4f967b3ca71"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_8e08f5cfd5164d98b3584d8b4e9bb3ae",
+      "job_id": "voice_dc9588d4ed5e4ce5adcd1deaccdab083",
+      "request_asset_id": null,
+      "filename": "ast_8e08f5cfd5164d98b3584d8b4e9bb3ae__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "कॉपर? क्योंकि… उम्म…",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:16:15Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.36843537414966,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "fb10d69d40015b5e5e600d54d28ca83392bacbb047bd5f5668ef8f5d5b40fc9f"
+      },
+      "generation_status": "completed"
+    },
+    {
+      "asset_id": "ast_924ca61bb4834dccbbd1519f82c77222",
+      "job_id": "voice_1cd776ea0e414644832dba31f51b3918",
+      "request_asset_id": null,
+      "filename": "ast_924ca61bb4834dccbbd1519f82c77222__voice_M1_hi.wav",
+      "asset_type": "narration",
+      "source_kind": "generated",
+      "provider": "supertonic",
+      "model_name": "supertonic-3",
+      "model_version": "1.3.1",
+      "prompt_or_text": "खुरच! तुमने पत्थर का रिश्तेदार उड़ा दिया!",
+      "seed": null,
+      "licence": {
+        "name": "OpenRAIL-M (Supertonic 3 model weights)",
+        "url": "https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE",
+        "commercial_use": "conditional",
+        "commercial_use_notes": "Model weights are released under BigScience Open RAIL-M: commercial use is permitted subject to the licence's use-based restrictions. Sample SDK code is MIT. Review the licence text before commercial deployment.",
+        "attribution_required": false,
+        "attribution_text": null
+      },
+      "created_at": "2026-12-28T23:17:21Z",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 3.2043537414965986,
+      "checksum": {
+        "algorithm": "sha256",
+        "value": "868eb9826468c33a0d6a3c546e2b6b678d04906f345bd8c4bcfac9ba76578034"
+      },
+      "generation_status": "completed"
+    }
+  ]
+}
