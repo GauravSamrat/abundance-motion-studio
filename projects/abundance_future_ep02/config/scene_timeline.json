@@ -1,0 +1,723 @@
+{
+ "episode": 2,
+ "title": "समय: चौथा आयाम?",
+ "fps": 30,
+ "tts_speed": 1.1,
+ "tts_speed_max": 1.2,
+ "intro": {
+  "est_duration": 2.0,
+  "lines": [
+   "Abundance Future प्रस्तुत करता है",
+   "एच. जी. वेल्स की पुस्तक",
+   "टाइम मशीन",
+   "एक सरल हिंदी रूपांतरण"
+  ],
+  "source": "REUSE Episode 01 intro (VERIFY)"
+ },
+ "timing_rule": "est_* are planning values. Real duration = narration audio length + pause_after. Transitions overlap inside a segment and never add time.",
+ "estimated_total_seconds": 158.0,
+ "segments": [
+  {
+   "id": "S1_01",
+   "scene": "S1",
+   "narration": "कमरे में बैठे सभी लोग ध्यान से टाइम ट्रैवलर की बात सुन रहे थे।",
+   "screen_text": "कमरे में बैठे सभी लोग ध्यान से टाइम ट्रैवलर की बात सुन रहे थे।",
+   "visual_id": "v_s1_01",
+   "visual": "चौड़ा शॉट: मेहमान बैठे, सबकी नज़र टाइम ट्रैवलर पर",
+   "assets": [
+    "env.room",
+    "char.time_traveller",
+    "char.guests",
+    "char.filby",
+    "char.doctor"
+   ],
+   "camera": "slow push-in 1.00→1.06",
+   "transition_in": {
+    "type": "fade",
+    "seconds": 0.4
+   },
+   "pause_after": 0.4,
+   "est_start": 2.0,
+   "est_duration": 6.2,
+   "purpose": "Re-establish who is listening"
+  },
+  {
+   "id": "S1_02",
+   "scene": "S1",
+   "narration": "उसने एक ऐसी बात कही थी, जिसे समझना आसान नहीं था।",
+   "screen_text": "उसने एक ऐसी बात कही थी, जिसे समझना आसान नहीं था।",
+   "visual_id": "v_s1_02",
+   "visual": "टाइम ट्रैवलर का मध्यम क्लोज़-अप, हाथ से समझाने की मुद्रा",
+   "assets": [
+    "env.room",
+    "char.time_traveller"
+   ],
+   "camera": "gentle pan toward face",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.4,
+   "est_start": 8.2,
+   "est_duration": 5.0,
+   "purpose": "Show the speaker"
+  },
+  {
+   "id": "S1_03",
+   "scene": "S1",
+   "narration": "उसके अनुसार, हम जिस दुनिया में रहते हैं, उसमें केवल तीन आयाम नहीं हैं।",
+   "screen_text": "उसके अनुसार, हम जिस दुनिया में रहते हैं, उसमें केवल तीन आयाम नहीं हैं।",
+   "visual_id": "v_s1_03",
+   "visual": "उसके पास हवा में तीन रेखाएँ (तीन अक्ष) उभरती हैं",
+   "assets": [
+    "env.room",
+    "char.time_traveller",
+    "fx.axes3"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.3,
+   "est_start": 13.2,
+   "est_duration": 6.1,
+   "purpose": "Introduce three dimensions"
+  },
+  {
+   "id": "S1_04",
+   "scene": "S1",
+   "narration": "एक चौथा आयाम भी है।",
+   "screen_text": "एक चौथा आयाम भी है।",
+   "visual_id": "v_s1_04",
+   "visual": "चौथी, अलग रंग की रेखा धीरे से जुड़ती है, बिना नाम के",
+   "assets": [
+    "fx.axes3",
+    "fx.axis_time"
+   ],
+   "camera": "push-in",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.8,
+   "est_start": 19.3,
+   "est_duration": 2.9,
+   "purpose": "Suspense before the answer"
+  },
+  {
+   "id": "S1_05",
+   "scene": "S1",
+   "narration": "और वह है... समय।",
+   "screen_text": "और वह है... समय।",
+   "visual_id": "v_s1_05",
+   "visual": "चौथी रेखा पर घड़ी के निशान; शब्द ‘समय’",
+   "assets": [
+    "fx.axis_time",
+    "fx.axes3"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 1.0,
+   "est_start": 22.2,
+   "est_duration": 2.7,
+   "purpose": "Reveal time"
+  },
+  {
+   "id": "S2_01",
+   "scene": "S2",
+   "narration": "किसी वस्तु को हम तीन दिशाओं में नाप सकते हैं।",
+   "screen_text": "किसी वस्तु को हम तीन दिशाओं में नाप सकते हैं।",
+   "visual_id": "v_s2_01",
+   "visual": "एक लकड़ी का संदूक मेज़ पर घूमता नहीं, स्थिर दिखता है",
+   "assets": [
+    "prop.box"
+   ],
+   "camera": "slow push-in",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.3,
+   "est_start": 24.9,
+   "est_duration": 4.5,
+   "purpose": "Concrete object"
+  },
+  {
+   "id": "S2_02",
+   "scene": "S2",
+   "narration": "लंबाई, चौड़ाई और ऊँचाई।",
+   "screen_text": "लंबाई, चौड़ाई और ऊँचाई।",
+   "visual_id": "v_s2_02",
+   "visual": "हर शब्द के साथ संदूक का वही किनारा चमकता है, नाम के साथ",
+   "assets": [
+    "prop.box",
+    "fx.dim_labels"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.7,
+   "est_start": 29.4,
+   "est_duration": 2.4,
+   "purpose": "One highlight per word"
+  },
+  {
+   "id": "S2_03",
+   "scene": "S2",
+   "narration": "लेकिन क्या कभी आपने सोचा है कि समय भी एक आयाम जैसा हो सकता है?",
+   "screen_text": "लेकिन क्या कभी आपने सोचा है कि समय भी एक आयाम जैसा हो सकता है?",
+   "visual_id": "v_s2_03",
+   "visual": "वही संदूक समय-रेखा पर तीन क्षणों में: नया, थोड़ा पुराना, पुराना",
+   "assets": [
+    "prop.box",
+    "prop.box_aged",
+    "fx.timeline"
+   ],
+   "camera": "pan left→right",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.8,
+   "est_start": 31.8,
+   "est_duration": 7.0,
+   "purpose": "An object also extends through time"
+  },
+  {
+   "id": "S2_04",
+   "scene": "S2",
+   "narration": "हम आगे बढ़ते हैं।",
+   "screen_text": "हम आगे बढ़ते हैं।",
+   "visual_id": "v_s2_04",
+   "visual": "एक आकृति रास्ते पर आगे चलती है",
+   "assets": [
+    "char.walker",
+    "env.path"
+   ],
+   "camera": "track right",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.3,
+   "est_start": 38.8,
+   "est_duration": 2.0,
+   "purpose": "Movement in space"
+  },
+  {
+   "id": "S2_05",
+   "scene": "S2",
+   "narration": "हम पीछे मुड़कर देखते हैं।",
+   "screen_text": "हम पीछे मुड़कर देखते हैं।",
+   "visual_id": "v_s2_05",
+   "visual": "वही आकृति मुड़कर पीछे अपने पदचिह्न देखती है",
+   "assets": [
+    "char.walker",
+    "env.path",
+    "fx.footprints"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.4,
+   "est_start": 40.8,
+   "est_duration": 2.5,
+   "purpose": "Looking back is memory, not travel"
+  },
+  {
+   "id": "S2_06",
+   "scene": "S2",
+   "narration": "लेकिन समय में हम केवल आगे ही बढ़ते हैं।",
+   "screen_text": "लेकिन समय में हम केवल आगे ही बढ़ते हैं।",
+   "visual_id": "v_s2_06",
+   "visual": "समय-रेखा पर बिंदु केवल दाईं ओर चलता है; बाईं ओर का तीर धुंधला",
+   "assets": [
+    "fx.timeline"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.4,
+   "est_start": 43.3,
+   "est_duration": 4.2,
+   "purpose": "One-way experience"
+  },
+  {
+   "id": "S2_07",
+   "scene": "S2",
+   "narration": "कम से कम, अब तक हमारा अनुभव तो यही कहता है।",
+   "screen_text": "कम से कम, अब तक हमारा अनुभव तो यही कहता है।",
+   "visual_id": "v_s2_07",
+   "visual": "अनुभव के चित्र: बच्चा, युवा, बुज़ुर्ग एक क्रम में",
+   "assets": [
+    "prop.life_stages",
+    "fx.timeline"
+   ],
+   "camera": "slow pull-out",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.8,
+   "est_start": 47.5,
+   "est_duration": 5.4,
+   "purpose": "Evidence from experience"
+  },
+  {
+   "id": "S3_01",
+   "scene": "S3",
+   "narration": "ज़रा सोचिए...",
+   "screen_text": "ज़रा सोचिए...",
+   "visual_id": "v_s3_01",
+   "visual": "टाइम ट्रैवलर की आँखों का क्लोज़-अप",
+   "assets": [
+    "char.time_traveller",
+    "env.room"
+   ],
+   "camera": "push-in",
+   "transition_in": {
+    "type": "fade",
+    "seconds": 0.4
+   },
+   "pause_after": 0.8,
+   "est_start": 52.9,
+   "est_duration": 1.8,
+   "purpose": "Invite thought"
+  },
+  {
+   "id": "S3_02",
+   "scene": "S3",
+   "narration": "अगर हम स्पेस में एक जगह से दूसरी जगह जा सकते हैं,",
+   "screen_text": "अगर हम स्पेस में एक जगह से दूसरी जगह जा सकते हैं,",
+   "visual_id": "v_s3_02",
+   "visual": "नक्शे पर बिंदु ‘क’ से ‘ख’ तक जाता है, और लौटता भी है",
+   "assets": [
+    "fx.map_ab"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.2,
+   "est_start": 54.7,
+   "est_duration": 5.2,
+   "purpose": "Space allows both directions"
+  },
+  {
+   "id": "S3_03",
+   "scene": "S3",
+   "narration": "तो फिर एक समय से दूसरे समय तक जाना असंभव क्यों होना चाहिए?",
+   "screen_text": "तो फिर एक समय से दूसरे समय तक जाना असंभव क्यों होना चाहिए?",
+   "visual_id": "v_s3_03",
+   "visual": "नीचे समय-रेखा; बिंदु पीछे जाने की कोशिश में रुकता है, प्रश्न चिह्न",
+   "assets": [
+    "fx.map_ab",
+    "fx.timeline",
+    "fx.question"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.9,
+   "est_start": 59.9,
+   "est_duration": 6.3,
+   "purpose": "Direct parallel"
+  },
+  {
+   "id": "S3_04",
+   "scene": "S3",
+   "narration": "आखिर समय और स्पेस के बीच इतना बड़ा अंतर क्यों मान लिया जाए?",
+   "screen_text": "आखिर समय और स्पेस के बीच इतना बड़ा अंतर क्यों मान लिया जाए?",
+   "visual_id": "v_s3_04",
+   "visual": "आधा पर्दा नक्शा, आधा घड़ी; बीच की दीवार पर प्रश्न",
+   "assets": [
+    "fx.map_ab",
+    "prop.clock",
+    "fx.question"
+   ],
+   "camera": "slow push-in",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.9,
+   "est_start": 66.2,
+   "est_duration": 6.3,
+   "purpose": "Compare side by side"
+  },
+  {
+   "id": "S4_01",
+   "scene": "S4",
+   "narration": "कमरे में बैठे लोगों के चेहरों पर हैरानी थी।",
+   "screen_text": "कमरे में बैठे लोगों के चेहरों पर हैरानी थी।",
+   "visual_id": "v_s4_01",
+   "visual": "एक-एक कर फिल्बी और डॉक्टर के प्रतिक्रिया क्लोज़-अप",
+   "assets": [
+    "char.filby",
+    "char.doctor",
+    "env.room"
+   ],
+   "camera": "two close-ups",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.5,
+   "est_start": 72.5,
+   "est_duration": 4.2,
+   "purpose": "Reactions"
+  },
+  {
+   "id": "S4_02",
+   "scene": "S4",
+   "narration": "कुछ लोगों को उसकी बात दिलचस्प लग रही थी।",
+   "screen_text": "कुछ लोगों को उसकी बात दिलचस्प लग रही थी।",
+   "visual_id": "v_s4_02",
+   "visual": "एक मेहमान आगे झुककर सुनता है",
+   "assets": [
+    "char.guests",
+    "env.room"
+   ],
+   "camera": "push-in",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.3,
+   "est_start": 76.7,
+   "est_duration": 4.0,
+   "purpose": "Interest"
+  },
+  {
+   "id": "S4_03",
+   "scene": "S4",
+   "narration": "लेकिन कुछ के लिए यह केवल एक कल्पना थी।",
+   "screen_text": "लेकिन कुछ के लिए यह केवल एक कल्पना थी।",
+   "visual_id": "v_s4_03",
+   "visual": "फिल्बी हाथ बाँधे, संदेह भरा चेहरा",
+   "assets": [
+    "char.filby",
+    "env.room"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.4,
+   "est_start": 80.7,
+   "est_duration": 4.2,
+   "purpose": "Doubt"
+  },
+  {
+   "id": "S4_04",
+   "scene": "S4",
+   "narration": "क्योंकि किसी ने कभी किसी इंसान को समय में यात्रा करते नहीं देखा था।",
+   "screen_text": "क्योंकि किसी ने कभी किसी इंसान को समय में यात्रा करते नहीं देखा था।",
+   "visual_id": "v_s4_04",
+   "visual": "खाली कुर्सी और दीवार घड़ी; कोई गायब नहीं होता",
+   "assets": [
+    "prop.chair",
+    "prop.clock",
+    "env.room"
+   ],
+   "camera": "slow pan",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.9,
+   "est_start": 84.9,
+   "est_duration": 6.7,
+   "purpose": "No witness so far"
+  },
+  {
+   "id": "S5_01",
+   "scene": "S5",
+   "narration": "लेकिन टाइम ट्रैवलर अपनी बात पर अड़ा हुआ था।",
+   "screen_text": "लेकिन टाइम ट्रैवलर अपनी बात पर अड़ा हुआ था।",
+   "visual_id": "v_s5_01",
+   "visual": "टाइम ट्रैवलर खड़ा होता है, आत्मविश्वास भरा",
+   "assets": [
+    "char.time_traveller",
+    "env.room"
+   ],
+   "camera": "low angle push-in",
+   "transition_in": {
+    "type": "fade",
+    "seconds": 0.4
+   },
+   "pause_after": 0.4,
+   "est_start": 91.6,
+   "est_duration": 4.2,
+   "purpose": "Determination"
+  },
+  {
+   "id": "S5_02",
+   "scene": "S5",
+   "narration": "वह केवल कल्पना की बात नहीं करना चाहता था।",
+   "screen_text": "वह केवल कल्पना की बात नहीं करना चाहता था।",
+   "visual_id": "v_s5_02",
+   "visual": "कल्पना का धुंधला बादल हटता है, पीछे उसका ठोस चेहरा",
+   "assets": [
+    "char.time_traveller",
+    "fx.haze"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.3,
+   "est_start": 95.8,
+   "est_duration": 4.0,
+   "purpose": "Idea to reality"
+  },
+  {
+   "id": "S5_03",
+   "scene": "S5",
+   "narration": "वह चाहता था कि लोग उसकी बात को समझें।",
+   "screen_text": "वह चाहता था कि लोग उसकी बात को समझें।",
+   "visual_id": "v_s5_03",
+   "visual": "वह मेहमानों की ओर मुड़कर समझाता है",
+   "assets": [
+    "char.time_traveller",
+    "char.guests",
+    "env.room"
+   ],
+   "camera": "over-shoulder",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.4,
+   "est_start": 99.8,
+   "est_duration": 4.2,
+   "purpose": "Explaining to guests"
+  },
+  {
+   "id": "S5_04",
+   "scene": "S5",
+   "narration": "और शायद... वह उन्हें कुछ दिखाने वाला भी था।",
+   "screen_text": "और शायद... वह उन्हें कुछ दिखाने वाला भी था।",
+   "visual_id": "v_s5_04",
+   "visual": "उसका हाथ बंद दराज़ की ओर बढ़ता है",
+   "assets": [
+    "char.time_traveller",
+    "prop.cabinet"
+   ],
+   "camera": "close-up on hand",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.9,
+   "est_start": 104.0,
+   "est_duration": 4.7,
+   "purpose": "Plant the experiment"
+  },
+  {
+   "id": "S5_05",
+   "scene": "S5",
+   "narration": "लेकिन क्या सचमुच कोई मशीन इंसान को समय में पीछे या आगे ले जा सकती है?",
+   "screen_text": "लेकिन क्या सचमुच कोई मशीन इंसान को समय में पीछे या आगे ले जा सकती है?",
+   "visual_id": "v_s5_05",
+   "visual": "कल्पना-दृश्य: मशीन की रूपरेखा, दोनों ओर तीर",
+   "assets": [
+    "prop.machine_concept",
+    "fx.timeline"
+   ],
+   "camera": "slow push-in",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.9,
+   "est_start": 108.7,
+   "est_duration": 7.6,
+   "purpose": "Concept only, marked as imagined"
+  },
+  {
+   "id": "S5_06",
+   "scene": "S5",
+   "narration": "क्या हम अपने बीते हुए कल को दोबारा देख सकते हैं?",
+   "screen_text": "क्या हम अपने बीते हुए कल को दोबारा देख सकते हैं?",
+   "visual_id": "v_s5_06",
+   "visual": "समय-रेखा बाईं ओर: वही कमरा, पुरानी सीपिया तस्वीर",
+   "assets": [
+    "env.room",
+    "fx.timeline",
+    "fx.sepia"
+   ],
+   "camera": "pan left",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 0.7,
+   "est_start": 116.3,
+   "est_duration": 5.3,
+   "purpose": "Past"
+  },
+  {
+   "id": "S5_07",
+   "scene": "S5",
+   "narration": "या फिर आने वाले कल में पहुँच सकते हैं?",
+   "screen_text": "या फिर आने वाले कल में पहुँच सकते हैं?",
+   "visual_id": "v_s5_07",
+   "visual": "समय-रेखा दाईं ओर: कल्पित भविष्य का हल्का क्षितिज",
+   "assets": [
+    "env.future",
+    "fx.timeline"
+   ],
+   "camera": "pan right",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 1.0,
+   "est_start": 121.6,
+   "est_duration": 4.8,
+   "purpose": "Future"
+  },
+  {
+   "id": "END_01",
+   "scene": "END",
+   "narration": "टाइम ट्रैवलर की बातों ने सबके मन में एक सवाल जगा दिया था।",
+   "screen_text": "टाइम ट्रैवलर की बातों ने सबके मन में एक सवाल जगा दिया था।",
+   "visual_id": "v_end_01",
+   "visual": "मेहमान एक-दूसरे को देखते हैं",
+   "assets": [
+    "char.guests",
+    "char.filby",
+    "char.doctor",
+    "env.room"
+   ],
+   "camera": "slow pull-out",
+   "transition_in": {
+    "type": "fade",
+    "seconds": 0.4
+   },
+   "pause_after": 0.5,
+   "est_start": 126.4,
+   "est_duration": 5.9,
+   "purpose": "Shared question"
+  },
+  {
+   "id": "END_02",
+   "scene": "END",
+   "narration": "लेकिन उसके पास केवल एक विचार नहीं था...",
+   "screen_text": "लेकिन उसके पास केवल एक विचार नहीं था...",
+   "visual_id": "v_end_02",
+   "visual": "टाइम ट्रैवलर हल्की मुस्कान के साथ",
+   "assets": [
+    "char.time_traveller",
+    "env.room"
+   ],
+   "camera": "push-in",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.7,
+   "est_start": 132.3,
+   "est_duration": 4.0,
+   "purpose": "Turn"
+  },
+  {
+   "id": "END_03",
+   "scene": "END",
+   "narration": "उसके पास एक प्रयोग भी था।",
+   "screen_text": "उसके पास एक प्रयोग भी था।",
+   "visual_id": "v_end_03",
+   "visual": "मेज़ पर कपड़े से ढकी छोटी वस्तु",
+   "assets": [
+    "prop.covered",
+    "env.room"
+   ],
+   "camera": "push-in",
+   "transition_in": {
+    "type": "cut",
+    "seconds": 0
+   },
+   "pause_after": 0.8,
+   "est_start": 136.3,
+   "est_duration": 3.3,
+   "purpose": "Something physical"
+  },
+  {
+   "id": "END_04",
+   "scene": "END",
+   "narration": "और उस प्रयोग में छिपा था एक ऐसा रहस्य, जिसे देखकर शायद कोई भी अपनी आँखों पर विश्वास नहीं करेगा।",
+   "screen_text": "और उस प्रयोग में छिपा था एक ऐसा रहस्य, जिसे देखकर शायद कोई भी अपनी आँखों पर विश्वास नहीं करेगा।",
+   "visual_id": "v_end_04",
+   "visual": "कपड़ा ज़रा सरकता है: पीतल की एक छड़ और काँच जैसी चमक",
+   "assets": [
+    "prop.covered",
+    "prop.machine_partial"
+   ],
+   "camera": "very slow push-in",
+   "transition_in": {
+    "type": "dissolve",
+    "seconds": 0.4
+   },
+   "pause_after": 1.2,
+   "est_start": 139.6,
+   "est_duration": 9.5,
+   "purpose": "Partial glimpse only"
+  },
+  {
+   "id": "END_05",
+   "scene": "END",
+   "narration": "अगली कड़ी में — एक छोटी-सी मशीन... जो समय में गायब हो जाती है!",
+   "screen_text": "अगली कड़ी में — एक छोटी-सी मशीन... जो समय में गायब हो जाती है!",
+   "visual_id": "v_end_05",
+   "visual": "अँधेरे में मशीन का आंशिक सिल्हूट; गायब होना न दिखाएँ",
+   "assets": [
+    "prop.machine_partial"
+   ],
+   "camera": "hold",
+   "transition_in": {
+    "type": "fade",
+    "seconds": 0.4
+   },
+   "pause_after": 0.8,
+   "est_start": 149.1,
+   "est_duration": 6.6,
+   "purpose": "Hook without reveal"
+  },
+  {
+   "id": "END_06",
+   "scene": "END",
+   "narration": null,
+   "screen_text": "जारी रहेगा...",
+   "visual_id": "v_end_06",
+   "visual": "काले पर्दे पर शब्द, धीमा फ़ेड-आउट",
+   "assets": [
+    "ui.endcard"
+   ],
+   "camera": "none",
+   "transition_in": {
+    "type": "fade",
+    "seconds": 0.4
+   },
+   "pause_after": 1.5,
+   "est_start": 155.7,
+   "est_duration": 2.3,
+   "purpose": "Close"
+  }
+ ]
+}

@@ -1,0 +1,1000 @@
+{
+ "uss_version": "0.1",
+ "project": {
+  "name": "Ep02 smoke S1 (draft)",
+  "width": 540,
+  "height": 960,
+  "fps": 30,
+  "output": "smoke_s1_draft.mp4"
+ },
+ "brand": {
+  "background": "#191614",
+  "foreground": "#F4EEDF",
+  "accent": "#D9B269"
+ },
+ "scenes": [
+  {
+   "id": "S1_01",
+   "template": "ad_scene",
+   "duration": 4.2667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/art/gen/n07_afterdinner.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        4.2667,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_line00.png",
+     "x": 0,
+     "y": 1381,
+     "width": 1080,
+     "height": 84,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 4.267,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_line01.png",
+     "x": 0,
+     "y": 1465,
+     "width": 1080,
+     "height": 84,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 4.267,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_00.png",
+     "x": 82,
+     "y": 1381,
+     "width": 112,
+     "height": 84,
+     "start": 0.12,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_01.png",
+     "x": 191,
+     "y": 1381,
+     "width": 50,
+     "height": 84,
+     "start": 0.434,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_02.png",
+     "x": 238,
+     "y": 1381,
+     "width": 81,
+     "height": 84,
+     "start": 0.67,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_03.png",
+     "x": 316,
+     "y": 1381,
+     "width": 107,
+     "height": 84,
+     "start": 0.984,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_04.png",
+     "x": 420,
+     "y": 1381,
+     "width": 100,
+     "height": 84,
+     "start": 1.219,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_05.png",
+     "x": 517,
+     "y": 1381,
+     "width": 116,
+     "height": 84,
+     "start": 1.455,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_06.png",
+     "x": 630,
+     "y": 1381,
+     "width": 54,
+     "height": 84,
+     "start": 1.848,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_07.png",
+     "x": 681,
+     "y": 1381,
+     "width": 122,
+     "height": 84,
+     "start": 2.005,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_08.png",
+     "x": 800,
+     "y": 1381,
+     "width": 137,
+     "height": 84,
+     "start": 2.319,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi00_09.png",
+     "x": 934,
+     "y": 1381,
+     "width": 72,
+     "height": 84,
+     "start": 2.869,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi01_00.png",
+     "x": 82,
+     "y": 1465,
+     "width": 94,
+     "height": 84,
+     "start": 3.026,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi01_01.png",
+     "x": 173,
+     "y": 1465,
+     "width": 85,
+     "height": 84,
+     "start": 3.261,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi01_02.png",
+     "x": 255,
+     "y": 1465,
+     "width": 67,
+     "height": 84,
+     "start": 3.497,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_01_hi01_03.png",
+     "x": 319,
+     "y": 1465,
+     "width": 80,
+     "height": 84,
+     "start": 3.732,
+     "in": 0.14,
+     "end": 4.267,
+     "out": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S1_02",
+   "template": "ad_scene",
+   "duration": 3.6,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/art/gen/n01_talk.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0.0,
+        1.3
+       ],
+       [
+        3.6,
+        1.38
+       ]
+      ],
+      "focal_x": [
+       [
+        0.0,
+        0.36
+       ],
+       [
+        3.6,
+        0.4
+       ]
+      ],
+      "focal_y": [
+       [
+        0.0,
+        0.42
+       ],
+       [
+        3.6,
+        0.42
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_line00.png",
+     "x": 0,
+     "y": 1381,
+     "width": 1080,
+     "height": 84,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 3.6,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_line01.png",
+     "x": 0,
+     "y": 1465,
+     "width": 1080,
+     "height": 84,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 3.6,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_00.png",
+     "x": 82,
+     "y": 1381,
+     "width": 114,
+     "height": 84,
+     "start": 0.12,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_01.png",
+     "x": 194,
+     "y": 1381,
+     "width": 88,
+     "height": 84,
+     "start": 0.455,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_02.png",
+     "x": 279,
+     "y": 1381,
+     "width": 98,
+     "height": 84,
+     "start": 0.623,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_03.png",
+     "x": 374,
+     "y": 1381,
+     "width": 95,
+     "height": 84,
+     "start": 0.875,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_04.png",
+     "x": 466,
+     "y": 1381,
+     "width": 102,
+     "height": 84,
+     "start": 1.126,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_05.png",
+     "x": 565,
+     "y": 1381,
+     "width": 82,
+     "height": 84,
+     "start": 1.378,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_06.png",
+     "x": 644,
+     "y": 1381,
+     "width": 108,
+     "height": 84,
+     "start": 1.63,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi00_07.png",
+     "x": 749,
+     "y": 1381,
+     "width": 173,
+     "height": 84,
+     "start": 1.965,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi01_00.png",
+     "x": 82,
+     "y": 1465,
+     "width": 155,
+     "height": 84,
+     "start": 2.384,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi01_01.png",
+     "x": 234,
+     "y": 1465,
+     "width": 91,
+     "height": 84,
+     "start": 2.72,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_02_hi01_02.png",
+     "x": 322,
+     "y": 1465,
+     "width": 95,
+     "height": 84,
+     "start": 3.055,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "S1_03",
+   "template": "ad_scene",
+   "duration": 4.3,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/art/gen/n01_talk.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0.0,
+        1.24
+       ],
+       [
+        4.3,
+        1.26
+       ]
+      ],
+      "focal_x": [
+       [
+        0.0,
+        0.36
+       ],
+       [
+        4.3,
+        0.36
+       ]
+      ],
+      "focal_y": [
+       [
+        0.0,
+        0.44
+       ],
+       [
+        4.3,
+        0.44
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/art/ep02/fx_axes3.png",
+     "x": 400,
+     "y": 300,
+     "width": 560,
+     "height": 560,
+     "start": 3.055,
+     "end": 4.3,
+     "in": 1.0
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_line00.png",
+     "x": 0,
+     "y": 1387,
+     "width": 1080,
+     "height": 78,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 4.3,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_line01.png",
+     "x": 0,
+     "y": 1465,
+     "width": 1080,
+     "height": 78,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 4.3,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_00.png",
+     "x": 82,
+     "y": 1387,
+     "width": 117,
+     "height": 78,
+     "start": 0.12,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_01.png",
+     "x": 195,
+     "y": 1387,
+     "width": 167,
+     "height": 78,
+     "start": 0.4,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_02.png",
+     "x": 358,
+     "y": 1387,
+     "width": 74,
+     "height": 78,
+     "start": 0.889,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_03.png",
+     "x": 428,
+     "y": 1387,
+     "width": 101,
+     "height": 78,
+     "start": 1.028,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_04.png",
+     "x": 525,
+     "y": 1387,
+     "width": 127,
+     "height": 78,
+     "start": 1.238,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_05.png",
+     "x": 648,
+     "y": 1387,
+     "width": 48,
+     "height": 78,
+     "start": 1.657,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_06.png",
+     "x": 692,
+     "y": 1387,
+     "width": 92,
+     "height": 78,
+     "start": 1.867,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_07.png",
+     "x": 780,
+     "y": 1387,
+     "width": 58,
+     "height": 78,
+     "start": 2.146,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi00_08.png",
+     "x": 835,
+     "y": 1387,
+     "width": 109,
+     "height": 78,
+     "start": 2.426,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi01_00.png",
+     "x": 82,
+     "y": 1465,
+     "width": 119,
+     "height": 78,
+     "start": 2.775,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi01_01.png",
+     "x": 197,
+     "y": 1465,
+     "width": 87,
+     "height": 78,
+     "start": 3.055,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi01_02.png",
+     "x": 280,
+     "y": 1465,
+     "width": 143,
+     "height": 78,
+     "start": 3.264,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi01_03.png",
+     "x": 419,
+     "y": 1465,
+     "width": 85,
+     "height": 78,
+     "start": 3.544,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_03_hi01_04.png",
+     "x": 500,
+     "y": 1465,
+     "width": 70,
+     "height": 78,
+     "start": 3.823,
+     "in": 0.14,
+     "end": 4.3,
+     "out": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S1_04",
+   "template": "ad_scene",
+   "duration": 2.0333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/shots/S1_04_bg.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        2.0333,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/art/ep02/fx_axes3.png",
+     "x": 240,
+     "y": 380,
+     "width": 600,
+     "height": 600,
+     "start": 0.05,
+     "end": 2.033,
+     "in": 0.5
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/art/ep02/fx_axis_time.png",
+     "x": 240,
+     "y": 380,
+     "width": 600,
+     "height": 600,
+     "start": 0.65,
+     "end": 2.033,
+     "in": 1.0
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_04_line00.png",
+     "x": 0,
+     "y": 1420,
+     "width": 1080,
+     "height": 90,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 2.033,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_04_hi00_00.png",
+     "x": 82,
+     "y": 1420,
+     "width": 93,
+     "height": 90,
+     "start": 0.12,
+     "in": 0.14,
+     "end": 2.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_04_hi00_01.png",
+     "x": 173,
+     "y": 1420,
+     "width": 125,
+     "height": 90,
+     "start": 0.284,
+     "in": 0.14,
+     "end": 2.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_04_hi00_02.png",
+     "x": 296,
+     "y": 1420,
+     "width": 163,
+     "height": 90,
+     "start": 0.613,
+     "in": 0.14,
+     "end": 2.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_04_hi00_03.png",
+     "x": 457,
+     "y": 1420,
+     "width": 74,
+     "height": 90,
+     "start": 0.941,
+     "in": 0.14,
+     "end": 2.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_04_hi00_04.png",
+     "x": 529,
+     "y": 1420,
+     "width": 78,
+     "height": 90,
+     "start": 1.106,
+     "in": 0.14,
+     "end": 2.033,
+     "out": 0.25
+    }
+   ]
+  },
+  {
+   "id": "S1_05",
+   "template": "ad_scene",
+   "duration": 1.8667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/shots/S1_05_bg.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        1.8667,
+        1.0
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/art/ep02/fx_axes3.png",
+     "x": 240,
+     "y": 380,
+     "width": 600,
+     "height": 600,
+     "start": 0.0,
+     "end": 1.867,
+     "in": 0.4
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/art/ep02/fx_axis_time.png",
+     "x": 240,
+     "y": 380,
+     "width": 600,
+     "height": 600,
+     "start": 0.15,
+     "end": 1.867,
+     "in": 0.6
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_05_line00.png",
+     "x": 0,
+     "y": 1418,
+     "width": 1080,
+     "height": 94,
+     "start": 0.06,
+     "in": 0.35,
+     "end": 1.867,
+     "out": 0.3
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_05_hi00_00.png",
+     "x": 82,
+     "y": 1418,
+     "width": 103,
+     "height": 94,
+     "start": 0.12,
+     "in": 0.14,
+     "end": 1.867,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_05_hi00_01.png",
+     "x": 183,
+     "y": 1418,
+     "width": 85,
+     "height": 94,
+     "start": 0.251,
+     "in": 0.14,
+     "end": 1.867,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_05_hi00_02.png",
+     "x": 267,
+     "y": 1418,
+     "width": 102,
+     "height": 94,
+     "start": 0.382,
+     "in": 0.14,
+     "end": 1.867,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/abundance_future_ep02/assets/text/S1_05_hi00_03.png",
+     "x": 368,
+     "y": 1418,
+     "width": 160,
+     "height": 94,
+     "start": 0.71,
+     "in": 0.14,
+     "end": 1.867,
+     "out": 0.25
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "tracks": [
+   {
+    "role": "music",
+    "wav": "audio/music.wav",
+    "gain": 0.5
+   },
+   {
+    "role": "sfx",
+    "wav": "audio/ambience.wav",
+    "gain": 0.38
+   },
+   {
+    "role": "sfx",
+    "wav": "audio/sfx.wav",
+    "gain": 0.85
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/S1_01.wav",
+    "start": 0.12,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/S1_02.wav",
+    "start": 4.3867,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/S1_03.wav",
+    "start": 7.5867,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/S1_04.wav",
+    "start": 11.8867,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/S1_05.wav",
+    "start": 13.92,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   }
+  ],
+  "ducking": {
+   "duck_gain": 0.35
+  }
+ }
+}

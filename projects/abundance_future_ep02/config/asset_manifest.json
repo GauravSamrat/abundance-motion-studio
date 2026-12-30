@@ -1,0 +1,271 @@
+{
+ "note": "Episode 02 logical asset IDs. primary path is the resolved default; variants are alternate angles/poses of the same Episode 02 asset. All paths are relative to the repository root. Paths under projects/magic_of_words_ep01_dialogue are verified Episode 01 reuses and must never be modified. Paths under projects/abundance_future_ep02/art/ep02 are new Episode 02 drawings in the Episode 01 style.",
+ "assets": [
+  {
+   "id": "char.doctor",
+   "status": "reuse_verify",
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d08_doctor.png",
+   "new_output_dir": null,
+   "description": "Same identity; surprised close-up",
+   "used_in": ["S1_01", "S4_01", "END_01"],
+   "variants": {"react": "projects/magic_of_words_ep01_dialogue/art/gen/d08_doctor.png", "wide": "projects/magic_of_words_ep01_dialogue/art/gen/n06_chairs.png"}
+  },
+  {
+   "id": "char.filby",
+   "status": "reuse_verify",
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d07_filby.png",
+   "new_output_dir": null,
+   "description": "Same Episode 01 identity; poses: surprised, arms folded",
+   "used_in": ["S1_01", "S4_01", "S4_03", "END_01"],
+   "variants": {"react": "projects/magic_of_words_ep01_dialogue/art/gen/d07_filby.png", "wide": "projects/magic_of_words_ep01_dialogue/art/gen/n06_chairs.png"}
+  },
+  {
+   "id": "char.guests",
+   "status": "reuse_verify",
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n06_chairs.png",
+   "new_output_dir": null,
+   "description": "Existing guests only; seated, leaning forward, looking at each other",
+   "used_in": ["S1_01", "S4_02", "S5_03", "END_01"],
+   "variants": {"chairs": "projects/magic_of_words_ep01_dialogue/art/gen/n06_chairs.png", "wide": "projects/magic_of_words_ep01_dialogue/art/gen/n07_afterdinner.png"}
+  },
+  {
+   "id": "char.time_traveller",
+   "status": "reuse_verify",
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n01_talk.png",
+   "new_output_dir": null,
+   "description": "Same Episode 01 model; poses: talk, stand, slight smile, reach with right hand, eye close-up",
+   "used_in": ["S1_01", "S1_02", "S1_03", "S3_01", "S5_01", "S5_02", "S5_03", "S5_04", "END_02"],
+   "variants": {
+    "talk": "projects/magic_of_words_ep01_dialogue/art/gen/n01_talk.png",
+    "stand": "projects/magic_of_words_ep01_dialogue/art/gen/n08_ideas.png",
+    "face": "projects/magic_of_words_ep01_dialogue/art/gen/n03_face.png",
+    "eyes": "projects/magic_of_words_ep01_dialogue/art/gen/n02_eyes.png",
+    "smile": "projects/magic_of_words_ep01_dialogue/art/gen/e02_traveller.png",
+    "hand": "projects/magic_of_words_ep01_dialogue/art/gen/n09_finger.png",
+    "reply": "projects/magic_of_words_ep01_dialogue/art/gen/d09_reply.png"
+   }
+  },
+  {
+   "id": "env.room",
+   "status": "reuse_verify",
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n07_afterdinner.png",
+   "new_output_dir": null,
+   "description": "Episode 01 room; wide, medium and over-shoulder angles",
+   "used_in": ["S1_01", "S1_02", "S1_03", "S3_01", "S4_01", "S4_02", "S4_03", "S4_04", "S5_01", "S5_03", "S5_06", "END_01", "END_02", "END_03"],
+   "variants": {
+    "wide": "projects/magic_of_words_ep01_dialogue/art/gen/n07_afterdinner.png",
+    "talks": "projects/magic_of_words_ep01_dialogue/art/gen/n01_talk.png",
+    "chairs": "projects/magic_of_words_ep01_dialogue/art/gen/n06_chairs.png",
+    "fire": "projects/magic_of_words_ep01_dialogue/art/gen/n11_embers.png",
+    "room": "projects/magic_of_words_ep01_dialogue/art/room_plate_graded_source.png"
+   }
+  },
+  {
+   "id": "char.walker",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/char_walker.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Simple Victorian-style silhouette, side walk cycle and look-back pose; not a named character",
+   "used_in": ["S2_04", "S2_05"],
+   "variants": {
+    "step_a": "projects/abundance_future_ep02/art/ep02/char_walker.png",
+    "step_b": "projects/abundance_future_ep02/art/ep02/char_walker_step_b.png",
+    "lookback": "projects/abundance_future_ep02/art/ep02/char_walker_lookback.png"
+   }
+  },
+  {
+   "id": "env.future",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/env_future.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Hazy horizon with simple unfamiliar towers; no modern devices",
+   "used_in": ["S5_07"]
+  },
+  {
+   "id": "env.path",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/env_path.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Plain path, soft depth",
+   "used_in": ["S2_04", "S2_05"]
+  },
+  {
+   "id": "fx.axes3",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_axes3.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Three thin perpendicular lines from one point, warm gold, drawn on over 1 s",
+   "used_in": ["S1_03", "S1_04", "S1_05"],
+   "variants": {
+    "x": "projects/abundance_future_ep02/art/ep02/fx_axes3_x.png",
+    "y": "projects/abundance_future_ep02/art/ep02/fx_axes3_y.png",
+    "z": "projects/abundance_future_ep02/art/ep02/fx_axes3_z.png"
+   }
+  },
+  {
+   "id": "fx.axis_time",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_axis_time.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Fourth line in a contrasting teal with small clock ticks",
+   "used_in": ["S1_04", "S1_05"]
+  },
+  {
+   "id": "fx.dim_labels",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_dim_labels.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Edge highlights with लंबाई, चौड़ाई, ऊँचाई",
+   "used_in": ["S2_02"],
+   "variants": {
+    "length": "projects/abundance_future_ep02/art/ep02/fx_dim_labels_length.png",
+    "width": "projects/abundance_future_ep02/art/ep02/fx_dim_labels_width.png",
+    "height": "projects/abundance_future_ep02/art/ep02/fx_dim_labels_height.png"
+   }
+  },
+  {
+   "id": "fx.footprints",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_footprints.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Footprints fading with distance",
+   "used_in": ["S2_05"]
+  },
+  {
+   "id": "fx.haze",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_haze.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Soft haze layer with alpha",
+   "used_in": ["S5_02"]
+  },
+  {
+   "id": "fx.map_ab",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_map_ab.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Old parchment map, points क and ख, dot travels both ways",
+   "used_in": ["S3_02", "S3_03", "S3_04"],
+   "variants": {"dot": "projects/abundance_future_ep02/art/ep02/fx_map_dot.png"}
+  },
+  {
+   "id": "fx.question",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_question.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "One serif question mark in gold",
+   "used_in": ["S3_03", "S3_04"]
+  },
+  {
+   "id": "fx.sepia",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_sepia.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Colour grade: sepia with vignette",
+   "used_in": ["S5_06"]
+  },
+  {
+   "id": "fx.timeline",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/fx_timeline.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Horizontal line, moving dot, two arrows; labels बीता कल, आज, आने वाला कल",
+   "used_in": ["S2_03", "S2_06", "S2_07", "S3_03", "S5_05", "S5_06", "S5_07"],
+   "variants": {
+    "leftdim": "projects/abundance_future_ep02/art/ep02/fx_timeline_leftdim.png",
+    "dot": "projects/abundance_future_ep02/art/ep02/fx_timeline_dot.png"
+   }
+  },
+  {
+   "id": "prop.box",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_box.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Closed wooden chest, three-quarter view, three edges clearly visible",
+   "used_in": ["S2_01", "S2_02", "S2_03"]
+  },
+  {
+   "id": "prop.box_aged",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_box_aged.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Same chest, two ageing states: worn, then old",
+   "used_in": ["S2_03"],
+   "variants": {
+    "worn": "projects/abundance_future_ep02/art/ep02/prop_box_aged_worn.png",
+    "old": "projects/abundance_future_ep02/art/ep02/prop_box_aged_old.png"
+   }
+  },
+  {
+   "id": "prop.cabinet",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_cabinet.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Small wooden cabinet with closed drawer",
+   "used_in": ["S5_04"]
+  },
+  {
+   "id": "prop.chair",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_chair.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Empty chair matching the room",
+   "used_in": ["S4_04"]
+  },
+  {
+   "id": "prop.clock",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_clock.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Victorian wall clock, hands move forward only",
+   "used_in": ["S3_04", "S4_04"],
+   "variants": {
+    "t0": "projects/abundance_future_ep02/art/ep02/prop_clock.png",
+    "t1": "projects/abundance_future_ep02/art/ep02/prop_clock_t1.png",
+    "t2": "projects/abundance_future_ep02/art/ep02/prop_clock_t2.png",
+    "t3": "projects/abundance_future_ep02/art/ep02/prop_clock_t3.png"
+   }
+  },
+  {
+   "id": "prop.covered",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_covered.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Small object under dark cloth on a table",
+   "used_in": ["END_03", "END_04"],
+   "variants": {"slipped": "projects/abundance_future_ep02/art/ep02/prop_covered_slipped.png"}
+  },
+  {
+   "id": "prop.life_stages",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_life_stages.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Three silhouettes: child, adult, elder, equal spacing",
+   "used_in": ["S2_07"]
+  },
+  {
+   "id": "prop.machine_concept",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_machine_concept.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Faint line-art of an imagined machine (seat, lever, dial), clearly a sketch so it is not the real model",
+   "used_in": ["S5_05"]
+  },
+  {
+   "id": "prop.machine_partial",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/prop_machine_partial.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "Partial view only: brass frame rods, ivory bar, a crystal-like rod; hand-sized; strong shadow",
+   "used_in": ["END_04", "END_05"]
+  },
+  {
+   "id": "ui.endcard",
+   "status": "create",
+   "path": "projects/abundance_future_ep02/art/ep02/ui_endcard.png",
+   "new_output_dir": "projects/abundance_future_ep02/art/ep02",
+   "description": "End card using Episode 01 typography",
+   "used_in": ["END_06"]
+  }
+ ]
+}
