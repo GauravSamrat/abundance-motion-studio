@@ -1,0 +1,4444 @@
+{
+ "uss_version": "0.1",
+ "project": {
+  "name": "Magic of Words Ep01 - dialogue v3",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "output": "mow_ep01_dialogue_v3.mp4"
+ },
+ "brand": {
+  "background": "#191614",
+  "foreground": "#F4EEDF",
+  "accent": "#D9B269"
+ },
+ "scenes": [
+  {
+   "id": "b00",
+   "template": "ad_scene",
+   "duration": 2.2,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_brand.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.2,
+        1.03
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/b00_line00.png",
+     "x": 0,
+     "y": 717,
+     "width": 1080,
+     "height": 123,
+     "start": 0.15,
+     "in": 0.35,
+     "end": 2.2,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/b00_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 123,
+     "start": 0.6,
+     "in": 0.35,
+     "end": 2.2,
+     "out": 0.35
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.6
+   }
+  },
+  {
+   "id": "t00",
+   "template": "ad_scene",
+   "duration": 5.6,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_title.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        5.6,
+        1.04
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_line00.png",
+     "x": 0,
+     "y": 771,
+     "width": 1080,
+     "height": 126,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 5.6,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_line01.png",
+     "x": 0,
+     "y": 897,
+     "width": 1080,
+     "height": 126,
+     "start": 2.12,
+     "in": 0.35,
+     "end": 5.6,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_line02.png",
+     "x": 0,
+     "y": 1023,
+     "width": 1080,
+     "height": 126,
+     "start": 3.07,
+     "in": 0.35,
+     "end": 5.6,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi00_00.png",
+     "x": 184,
+     "y": 771,
+     "width": 136,
+     "height": 126,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi00_01.png",
+     "x": 323,
+     "y": 771,
+     "width": 119,
+     "height": 126,
+     "start": 0.607,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi00_02.png",
+     "x": 445,
+     "y": 771,
+     "width": 152,
+     "height": 126,
+     "start": 0.914,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi00_03.png",
+     "x": 600,
+     "y": 771,
+     "width": 98,
+     "height": 126,
+     "start": 1.392,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi00_04.png",
+     "x": 701,
+     "y": 771,
+     "width": 195,
+     "height": 126,
+     "start": 1.614,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi01_00.png",
+     "x": 263,
+     "y": 897,
+     "width": 95,
+     "height": 126,
+     "start": 2.177,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi01_01.png",
+     "x": 361,
+     "y": 897,
+     "width": 169,
+     "height": 126,
+     "start": 2.262,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi01_02.png",
+     "x": 533,
+     "y": 897,
+     "width": 186,
+     "height": 126,
+     "start": 2.654,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi01_03.png",
+     "x": 722,
+     "y": 897,
+     "width": 95,
+     "height": 126,
+     "start": 3.047,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi02_00.png",
+     "x": 196,
+     "y": 1023,
+     "width": 121,
+     "height": 126,
+     "start": 3.132,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi02_01.png",
+     "x": 320,
+     "y": 1023,
+     "width": 154,
+     "height": 126,
+     "start": 3.354,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi02_02.png",
+     "x": 477,
+     "y": 1023,
+     "width": 142,
+     "height": 126,
+     "start": 3.661,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/t00_hi02_03.png",
+     "x": 622,
+     "y": 1023,
+     "width": 262,
+     "height": 126,
+     "start": 4.138,
+     "in": 0.14,
+     "end": 5.6,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.5
+   }
+  },
+  {
+   "id": "n01",
+   "template": "ad_scene",
+   "duration": 3.9333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n01_talk.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.933333333333333,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_line00.png",
+     "x": 0,
+     "y": 733,
+     "width": 1080,
+     "height": 107,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.933,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 107,
+     "start": 2.24,
+     "in": 0.35,
+     "end": 3.933,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_00.png",
+     "x": 82,
+     "y": 733,
+     "width": 145,
+     "height": 107,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_01.png",
+     "x": 227,
+     "y": 733,
+     "width": 163,
+     "height": 107,
+     "start": 0.577,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_02.png",
+     "x": 391,
+     "y": 733,
+     "width": 92,
+     "height": 107,
+     "start": 1.034,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_03.png",
+     "x": 483,
+     "y": 733,
+     "width": 105,
+     "height": 107,
+     "start": 1.311,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_04.png",
+     "x": 588,
+     "y": 733,
+     "width": 92,
+     "height": 107,
+     "start": 1.467,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_05.png",
+     "x": 680,
+     "y": 733,
+     "width": 150,
+     "height": 107,
+     "start": 1.744,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi00_06.png",
+     "x": 831,
+     "y": 733,
+     "width": 169,
+     "height": 107,
+     "start": 2.021,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 95,
+     "height": 107,
+     "start": 2.298,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n01_hi01_01.png",
+     "x": 177,
+     "y": 840,
+     "width": 112,
+     "height": 107,
+     "start": 2.514,
+     "in": 0.14,
+     "end": 3.933,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n02",
+   "template": "ad_scene",
+   "duration": 3.0333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n02_eyes.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.033333333333333,
+        1.07
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_line00.png",
+     "x": 0,
+     "y": 783,
+     "width": 1080,
+     "height": 113,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.033,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_hi00_00.png",
+     "x": 82,
+     "y": 783,
+     "width": 176,
+     "height": 113,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_hi00_01.png",
+     "x": 259,
+     "y": 783,
+     "width": 138,
+     "height": 113,
+     "start": 0.594,
+     "in": 0.14,
+     "end": 3.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_hi00_02.png",
+     "x": 398,
+     "y": 783,
+     "width": 147,
+     "height": 113,
+     "start": 0.888,
+     "in": 0.14,
+     "end": 3.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_hi00_03.png",
+     "x": 547,
+     "y": 783,
+     "width": 160,
+     "height": 113,
+     "start": 1.246,
+     "in": 0.14,
+     "end": 3.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_hi00_04.png",
+     "x": 708,
+     "y": 783,
+     "width": 101,
+     "height": 113,
+     "start": 1.477,
+     "in": 0.14,
+     "end": 3.033,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n02_hi00_05.png",
+     "x": 810,
+     "y": 783,
+     "width": 118,
+     "height": 113,
+     "start": 1.707,
+     "in": 0.14,
+     "end": 3.033,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n03",
+   "template": "ad_scene",
+   "duration": 3.2333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n03_face.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.2333333333333334,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_line00.png",
+     "x": 0,
+     "y": 785,
+     "width": 1080,
+     "height": 110,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.233,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_00.png",
+     "x": 135,
+     "y": 785,
+     "width": 145,
+     "height": 110,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_01.png",
+     "x": 280,
+     "y": 785,
+     "width": 85,
+     "height": 110,
+     "start": 0.701,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_02.png",
+     "x": 366,
+     "y": 785,
+     "width": 119,
+     "height": 110,
+     "start": 0.773,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_03.png",
+     "x": 485,
+     "y": 785,
+     "width": 115,
+     "height": 110,
+     "start": 1.245,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_04.png",
+     "x": 601,
+     "y": 785,
+     "width": 133,
+     "height": 110,
+     "start": 1.432,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_05.png",
+     "x": 735,
+     "y": 785,
+     "width": 63,
+     "height": 110,
+     "start": 1.689,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n03_hi00_06.png",
+     "x": 799,
+     "y": 785,
+     "width": 146,
+     "height": 110,
+     "start": 1.876,
+     "in": 0.14,
+     "end": 3.233,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "zoom",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "n04",
+   "template": "ad_scene",
+   "duration": 2.6667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n04_fire.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.6666666666666665,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n04_line00.png",
+     "x": 0,
+     "y": 778,
+     "width": 1080,
+     "height": 123,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 2.667,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n04_hi00_00.png",
+     "x": 82,
+     "y": 778,
+     "width": 140,
+     "height": 123,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 2.667,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n04_hi00_01.png",
+     "x": 225,
+     "y": 778,
+     "width": 117,
+     "height": 123,
+     "start": 0.505,
+     "in": 0.14,
+     "end": 2.667,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n04_hi00_02.png",
+     "x": 344,
+     "y": 778,
+     "width": 125,
+     "height": 123,
+     "start": 0.868,
+     "in": 0.14,
+     "end": 2.667,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n04_hi00_03.png",
+     "x": 472,
+     "y": 778,
+     "width": 108,
+     "height": 123,
+     "start": 1.072,
+     "in": 0.14,
+     "end": 2.667,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n04_hi00_04.png",
+     "x": 583,
+     "y": 778,
+     "width": 126,
+     "height": 123,
+     "start": 1.356,
+     "in": 0.14,
+     "end": 2.667,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n05",
+   "template": "ad_scene",
+   "duration": 3.9667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n05_glass.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.966666666666667,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_line00.png",
+     "x": 0,
+     "y": 790,
+     "width": 1080,
+     "height": 100,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.967,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_00.png",
+     "x": 82,
+     "y": 790,
+     "width": 187,
+     "height": 100,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_01.png",
+     "x": 268,
+     "y": 790,
+     "width": 55,
+     "height": 100,
+     "start": 0.765,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_02.png",
+     "x": 322,
+     "y": 790,
+     "width": 177,
+     "height": 100,
+     "start": 0.985,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_03.png",
+     "x": 498,
+     "y": 790,
+     "width": 193,
+     "height": 100,
+     "start": 1.451,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_04.png",
+     "x": 690,
+     "y": 790,
+     "width": 123,
+     "height": 100,
+     "start": 1.855,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_05.png",
+     "x": 813,
+     "y": 790,
+     "width": 74,
+     "height": 100,
+     "start": 2.197,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n05_hi00_06.png",
+     "x": 886,
+     "y": 790,
+     "width": 90,
+     "height": 100,
+     "start": 2.418,
+     "in": 0.14,
+     "end": 3.967,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n06",
+   "template": "ad_scene",
+   "duration": 3.6,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n06_chairs.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.6,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_line00.png",
+     "x": 0,
+     "y": 790,
+     "width": 1080,
+     "height": 100,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.6,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_00.png",
+     "x": 82,
+     "y": 790,
+     "width": 175,
+     "height": 100,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_01.png",
+     "x": 256,
+     "y": 790,
+     "width": 88,
+     "height": 100,
+     "start": 0.82,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_02.png",
+     "x": 343,
+     "y": 790,
+     "width": 121,
+     "height": 100,
+     "start": 1.069,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_03.png",
+     "x": 463,
+     "y": 790,
+     "width": 55,
+     "height": 100,
+     "start": 1.427,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_04.png",
+     "x": 517,
+     "y": 790,
+     "width": 157,
+     "height": 100,
+     "start": 1.622,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_05.png",
+     "x": 674,
+     "y": 790,
+     "width": 203,
+     "height": 100,
+     "start": 1.871,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n06_hi00_06.png",
+     "x": 876,
+     "y": 790,
+     "width": 106,
+     "height": 100,
+     "start": 2.229,
+     "in": 0.14,
+     "end": 3.6,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n07",
+   "template": "ad_scene",
+   "duration": 3.2667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n07_afterdinner.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.2666666666666666,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_line00.png",
+     "x": 0,
+     "y": 733,
+     "width": 1080,
+     "height": 107,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.267,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 107,
+     "start": 1.88,
+     "in": 0.35,
+     "end": 3.267,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi00_00.png",
+     "x": 82,
+     "y": 733,
+     "width": 168,
+     "height": 107,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi00_01.png",
+     "x": 250,
+     "y": 733,
+     "width": 67,
+     "height": 107,
+     "start": 0.583,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi00_02.png",
+     "x": 317,
+     "y": 733,
+     "width": 109,
+     "height": 107,
+     "start": 0.743,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi00_03.png",
+     "x": 427,
+     "y": 733,
+     "width": 85,
+     "height": 107,
+     "start": 0.964,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi00_04.png",
+     "x": 512,
+     "y": 733,
+     "width": 240,
+     "height": 107,
+     "start": 1.124,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi00_05.png",
+     "x": 752,
+     "y": 733,
+     "width": 173,
+     "height": 107,
+     "start": 1.591,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n07_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 111,
+     "height": 107,
+     "start": 1.936,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n08",
+   "template": "ad_scene",
+   "duration": 4.7667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n08_ideas.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        4.766666666666667,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_line00.png",
+     "x": 0,
+     "y": 749,
+     "width": 1080,
+     "height": 91,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 4.767,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 91,
+     "start": 2.59,
+     "in": 0.35,
+     "end": 4.767,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_00.png",
+     "x": 107,
+     "y": 749,
+     "width": 92,
+     "height": 91,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_01.png",
+     "x": 197,
+     "y": 749,
+     "width": 140,
+     "height": 91,
+     "start": 0.466,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_02.png",
+     "x": 334,
+     "y": 749,
+     "width": 161,
+     "height": 91,
+     "start": 0.823,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_03.png",
+     "x": 492,
+     "y": 749,
+     "width": 60,
+     "height": 91,
+     "start": 1.244,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_04.png",
+     "x": 550,
+     "y": 749,
+     "width": 134,
+     "height": 91,
+     "start": 1.41,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_05.png",
+     "x": 681,
+     "y": 749,
+     "width": 55,
+     "height": 91,
+     "start": 1.831,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_06.png",
+     "x": 734,
+     "y": 749,
+     "width": 115,
+     "height": 91,
+     "start": 1.997,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi00_07.png",
+     "x": 846,
+     "y": 749,
+     "width": 127,
+     "height": 91,
+     "start": 2.355,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi01_00.png",
+     "x": 440,
+     "y": 840,
+     "width": 126,
+     "height": 91,
+     "start": 2.648,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n08_hi01_01.png",
+     "x": 564,
+     "y": 840,
+     "width": 76,
+     "height": 91,
+     "start": 3.069,
+     "in": 0.14,
+     "end": 4.767,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "n09",
+   "template": "ad_scene",
+   "duration": 3.9,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n09_finger.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.9,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_line00.png",
+     "x": 0,
+     "y": 740,
+     "width": 1080,
+     "height": 100,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.9,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 100,
+     "start": 2.35,
+     "in": 0.35,
+     "end": 3.9,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_00.png",
+     "x": 82,
+     "y": 740,
+     "width": 129,
+     "height": 100,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_01.png",
+     "x": 210,
+     "y": 740,
+     "width": 146,
+     "height": 100,
+     "start": 0.605,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_02.png",
+     "x": 355,
+     "y": 740,
+     "width": 150,
+     "height": 100,
+     "start": 0.911,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_03.png",
+     "x": 505,
+     "y": 740,
+     "width": 59,
+     "height": 100,
+     "start": 1.349,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_04.png",
+     "x": 563,
+     "y": 740,
+     "width": 74,
+     "height": 100,
+     "start": 1.521,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_05.png",
+     "x": 636,
+     "y": 740,
+     "width": 107,
+     "height": 100,
+     "start": 1.694,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_06.png",
+     "x": 742,
+     "y": 740,
+     "width": 76,
+     "height": 100,
+     "start": 1.933,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi00_07.png",
+     "x": 817,
+     "y": 740,
+     "width": 103,
+     "height": 100,
+     "start": 2.105,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n09_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 150,
+     "height": 100,
+     "start": 2.41,
+     "in": 0.14,
+     "end": 3.9,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "zoom",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "n10",
+   "template": "ad_scene",
+   "duration": 2.6,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n10_paradox.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.6,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n10_line00.png",
+     "x": 0,
+     "y": 778,
+     "width": 1080,
+     "height": 123,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 2.6,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n10_hi00_00.png",
+     "x": 205,
+     "y": 778,
+     "width": 109,
+     "height": 123,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 2.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n10_hi00_01.png",
+     "x": 316,
+     "y": 778,
+     "width": 103,
+     "height": 123,
+     "start": 0.482,
+     "in": 0.14,
+     "end": 2.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n10_hi00_02.png",
+     "x": 422,
+     "y": 778,
+     "width": 265,
+     "height": 123,
+     "start": 0.664,
+     "in": 0.14,
+     "end": 2.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n10_hi00_03.png",
+     "x": 690,
+     "y": 778,
+     "width": 89,
+     "height": 123,
+     "start": 1.335,
+     "in": 0.14,
+     "end": 2.6,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n10_hi00_04.png",
+     "x": 782,
+     "y": 778,
+     "width": 93,
+     "height": 123,
+     "start": 1.517,
+     "in": 0.14,
+     "end": 2.6,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "fade_black",
+    "duration": 0.8
+   }
+  },
+  {
+   "id": "n11",
+   "template": "ad_scene",
+   "duration": 3.6,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n11_embers.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.6,
+        1.03
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n11_line00.png",
+     "x": 0,
+     "y": 714,
+     "width": 1080,
+     "height": 126,
+     "start": 0.15,
+     "in": 0.35,
+     "end": 3.6,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n11_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 126,
+     "start": 0.6,
+     "in": 0.35,
+     "end": 3.6,
+     "out": 0.35
+    }
+   ],
+   "transition": {
+    "type": "fade_black",
+    "duration": 0.7
+   }
+  },
+  {
+   "id": "n12",
+   "template": "ad_scene",
+   "duration": 4.2,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_n12_paradox.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        4.2,
+        1.0
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n12_line00.png",
+     "x": 0,
+     "y": 703,
+     "width": 1080,
+     "height": 91,
+     "start": 0.15,
+     "in": 0.35,
+     "end": 4.2,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n12_line01.png",
+     "x": 0,
+     "y": 794,
+     "width": 1080,
+     "height": 91,
+     "start": 0.48,
+     "in": 0.35,
+     "end": 4.2,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/n12_line02.png",
+     "x": 0,
+     "y": 885,
+     "width": 1080,
+     "height": 91,
+     "start": 0.82,
+     "in": 0.35,
+     "end": 4.2,
+     "out": 0.35
+    }
+   ],
+   "transition": {
+    "type": "fade_black",
+    "duration": 0.8
+   }
+  },
+  {
+   "id": "d01",
+   "template": "ad_scene",
+   "duration": 3.2667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d01_model.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        3.2666666666666666,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_line00.png",
+     "x": 0,
+     "y": 733,
+     "width": 1080,
+     "height": 107,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 3.267,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 107,
+     "start": 1.91,
+     "in": 0.35,
+     "end": 3.267,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi00_00.png",
+     "x": 82,
+     "y": 733,
+     "width": 118,
+     "height": 107,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi00_01.png",
+     "x": 200,
+     "y": 733,
+     "width": 223,
+     "height": 107,
+     "start": 0.504,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi00_02.png",
+     "x": 423,
+     "y": 733,
+     "width": 128,
+     "height": 107,
+     "start": 0.934,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi00_03.png",
+     "x": 551,
+     "y": 733,
+     "width": 130,
+     "height": 107,
+     "start": 1.194,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi00_04.png",
+     "x": 682,
+     "y": 733,
+     "width": 104,
+     "height": 107,
+     "start": 1.567,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi00_05.png",
+     "x": 786,
+     "y": 733,
+     "width": 158,
+     "height": 107,
+     "start": 1.714,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d01_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 111,
+     "height": 107,
+     "start": 1.975,
+     "in": 0.14,
+     "end": 3.267,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d02",
+   "template": "ad_scene",
+   "duration": 4.7,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d02_plan.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        4.7,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_line00.png",
+     "x": 0,
+     "y": 746,
+     "width": 1080,
+     "height": 94,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 4.7,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 94,
+     "start": 2.45,
+     "in": 0.35,
+     "end": 4.7,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_00.png",
+     "x": 82,
+     "y": 746,
+     "width": 105,
+     "height": 94,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_01.png",
+     "x": 185,
+     "y": 746,
+     "width": 94,
+     "height": 94,
+     "start": 0.546,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_02.png",
+     "x": 277,
+     "y": 746,
+     "width": 105,
+     "height": 94,
+     "start": 0.723,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_03.png",
+     "x": 380,
+     "y": 746,
+     "width": 142,
+     "height": 94,
+     "start": 0.969,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_04.png",
+     "x": 520,
+     "y": 746,
+     "width": 77,
+     "height": 94,
+     "start": 1.283,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_05.png",
+     "x": 595,
+     "y": 746,
+     "width": 123,
+     "height": 94,
+     "start": 1.46,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_06.png",
+     "x": 716,
+     "y": 746,
+     "width": 65,
+     "height": 94,
+     "start": 1.842,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_07.png",
+     "x": 779,
+     "y": 746,
+     "width": 75,
+     "height": 94,
+     "start": 2.088,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi00_08.png",
+     "x": 852,
+     "y": 746,
+     "width": 126,
+     "height": 94,
+     "start": 2.265,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 52,
+     "height": 94,
+     "start": 2.511,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi01_01.png",
+     "x": 132,
+     "y": 840,
+     "width": 124,
+     "height": 94,
+     "start": 2.757,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d02_hi01_02.png",
+     "x": 254,
+     "y": 840,
+     "width": 186,
+     "height": 94,
+     "start": 3.07,
+     "in": 0.14,
+     "end": 4.7,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d03",
+   "template": "ad_scene",
+   "duration": 2.8,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d03_workshop.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.8,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_line00.png",
+     "x": 0,
+     "y": 781,
+     "width": 1080,
+     "height": 117,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 2.8,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_hi00_00.png",
+     "x": 82,
+     "y": 781,
+     "width": 133,
+     "height": 117,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_hi00_01.png",
+     "x": 217,
+     "y": 781,
+     "width": 162,
+     "height": 117,
+     "start": 0.569,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_hi00_02.png",
+     "x": 381,
+     "y": 781,
+     "width": 61,
+     "height": 117,
+     "start": 0.896,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_hi00_03.png",
+     "x": 443,
+     "y": 781,
+     "width": 75,
+     "height": 117,
+     "start": 1.107,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_hi00_04.png",
+     "x": 519,
+     "y": 781,
+     "width": 135,
+     "height": 117,
+     "start": 1.259,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d03_hi00_05.png",
+     "x": 656,
+     "y": 781,
+     "width": 173,
+     "height": 117,
+     "start": 1.47,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "zoom",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d04",
+   "template": "ad_scene",
+   "duration": 6.4,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d04_lever.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        6.4,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d04_future.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        1.85,
+        1.0
+       ],
+       [
+        6.4,
+        1.05
+       ]
+      ]
+     },
+     "start": 1.85,
+     "in": 0.55,
+     "end": 6.9,
+     "out": 0.0
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_line00.png",
+     "x": 0,
+     "y": 749,
+     "width": 1080,
+     "height": 91,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 6.4,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 91,
+     "start": 2.44,
+     "in": 0.35,
+     "end": 6.4,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_00.png",
+     "x": 82,
+     "y": 749,
+     "width": 102,
+     "height": 91,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_01.png",
+     "x": 182,
+     "y": 749,
+     "width": 126,
+     "height": 91,
+     "start": 0.577,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_02.png",
+     "x": 305,
+     "y": 749,
+     "width": 154,
+     "height": 91,
+     "start": 0.932,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_03.png",
+     "x": 457,
+     "y": 749,
+     "width": 73,
+     "height": 91,
+     "start": 1.286,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_04.png",
+     "x": 527,
+     "y": 749,
+     "width": 138,
+     "height": 91,
+     "start": 1.363,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_05.png",
+     "x": 662,
+     "y": 749,
+     "width": 156,
+     "height": 91,
+     "start": 1.718,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi00_06.png",
+     "x": 816,
+     "y": 749,
+     "width": 51,
+     "height": 91,
+     "start": 2.226,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 158,
+     "height": 91,
+     "start": 2.504,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_01.png",
+     "x": 237,
+     "y": 840,
+     "width": 182,
+     "height": 91,
+     "start": 2.858,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_02.png",
+     "x": 416,
+     "y": 840,
+     "width": 122,
+     "height": 91,
+     "start": 3.367,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_03.png",
+     "x": 535,
+     "y": 840,
+     "width": 126,
+     "height": 91,
+     "start": 3.798,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_04.png",
+     "x": 659,
+     "y": 840,
+     "width": 118,
+     "height": 91,
+     "start": 4.153,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_05.png",
+     "x": 775,
+     "y": 840,
+     "width": 81,
+     "height": 91,
+     "start": 4.584,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d04_hi01_06.png",
+     "x": 854,
+     "y": 840,
+     "width": 145,
+     "height": 91,
+     "start": 4.784,
+     "in": 0.14,
+     "end": 6.4,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "zoom",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d05",
+   "template": "ad_scene",
+   "duration": 6.2333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d05_press.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        6.233333333333333,
+        1.07
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d05_vanish.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        2.0,
+        1.0
+       ],
+       [
+        6.233333333333333,
+        1.07
+       ]
+      ]
+     },
+     "start": 2.0,
+     "in": 0.55,
+     "end": 6.733,
+     "out": 0.0
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_line00.png",
+     "x": 0,
+     "y": 749,
+     "width": 1080,
+     "height": 91,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 6.233,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 91,
+     "start": 2.8,
+     "in": 0.35,
+     "end": 6.233,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_00.png",
+     "x": 82,
+     "y": 749,
+     "width": 118,
+     "height": 91,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_01.png",
+     "x": 197,
+     "y": 749,
+     "width": 51,
+     "height": 91,
+     "start": 0.553,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_02.png",
+     "x": 246,
+     "y": 749,
+     "width": 126,
+     "height": 91,
+     "start": 0.806,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_03.png",
+     "x": 369,
+     "y": 749,
+     "width": 128,
+     "height": 91,
+     "start": 1.13,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_04.png",
+     "x": 494,
+     "y": 749,
+     "width": 119,
+     "height": 91,
+     "start": 1.524,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_05.png",
+     "x": 610,
+     "y": 749,
+     "width": 76,
+     "height": 91,
+     "start": 1.847,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_06.png",
+     "x": 684,
+     "y": 749,
+     "width": 79,
+     "height": 91,
+     "start": 2.171,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_07.png",
+     "x": 761,
+     "y": 749,
+     "width": 131,
+     "height": 91,
+     "start": 2.354,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi00_08.png",
+     "x": 889,
+     "y": 749,
+     "width": 62,
+     "height": 91,
+     "start": 2.677,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 152,
+     "height": 91,
+     "start": 2.86,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi01_01.png",
+     "x": 231,
+     "y": 840,
+     "width": 73,
+     "height": 91,
+     "start": 3.254,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi01_02.png",
+     "x": 302,
+     "y": 840,
+     "width": 156,
+     "height": 91,
+     "start": 3.324,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi01_03.png",
+     "x": 455,
+     "y": 840,
+     "width": 51,
+     "height": 91,
+     "start": 3.788,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi01_04.png",
+     "x": 504,
+     "y": 840,
+     "width": 108,
+     "height": 91,
+     "start": 4.041,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d05_hi01_05.png",
+     "x": 610,
+     "y": 840,
+     "width": 203,
+     "height": 91,
+     "start": 4.295,
+     "in": 0.14,
+     "end": 6.233,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d06",
+   "template": "ad_scene",
+   "duration": 2.4333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d06_hand.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.433333333333333,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d06_line00.png",
+     "x": 0,
+     "y": 768,
+     "width": 1080,
+     "height": 143,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 2.433,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d06_hi00_00.png",
+     "x": 256,
+     "y": 768,
+     "width": 245,
+     "height": 143,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 2.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d06_hi00_01.png",
+     "x": 507,
+     "y": 768,
+     "width": 145,
+     "height": 143,
+     "start": 0.671,
+     "in": 0.14,
+     "end": 2.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d06_hi00_02.png",
+     "x": 658,
+     "y": 768,
+     "width": 166,
+     "height": 143,
+     "start": 0.909,
+     "in": 0.14,
+     "end": 2.433,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "slide_left",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d07",
+   "template": "ad_scene",
+   "duration": 2.1,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d07_filby.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.1,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d07_line00.png",
+     "x": 0,
+     "y": 768,
+     "width": 1080,
+     "height": 143,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 2.1,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d07_hi00_00.png",
+     "x": 82,
+     "y": 768,
+     "width": 146,
+     "height": 143,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 2.1,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d07_hi00_01.png",
+     "x": 234,
+     "y": 768,
+     "width": 88,
+     "height": 143,
+     "start": 0.491,
+     "in": 0.14,
+     "end": 2.1,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d07_hi00_02.png",
+     "x": 327,
+     "y": 768,
+     "width": 176,
+     "height": 143,
+     "start": 0.63,
+     "in": 0.14,
+     "end": 2.1,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "slide_right",
+    "duration": 0.4
+   }
+  },
+  {
+   "id": "d08",
+   "template": "ad_scene",
+   "duration": 6.5,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d08_doctor.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        6.5,
+        1.05
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d08_empty.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        2.55,
+        1.0
+       ],
+       [
+        6.5,
+        1.05
+       ]
+      ]
+     },
+     "start": 2.55,
+     "in": 0.55,
+     "end": 7.0,
+     "out": 0.0
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_line00.png",
+     "x": 0,
+     "y": 709,
+     "width": 1080,
+     "height": 87,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 6.5,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_line01.png",
+     "x": 0,
+     "y": 796,
+     "width": 1080,
+     "height": 87,
+     "start": 2.47,
+     "in": 0.35,
+     "end": 6.5,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_line02.png",
+     "x": 0,
+     "y": 883,
+     "width": 1080,
+     "height": 87,
+     "start": 4.68,
+     "in": 0.35,
+     "end": 6.5,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_00.png",
+     "x": 82,
+     "y": 709,
+     "width": 167,
+     "height": 87,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_01.png",
+     "x": 246,
+     "y": 709,
+     "width": 94,
+     "height": 87,
+     "start": 0.774,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_02.png",
+     "x": 337,
+     "y": 709,
+     "width": 103,
+     "height": 87,
+     "start": 1.061,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_03.png",
+     "x": 437,
+     "y": 709,
+     "width": 91,
+     "height": 87,
+     "start": 1.223,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_04.png",
+     "x": 525,
+     "y": 709,
+     "width": 50,
+     "height": 87,
+     "start": 1.386,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_05.png",
+     "x": 572,
+     "y": 709,
+     "width": 123,
+     "height": 87,
+     "start": 1.61,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_06.png",
+     "x": 692,
+     "y": 709,
+     "width": 68,
+     "height": 87,
+     "start": 1.959,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi00_07.png",
+     "x": 757,
+     "y": 709,
+     "width": 159,
+     "height": 87,
+     "start": 2.246,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_00.png",
+     "x": 82,
+     "y": 796,
+     "width": 159,
+     "height": 87,
+     "start": 2.533,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_01.png",
+     "x": 238,
+     "y": 796,
+     "width": 135,
+     "height": 87,
+     "start": 2.883,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_02.png",
+     "x": 370,
+     "y": 796,
+     "width": 46,
+     "height": 87,
+     "start": 3.232,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_03.png",
+     "x": 413,
+     "y": 796,
+     "width": 73,
+     "height": 87,
+     "start": 3.394,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_04.png",
+     "x": 483,
+     "y": 796,
+     "width": 78,
+     "height": 87,
+     "start": 3.557,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_05.png",
+     "x": 558,
+     "y": 796,
+     "width": 133,
+     "height": 87,
+     "start": 3.719,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_06.png",
+     "x": 688,
+     "y": 796,
+     "width": 118,
+     "height": 87,
+     "start": 4.006,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_07.png",
+     "x": 803,
+     "y": 796,
+     "width": 50,
+     "height": 87,
+     "start": 4.23,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi01_08.png",
+     "x": 850,
+     "y": 796,
+     "width": 117,
+     "height": 87,
+     "start": 4.455,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi02_00.png",
+     "x": 82,
+     "y": 883,
+     "width": 79,
+     "height": 87,
+     "start": 4.742,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d08_hi02_01.png",
+     "x": 158,
+     "y": 883,
+     "width": 120,
+     "height": 87,
+     "start": 4.904,
+     "in": 0.14,
+     "end": 6.5,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "d09",
+   "template": "ad_scene",
+   "duration": 8.5,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d09_reply.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        8.5,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d09_lab.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        1.6,
+        1.0
+       ],
+       [
+        8.5,
+        1.06
+       ]
+      ]
+     },
+     "start": 1.6,
+     "in": 0.55,
+     "end": 9.0,
+     "out": 0.0
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_line00.png",
+     "x": 0,
+     "y": 709,
+     "width": 1080,
+     "height": 87,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 8.5,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_line01.png",
+     "x": 0,
+     "y": 796,
+     "width": 1080,
+     "height": 87,
+     "start": 2.77,
+     "in": 0.35,
+     "end": 8.5,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_line02.png",
+     "x": 0,
+     "y": 883,
+     "width": 1080,
+     "height": 87,
+     "start": 5.66,
+     "in": 0.35,
+     "end": 8.5,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_00.png",
+     "x": 82,
+     "y": 709,
+     "width": 216,
+     "height": 87,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_01.png",
+     "x": 296,
+     "y": 709,
+     "width": 94,
+     "height": 87,
+     "start": 1.031,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_02.png",
+     "x": 387,
+     "y": 709,
+     "width": 123,
+     "height": 87,
+     "start": 1.228,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_03.png",
+     "x": 507,
+     "y": 709,
+     "width": 88,
+     "height": 87,
+     "start": 1.578,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_04.png",
+     "x": 592,
+     "y": 709,
+     "width": 95,
+     "height": 87,
+     "start": 1.776,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_05.png",
+     "x": 684,
+     "y": 709,
+     "width": 134,
+     "height": 87,
+     "start": 2.126,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi00_06.png",
+     "x": 815,
+     "y": 709,
+     "width": 155,
+     "height": 87,
+     "start": 2.476,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_00.png",
+     "x": 82,
+     "y": 796,
+     "width": 115,
+     "height": 87,
+     "start": 2.827,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_01.png",
+     "x": 194,
+     "y": 796,
+     "width": 45,
+     "height": 87,
+     "start": 3.253,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_02.png",
+     "x": 236,
+     "y": 796,
+     "width": 71,
+     "height": 87,
+     "start": 3.451,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_03.png",
+     "x": 304,
+     "y": 796,
+     "width": 95,
+     "height": 87,
+     "start": 3.527,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_04.png",
+     "x": 396,
+     "y": 796,
+     "width": 89,
+     "height": 87,
+     "start": 3.725,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_05.png",
+     "x": 482,
+     "y": 796,
+     "width": 78,
+     "height": 87,
+     "start": 3.922,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_06.png",
+     "x": 557,
+     "y": 796,
+     "width": 83,
+     "height": 87,
+     "start": 4.12,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_07.png",
+     "x": 637,
+     "y": 796,
+     "width": 122,
+     "height": 87,
+     "start": 4.47,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_08.png",
+     "x": 756,
+     "y": 796,
+     "width": 63,
+     "height": 87,
+     "start": 4.897,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_09.png",
+     "x": 816,
+     "y": 796,
+     "width": 50,
+     "height": 87,
+     "start": 5.094,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi01_10.png",
+     "x": 863,
+     "y": 796,
+     "width": 89,
+     "height": 87,
+     "start": 5.368,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi02_00.png",
+     "x": 82,
+     "y": 883,
+     "width": 116,
+     "height": 87,
+     "start": 5.718,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi02_01.png",
+     "x": 195,
+     "y": 883,
+     "width": 69,
+     "height": 87,
+     "start": 6.068,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d09_hi02_02.png",
+     "x": 261,
+     "y": 883,
+     "width": 235,
+     "height": 87,
+     "start": 6.266,
+     "in": 0.14,
+     "end": 8.5,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "zoom",
+    "duration": 0.5
+   }
+  },
+  {
+   "id": "d10",
+   "template": "ad_scene",
+   "duration": 4.9667,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_d10_invite.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        4.966666666666667,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_line00.png",
+     "x": 0,
+     "y": 733,
+     "width": 1080,
+     "height": 107,
+     "start": 0.24,
+     "in": 0.35,
+     "end": 4.967,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 107,
+     "start": 1.84,
+     "in": 0.35,
+     "end": 4.967,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_00.png",
+     "x": 82,
+     "y": 733,
+     "width": 137,
+     "height": 107,
+     "start": 0.3,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_01.png",
+     "x": 220,
+     "y": 733,
+     "width": 95,
+     "height": 107,
+     "start": 0.588,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_02.png",
+     "x": 315,
+     "y": 733,
+     "width": 145,
+     "height": 107,
+     "start": 0.772,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_03.png",
+     "x": 461,
+     "y": 733,
+     "width": 159,
+     "height": 107,
+     "start": 1.009,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_04.png",
+     "x": 620,
+     "y": 733,
+     "width": 85,
+     "height": 107,
+     "start": 1.245,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_05.png",
+     "x": 705,
+     "y": 733,
+     "width": 106,
+     "height": 107,
+     "start": 1.378,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi00_06.png",
+     "x": 811,
+     "y": 733,
+     "width": 161,
+     "height": 107,
+     "start": 1.615,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/d10_hi01_00.png",
+     "x": 82,
+     "y": 840,
+     "width": 223,
+     "height": 107,
+     "start": 1.902,
+     "in": 0.14,
+     "end": 4.967,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "fade_black",
+    "duration": 0.7
+   }
+  },
+  {
+   "id": "e01",
+   "template": "ad_scene",
+   "duration": 2.8,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_e01_machine.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.8,
+        1.06
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_line00.png",
+     "x": 0,
+     "y": 733,
+     "width": 1080,
+     "height": 107,
+     "start": 0.09,
+     "in": 0.35,
+     "end": 2.8,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 107,
+     "start": 1.48,
+     "in": 0.35,
+     "end": 2.8,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi00_00.png",
+     "x": 200,
+     "y": 733,
+     "width": 226,
+     "height": 107,
+     "start": 0.15,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi00_01.png",
+     "x": 426,
+     "y": 733,
+     "width": 111,
+     "height": 107,
+     "start": 0.64,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi00_02.png",
+     "x": 537,
+     "y": 733,
+     "width": 152,
+     "height": 107,
+     "start": 0.902,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi00_03.png",
+     "x": 689,
+     "y": 733,
+     "width": 191,
+     "height": 107,
+     "start": 1.221,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi01_00.png",
+     "x": 213,
+     "y": 840,
+     "width": 141,
+     "height": 107,
+     "start": 1.54,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi01_01.png",
+     "x": 354,
+     "y": 840,
+     "width": 57,
+     "height": 107,
+     "start": 1.745,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi01_02.png",
+     "x": 412,
+     "y": 840,
+     "width": 124,
+     "height": 107,
+     "start": 1.951,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi01_03.png",
+     "x": 536,
+     "y": 840,
+     "width": 83,
+     "height": 107,
+     "start": 2.156,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi01_04.png",
+     "x": 620,
+     "y": 840,
+     "width": 167,
+     "height": 107,
+     "start": 2.304,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e01_hi01_05.png",
+     "x": 787,
+     "y": 840,
+     "width": 80,
+     "height": 107,
+     "start": 2.5,
+     "in": 0.14,
+     "end": 2.8,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "dissolve",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "e02",
+   "template": "ad_scene",
+   "duration": 4.4333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_e02_traveller.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        4.433333333333334,
+        1.07
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_line00.png",
+     "x": 0,
+     "y": 746,
+     "width": 1080,
+     "height": 94,
+     "start": 0.64,
+     "in": 0.35,
+     "end": 4.433,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_line01.png",
+     "x": 0,
+     "y": 840,
+     "width": 1080,
+     "height": 94,
+     "start": 2.36,
+     "in": 0.35,
+     "end": 4.433,
+     "out": 0.35
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_00.png",
+     "x": 149,
+     "y": 746,
+     "width": 100,
+     "height": 94,
+     "start": 0.7,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_01.png",
+     "x": 247,
+     "y": 746,
+     "width": 119,
+     "height": 94,
+     "start": 0.843,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_02.png",
+     "x": 365,
+     "y": 746,
+     "width": 82,
+     "height": 94,
+     "start": 1.042,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_03.png",
+     "x": 445,
+     "y": 746,
+     "width": 161,
+     "height": 94,
+     "start": 1.185,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_04.png",
+     "x": 604,
+     "y": 746,
+     "width": 53,
+     "height": 94,
+     "start": 1.55,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_05.png",
+     "x": 655,
+     "y": 746,
+     "width": 119,
+     "height": 94,
+     "start": 1.748,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi00_06.png",
+     "x": 772,
+     "y": 746,
+     "width": 159,
+     "height": 94,
+     "start": 2.057,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_00.png",
+     "x": 106,
+     "y": 840,
+     "width": 66,
+     "height": 94,
+     "start": 2.421,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_01.png",
+     "x": 170,
+     "y": 840,
+     "width": 98,
+     "height": 94,
+     "start": 2.565,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_02.png",
+     "x": 266,
+     "y": 840,
+     "width": 149,
+     "height": 94,
+     "start": 2.818,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_03.png",
+     "x": 413,
+     "y": 840,
+     "width": 162,
+     "height": 94,
+     "start": 3.072,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_04.png",
+     "x": 573,
+     "y": 840,
+     "width": 99,
+     "height": 94,
+     "start": 3.491,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_05.png",
+     "x": 670,
+     "y": 840,
+     "width": 85,
+     "height": 94,
+     "start": 3.745,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_06.png",
+     "x": 753,
+     "y": 840,
+     "width": 86,
+     "height": 94,
+     "start": 3.888,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e02_hi01_07.png",
+     "x": 837,
+     "y": 840,
+     "width": 137,
+     "height": 94,
+     "start": 4.087,
+     "in": 0.14,
+     "end": 4.433,
+     "out": 0.25
+    }
+   ],
+   "transition": {
+    "type": "fade_black",
+    "duration": 0.466667
+   }
+  },
+  {
+   "id": "e03",
+   "template": "ad_scene",
+   "duration": 2.2,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_e03_machine.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        2.2,
+        1.04
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/e03_line00.png",
+     "x": 0,
+     "y": 772,
+     "width": 1080,
+     "height": 136,
+     "start": 0.05,
+     "in": 0.35,
+     "end": 2.2,
+     "out": 0.35
+    }
+   ],
+   "transition": {
+    "type": "fade_black",
+    "duration": 1.0
+   }
+  },
+  {
+   "id": "e04",
+   "template": "ad_scene",
+   "duration": 1.0333,
+   "elements": [
+    {
+     "kind": "photo",
+     "path": "projects/magic_of_words_ep01_dialogue/assets/bg_black.png",
+     "x": 0,
+     "y": 0,
+     "width": 1080,
+     "height": 1920,
+     "keyframes": {
+      "zoom": [
+       [
+        0,
+        1.0
+       ],
+       [
+        1.0333333333333334,
+        1.0
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "audio": {
+  "tracks": [
+   {
+    "role": "music",
+    "wav": "audio/music.wav",
+    "gain": 0.8
+   },
+   {
+    "role": "sfx",
+    "wav": "audio/fire.wav",
+    "gain": 0.6
+   },
+   {
+    "role": "sfx",
+    "wav": "audio/sfx.wav",
+    "gain": 0.8
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/t00.wav",
+    "start": 1.9,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n01.wav",
+    "start": 7.0,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n02.wav",
+    "start": 10.4667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n03.wav",
+    "start": 13.0333,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n04.wav",
+    "start": 15.8667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n05.wav",
+    "start": 18.0667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n06.wav",
+    "start": 21.5667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n07.wav",
+    "start": 24.7,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n08.wav",
+    "start": 27.5,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n09.wav",
+    "start": 31.8,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/n10.wav",
+    "start": 35.3,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d01.wav",
+    "start": 43.4,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d02.wav",
+    "start": 46.2667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d03.wav",
+    "start": 50.5667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d04.wav",
+    "start": 52.9667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d05.wav",
+    "start": 58.9667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d06.wav",
+    "start": 64.8,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d07.wav",
+    "start": 66.8333,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d08.wav",
+    "start": 68.5333,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d09.wav",
+    "start": 74.5667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/d10.wav",
+    "start": 82.5667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/e01.wav",
+    "start": 86.6833,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   },
+   {
+    "role": "narration",
+    "wav": "audio/narration/e02.wav",
+    "start": 89.5667,
+    "processing": {
+     "eq": true,
+     "compression": true,
+     "normalize": true,
+     "limit": true
+    }
+   }
+  ],
+  "ducking": {
+   "duck_gain": 0.35
+  }
+ }
+}

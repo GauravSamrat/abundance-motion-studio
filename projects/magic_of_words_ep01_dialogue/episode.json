@@ -1,0 +1,306 @@
+{
+ "schema": "mow-episode/1",
+ "title": "The Time Machine - Chapter I, opening",
+ "fps": 30,
+ "shots": [
+  {
+   "id": "s00",
+   "treatment": "title",
+   "bg": "title",
+   "en": "The Time Machine, by H. G. Wells. Chapter I.",
+   "hi": "द टाइम मशीन\nH. G. Wells\nअध्याय एक",
+   "say": "एच. जी. वेल्स। द टाइम मशीन। पहला अध्याय।",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 2,
+   "emphasis": [],
+   "size": 84,
+   "music": 0.0,
+   "sfx": [
+    [
+     "page",
+     0.3
+    ]
+   ],
+   "why": "Open a book, not a trailer.",
+   "delivery": "low, unhurried",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "s01",
+   "treatment": "sentence",
+   "bg": "page",
+   "en": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us.",
+   "hi": "टाइम ट्रैवलर (उसके बारे में बात करने के लिए यही नाम सुविधाजनक रहेगा) हमें एक गूढ़ विषय समझा रहा था।",
+   "say": "टाइम ट्रैवलर, उसके बारे में बात करने के लिए यही नाम सुविधाजनक रहेगा, हमें एक गूढ़ विषय समझा रहा था।",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 3.0,
+   "emphasis": [
+    "गूढ़"
+   ],
+   "size": 62,
+   "music": 0.0,
+   "sfx": [],
+   "why": "Read the first sentence as a book page.",
+   "delivery": "intimate, as if remembering",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "s02",
+   "treatment": "sentence",
+   "bg": "lamp",
+   "en": "His grey eyes shone and twinkled, and his usually pale face was flushed and animated.",
+   "hi": "उसकी धूसर आँखें चमक और झिलमिला रही थीं, और आमतौर पर पीला रहने वाला उसका चेहरा सुर्ख़ और जोश से भरा था।",
+   "say": "उसकी धूसर आँखें चमक और झिलमिला रही थीं, और आमतौर पर पीला रहने वाला उसका चेहरा सुर्ख़ और जोश से भरा था।",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 3.0,
+   "emphasis": [
+    "चमक",
+    "झिलमिला",
+    "सुर्ख़"
+   ],
+   "size": 62,
+   "music": 0.0,
+   "sfx": [],
+   "why": "Light carries his excitement; no face is shown.",
+   "delivery": "warmer on चमक",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "s03",
+   "treatment": "sentence",
+   "bg": "glass",
+   "en": "The fire burnt brightly, and the soft radiance of the incandescent lights in the lilies of silver caught the bubbles that flashed and passed in our glasses.",
+   "hi": "आग तेज़ जल रही थी, और चाँदी के lily-आकार के दीपों में लगी incandescent बत्तियों की कोमल आभा, हमारे गिलासों में कौंधकर गुज़रते बुलबुलों पर पड़ रही थी।",
+   "say": "आग तेज़ जल रही थी, और चाँदी के लिली आकार के दीपों में लगी इनकैन्डेसेंट बत्तियों की कोमल आभा, हमारे गिलासों में कौंधकर गुज़रते बुलबुलों पर पड़ रही थी।",
+   "voice": "hm_omega",
+   "speed": 122,
+   "hold": 3.5,
+   "emphasis": [
+    "आभा",
+    "बुलबुलों"
+   ],
+   "size": 58,
+   "music": 0.0,
+   "sfx": [
+    [
+     "chime",
+     5.0
+    ]
+   ],
+   "why": "The most visual sentence.",
+   "delivery": "slow, savour आभा",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "s04",
+   "treatment": "sentence",
+   "bg": "chairs",
+   "en": "Our chairs, being his patents, embraced and caressed us rather than submitted to be sat upon, and there was that luxurious after-dinner atmosphere, when thought runs gracefully free of the trammels of precision.",
+   "hi": "हमारी कुर्सियाँ, जो उसी के पेटेंट थीं, महज़ बैठने के लिए ख़ुद को पेश नहीं करती थीं, बल्कि हमें बाँहों में भरकर सहलाती थीं; और भोजन के बाद का वह आरामदेह माहौल था, जब विचार बारीकी के बंधनों से मुक्त होकर बड़ी सहजता से दौड़ते हैं।",
+   "say": "हमारी कुर्सियाँ, जो उसी के पेटेंट थीं, महज़ बैठने के लिए ख़ुद को पेश नहीं करती थीं, बल्कि हमें बाँहों में भरकर सहलाती थीं; और भोजन के बाद का वह आरामदेह माहौल था, जब विचार बारीकी के बंधनों से मुक्त होकर बड़ी सहजता से दौड़ते हैं।",
+   "voice": "hm_omega",
+   "speed": 125,
+   "hold": 4,
+   "emphasis": [
+    "सहलाती",
+    "मुक्त"
+   ],
+   "size": 54,
+   "music": 0.5,
+   "sfx": [],
+   "why": "Ease; music enters.",
+   "delivery": "relaxed, a little amused",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "s05",
+   "treatment": "sentence",
+   "bg": "finger",
+   "en": "And he put it to us in this way, marking the points with a lean forefinger, as we sat and lazily admired his earnestness over this new paradox (as we thought it) and his fecundity.",
+   "hi": "और उसने अपनी पतली तर्जनी से एक-एक बात पर ज़ोर देते हुए हमें यह इस तरह समझाया, जबकि हम आराम से बैठे उसकी लगन और उर्वर कल्पना को सराह रहे थे, इस नए paradox पर (जैसा कि हमने उसे समझा था)।",
+   "say": "और उसने अपनी पतली तर्जनी से, एक-एक बात पर ज़ोर देते हुए, हमें यह इस तरह समझाया। जबकि हम आराम से बैठे, उसकी लगन और उर्वर कल्पना को सराह रहे थे। इस नए पैराडॉक्स पर। जैसा कि हमने उसे समझा था।",
+   "voice": "hm_omega",
+   "speed": 122,
+   "hold": 3.0,
+   "emphasis": [
+    "तर्जनी",
+    "paradox"
+   ],
+   "size": 56,
+   "music": 0.5,
+   "sfx": [],
+   "why": "Order is rearranged so the Hindi ends on the narrator's doubt.",
+   "delivery": "drop the voice at the end",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "s06",
+   "treatment": "phrase",
+   "bg": "quiet",
+   "en": "(as we thought it)",
+   "hi": "(जैसा कि हमने\nउसे समझा था)",
+   "say": "",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 4.5,
+   "emphasis": [],
+   "size": 80,
+   "music": 0.0,
+   "sfx": [],
+   "why": "The hidden turn: the narrator sees it differently now.",
+   "delivery": "silence",
+   "camera": "still"
+  },
+  {
+   "id": "s07",
+   "treatment": "word",
+   "bg": "quiet",
+   "en": "paradox",
+   "hi": "paradox\nऐसी बात जो उलटी लगे,\nफिर भी सोचने पर मजबूर करे",
+   "say": "",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 5,
+   "emphasis": [
+    "paradox"
+   ],
+   "size": 60,
+   "music": 0.0,
+   "sfx": [],
+   "why": "One optional gloss, clearly ours and not Wells's.",
+   "delivery": "silence",
+   "camera": "still"
+  },
+  {
+   "id": "p01",
+   "treatment": "paragraph",
+   "bg": "page",
+   "en": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us. His grey eyes shone and twinkled, and his usually pale face was flushed and animated. The fire burnt brightly, and the soft radiance of the incandescent lights in the lilies of silver caught the bubbles that flashed and passed in our glasses.",
+   "hi": "टाइम ट्रैवलर (उसके बारे में बात करने के लिए यही नाम सुविधाजनक रहेगा) हमें एक गूढ़ विषय समझा रहा था। उसकी धूसर आँखें चमक और झिलमिला रही थीं, और आमतौर पर पीला रहने वाला उसका चेहरा सुर्ख़ और जोश से भरा था। आग तेज़ जल रही थी, और चाँदी के lily-आकार के दीपों में लगी incandescent बत्तियों की कोमल आभा, हमारे गिलासों में कौंधकर गुज़रते बुलबुलों पर पड़ रही थी।",
+   "say": "",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 22,
+   "emphasis": [],
+   "size": 50,
+   "music": 0.3,
+   "sfx": [
+    [
+     "page",
+     0.1
+    ]
+   ],
+   "why": "The viewer reads alone.",
+   "delivery": "silence",
+   "camera": "still"
+  },
+  {
+   "id": "p02",
+   "treatment": "paragraph",
+   "bg": "page",
+   "en": "Our chairs, being his patents, embraced and caressed us rather than submitted to be sat upon, and there was that luxurious after-dinner atmosphere, when thought runs gracefully free of the trammels of precision. And he put it to us in this way, marking the points with a lean forefinger, as we sat and lazily admired his earnestness over this new paradox (as we thought it) and his fecundity.",
+   "hi": "हमारी कुर्सियाँ, जो उसी के पेटेंट थीं, महज़ बैठने के लिए ख़ुद को पेश नहीं करती थीं, बल्कि हमें बाँहों में भरकर सहलाती थीं; और भोजन के बाद का वह आरामदेह माहौल था, जब विचार बारीकी के बंधनों से मुक्त होकर बड़ी सहजता से दौड़ते हैं। और उसने अपनी पतली तर्जनी से एक-एक बात पर ज़ोर देते हुए हमें यह इस तरह समझाया, जबकि हम आराम से बैठे उसकी लगन और उर्वर कल्पना को सराह रहे थे, इस नए paradox पर (जैसा कि हमने उसे समझा था)।",
+   "say": "",
+   "voice": "hm_omega",
+   "speed": 128,
+   "hold": 25,
+   "emphasis": [],
+   "size": 50,
+   "music": 0.3,
+   "sfx": [
+    [
+     "page",
+     0.1
+    ]
+   ],
+   "why": "The viewer reads alone.",
+   "delivery": "silence",
+   "camera": "still"
+  },
+  {
+   "id": "d01",
+   "treatment": "sentence",
+   "bg": "traveller",
+   "en": "You must follow me carefully. I shall have to controvert one or two ideas that are almost universally accepted. The geometry, for instance, they taught you at school is founded on a misconception.",
+   "hi": "“तुम्हें मेरी बात ध्यान से समझनी होगी। मुझे एक-दो ऐसे विचारों का खंडन करना पड़ेगा, जिन्हें लगभग सभी मानते हैं। मसलन, जो geometry तुम्हें स्कूल में पढ़ाई गई, वह एक गलत धारणा पर टिकी है।”",
+   "say": "तुम्हें मेरी बात ध्यान से समझनी होगी। मुझे एक दो ऐसे विचारों का खंडन करना पड़ेगा, जिन्हें लगभग सभी मानते हैं। मसलन, जो ज्योमेट्री तुम्हें स्कूल में पढ़ाई गई, वह एक गलत धारणा पर टिकी है।",
+   "voice": "hm_psi",
+   "speed": 140,
+   "hold": 3.0,
+   "emphasis": [
+    "geometry",
+    "गलत"
+   ],
+   "size": 56,
+   "music": 0.35,
+   "sfx": [],
+   "why": "His voice arrives.",
+   "delivery": "eager, precise",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "d02",
+   "treatment": "sentence",
+   "bg": "room",
+   "en": "Is not that rather a large thing to expect us to begin upon? said Filby, an argumentative person with red hair.",
+   "hi": "“क्या शुरुआत में ही हमसे यह मान लेने की उम्मीद करना कुछ ज़्यादा नहीं है?” लाल बालों वाले, बहसप्रिय Filby ने कहा।",
+   "say": "क्या शुरुआत में ही हमसे यह मान लेने की उम्मीद करना कुछ ज़्यादा नहीं है? लाल बालों वाले, बहसप्रिय फ़िल्बी ने कहा।",
+   "voice": "hm_omega",
+   "speed": 145,
+   "hold": 3.0,
+   "emphasis": [
+    "Filby"
+   ],
+   "size": 62,
+   "music": 0.2,
+   "sfx": [],
+   "why": "Show the room as someone else speaks.",
+   "delivery": "quicker, challenging",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "d03",
+   "treatment": "sentence",
+   "bg": "traveller",
+   "en": "I do not mean to ask you to accept anything without reasonable ground for it. You will soon admit as much as I need from you.",
+   "hi": "“मैं तुमसे बिना किसी उचित आधार के कुछ भी मान लेने को नहीं कहता। जितना मुझे चाहिए, उतना तुम जल्द ही ख़ुद मान लोगे।”",
+   "say": "“मैं तुमसे बिना किसी उचित आधार के कुछ भी मान लेने को नहीं कहता। जितना मुझे चाहिए, उतना तुम जल्द ही ख़ुद मान लोगे।”",
+   "voice": "hm_psi",
+   "speed": 135,
+   "hold": 3.0,
+   "emphasis": [
+    "आधार"
+   ],
+   "size": 62,
+   "music": 0.35,
+   "sfx": [],
+   "why": "Calm confidence.",
+   "delivery": "slower, assured",
+   "camera": "slow push 1.00 to 1.06"
+  },
+  {
+   "id": "d04",
+   "treatment": "sentence",
+   "bg": "line",
+   "en": "You know of course that a mathematical line, a line of thickness nil, has no real existence. They taught you that? Neither has a mathematical plane. These things are mere abstractions.",
+   "hi": "“तुम जानते ही हो कि mathematical line, यानी शून्य मोटाई वाली रेखा, का कोई वास्तविक अस्तित्व नहीं होता। तुम्हें यही पढ़ाया गया था न? mathematical plane का भी नहीं होता। ये केवल abstractions हैं।”",
+   "say": "तुम जानते ही हो कि मैथमैटिकल लाइन, यानी शून्य मोटाई वाली रेखा, का कोई वास्तविक अस्तित्व नहीं होता। तुम्हें यही पढ़ाया गया था न? मैथमैटिकल प्लेन का भी नहीं होता। ये केवल ऐब्स्ट्रैक्शन्स हैं।",
+   "voice": "hm_psi",
+   "speed": 130,
+   "hold": 4,
+   "emphasis": [
+    "abstractions",
+    "mathematical"
+   ],
+   "size": 54,
+   "music": 0.0,
+   "sfx": [],
+   "why": "A single thin line, then nothing.",
+   "delivery": "pause after न?",
+   "camera": "slow push 1.00 to 1.06"
+  }
+ ]
+}
