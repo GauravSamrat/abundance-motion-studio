@@ -1,7 +1,10 @@
 # Colab workflow — Episode 02
 
-The local PC never runs a full render. Do the draft render here, inspect it,
-and only run `--preset final` after the owner approves the draft.
+The local PC never runs a full render. The full 540x960 draft was already
+rendered and approved by the owner (local copy:
+`C:\Users\gaura\Downloads\abundance_future_ep02_draft.mp4`), so the approved
+fast path is **section 1b -> section 4 (final only)**. Do not re-render the
+draft. Sections 2 and 3 are kept for reruns from a fresh runtime.
 
 ## 1. Clone / update and install
 
@@ -25,6 +28,41 @@ Notes:
 - Committed `art/ep02`, `assets/shots` and `assets/text` mean Chrome/Chromium
   is **not** needed on Colab for a normal build. Install `chromium` only if you
   run `make_episode.py --stage text` to regenerate text sprites.
+
+## 1b. Approved-draft fast path: put the audio in Colab, then final only
+
+The 36 WAVs (33 narration + `music.wav`, `ambience.wav`, `sfx.wav`) and
+`audio/narration/_cache.json` are gitignored — a fresh clone does **not** have
+them. Use the same audio that the approved draft was rendered from.
+
+On the local PC (PowerShell, repo root):
+
+```powershell
+Compress-Archive -Path "projects\abundance_future_ep02\audio" -DestinationPath "$env:USERPROFILE\Downloads\ep02_audio.zip" -Force
+```
+
+In Colab (after section 1 clone/install): upload `ep02_audio.zip` to `/content/`,
+then
+
+```bash
+cd /content
+unzip -q -o ep02_audio.zip -d abundance-motion-studio/projects/abundance_future_ep02
+cd abundance-motion-studio/projects/abundance_future_ep02
+ls audio/*.wav | wc -l                 # 3 stems
+ls audio/narration/*.wav | wc -l       # 33 narration WAVs
+python - <<'PY'
+import json, pathlib
+d = json.loads(pathlib.Path("ams_project_final.json").read_text(encoding="utf-8"))
+miss = [t["wav"] for t in d["audio"]["tracks"] if not pathlib.Path(t["wav"]).is_file()]
+print("tracks", len(d["audio"]["tracks"]), "missing", miss)
+PY
+```
+
+Expected: `tracks 36 missing []`. Then run the final render in section 4.
+Do not run `render_episode.py --preset draft` again.
+
+Alternative if the zip cannot be uploaded: regenerate on Colab with section 2
+(narration + project stages rebuild the audio), then section 4.
 
 ## 2. Build Episode 02 on Colab
 

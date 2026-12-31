@@ -31,20 +31,25 @@ cd projects/magic_of_words_ep01_dialogue
 # Cached lines are reused on a rerun. MOW_RESYNTH=1 forces all lines.
 MOW_TTS_AUTODOWNLOAD=1 python build_dialogue.py
 
-# Build (run from the project folder), then validate from the repo root.
-MOW_TTS_AUTODOWNLOAD=1 python build_dialogue.py
+# Build ran from the project folder; validate from the repo root.
 cd ../..
 python src/engine.py validate projects/magic_of_words_ep01_dialogue/ams_project.json
 cd projects/magic_of_words_ep01_dialogue
 ```
 
-Generated (ignored by git): `assets/`, `audio/music.wav`, `audio/fire.wav`,
-`audio/sfx.wav`, `audio/narration/<id>.wav`, `audio/narration/_cache.json` and the
-rebuilt `ams_project.json`, `timeline.json`, `PLAN.md`.
+Expected build summary: 28 shots, 23 voiced lines, about 1:35.8 total. Expected
+validate: `Project valid`, `"valid": true`, 28 scenes, 2874 frames, 95.8 s.
+
+Generated (ignored by git): `assets/` (about 79 MB), `audio/music.wav`,
+`audio/fire.wav`, `audio/sfx.wav`, `audio/narration/<id>.wav` (23 WAVs) and
+`audio/narration/_cache.json`. `ams_project.json`, `timeline.json` and `PLAN.md`
+are tracked and rewritten by the build.
 
 If narration or Chromium is unavailable, upload a previously built
 `audio/narration/` (23 WAVs + `_cache.json`) and `assets/` folder into this folder,
 then rerun `build_dialogue.py` with Chromium installed; cached narration is reused.
+The generated WAVs, stems and PNG sprites are never committed to git, so a fresh
+Colab runtime always runs step 2 before rendering.
 
 ## 3. Draft render (1080x1920, draft engine profile)
 
