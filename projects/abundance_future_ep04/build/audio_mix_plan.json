@@ -1,0 +1,1396 @@
+{
+  "schema": "ams_ep04_audio_mix/1",
+  "duration_s": 448.033333,
+  "total_frames": 13441,
+  "samples": 21505600,
+  "sample_rate": 48000,
+  "channels": 2,
+  "sample_format": "PCM_16 WAV",
+  "targets": {
+    "integrated_lufs": -14.0,
+    "lufs_tolerance": 1.0,
+    "true_peak_max_dbtp": -1.0
+  },
+  "outputs": {
+    "dialogue": {
+      "path": "audio/stems/dialogue.wav"
+    },
+    "narration": {
+      "path": "audio/stems/narration.wav"
+    },
+    "music": {
+      "path": "audio/stems/music.wav"
+    },
+    "ambience": {
+      "path": "audio/stems/ambience.wav"
+    },
+    "sfx": {
+      "path": "audio/stems/sfx.wav"
+    },
+    "master": {
+      "path": "audio/master.wav"
+    }
+  },
+  "free_assets": {
+    "digital_pulse.wav": {
+      "duration_s": 0.45,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -14.97,
+      "peak_dbfs": -5.42,
+      "spectral_centroid_hz": 851.6,
+      "decision": "REJECTED",
+      "reason": "0.45 s single synth blip; original tick/ratchet synthesis is scene-specific and richer"
+    },
+    "ep01_nature.wav": {
+      "duration_s": 58.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -31.89,
+      "peak_dbfs": -15.92,
+      "spectral_centroid_hz": 1349.8,
+      "decision": "REJECTED",
+      "reason": "58.2 s generic Ep01 nature bed; would need stretching to 448 s and lawn must have no birds"
+    },
+    "ep03_music_bed.wav": {
+      "duration_s": 59.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -20.04,
+      "peak_dbfs": -3.1,
+      "spectral_centroid_hz": 382.6,
+      "decision": "REJECTED",
+      "reason": "59 s generic Ep03 music bed; stretching would replace the required original score (forbidden)"
+    },
+    "ep03_sfx_stem.wav": {
+      "duration_s": 59.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -31.02,
+      "peak_dbfs": -3.05,
+      "spectral_centroid_hz": 3239.6,
+      "decision": "REJECTED",
+      "reason": "59 s Ep03-specific SFX stem; not neutral or timed to Episode 04 shots"
+    },
+    "impact.wav": {
+      "duration_s": 1.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -19.09,
+      "peak_dbfs": -4.15,
+      "spectral_centroid_hz": 192.5,
+      "decision": "REUSED",
+      "reason": "S08_05 impact sub layer under original thunderclap/metal crash (1.2 s; no stretch)"
+    },
+    "riser.wav": {
+      "duration_s": 3.4,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -18.92,
+      "peak_dbfs": -6.46,
+      "spectral_centroid_hz": 2924.6,
+      "decision": "REUSED",
+      "reason": "S06_06 rising whoosh layer (3.4 s synthetic riser matches the cue length; no stretch)"
+    },
+    "whoosh.wav": {
+      "duration_s": 0.8,
+      "sample_rate": 48000,
+      "channels": 1,
+      "rms_dbfs": -17.98,
+      "peak_dbfs": -6.97,
+      "spectral_centroid_hz": 10974.7,
+      "decision": "REUSED",
+      "reason": "S06_06 short whoosh accent (0.8 s; fits the housekeeper blur, no stretch)"
+    }
+  },
+  "voice_placement": {
+    "count": 72,
+    "voice_rms_target": 0.13,
+    "voice_peak_cap": 0.95,
+    "peak_capped_lines": 20,
+    "narrator_speaker": "narrator_vo",
+    "narrator_lines": 8,
+    "dialogue_lines": 64,
+    "rule": "each original WAV placed at exact timeline start_s; never concatenated",
+    "lines": [
+      {
+        "id": "S01_02_L1",
+        "shot": "S01_02",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 2.8,
+        "end_s": 4.8559,
+        "wav_s": 2.0559,
+        "gain": 2.4001,
+        "peak_capped": false
+      },
+      {
+        "id": "S01_03_L1",
+        "shot": "S01_03",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 6.8,
+        "end_s": 10.5834,
+        "wav_s": 3.7834,
+        "gain": 2.18,
+        "peak_capped": false
+      },
+      {
+        "id": "S01_04_L1",
+        "shot": "S01_04",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 12.8,
+        "end_s": 14.6564,
+        "wav_s": 1.8564,
+        "gain": 2.5833,
+        "peak_capped": false
+      },
+      {
+        "id": "S01_05_L1",
+        "shot": "S01_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 16.9,
+        "end_s": 20.4611,
+        "wav_s": 3.5611,
+        "gain": 2.4853,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_01_L1",
+        "shot": "S03_01",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 29.3,
+        "end_s": 33.9159,
+        "wav_s": 4.6159,
+        "gain": 2.2724,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_01_L2",
+        "shot": "S03_01",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 34.4159,
+        "end_s": 37.9131,
+        "wav_s": 3.4972,
+        "gain": 2.5024,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_02_L1",
+        "shot": "S03_02",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 39.1333,
+        "end_s": 43.213,
+        "wav_s": 4.0797,
+        "gain": 2.6063,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_03_L1",
+        "shot": "S03_03",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 45.1333,
+        "end_s": 48.4273,
+        "wav_s": 3.294,
+        "gain": 2.2828,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_03_L2",
+        "shot": "S03_03",
+        "speaker": "psychologist",
+        "stem": "dialogue",
+        "start_s": 48.9273,
+        "end_s": 52.0263,
+        "wav_s": 3.099,
+        "gain": 2.1448,
+        "peak_capped": true
+      },
+      {
+        "id": "S03_03_L3",
+        "shot": "S03_03",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 52.5263,
+        "end_s": 55.2936,
+        "wav_s": 2.7673,
+        "gain": 3.0631,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_04_L1",
+        "shot": "S03_04",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 56.2,
+        "end_s": 59.5602,
+        "wav_s": 3.3602,
+        "gain": 2.1295,
+        "peak_capped": true
+      },
+      {
+        "id": "S03_04_L2",
+        "shot": "S03_04",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 59.9602,
+        "end_s": 63.5703,
+        "wav_s": 3.6101,
+        "gain": 2.3499,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_04_L3",
+        "shot": "S03_04",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 64.0703,
+        "end_s": 66.9136,
+        "wav_s": 2.8433,
+        "gain": 2.3759,
+        "peak_capped": true
+      },
+      {
+        "id": "S03_05_L1",
+        "shot": "S03_05",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 67.8333,
+        "end_s": 71.9103,
+        "wav_s": 4.077,
+        "gain": 2.2862,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_05_L2",
+        "shot": "S03_05",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 72.5104,
+        "end_s": 74.6604,
+        "wav_s": 2.15,
+        "gain": 2.4677,
+        "peak_capped": true
+      },
+      {
+        "id": "S03_05_L3",
+        "shot": "S03_05",
+        "speaker": "psychologist",
+        "stem": "dialogue",
+        "start_s": 75.1603,
+        "end_s": 78.7048,
+        "wav_s": 3.5445,
+        "gain": 1.7942,
+        "peak_capped": true
+      },
+      {
+        "id": "S03_06_L1",
+        "shot": "S03_06",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 81.8333,
+        "end_s": 83.8333,
+        "wav_s": 2.0,
+        "gain": 2.1388,
+        "peak_capped": false
+      },
+      {
+        "id": "S03_07_L1",
+        "shot": "S03_07",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 85.3333,
+        "end_s": 89.6047,
+        "wav_s": 4.2714,
+        "gain": 2.3292,
+        "peak_capped": false
+      },
+      {
+        "id": "S04_01_L1",
+        "shot": "S04_01",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 92.3333,
+        "end_s": 94.7596,
+        "wav_s": 2.4263,
+        "gain": 2.0034,
+        "peak_capped": true
+      },
+      {
+        "id": "S04_02_L1",
+        "shot": "S04_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 99.3333,
+        "end_s": 101.5885,
+        "wav_s": 2.2552,
+        "gain": 2.0281,
+        "peak_capped": true
+      },
+      {
+        "id": "S04_02_L2",
+        "shot": "S04_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 102.1886,
+        "end_s": 106.1301,
+        "wav_s": 3.9415,
+        "gain": 2.1821,
+        "peak_capped": false
+      },
+      {
+        "id": "S04_03_L1",
+        "shot": "S04_03",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 108.3333,
+        "end_s": 110.9667,
+        "wav_s": 2.6334,
+        "gain": 2.7083,
+        "peak_capped": false
+      },
+      {
+        "id": "S04_04_L1",
+        "shot": "S04_04",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 114.3333,
+        "end_s": 118.4517,
+        "wav_s": 4.1184,
+        "gain": 2.1932,
+        "peak_capped": true
+      },
+      {
+        "id": "S04_04_L2",
+        "shot": "S04_04",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 118.8517,
+        "end_s": 121.438,
+        "wav_s": 2.5863,
+        "gain": 2.1746,
+        "peak_capped": false
+      },
+      {
+        "id": "S04_05_L1",
+        "shot": "S04_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 123.3333,
+        "end_s": 124.8332,
+        "wav_s": 1.4999,
+        "gain": 2.3303,
+        "peak_capped": false
+      },
+      {
+        "id": "S04_05_L2",
+        "shot": "S04_05",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 125.3332,
+        "end_s": 127.704,
+        "wav_s": 2.3708,
+        "gain": 2.4229,
+        "peak_capped": true
+      },
+      {
+        "id": "S04_05_L3",
+        "shot": "S04_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 128.054,
+        "end_s": 129.1011,
+        "wav_s": 1.0471,
+        "gain": 1.8387,
+        "peak_capped": true
+      },
+      {
+        "id": "S05_01_L1",
+        "shot": "S05_01",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 132.3333,
+        "end_s": 136.1824,
+        "wav_s": 3.8491,
+        "gain": 2.4334,
+        "peak_capped": false
+      },
+      {
+        "id": "S05_01_L2",
+        "shot": "S05_01",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 136.6824,
+        "end_s": 139.5639,
+        "wav_s": 2.8815,
+        "gain": 2.4101,
+        "peak_capped": false
+      },
+      {
+        "id": "S05_02_L1",
+        "shot": "S05_02",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 141.3333,
+        "end_s": 144.1887,
+        "wav_s": 2.8554,
+        "gain": 2.2027,
+        "peak_capped": false
+      },
+      {
+        "id": "S05_03_L1",
+        "shot": "S05_03",
+        "speaker": "editor",
+        "stem": "dialogue",
+        "start_s": 147.3333,
+        "end_s": 151.4371,
+        "wav_s": 4.1038,
+        "gain": 2.2314,
+        "peak_capped": true
+      },
+      {
+        "id": "S05_03_L2",
+        "shot": "S05_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 151.9371,
+        "end_s": 152.8088,
+        "wav_s": 0.8717,
+        "gain": 2.0251,
+        "peak_capped": true
+      },
+      {
+        "id": "S05_04_L1",
+        "shot": "S05_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 154.3333,
+        "end_s": 158.1792,
+        "wav_s": 3.8459,
+        "gain": 2.7553,
+        "peak_capped": false
+      },
+      {
+        "id": "S05_04_L2",
+        "shot": "S05_04",
+        "speaker": "medical_man",
+        "stem": "dialogue",
+        "start_s": 158.8792,
+        "end_s": 161.4693,
+        "wav_s": 2.5901,
+        "gain": 2.4494,
+        "peak_capped": false
+      },
+      {
+        "id": "S05_05_L1",
+        "shot": "S05_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 165.3333,
+        "end_s": 167.9258,
+        "wav_s": 2.5925,
+        "gain": 2.3164,
+        "peak_capped": true
+      },
+      {
+        "id": "S05_05_L2",
+        "shot": "S05_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 168.5259,
+        "end_s": 171.048,
+        "wav_s": 2.5221,
+        "gain": 2.2473,
+        "peak_capped": false
+      },
+      {
+        "id": "S05_06_L1",
+        "shot": "S05_06",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 173.3333,
+        "end_s": 175.2835,
+        "wav_s": 1.9502,
+        "gain": 2.5825,
+        "peak_capped": true
+      },
+      {
+        "id": "S05_06_L2",
+        "shot": "S05_06",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 175.8836,
+        "end_s": 177.7399,
+        "wav_s": 1.8563,
+        "gain": 2.4292,
+        "peak_capped": false
+      },
+      {
+        "id": "S06_01_L1",
+        "shot": "S06_01",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 181.3333,
+        "end_s": 185.4124,
+        "wav_s": 4.0791,
+        "gain": 2.2538,
+        "peak_capped": false
+      },
+      {
+        "id": "S06_02_L1",
+        "shot": "S06_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 188.3333,
+        "end_s": 191.06,
+        "wav_s": 2.7267,
+        "gain": 2.3457,
+        "peak_capped": false
+      },
+      {
+        "id": "S06_03_L1",
+        "shot": "S06_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 194.3333,
+        "end_s": 198.1771,
+        "wav_s": 3.8438,
+        "gain": 2.2819,
+        "peak_capped": false
+      },
+      {
+        "id": "S06_04_L1",
+        "shot": "S06_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 201.3333,
+        "end_s": 205.4706,
+        "wav_s": 4.1373,
+        "gain": 2.3026,
+        "peak_capped": false
+      },
+      {
+        "id": "S06_05_L1",
+        "shot": "S06_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 208.3333,
+        "end_s": 210.4898,
+        "wav_s": 2.1565,
+        "gain": 2.2721,
+        "peak_capped": false
+      },
+      {
+        "id": "S06_06_L1",
+        "shot": "S06_06",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 213.3333,
+        "end_s": 217.7454,
+        "wav_s": 4.4121,
+        "gain": 2.0449,
+        "peak_capped": false
+      },
+      {
+        "id": "S07_01_L1",
+        "shot": "S07_01",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 220.3333,
+        "end_s": 225.5915,
+        "wav_s": 5.2582,
+        "gain": 2.0084,
+        "peak_capped": false
+      },
+      {
+        "id": "S07_02_L1",
+        "shot": "S07_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 229.3333,
+        "end_s": 233.5682,
+        "wav_s": 4.2349,
+        "gain": 2.2719,
+        "peak_capped": false
+      },
+      {
+        "id": "S07_03_L1",
+        "shot": "S07_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 239.3333,
+        "end_s": 244.2673,
+        "wav_s": 4.934,
+        "gain": 2.4335,
+        "peak_capped": false
+      },
+      {
+        "id": "S07_03_L2",
+        "shot": "S07_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 244.9674,
+        "end_s": 248.2597,
+        "wav_s": 3.2923,
+        "gain": 2.7376,
+        "peak_capped": false
+      },
+      {
+        "id": "S07_04_L1",
+        "shot": "S07_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 250.3333,
+        "end_s": 253.4566,
+        "wav_s": 3.1233,
+        "gain": 1.9226,
+        "peak_capped": false
+      },
+      {
+        "id": "S07_04_L2",
+        "shot": "S07_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 254.0566,
+        "end_s": 258.4009,
+        "wav_s": 4.3443,
+        "gain": 1.6804,
+        "peak_capped": true
+      },
+      {
+        "id": "S07_05_L1",
+        "shot": "S07_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 264.3333,
+        "end_s": 268.3764,
+        "wav_s": 4.0431,
+        "gain": 1.7495,
+        "peak_capped": true
+      },
+      {
+        "id": "S07_07_L1",
+        "shot": "S07_07",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 275.3333,
+        "end_s": 280.0774,
+        "wav_s": 4.7441,
+        "gain": 2.0452,
+        "peak_capped": false
+      },
+      {
+        "id": "S08_01_L1",
+        "shot": "S08_01",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 284.3333,
+        "end_s": 286.3121,
+        "wav_s": 1.9788,
+        "gain": 2.311,
+        "peak_capped": false
+      },
+      {
+        "id": "S08_02_L1",
+        "shot": "S08_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 289.3333,
+        "end_s": 293.0411,
+        "wav_s": 3.7078,
+        "gain": 2.0611,
+        "peak_capped": false
+      },
+      {
+        "id": "S08_02_L2",
+        "shot": "S08_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 293.6412,
+        "end_s": 297.4975,
+        "wav_s": 3.8563,
+        "gain": 2.0402,
+        "peak_capped": true
+      },
+      {
+        "id": "S08_03_L1",
+        "shot": "S08_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 300.3333,
+        "end_s": 302.0117,
+        "wav_s": 1.6784,
+        "gain": 2.2517,
+        "peak_capped": true
+      },
+      {
+        "id": "S08_04_L1",
+        "shot": "S08_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 305.8333,
+        "end_s": 308.0568,
+        "wav_s": 2.2235,
+        "gain": 2.3401,
+        "peak_capped": false
+      },
+      {
+        "id": "S09_01_L1",
+        "shot": "S09_01",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 314.3333,
+        "end_s": 317.5075,
+        "wav_s": 3.1742,
+        "gain": 2.5573,
+        "peak_capped": false
+      },
+      {
+        "id": "S09_02_L1",
+        "shot": "S09_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 321.3333,
+        "end_s": 324.147,
+        "wav_s": 2.8137,
+        "gain": 1.9714,
+        "peak_capped": true
+      },
+      {
+        "id": "S09_02_L2",
+        "shot": "S09_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 325.147,
+        "end_s": 329.1696,
+        "wav_s": 4.0226,
+        "gain": 2.5037,
+        "peak_capped": false
+      },
+      {
+        "id": "S09_03_L1",
+        "shot": "S09_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 334.3333,
+        "end_s": 337.4909,
+        "wav_s": 3.1576,
+        "gain": 1.7875,
+        "peak_capped": false
+      },
+      {
+        "id": "S09_04_L1",
+        "shot": "S09_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 342.3333,
+        "end_s": 346.4902,
+        "wav_s": 4.1569,
+        "gain": 1.9119,
+        "peak_capped": true
+      },
+      {
+        "id": "S09_05_L1",
+        "shot": "S09_05",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 351.3333,
+        "end_s": 355.0978,
+        "wav_s": 3.7645,
+        "gain": 2.2571,
+        "peak_capped": false
+      },
+      {
+        "id": "S09_06_L1",
+        "shot": "S09_06",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 359.3333,
+        "end_s": 364.1982,
+        "wav_s": 4.8649,
+        "gain": 2.2172,
+        "peak_capped": false
+      },
+      {
+        "id": "S09_07_L1",
+        "shot": "S09_07",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 368.3333,
+        "end_s": 371.7384,
+        "wav_s": 3.4051,
+        "gain": 2.3948,
+        "peak_capped": false
+      },
+      {
+        "id": "S10_01_L1",
+        "shot": "S10_01",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 377.3333,
+        "end_s": 379.9081,
+        "wav_s": 2.5748,
+        "gain": 1.8945,
+        "peak_capped": false
+      },
+      {
+        "id": "S10_02_L1",
+        "shot": "S10_02",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 383.3333,
+        "end_s": 387.1615,
+        "wav_s": 3.8282,
+        "gain": 2.1713,
+        "peak_capped": false
+      },
+      {
+        "id": "S10_03_L1",
+        "shot": "S10_03",
+        "speaker": "filby",
+        "stem": "dialogue",
+        "start_s": 390.3333,
+        "end_s": 393.7692,
+        "wav_s": 3.4359,
+        "gain": 2.022,
+        "peak_capped": false
+      },
+      {
+        "id": "S10_04_L1",
+        "shot": "S10_04",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 398.3333,
+        "end_s": 401.1574,
+        "wav_s": 2.8241,
+        "gain": 2.1575,
+        "peak_capped": false
+      },
+      {
+        "id": "S10_05_L1",
+        "shot": "S10_05",
+        "speaker": "narrator_vo",
+        "stem": "narration",
+        "start_s": 405.3333,
+        "end_s": 410.1384,
+        "wav_s": 4.8051,
+        "gain": 2.2706,
+        "peak_capped": false
+      },
+      {
+        "id": "S11_01_L1",
+        "shot": "S11_01",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 414.3333,
+        "end_s": 416.0826,
+        "wav_s": 1.7493,
+        "gain": 2.3619,
+        "peak_capped": false
+      },
+      {
+        "id": "S11_03_L1",
+        "shot": "S11_03",
+        "speaker": "time_traveller",
+        "stem": "dialogue",
+        "start_s": 424.3333,
+        "end_s": 427.3388,
+        "wav_s": 3.0055,
+        "gain": 2.225,
+        "peak_capped": false
+      }
+    ]
+  },
+  "score": {
+    "description": "original deterministic synthesis; 12 scenes; three-note rising motif F4-A4-C5",
+    "motif_hz": [
+      349.23,
+      440.0,
+      523.25
+    ],
+    "ducking": {
+      "depth_db": 9.5,
+      "attack_s": 0.1,
+      "release_s": 0.3,
+      "ambience_duck_db": 3.0
+    },
+    "music_trim": 0.8,
+    "cues": {
+      "S01_cello": {
+        "t0": 0.0,
+        "t1": 22.0
+      },
+      "S02_brand_sting": {
+        "t0": 22.0,
+        "t1": 29.0
+      },
+      "S03_pizz_clarinet": {
+        "t0": 29.0,
+        "t1": 92.0333
+      },
+      "S04_bassoon_t_matn": {
+        "t0": 105.2467,
+        "t1": 107.5467,
+        "text_pos": 45,
+        "line": "S04_02_L2"
+      },
+      "S04_bassoon": {
+        "t0": 92.0333,
+        "t1": 132.0333
+      },
+      "S05_low_string_pulse": {
+        "t0": 132.0333,
+        "t1": 181.0333
+      },
+      "S06_ticking": {
+        "t0": 181.0333,
+        "t1": 220.0333
+      },
+      "S07_time_stream": {
+        "t0": 220.0333,
+        "t1": 284.0333
+      },
+      "S08_drum_hits": 56,
+      "S08_silence_window": [
+        309.7333,
+        310.5333
+      ],
+      "S08_high_tone_drum": {
+        "t0": 284.0333,
+        "t1": 313.7333
+      },
+      "S09_bansuri_phrases": [
+        [
+          334.633,
+          340.383
+        ],
+        [
+          344.633,
+          349.683
+        ],
+        [
+          351.633,
+          358.333
+        ],
+        [
+          362.183,
+          366.983
+        ]
+      ],
+      "S09_bansuri": {
+        "t0": 314.0333,
+        "t1": 376.8333
+      },
+      "S10_motif_resolution": {
+        "t0": 390.6533,
+        "notes": [
+          349.23,
+          440.0,
+          523.25,
+          697.6666666666666
+        ]
+      },
+      "S10_warm_strings": {
+        "t0": 377.0333,
+        "t1": 414.0333
+      },
+      "S11_bansuri_answer": {
+        "t0": 414.0333,
+        "t1": 432.0333
+      },
+      "S12_unresolved_last_note": {
+        "t": 434.4333,
+        "note_hz": 523.25,
+        "under": "Bbmaj7"
+      },
+      "S12_brand_tail": {
+        "t0": 432.0333,
+        "t1": 448.0333
+      }
+    },
+    "scene_plan": {
+      "S01": "silence, then one low sustained cello note from the last line",
+      "S02": "brand sting: three rising felt-piano notes + shimmer, resolved by 6.0 s",
+      "S03": "light pizzicato + clarinet, dry and playful (92 BPM, F major)",
+      "S04": "music out on entry; wry bassoon figure on 'मटन'; 1.5 s no-music after 'गया था।'",
+      "S05": "sparse low strings, one pulse every 2 s",
+      "S06": "ticking woodblock + celesta, layers added, clock dissolve run, whoosh into S07",
+      "S07": "accelerating ticks -> wide choir pad -> skyline ostinato -> swell -> pad alone",
+      "S08": "high tone + accelerating low drum; 0.8 s total silence before impact; impact boom",
+      "S09": "no music under hail; solo bansuri-like line unresolved; warm chord enters in S09_06",
+      "S10": "warm strings resolving the brand's three notes at Filby's restraining hand",
+      "S11": "bansuri motif answered by a second, higher voice; two-voice ending",
+      "S12": "brand tail: three rising piano notes, last one left unresolved over Bbmaj7"
+    }
+  },
+  "ambience": {
+    "beds": {
+      "drawing_room": {
+        "scenes": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S10"
+        ],
+        "elements": [
+          "fire crackle",
+          "faint clock tick"
+        ]
+      },
+      "laboratory": {
+        "scenes": [
+          "S06"
+        ],
+        "elements": [
+          "room tone",
+          "distant birds"
+        ]
+      },
+      "time_stream": {
+        "scenes": [
+          "S07",
+          "S08"
+        ],
+        "elements": [
+          "layered wind"
+        ]
+      },
+      "sphinx_lawn": {
+        "scenes": [
+          "S09",
+          "S11",
+          "S12"
+        ],
+        "elements": [
+          "hail easing",
+          "wind"
+        ],
+        "birds": false
+      },
+      "silent": [
+        "S02"
+      ]
+    },
+    "trim": 0.32
+  },
+  "sfx": {
+    "count": 19,
+    "cues": [
+      {
+        "n": 1,
+        "shot": "S01_01",
+        "label": "distant_uneven_footsteps",
+        "t0": 0.25,
+        "t1": 2.4,
+        "note": "",
+        "premaster_rms_dbfs": -41.71,
+        "premaster_peak_dbfs": -24.15
+      },
+      {
+        "n": 2,
+        "shot": "S01_02",
+        "label": "door_creak_chatter_stops",
+        "t0": 2.55,
+        "t1": 4.0,
+        "note": "",
+        "premaster_rms_dbfs": -29.78,
+        "premaster_peak_dbfs": -14.43
+      },
+      {
+        "n": 3,
+        "shot": "S02_01",
+        "label": "brand_sting_air_shimmer",
+        "t0": 22.2,
+        "t1": 25.2,
+        "note": "felt-piano triplet lives in music; SFX adds air/shimmer layer",
+        "premaster_rms_dbfs": -50.86,
+        "premaster_peak_dbfs": -31.6
+      },
+      {
+        "n": 4,
+        "shot": "S03_01",
+        "label": "fire_cutlery",
+        "t0": 29.4,
+        "t1": 35.3,
+        "note": "",
+        "premaster_rms_dbfs": -40.79,
+        "premaster_peak_dbfs": -18.45
+      },
+      {
+        "n": 5,
+        "shot": "S05_02",
+        "label": "heartbeat_very_low",
+        "t0": 141.2833,
+        "t1": 146.7833,
+        "note": "",
+        "premaster_rms_dbfs": -30.56,
+        "premaster_peak_dbfs": -16.82
+      },
+      {
+        "n": 6,
+        "shot": "S06_02",
+        "label": "ratchet_oil_drop",
+        "t0": 188.5833,
+        "t1": 191.4333,
+        "note": "",
+        "premaster_rms_dbfs": -43.73,
+        "premaster_peak_dbfs": -20.35
+      },
+      {
+        "n": 7,
+        "shot": "S06_04",
+        "label": "lever_clunk_whoomp_clunk",
+        "t0": 203.1833,
+        "t1": 206.6833,
+        "note": "",
+        "premaster_rms_dbfs": -30.36,
+        "premaster_peak_dbfs": -11.42
+      },
+      {
+        "n": 8,
+        "shot": "S06_05",
+        "label": "one_deep_clock_strike",
+        "t0": 208.5833,
+        "t1": 212.9333,
+        "note": "",
+        "premaster_rms_dbfs": -27.52,
+        "premaster_peak_dbfs": -12.57
+      },
+      {
+        "n": 9,
+        "shot": "S06_06",
+        "label": "rising_whoosh",
+        "t0": 214.8833,
+        "t1": 218.4833,
+        "note": "",
+        "premaster_rms_dbfs": -31.98,
+        "premaster_peak_dbfs": -14.14
+      },
+      {
+        "n": 10,
+        "shot": "S07_01",
+        "label": "wind_build",
+        "t0": 220.0833,
+        "t1": 228.9833,
+        "note": "",
+        "premaster_rms_dbfs": -35.5,
+        "premaster_peak_dbfs": -15.14
+      },
+      {
+        "n": 11,
+        "shot": "S08_03",
+        "label": "drum_accelerating",
+        "t0": 300.2333,
+        "t1": 305.3833,
+        "note": "",
+        "premaster_rms_dbfs": -27.23,
+        "premaster_peak_dbfs": -11.58
+      },
+      {
+        "n": 12,
+        "shot": "S08_04",
+        "label": "lever_slam_then_0.8s_total_silence",
+        "t0": 308.9333,
+        "t1": 309.7233,
+        "note": "silence window [309.7333, 310.5333)",
+        "premaster_rms_dbfs": -32.51,
+        "premaster_peak_dbfs": -13.24
+      },
+      {
+        "n": 13,
+        "shot": "S08_05",
+        "label": "thunderclap_metal_crash",
+        "t0": 310.5333,
+        "t1": 313.7333,
+        "note": "",
+        "premaster_rms_dbfs": -32.42,
+        "premaster_peak_dbfs": -12.08
+      },
+      {
+        "n": 14,
+        "shot": "S09_01",
+        "label": "hail",
+        "t0": 314.0833,
+        "t1": 320.9333,
+        "note": "",
+        "premaster_rms_dbfs": -33.33,
+        "premaster_peak_dbfs": -1.67
+      },
+      {
+        "n": 15,
+        "shot": "S09_04",
+        "label": "final_ratchet_click",
+        "t0": 342.6333,
+        "t1": 345.6833,
+        "note": "",
+        "premaster_rms_dbfs": -42.78,
+        "premaster_peak_dbfs": -18.01
+      },
+      {
+        "n": 16,
+        "shot": "S09_06",
+        "label": "warm_note",
+        "t0": 359.4833,
+        "t1": 362.9333,
+        "note": "",
+        "premaster_rms_dbfs": -32.17,
+        "premaster_peak_dbfs": -18.83
+      },
+      {
+        "n": 17,
+        "shot": "S10_05",
+        "label": "single_soft_chime",
+        "t0": 405.5833,
+        "t1": 409.2833,
+        "note": "",
+        "premaster_rms_dbfs": -31.24,
+        "premaster_peak_dbfs": -18.56
+      },
+      {
+        "n": 18,
+        "shot": "S11_02",
+        "label": "tiny_childlike_laugh",
+        "t0": 419.3333,
+        "t1": 422.2333,
+        "note": "",
+        "premaster_rms_dbfs": -33.43,
+        "premaster_peak_dbfs": -17.69
+      },
+      {
+        "n": 19,
+        "shot": "S12_01",
+        "label": "brand_tail_shimmer",
+        "t0": 432.3833,
+        "t1": 437.6333,
+        "note": "felt-piano triplet lives in music; SFX adds shimmer/air tail",
+        "premaster_rms_dbfs": -33.43,
+        "premaster_peak_dbfs": -18.97
+      }
+    ],
+    "trim": 0.6
+  },
+  "mix": {
+    "premaster_stem_stats": {
+      "dialogue": {
+        "integrated_lufs": -18.08,
+        "sample_peak_dbfs": -3.46,
+        "rms_dbfs": -24.52,
+        "lra_lu": 9.647507601391158
+      },
+      "narration": {
+        "integrated_lufs": -17.78,
+        "sample_peak_dbfs": -5.74,
+        "rms_dbfs": -32.86,
+        "lra_lu": 10.065482709982028
+      },
+      "music": {
+        "integrated_lufs": -22.04,
+        "sample_peak_dbfs": -4.72,
+        "rms_dbfs": -25.83,
+        "lra_lu": 14.042847753772083
+      },
+      "ambience": {
+        "integrated_lufs": -42.75,
+        "sample_peak_dbfs": -7.52,
+        "rms_dbfs": -46.81,
+        "lra_lu": 9.256344540942528
+      },
+      "sfx": {
+        "integrated_lufs": -28.26,
+        "sample_peak_dbfs": -1.67,
+        "rms_dbfs": -39.8,
+        "lra_lu": 19.156536878073982
+      },
+      "premaster": {
+        "integrated_lufs": -18.63,
+        "sample_peak_dbfs": -1.67,
+        "rms_dbfs": -21.68,
+        "lra_lu": 6.706746663908941,
+        "true_peak_dbtp": -1.52,
+        "true_peak_dbfs": -1.52
+      }
+    },
+    "mastering": {
+      "iterations": 2,
+      "global_gain_db": 4.77,
+      "limiter_ceiling_dbfs": -1.365,
+      "limiter_max_reduction_db": -4.465,
+      "limiter_active_samples": 1450633,
+      "premaster_lufs": -18.63,
+      "limited_lufs": -14.04,
+      "limited_true_peak_dbtp": -1.16,
+      "final_gain_curve_applied_to_all_stems": true
+    },
+    "stem_stats_after_mastering": {
+      "dialogue": {
+        "integrated_lufs": -13.58,
+        "sample_peak_dbfs": -1.36,
+        "rms_dbfs": -19.97,
+        "lra_lu": 10.115539323412511,
+        "sample_peak_linear": 0.8546
+      },
+      "narration": {
+        "integrated_lufs": -13.04,
+        "sample_peak_dbfs": -1.36,
+        "rms_dbfs": -28.1,
+        "lra_lu": 10.065482709735457,
+        "sample_peak_linear": 0.8546
+      },
+      "music": {
+        "integrated_lufs": -17.31,
+        "sample_peak_dbfs": -1.36,
+        "rms_dbfs": -21.11,
+        "lra_lu": 14.042847754859128,
+        "sample_peak_linear": 0.8546
+      },
+      "ambience": {
+        "integrated_lufs": -38.04,
+        "sample_peak_dbfs": -2.75,
+        "rms_dbfs": -42.1,
+        "lra_lu": 9.167334129899558,
+        "sample_peak_linear": 0.72882
+      },
+      "sfx": {
+        "integrated_lufs": -23.77,
+        "sample_peak_dbfs": -1.36,
+        "rms_dbfs": -35.25,
+        "lra_lu": 19.15653687718501,
+        "sample_peak_linear": 0.8546
+      },
+      "master": {
+        "integrated_lufs": -14.04,
+        "sample_peak_dbfs": -1.36,
+        "rms_dbfs": -17.05,
+        "lra_lu": 6.897041098133043,
+        "true_peak_dbtp": -1.16,
+        "true_peak_dbfs": -1.16
+      }
+    },
+    "silence_windows_s": {
+      "S01_05_pre_line": [
+        16.3,
+        16.9
+      ],
+      "S04_05_no_music_after": [
+        129.1011,
+        130.6011
+      ],
+      "S08_pre_impact_total_silence": [
+        309.7333,
+        310.5333
+      ],
+      "S10_03_after_plea": [
+        393.7693,
+        394.9693
+      ]
+    }
+  },
+  "human_listening": "NOT RUN - requires a human listener; not claimed as verified"
+}

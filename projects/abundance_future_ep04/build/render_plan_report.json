@@ -1,0 +1,250 @@
+{
+  "schema": "ams_ep04_render_plan_report/1",
+  "overall_pass": true,
+  "passed": 22,
+  "total_checks": 22,
+  "checks": [
+    {
+      "id": "timeline_frames",
+      "pass": true,
+      "detail": "58 shots / 12 scenes / 72 lines; frames sum=13441 contiguous=True; fps=30; duration=448.033333 s"
+    },
+    {
+      "id": "timeline_counts",
+      "pass": true,
+      "detail": "shots=58 scenes=12 lines=72"
+    },
+    {
+      "id": "timeline_frame_grid",
+      "pass": true,
+      "detail": "every shot duration is on the 30 fps frame grid"
+    },
+    {
+      "id": "timeline_scene_bounds",
+      "pass": true,
+      "detail": "scene start_frame/frames equal the sum of their shots"
+    },
+    {
+      "id": "plates_3d_58",
+      "pass": true,
+      "detail": "58/58 plates in art/plates_3d are 1920x1080 RGB"
+    },
+    {
+      "id": "plates_source_preserved",
+      "pass": true,
+      "detail": "58 original source plates present in art/plates (not modified by this pipeline)"
+    },
+    {
+      "id": "captions_72_lower_band",
+      "pass": true,
+      "detail": "72/72 captions are 1920x1080 RGBA, inside their line's shot and in the lower band (y>=887, y<=988)"
+    },
+    {
+      "id": "captions_no_overlap",
+      "pass": true,
+      "detail": "caption frame ranges never overlap (0 overlaps); minimum gap between captions 10 frames; 6978 caption frames total"
+    },
+    {
+      "id": "sprites_16_all_mapped",
+      "pass": true,
+      "detail": "16/16 logical text sprites exist and each has an explicit placement/timing use; 18 placements total"
+    },
+    {
+      "id": "sprite_uses_count",
+      "pass": true,
+      "detail": "18 placements (6 brand intro, 12 overlays; year_802701 has 2 overlays, brand_present is used twice with different placements)"
+    },
+    {
+      "id": "no_double_text",
+      "pass": true,
+      "detail": "6 same-shot box overlaps found: brand_title1@S02 x ep_label@S02 (5443.6 px2, never on screen together), brand_title1@S02 x brand_title3@S02 (9672.0 px2, never on screen together), brand_series@S02 x brand_title1@S02 (20894.0 px2, never on screen together), brand_series@S02 x ep_label@S02 (6146.0 px2, never on screen together), brand_series@S02 x brand_title3@S02 (18408.0 px2, never on screen together), clock_0330@S06_05 x clock_1001@S06_05 (11561.8 px2, deliberate crossfade); unintentional overlapping double-text = 0"
+    },
+    {
+      "id": "endcard_right55_clear",
+      "pass": true,
+      "detail": "end-card overlays stay in x<=550 (left 28.7% of frame); right 55% (x>=864) overlay coverage = 0, no captions in S12_01; plate right-55% mean luma 29.5 vs left 11.2 (darkened for the YouTube end screen)"
+    },
+    {
+      "id": "brand_intro_assets",
+      "pass": true,
+      "detail": "brand_bg + brand_logo + 7 brand layers present; 6 text beats over 7.0 s (logo reveal 0.0-2.5 s, gold sheen 4.5-5.15 s, wipe to S03 6.6-7.0 s)"
+    },
+    {
+      "id": "brand_intro_beats",
+      "pass": true,
+      "detail": "6 beats in 0..7.0 s, overlapping beats have no colliding boxes"
+    },
+    {
+      "id": "brand_intro_silent_audio_bed",
+      "pass": true,
+      "detail": "S02_01 audio bed is silent (see audio_mix_report.json: S02 ambience peak < -100 dBFS, music carries the sting)"
+    },
+    {
+      "id": "camera_58_shots",
+      "pass": true,
+      "detail": "58/58 shots have explicit camera keyframes (57 eased plate moves + 1 brand-intro animation)"
+    },
+    {
+      "id": "camera_slow_moves",
+      "pass": true,
+      "detail": "zoom range per shot: median 0.040, max 0.150 (S08_04 snap push 1.00->1.15 is the one deliberate fast move); max pan/tilt 360 px, max rotation 8.00 deg (S08_05 canted 8 deg), shake on S07_03"
+    },
+    {
+      "id": "transitions_57_boundaries",
+      "pass": true,
+      "detail": "57 shot boundaries contiguous and executable: 11 scene-boundary/special transitions, 46 within-scene cuts; non-cut transitions implemented: S02_01->S03_01 [gold_sheen_wipe], S06_06->S07_01 [smear_dissolve], S10_05->S11_01 [cross_dissolve], S11_03->S12_01 [fade_to_black_cut]"
+    },
+    {
+      "id": "effects_executable",
+      "pass": true,
+      "detail": "7 in-shot effects: fx_s08_04_freeze@S08_04[4.2-5.0s], fx_s08_05_flash@S08_05[0.0-0.2s], fx_s10_05_dissolve@S10_05[8.5-9.0s], fx_s06_06_smear@S06_06[6.7-7.0s], fx_s11_03_fade_out@S11_03[7.3-8.0s], fx_s12_01_fade_in@S12_01[0.0-0.35s], fx_s12_01_fade_out@S12_01[15.3-16.0s]"
+    },
+    {
+      "id": "audio_video_sync_effects",
+      "pass": true,
+      "detail": "0.8 s frozen frame [309.7333, 310.5333] == audio total-silence window [309.7333, 310.5333] before impact at 310.5333 s; impact white flash 0.20 s (<0.3 s); teaser lock-up [[427.6333, 431.4333]] starts after the last S11 line ends at 427.3389 s; S11 fade-to-black [431.3333, 432.0333]"
+    },
+    {
+      "id": "audio_master_and_stems",
+      "pass": true,
+      "detail": "audio/master.wav: 48000 Hz, 2 ch, PCM_16, 21505600 frames (448.033333 s); 5 stems same format; ffmpeg ebur128 I=-14.0 LUFS, TP=-1.2 dBFS"
+    },
+    {
+      "id": "encode_plan",
+      "pass": true,
+      "detail": "ffmpeg found at C:\\Users\\gaura\\AppData\\Local\\Microsoft\\WinGet\\Links\\ffmpeg.EXE; draft 960x540 CRF 23 -> output/draft/abundance_future_ep04_draft.mp4; final 1920x1080 CRF 17 -> output/final/abundance_future_ep04_final.mp4; 13441 frames @ 30 fps"
+    }
+  ],
+  "summary": {
+    "shots": 58,
+    "plates": 58,
+    "captions": 72,
+    "caption_frames_total": 6978,
+    "text_sprites": 16,
+    "sprite_placements": 18,
+    "overlay_placements": 12,
+    "brand_intro_beats": 6,
+    "boundaries": 57,
+    "non_cut_transitions": [
+      {
+        "from": "S02_01",
+        "to": "S03_01",
+        "frame_boundary": 870,
+        "time_s": 29.0,
+        "type": "gold_sheen_wipe",
+        "frames": 12,
+        "duration_s": 0.4,
+        "scene_boundary": true,
+        "note": "gold-edged wipe from the brand card into the fireplace plate of S03",
+        "contiguous": true,
+        "window_in_from_shot_s": [
+          6.6,
+          7.0
+        ],
+        "window_abs_s": [
+          28.6,
+          29.0
+        ],
+        "window_frames": [
+          858,
+          870
+        ],
+        "window_ok": true,
+        "executable": true
+      },
+      {
+        "from": "S06_06",
+        "to": "S07_01",
+        "frame_boundary": 6601,
+        "time_s": 220.0333,
+        "type": "smear_dissolve",
+        "frames": 9,
+        "duration_s": 0.3,
+        "scene_boundary": true,
+        "note": "housekeeper blur smears across frame into the time stream (horizontal smear + dissolve)",
+        "contiguous": true,
+        "window_in_from_shot_s": [
+          6.7,
+          7.0
+        ],
+        "window_abs_s": [
+          219.7333,
+          220.0333
+        ],
+        "window_frames": [
+          6592,
+          6601
+        ],
+        "window_ok": true,
+        "executable": true
+      },
+      {
+        "from": "S10_05",
+        "to": "S11_01",
+        "frame_boundary": 12421,
+        "time_s": 414.0333,
+        "type": "cross_dissolve",
+        "frames": 15,
+        "duration_s": 0.5,
+        "scene_boundary": true,
+        "note": "white flower dissolves into the dusk lawn",
+        "contiguous": true,
+        "window_in_from_shot_s": [
+          8.5,
+          9.0
+        ],
+        "window_abs_s": [
+          413.5333,
+          414.0333
+        ],
+        "window_frames": [
+          12406,
+          12421
+        ],
+        "window_ok": true,
+        "executable": true
+      },
+      {
+        "from": "S11_03",
+        "to": "S12_01",
+        "frame_boundary": 12961,
+        "time_s": 432.0333,
+        "type": "fade_to_black_cut",
+        "frames": 21,
+        "duration_s": 0.7,
+        "scene_boundary": true,
+        "note": "fade to black on the laugh, then the end card fades in from black",
+        "contiguous": true,
+        "window_in_from_shot_s": [
+          7.3,
+          8.0
+        ],
+        "window_abs_s": [
+          431.3333,
+          432.0333
+        ],
+        "window_frames": [
+          12940,
+          12961
+        ],
+        "window_ok": true,
+        "executable": true
+      }
+    ],
+    "effects": 7,
+    "caption_band_y": [
+      887,
+      988
+    ],
+    "graphic_text_anchor_y": 756,
+    "end_card_clear_x": [
+      864,
+      1920
+    ],
+    "total_frames": 13441,
+    "duration_s": 448.033333
+  },
+  "human_listening": "NOT RUN - no human listening verification is claimed",
+  "video_rendered": false,
+  "note": "This report validates the render plan only. No frame or video was encoded by --plan/--check."
+}

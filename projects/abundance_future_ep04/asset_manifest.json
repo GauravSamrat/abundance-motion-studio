@@ -1,27 +1,37 @@
 {
   "episode": 4,
-  "title": "Abundance Future Episode 04",
+  "title": "आठ दिन — Abundance Future Episode 04",
   "fps": 30,
-  "resolution": "1080x1920",
-  "duration_s": 477.033,
+  "aspect": "16:9",
+  "resolution": "1920x1080",
+  "draft_resolution": "960x540",
+  "duration_s": 448.033333,
+  "total_frames": 13441,
   "total_shots": 58,
   "total_scenes": 12,
   "total_lines": 72,
-  "status": "ASSET_PRODUCTION_COMPLETE",
+  "status": "AUDIO_BUILT_AND_RENDER_PLAN_VERIFIED_VIDEO_NOT_RENDERED",
   "checks": {
     "raw_plates_1920x1080": {
       "count": 58,
       "location": "art3d/tests/full/raw/",
-      "verified": true
+      "note": "existing local raw renders; not read or modified by the render pipeline"
     },
     "graded_plates_1920x1080": {
       "count": 58,
       "location": "art/plates_3d/",
       "verified": true,
-      "grade_style": "Ep01-style (warm/cool, bloom, vignette)"
+      "clean_no_baked_text": true,
+      "note": "all 58 graded plates are 1920x1080 RGB, SHA-256 recorded in build/render_plan.json"
+    },
+    "source_plates_preserved": {
+      "count": 58,
+      "location": "art/plates/",
+      "modified": false
     },
     "text_sprites": {
       "count": 16,
+      "placements": 18,
       "location": "art/text/",
       "verified": true,
       "sprites": [
@@ -41,62 +51,111 @@
         "year_802701_hi.png",
         "next_ep_hi.png",
         "next_ep_cont.png"
-      ]
+      ],
+      "note": "16 logical sprites used in 18 explicit placements (6 brand-intro beats + 12 overlays); timing and boxes in ep04lib/render_spec.py and build/render_plan.json"
+    },
+    "captions": {
+      "count": 72,
+      "location": "art/text/cap_*.png",
+      "map": "build/captions.json",
+      "format": "1920x1080 RGBA full-frame PNG",
+      "lower_band_y": [887, 988],
+      "total_caption_frames": 6978,
+      "minimum_gap_frames": 10,
+      "overlaps": 0,
+      "verified": true
+    },
+    "brand_assets": {
+      "location": "art/brand/",
+      "files": 10,
+      "layers_json": "art/brand/brand_layers.json",
+      "intro_duration_s": 7.0,
+      "text_beats": 6,
+      "verified": true
     },
     "voice_wavs": {
       "count": 72,
       "location": "audio/voices/",
       "sample_rate": 48000,
-      "bit_depth": "16-bit mono",
-      "verified": true
-    },
-    "audio_stems": {
-      "count": 5,
-      "location": "audio/stems/",
-      "stems": [
-        "dialogue.wav",
-        "narration.wav",
-        "music.wav",
-        "ambience.wav",
-        "sfx.wav"
-      ],
+      "format": "PCM_16 mono WAV",
+      "unmodified_source_assets": true,
       "verified": true,
-      "sample_rate": 48000
+      "speakers": {
+        "time_traveller": 41,
+        "narrator_vo": 8,
+        "medical_man": 7,
+        "filby": 7,
+        "editor": 7,
+        "psychologist": 2
+      }
+    },
+    "audio": {
+      "outputs": [
+        "audio/stems/dialogue.wav",
+        "audio/stems/narration.wav",
+        "audio/stems/music.wav",
+        "audio/stems/ambience.wav",
+        "audio/stems/sfx.wav",
+        "audio/master.wav"
+      ],
+      "format": "48000 Hz stereo PCM_16 WAV",
+      "frames": 21505600,
+      "duration_s": 448.033333,
+      "clipped_samples": 0,
+      "master_integrated_lufs": -14.04,
+      "master_true_peak_dbtp": -1.16,
+      "ffmpeg_ebur128": "I=-14.0 LUFS, LRA=6.3 LU, TP=-1.2 dBFS",
+      "voice_placement": "72/72 at exact start_s, cross-correlation peak at lag 0 samples (+/-50 ms window); linear placement, never concatenated",
+      "ducking": "music -9.5 dB under speech; measured median speech-minus-music RMS +10.16 dB over 72 lines",
+      "sfx_cues": 19,
+      "stems_sum_to_master_max_diff": 0.0000916,
+      "checks_passed": 27,
+      "checks_total": 27,
+      "report": "build/audio_mix_report.json",
+      "build_notes": "build/audio_mix_plan.json",
+      "free_assets_reused": ["riser.wav", "whoosh.wav", "impact.wav"],
+      "free_assets_rejected": ["digital_pulse.wav", "ep01_nature.wav", "ep03_music_bed.wav", "ep03_sfx_stem.wav"],
+      "verified": true,
+      "human_listening": "NOT RUN - depends on a human listener"
+    },
+    "render_plan": {
+      "checks_passed": 22,
+      "checks_total": 22,
+      "plan": "build/render_plan.json",
+      "report": "build/render_plan_report.json",
+      "non_cut_transitions": 4,
+      "cut_boundaries": 46,
+      "in_shot_effects": 7,
+      "video_rendered": false
+    },
+    "video_outputs": {
+      "draft": {
+        "path": "output/draft/abundance_future_ep04_draft.mp4",
+        "planned": "960x540, H.264 High yuv420p, 30 fps, CRF 23, AAC 192 kbps stereo 48 kHz",
+        "status": "NOT RENDERED"
+      },
+      "final": {
+        "path": "output/final/abundance_future_ep04_final.mp4",
+        "planned": "1920x1080, H.264 High yuv420p, 30 fps, CRF 17, AAC 256 kbps stereo 48 kHz",
+        "status": "NOT RENDERED"
+      }
     },
     "contact_sheet": {
       "file": "previews/contact_sheets/all_58_contact.jpg",
-      "description": "All 58 graded plates (4 columns, 640px wide)",
-      "verified": true
+      "description": "All 58 plates, 4 columns (existing preview asset)"
     },
-    "build_reports": {
-      "BUILD_REPORT.md": {
-        "exists": true,
-        "status": "PASS - all checks completed"
-      },
-      "COLAB.md": {
-        "exists": true,
-        "description": "Colab workflow instructions for final video render"
-      }
-    },
-    "project_files": {
-      "EP04_PRODUCTION_SPEC.json": true,
-      "EP04_VISUAL_DIRECTION.md": true,
-      "EP04_AUDIO_DIRECTION.md": true,
-      "EP04_DIRECTOR_PLAN.md": true,
-      "EP04_SCREENPLAY.md": true,
-      "EP04_CREATIVE_BRIEF.md": true,
-      "EP04_ASSET_PLAN.md": true,
-      "timeline.json": true,
-      "shots.json": true,
-      "scenes.json": true,
-      "captions.json": true,
-      "text_sprites.json": true,
-      "audio_report.json": true
+    "documents": {
+      "COLAB.md": "Colab/CPU workflow, dependencies, transfer, draft/final render commands",
+      "BUILD_REPORT.md": "Honest per-check build status",
+      "audio_plan.md": "As-built soundtrack description with measured values",
+      "asset_manifest.json": "this file"
     }
   },
   "integrity": {
-    "build_report_sha256": "pending - compute after ZIP",
-    "zip_sha256": "not yet generated"
+    "audio_master_sha256": "1c87536ceb9fc0f9fb8c9d102e102b26bacb8969bbc2c4010db956a6e61dfde9",
+    "audio_mix_report_sha256": "c44c8caaf69fe3a756020a55f41717208218d97e718656eea69afe8892589af1",
+    "render_plan_report_sha256": "1c4123e3e279aa3875454e0072e0b111648fe17c884712e5688734641d09bbc6",
+    "note": "hashes of the built audio files and validation reports at the time of writing; re-run the --check/--plan commands to regenerate reports deterministically"
   },
-  "notes": "All 58 shot plates rendered at 1920×1080/20 spp. 5 audio stems built. Graphic-text anchor at y=756px (70% from top). Ready for Colab final render after explicit approval."
+  "notes": "448.033333 s = 13,441 frames @ 30 fps. Timebase source of truth: build/timeline.json. Renderer: render_episode.py + ep04lib/render_spec.py (Pillow/numpy/ffmpeg); src/engine.py is not used. Draft and final video renders are intentionally NOT RUN; human listening is NOT RUN. Ready for the owner to run the Colab commands in COLAB.md."
 }

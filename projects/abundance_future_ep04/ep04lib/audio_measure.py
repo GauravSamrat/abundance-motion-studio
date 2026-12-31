@@ -139,21 +139,26 @@ def true_peak(x: np.ndarray, sr: int = SR, oversample: int = 4, chunk: int = 1 <
     return peak
 
 
-def measure_array(x: np.ndarray, sr: int = SR) -> dict:
+def measure_array(x: np.ndarray, sr: int = SR, with_tp: bool = True) -> dict:
+    """Loudness / peak / RMS summary.  ``with_tp=False`` skips the 4x oversampled true
+    peak (the slow part) for callers that only need sample peak and LUFS."""
     x = np.asarray(x, dtype=np.float32)
     if x.ndim == 1:
         x = np.stack([x, x], axis=1)
-    lufs = integrated_lufs_array(x, sr)["integrated_lufs"]
-    tp = true_peak(x, sr)
+    res = integrated_lufs_array(x, sr)
+    lufs = res["integrated_lufs"]
     sp = float(np.abs(x).max()) if x.size else 0.0
-    return {
+    out = {
         "integrated_lufs": None if lufs is None else round(float(lufs), 2),
-        "true_peak_dbtp": round(float(to_db(tp)), 2),
-        "true_peak_dbfs": round(float(to_db(tp)), 2),
         "sample_peak_dbfs": round(float(to_db(sp)), 2),
         "rms_dbfs": round(float(to_db(np.sqrt(np.mean(x.astype(np.float64) ** 2)))), 2),
-        "lra_lu": integrated_lufs_array(x, sr)["lra_lu"],
+        "lra_lu": res["lra_lu"],
     }
+    if with_tp:
+        tp = true_peak(x, sr)
+        out["true_peak_dbtp"] = round(float(to_db(tp)), 2)
+        out["true_peak_dbfs"] = round(float(to_db(tp)), 2)
+    return out
 
 
 def measure_file(path, sr: int = SR, load=True) -> dict:
