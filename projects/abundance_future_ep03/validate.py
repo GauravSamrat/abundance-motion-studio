@@ -10,7 +10,7 @@ sys.path.insert(0, str(HERE / "ep03lib"))
 sys.dont_write_bytecode = True
 import numpy as np  # noqa: E402
 from PIL import Image  # noqa: E402
-from common import NARRATION, ROOT, W, H, load_shots, save_json  # noqa: E402
+from common import FPS, NARRATION, ROOT, W, H, load_shots, save_json  # noqa: E402
 from narration import read_wav  # noqa: E402
 
 results = []
@@ -87,7 +87,10 @@ def main():
             continue
         r = json.loads(report.read_text(encoding="utf-8"))
         v, loud = r["streams"][0], r["loudness"]["after"]
-        ok = v["pix_fmt"] == "yuv420p" and v["codec"] == "h264" and loud["true_peak_dbfs"] <= -1 and abs(loud["integrated_lufs"] + 14) <= 1
+        expected = (W, H) if preset == "final" else (W // 2, H // 2)
+        ok = ((v["width"], v["height"]) == expected and abs(v["fps"] - FPS) < .01
+              and v["pix_fmt"] == "yuv420p" and v["codec"] == "h264"
+              and loud["true_peak_dbfs"] <= -1 and abs(loud["integrated_lufs"] + 14) <= 1)
         check(f"{preset} render: size, FPS, loudness, true peak", ok and r["timing_source"] == "measured",
               f"{v['width']}x{v['height']} {v['fps']}fps {loud} timing={r['timing_source']}")
     status = subprocess.run(["git", "status", "--porcelain", "--", "projects/magic_of_words_ep01_dialogue", "projects/abundance_future_ep02"],

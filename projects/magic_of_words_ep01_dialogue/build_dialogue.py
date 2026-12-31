@@ -9,7 +9,9 @@ Run from the AMS root with the venv that has supertonic + numpy + Pillow:
 
     "<venv python>" projects/magic_of_words_ep01_dialogue/build_dialogue.py
 
-Nothing is installed or downloaded; the Supertonic model cache is used offline.
+Nothing is installed automatically; the Supertonic model cache is used offline
+unless MOW_TTS_AUTODOWNLOAD=1 (for a fresh Colab runtime). MOW_CHROME can point
+to a non-standard Chromium/Chrome binary.
 """
 from __future__ import annotations
 
@@ -57,24 +59,34 @@ CHROME_CANDIDATES = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
     r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
     r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+    "/usr/bin/google-chrome",
+    "/usr/bin/google-chrome-stable",
+    "/usr/bin/chromium",
+    "/usr/bin/chromium-browser",
 ]
 
 
 def find_chrome() -> str:
+    override = os.environ.get("MOW_CHROME", "").strip()
+    if override and Path(override).exists():
+        return override
     for c in CHROME_CANDIDATES:
         if Path(c).exists():
             return c
-    found = shutil.which("chrome") or shutil.which("msedge")
-    if not found:
-        sys.exit("No Chrome/Edge found for Devanagari text rendering.")
-    return found
+    for name in ("chrome", "google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "msedge"):
+        found = shutil.which(name)
+        if found:
+            return found
+    sys.exit("No Chrome/Chromium/Edge found for Devanagari text rendering. "
+             "Install Chromium or set MOW_CHROME to the browser binary.")
 
 
 CHROME = find_chrome()
 
 
 def chrome_run(args, timeout=180):
-    cmd = [CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+    cmd = [CHROME, "--headless=new", "--no-sandbox", "--disable-dev-shm-usage",
+           "--disable-gpu", "--hide-scrollbars",
            "--no-first-run", "--disable-extensions", "--disable-background-networking",
            "--user-data-dir=" + str(WORK / "_chrome_profile")] + args
     return subprocess.run(cmd, capture_output=True, timeout=timeout)
@@ -452,7 +464,7 @@ def narrate_all(shots):
             continue
         if tts is None:
             from supertonic import TTS
-            tts = TTS(auto_download=False)
+            tts = TTS(auto_download=os.environ.get("MOW_TTS_AUTODOWNLOAD") == "1")
         sr_native = int(tts.sample_rate)
         if s["voice"] not in styles:
             styles[s["voice"]] = tts.get_voice_style(s["voice"])
