@@ -1,0 +1,117 @@
+[
+ {
+  "check": "All JSON files parse",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "Shot IDs unique",
+  "result": "PASS",
+  "detail": "40 shots"
+ },
+ {
+  "check": "Voices are known Episode 01 voices",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "Screen text has no stray Latin letters",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "TTS speed limit <= 1.20",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "Timeline order and duration consistent",
+  "result": "PASS",
+  "detail": "112.6s"
+ },
+ {
+  "check": "At least 0.4 s between spoken lines",
+  "result": "PASS",
+  "detail": "smallest 0.54s (ESTIMATED timing)"
+ },
+ {
+  "check": "Speech finishes before the shot's outgoing transition",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "draft: size and FPS",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "draft: AMS engine validate",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "final: size and FPS",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "final: AMS engine validate",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "All referenced images exist",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "Audio cues point to valid tracks and files",
+  "result": "PASS",
+  "detail": "stems are created by the project stage"
+ },
+ {
+  "check": "All PNG files are valid",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "New full plates are 1080x1920",
+  "result": "PASS",
+  "detail": ""
+ },
+ {
+  "check": "Narration WAV for every line",
+  "result": "NOT RUN",
+  "detail": "0/35 WAVs present"
+ },
+ {
+  "check": "Every line ends in silence (not clipped)",
+  "result": "NOT RUN",
+  "detail": "0/35 WAVs present"
+ },
+ {
+  "check": "No ending flagged by the TTS cut detector",
+  "result": "NOT RUN",
+  "detail": "0/35 WAVs present"
+ },
+ {
+  "check": "Last word audible in every line (by ear)",
+  "result": "NOT RUN",
+  "detail": "tick each line in narration_inspection.md"
+ },
+ {
+  "check": "draft render: size, FPS, loudness, true peak",
+  "result": "NOT RUN",
+  "detail": "not rendered here"
+ },
+ {
+  "check": "final render: size, FPS, loudness, true peak",
+  "result": "NOT RUN",
+  "detail": "not rendered here"
+ },
+ {
+  "check": "Episode 01 and 02 unchanged (git)",
+  "result": "PASS",
+  "detail": ""
+ }
+]

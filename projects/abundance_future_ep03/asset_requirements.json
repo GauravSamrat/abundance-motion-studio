@@ -1,0 +1,148 @@
+{
+ "assets": [
+  {
+   "path": "projects/abundance_future_ep02/art/ep02/helpers/scrim_lower.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/bg_chair.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/bg_corridor.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/bg_door.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/bg_door_open.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/bg_lab_covered.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/bg_lab_machine.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/diag_future.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/diag_past.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/diag_wheel_spin.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/diag_wheel_still.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/filby_room.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_dust.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_flash.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_glow.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_marks.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_rings.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_vignette.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_walker.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/fx_wind.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/ui_end.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/abundance_future_ep03/art/ep03/ui_title.png",
+   "status": "new"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/bg_brand.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d02_plan.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d03_workshop.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d04_lever.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d06_hand.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d08_doctor.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/d08_empty.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/e01_machine.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/e02_traveller.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n02_eyes.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n03_face.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n06_chairs.png",
+   "status": "reused"
+  },
+  {
+   "path": "projects/magic_of_words_ep01_dialogue/art/gen/n07_afterdinner.png",
+   "status": "reused"
+  }
+ ],
+ "fonts": [
+  "projects/magic_of_words_ep01_dialogue/fonts/TiroDevanagariHindi-Regular.ttf"
+ ],
+ "model": "Supertonic 3 (voices F5, M3, M4, M5), downloaded on the build machine"
+}

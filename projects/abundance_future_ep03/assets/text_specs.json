@@ -1,0 +1,3065 @@
+{
+ "A01": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A01_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A01_hi00_00.png",
+    "x": 384,
+    "y": 1420,
+    "w": 96,
+    "h": 84,
+    "page": 0,
+    "word": "मेज़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A01_hi00_01.png",
+    "x": 471,
+    "y": 1420,
+    "w": 133,
+    "h": 84,
+    "page": 0,
+    "word": "खाली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A01_hi00_02.png",
+    "x": 595,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   }
+  ],
+  "speaker": null
+ },
+ "A02": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_00.png",
+    "x": 196,
+    "y": 1420,
+    "w": 91,
+    "h": 84,
+    "page": 0,
+    "word": "पल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_01.png",
+    "x": 278,
+    "y": 1420,
+    "w": 83,
+    "h": 84,
+    "page": 0,
+    "word": "भर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_02.png",
+    "x": 351,
+    "y": 1420,
+    "w": 135,
+    "h": 84,
+    "page": 0,
+    "word": "पहले,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_03.png",
+    "x": 477,
+    "y": 1420,
+    "w": 98,
+    "h": 84,
+    "page": 0,
+    "word": "यहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_04.png",
+    "x": 566,
+    "y": 1420,
+    "w": 95,
+    "h": 84,
+    "page": 0,
+    "word": "एक"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_05.png",
+    "x": 652,
+    "y": 1420,
+    "w": 140,
+    "h": 84,
+    "page": 0,
+    "word": "मशीन"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/A02_hi00_06.png",
+    "x": 782,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   }
+  ],
+  "speaker": null
+ },
+ "B00": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_hi00_00.png",
+    "x": 303,
+    "y": 1420,
+    "w": 299,
+    "h": 84,
+    "page": 0,
+    "word": "Abundance"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_hi00_01.png",
+    "x": 591,
+    "y": 1420,
+    "w": 185,
+    "h": 84,
+    "page": 0,
+    "word": "Future"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_hi01_00.png",
+    "x": 389,
+    "y": 1504,
+    "w": 137,
+    "h": 84,
+    "page": 0,
+    "word": "प्रस्तुत"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_hi01_01.png",
+    "x": 517,
+    "y": 1504,
+    "w": 131,
+    "h": 84,
+    "page": 0,
+    "word": "करता"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/B00_hi01_02.png",
+    "x": 639,
+    "y": 1504,
+    "w": 52,
+    "h": 84,
+    "page": 0,
+    "word": "है"
+   }
+  ],
+  "speaker": null
+ },
+ "S01": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_00.png",
+    "x": 108,
+    "y": 1420,
+    "w": 129,
+    "h": 84,
+    "page": 0,
+    "word": "टाइम"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_01.png",
+    "x": 227,
+    "y": 1420,
+    "w": 143,
+    "h": 84,
+    "page": 0,
+    "word": "ट्रैवलर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_02.png",
+    "x": 361,
+    "y": 1420,
+    "w": 54,
+    "h": 84,
+    "page": 0,
+    "word": "ने"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_03.png",
+    "x": 405,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "वह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_04.png",
+    "x": 480,
+    "y": 1420,
+    "w": 115,
+    "h": 84,
+    "page": 0,
+    "word": "नन्ही"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_05.png",
+    "x": 586,
+    "y": 1420,
+    "w": 140,
+    "h": 84,
+    "page": 0,
+    "word": "मशीन"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_06.png",
+    "x": 716,
+    "y": 1420,
+    "w": 96,
+    "h": 84,
+    "page": 0,
+    "word": "मेज़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_07.png",
+    "x": 803,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi00_08.png",
+    "x": 869,
+    "y": 1420,
+    "w": 103,
+    "h": 84,
+    "page": 0,
+    "word": "रखी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S01_hi01_00.png",
+    "x": 489,
+    "y": 1504,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   }
+  ],
+  "speaker": null
+ },
+ "S02": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_00.png",
+    "x": 189,
+    "y": 1420,
+    "w": 136,
+    "h": 84,
+    "page": 0,
+    "word": "पीतल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_01.png",
+    "x": 315,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "का"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_02.png",
+    "x": 385,
+    "y": 1420,
+    "w": 119,
+    "h": 84,
+    "page": 0,
+    "word": "ढाँचा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_03.png",
+    "x": 494,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "और"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_04.png",
+    "x": 586,
+    "y": 1420,
+    "w": 66,
+    "h": 84,
+    "page": 0,
+    "word": "दो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_05.png",
+    "x": 643,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "नन्हे"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S02_hi00_06.png",
+    "x": 734,
+    "y": 1420,
+    "w": 156,
+    "h": 84,
+    "page": 0,
+    "word": "लीवर।"
+   }
+  ],
+  "speaker": null
+ },
+ "S03": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S03_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S03_hi00_00.png",
+    "x": 228,
+    "y": 1420,
+    "w": 116,
+    "h": 84,
+    "page": 0,
+    "word": "सिर्फ़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S03_hi00_01.png",
+    "x": 334,
+    "y": 1420,
+    "w": 141,
+    "h": 84,
+    "page": 0,
+    "word": "देखिए"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S03_hi00_02.png",
+    "x": 466,
+    "y": 1420,
+    "w": 115,
+    "h": 84,
+    "page": 0,
+    "word": "मत।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S03_hi00_03.png",
+    "x": 572,
+    "y": 1420,
+    "w": 130,
+    "h": 84,
+    "page": 0,
+    "word": "गवाह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S03_hi00_04.png",
+    "x": 692,
+    "y": 1420,
+    "w": 159,
+    "h": 84,
+    "page": 0,
+    "word": "बनिए।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S03_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S04": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S04_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S04_hi00_00.png",
+    "x": 301,
+    "y": 1420,
+    "w": 108,
+    "h": 84,
+    "page": 0,
+    "word": "कहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S04_hi00_01.png",
+    "x": 399,
+    "y": 1420,
+    "w": 108,
+    "h": 84,
+    "page": 0,
+    "word": "कोई"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S04_hi00_02.png",
+    "x": 497,
+    "y": 1420,
+    "w": 111,
+    "h": 84,
+    "page": 0,
+    "word": "चाल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S04_hi00_03.png",
+    "x": 600,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S04_hi00_04.png",
+    "x": 659,
+    "y": 1420,
+    "w": 120,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं?"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S04_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S05": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_00.png",
+    "x": 182,
+    "y": 1420,
+    "w": 117,
+    "h": 84,
+    "page": 0,
+    "word": "शौक़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_01.png",
+    "x": 290,
+    "y": 1420,
+    "w": 88,
+    "h": 84,
+    "page": 0,
+    "word": "से।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_02.png",
+    "x": 368,
+    "y": 1420,
+    "w": 128,
+    "h": 84,
+    "page": 0,
+    "word": "लीवर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_03.png",
+    "x": 487,
+    "y": 1420,
+    "w": 77,
+    "h": 84,
+    "page": 0,
+    "word": "भी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_04.png",
+    "x": 554,
+    "y": 1420,
+    "w": 110,
+    "h": 84,
+    "page": 0,
+    "word": "आप"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_05.png",
+    "x": 655,
+    "y": 1420,
+    "w": 67,
+    "h": 84,
+    "page": 0,
+    "word": "ही"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S05_hi00_06.png",
+    "x": 712,
+    "y": 1420,
+    "w": 186,
+    "h": 84,
+    "page": 0,
+    "word": "दबाइए।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S05_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S06": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_00.png",
+    "x": 86,
+    "y": 1420,
+    "w": 149,
+    "h": 84,
+    "page": 0,
+    "word": "डॉक्टर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_01.png",
+    "x": 225,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "की"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_02.png",
+    "x": 295,
+    "y": 1420,
+    "w": 137,
+    "h": 84,
+    "page": 0,
+    "word": "उँगली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_03.png",
+    "x": 422,
+    "y": 1420,
+    "w": 128,
+    "h": 84,
+    "page": 0,
+    "word": "लीवर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_04.png",
+    "x": 541,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_05.png",
+    "x": 607,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_06.png",
+    "x": 698,
+    "y": 1420,
+    "w": 111,
+    "h": 84,
+    "page": 0,
+    "word": "साँसें"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_07.png",
+    "x": 800,
+    "y": 1420,
+    "w": 92,
+    "h": 84,
+    "page": 0,
+    "word": "थम"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S06_hi00_08.png",
+    "x": 882,
+    "y": 1420,
+    "w": 111,
+    "h": 84,
+    "page": 0,
+    "word": "गईं।"
+   }
+  ],
+  "speaker": null
+ },
+ "S08": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_hi00_00.png",
+    "x": 216,
+    "y": 1420,
+    "w": 95,
+    "h": 84,
+    "page": 0,
+    "word": "एक"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_hi00_01.png",
+    "x": 301,
+    "y": 1420,
+    "w": 134,
+    "h": 84,
+    "page": 0,
+    "word": "झोंका"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_hi00_02.png",
+    "x": 426,
+    "y": 1420,
+    "w": 154,
+    "h": 84,
+    "page": 0,
+    "word": "आया।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_hi00_03.png",
+    "x": 571,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "लौ"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_hi00_04.png",
+    "x": 636,
+    "y": 1420,
+    "w": 109,
+    "h": 84,
+    "page": 0,
+    "word": "काँप"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S08_hi00_05.png",
+    "x": 736,
+    "y": 1420,
+    "w": 128,
+    "h": 84,
+    "page": 0,
+    "word": "उठी।"
+   }
+  ],
+  "speaker": null
+ },
+ "S09": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_00.png",
+    "x": 89,
+    "y": 1420,
+    "w": 140,
+    "h": 84,
+    "page": 0,
+    "word": "मशीन"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_01.png",
+    "x": 219,
+    "y": 1420,
+    "w": 146,
+    "h": 84,
+    "page": 0,
+    "word": "धुँधली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_02.png",
+    "x": 355,
+    "y": 1420,
+    "w": 129,
+    "h": 84,
+    "page": 0,
+    "word": "हुई..."
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_03.png",
+    "x": 475,
+    "y": 1420,
+    "w": 136,
+    "h": 84,
+    "page": 0,
+    "word": "घूमती"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_04.png",
+    "x": 601,
+    "y": 1420,
+    "w": 158,
+    "h": 84,
+    "page": 0,
+    "word": "परछाईं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_05.png",
+    "x": 750,
+    "y": 1420,
+    "w": 149,
+    "h": 84,
+    "page": 0,
+    "word": "बनी..."
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi00_06.png",
+    "x": 890,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "और"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S09_hi01_00.png",
+    "x": 464,
+    "y": 1504,
+    "w": 151,
+    "h": 84,
+    "page": 0,
+    "word": "गायब!"
+   }
+  ],
+  "speaker": null
+ },
+ "S10": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_00.png",
+    "x": 249,
+    "y": 1420,
+    "w": 105,
+    "h": 84,
+    "page": 0,
+    "word": "भाई"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_01.png",
+    "x": 344,
+    "y": 1420,
+    "w": 116,
+    "h": 84,
+    "page": 0,
+    "word": "वाह!"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_02.png",
+    "x": 451,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "यह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_03.png",
+    "x": 525,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_04.png",
+    "x": 585,
+    "y": 1420,
+    "w": 89,
+    "h": 84,
+    "page": 0,
+    "word": "पूरा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_05.png",
+    "x": 665,
+    "y": 1420,
+    "w": 106,
+    "h": 84,
+    "page": 0,
+    "word": "जादू"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S10_hi00_06.png",
+    "x": 761,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "है!"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S10_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S11": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S11_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S11_hi00_00.png",
+    "x": 299,
+    "y": 1420,
+    "w": 106,
+    "h": 84,
+    "page": 0,
+    "word": "जादू"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S11_hi00_01.png",
+    "x": 395,
+    "y": 1420,
+    "w": 125,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S11_hi00_02.png",
+    "x": 511,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S11_hi00_03.png",
+    "x": 577,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "गई"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S11_hi00_04.png",
+    "x": 651,
+    "y": 1420,
+    "w": 130,
+    "h": 84,
+    "page": 0,
+    "word": "कहाँ?"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S11_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S12": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_00.png",
+    "x": 139,
+    "y": 1420,
+    "w": 142,
+    "h": 84,
+    "page": 0,
+    "word": "अतीत"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_01.png",
+    "x": 272,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_02.png",
+    "x": 319,
+    "y": 1420,
+    "w": 139,
+    "h": 84,
+    "page": 0,
+    "word": "जाती,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_03.png",
+    "x": 448,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_04.png",
+    "x": 508,
+    "y": 1420,
+    "w": 119,
+    "h": 84,
+    "page": 0,
+    "word": "पहले"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_05.png",
+    "x": 618,
+    "y": 1420,
+    "w": 60,
+    "h": 84,
+    "page": 0,
+    "word": "से"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_06.png",
+    "x": 668,
+    "y": 1420,
+    "w": 98,
+    "h": 84,
+    "page": 0,
+    "word": "यहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S12_hi00_07.png",
+    "x": 757,
+    "y": 1420,
+    "w": 184,
+    "h": 84,
+    "page": 0,
+    "word": "दिखती।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S12_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S13": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_hi00_00.png",
+    "x": 265,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_hi00_01.png",
+    "x": 324,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "फिर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_hi00_02.png",
+    "x": 416,
+    "y": 1420,
+    "w": 157,
+    "h": 84,
+    "page": 0,
+    "word": "भविष्य"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_hi00_03.png",
+    "x": 564,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_hi00_04.png",
+    "x": 611,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "गई"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S13_hi00_05.png",
+    "x": 685,
+    "y": 1420,
+    "w": 130,
+    "h": 84,
+    "page": 0,
+    "word": "होगी!"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S13_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S14": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_00.png",
+    "x": 99,
+    "y": 1420,
+    "w": 87,
+    "h": 84,
+    "page": 0,
+    "word": "तब"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_01.png",
+    "x": 176,
+    "y": 1420,
+    "w": 77,
+    "h": 84,
+    "page": 0,
+    "word": "भी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_02.png",
+    "x": 243,
+    "y": 1420,
+    "w": 98,
+    "h": 84,
+    "page": 0,
+    "word": "यहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_03.png",
+    "x": 332,
+    "y": 1420,
+    "w": 140,
+    "h": 84,
+    "page": 0,
+    "word": "होती।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_04.png",
+    "x": 462,
+    "y": 1420,
+    "w": 157,
+    "h": 84,
+    "page": 0,
+    "word": "भविष्य"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_05.png",
+    "x": 610,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "का"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_06.png",
+    "x": 680,
+    "y": 1420,
+    "w": 126,
+    "h": 84,
+    "page": 0,
+    "word": "रास्ता"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_07.png",
+    "x": 797,
+    "y": 1420,
+    "w": 103,
+    "h": 84,
+    "page": 0,
+    "word": "इसी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi00_08.png",
+    "x": 890,
+    "y": 1420,
+    "w": 91,
+    "h": 84,
+    "page": 0,
+    "word": "पल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi01_00.png",
+    "x": 398,
+    "y": 1504,
+    "w": 60,
+    "h": 84,
+    "page": 0,
+    "word": "से"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi01_01.png",
+    "x": 449,
+    "y": 1504,
+    "w": 161,
+    "h": 84,
+    "page": 0,
+    "word": "गुज़रता"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S14_hi01_02.png",
+    "x": 601,
+    "y": 1504,
+    "w": 80,
+    "h": 84,
+    "page": 0,
+    "word": "है।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S14_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S15": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S15_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S15_hi00_00.png",
+    "x": 269,
+    "y": 1420,
+    "w": 186,
+    "h": 84,
+    "page": 0,
+    "word": "बिलकुल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S15_hi00_01.png",
+    "x": 445,
+    "y": 1420,
+    "w": 131,
+    "h": 84,
+    "page": 0,
+    "word": "सही।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S15_hi00_02.png",
+    "x": 567,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "वह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S15_hi00_03.png",
+    "x": 642,
+    "y": 1420,
+    "w": 98,
+    "h": 84,
+    "page": 0,
+    "word": "यहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S15_hi00_04.png",
+    "x": 731,
+    "y": 1420,
+    "w": 80,
+    "h": 84,
+    "page": 0,
+    "word": "है।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S15_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S16": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_00.png",
+    "x": 117,
+    "y": 1420,
+    "w": 151,
+    "h": 84,
+    "page": 0,
+    "word": "फ़िल्बी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_01.png",
+    "x": 258,
+    "y": 1420,
+    "w": 54,
+    "h": 84,
+    "page": 0,
+    "word": "ने"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_02.png",
+    "x": 303,
+    "y": 1420,
+    "w": 94,
+    "h": 84,
+    "page": 0,
+    "word": "झट"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_03.png",
+    "x": 387,
+    "y": 1420,
+    "w": 60,
+    "h": 84,
+    "page": 0,
+    "word": "से"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_04.png",
+    "x": 438,
+    "y": 1420,
+    "w": 133,
+    "h": 84,
+    "page": 0,
+    "word": "खाली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_05.png",
+    "x": 562,
+    "y": 1420,
+    "w": 123,
+    "h": 84,
+    "page": 0,
+    "word": "जगह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_06.png",
+    "x": 676,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_07.png",
+    "x": 741,
+    "y": 1420,
+    "w": 102,
+    "h": 84,
+    "page": 0,
+    "word": "हाथ"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S16_hi00_08.png",
+    "x": 834,
+    "y": 1420,
+    "w": 129,
+    "h": 84,
+    "page": 0,
+    "word": "फेरा।"
+   }
+  ],
+  "speaker": null
+ },
+ "S17": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_hi00_00.png",
+    "x": 234,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_hi00_01.png",
+    "x": 294,
+    "y": 1420,
+    "w": 92,
+    "h": 84,
+    "page": 0,
+    "word": "मेरा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_hi00_02.png",
+    "x": 377,
+    "y": 1420,
+    "w": 102,
+    "h": 84,
+    "page": 0,
+    "word": "हाथ"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_hi00_03.png",
+    "x": 469,
+    "y": 1420,
+    "w": 175,
+    "h": 84,
+    "page": 0,
+    "word": "टकराया"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_hi00_04.png",
+    "x": 635,
+    "y": 1420,
+    "w": 100,
+    "h": 84,
+    "page": 0,
+    "word": "क्यों"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S17_hi00_05.png",
+    "x": 725,
+    "y": 1420,
+    "w": 120,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं?"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S17_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S18": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_00.png",
+    "x": 117,
+    "y": 1420,
+    "w": 94,
+    "h": 84,
+    "page": 0,
+    "word": "रुके"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_01.png",
+    "x": 202,
+    "y": 1420,
+    "w": 82,
+    "h": 84,
+    "page": 0,
+    "word": "हुए"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_02.png",
+    "x": 275,
+    "y": 1420,
+    "w": 128,
+    "h": 84,
+    "page": 0,
+    "word": "पहिये"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_03.png",
+    "x": 393,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "की"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_04.png",
+    "x": 463,
+    "y": 1420,
+    "w": 74,
+    "h": 84,
+    "page": 0,
+    "word": "हर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_05.png",
+    "x": 527,
+    "y": 1420,
+    "w": 120,
+    "h": 84,
+    "page": 0,
+    "word": "तीली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_06.png",
+    "x": 638,
+    "y": 1420,
+    "w": 156,
+    "h": 84,
+    "page": 0,
+    "word": "दिखती"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_07.png",
+    "x": 784,
+    "y": 1420,
+    "w": 68,
+    "h": 84,
+    "page": 0,
+    "word": "है,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_08.png",
+    "x": 843,
+    "y": 1420,
+    "w": 52,
+    "h": 84,
+    "page": 0,
+    "word": "है"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S18_hi00_09.png",
+    "x": 886,
+    "y": 1420,
+    "w": 77,
+    "h": 84,
+    "page": 0,
+    "word": "न?"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S18_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S19": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_00.png",
+    "x": 141,
+    "y": 1420,
+    "w": 94,
+    "h": 84,
+    "page": 0,
+    "word": "तेज़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_01.png",
+    "x": 226,
+    "y": 1420,
+    "w": 106,
+    "h": 84,
+    "page": 0,
+    "word": "घूमे,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_02.png",
+    "x": 323,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_03.png",
+    "x": 382,
+    "y": 1420,
+    "w": 166,
+    "h": 84,
+    "page": 0,
+    "word": "तीलियाँ"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_04.png",
+    "x": 539,
+    "y": 1420,
+    "w": 158,
+    "h": 84,
+    "page": 0,
+    "word": "ओझल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_05.png",
+    "x": 687,
+    "y": 1420,
+    "w": 67,
+    "h": 84,
+    "page": 0,
+    "word": "हो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_06.png",
+    "x": 745,
+    "y": 1420,
+    "w": 123,
+    "h": 84,
+    "page": 0,
+    "word": "जाती"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S19_hi00_07.png",
+    "x": 858,
+    "y": 1420,
+    "w": 80,
+    "h": 84,
+    "page": 0,
+    "word": "हैं।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S19_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S20": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_00.png",
+    "x": 124,
+    "y": 1420,
+    "w": 140,
+    "h": 84,
+    "page": 0,
+    "word": "मशीन"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_01.png",
+    "x": 255,
+    "y": 1420,
+    "w": 77,
+    "h": 84,
+    "page": 0,
+    "word": "भी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_02.png",
+    "x": 322,
+    "y": 1420,
+    "w": 125,
+    "h": 84,
+    "page": 0,
+    "word": "समय"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_03.png",
+    "x": 437,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_04.png",
+    "x": 484,
+    "y": 1420,
+    "w": 128,
+    "h": 84,
+    "page": 0,
+    "word": "इतनी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_05.png",
+    "x": 603,
+    "y": 1420,
+    "w": 94,
+    "h": 84,
+    "page": 0,
+    "word": "तेज़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_06.png",
+    "x": 687,
+    "y": 1420,
+    "w": 52,
+    "h": 84,
+    "page": 0,
+    "word": "है"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_07.png",
+    "x": 730,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "कि"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi00_08.png",
+    "x": 800,
+    "y": 1420,
+    "w": 156,
+    "h": 84,
+    "page": 0,
+    "word": "दिखती"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S20_hi01_00.png",
+    "x": 477,
+    "y": 1504,
+    "w": 125,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S20_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S21": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_00.png",
+    "x": 109,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "यह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_01.png",
+    "x": 183,
+    "y": 1420,
+    "w": 152,
+    "h": 84,
+    "page": 0,
+    "word": "साबित"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_02.png",
+    "x": 326,
+    "y": 1420,
+    "w": 97,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_03.png",
+    "x": 414,
+    "y": 1420,
+    "w": 89,
+    "h": 84,
+    "page": 0,
+    "word": "था,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_04.png",
+    "x": 494,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_05.png",
+    "x": 559,
+    "y": 1420,
+    "w": 192,
+    "h": 84,
+    "page": 0,
+    "word": "झुठलाना"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_06.png",
+    "x": 742,
+    "y": 1420,
+    "w": 77,
+    "h": 84,
+    "page": 0,
+    "word": "भी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi00_07.png",
+    "x": 809,
+    "y": 1420,
+    "w": 162,
+    "h": 84,
+    "page": 0,
+    "word": "आसान"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi01_00.png",
+    "x": 445,
+    "y": 1504,
+    "w": 97,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S21_hi01_01.png",
+    "x": 533,
+    "y": 1504,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "था।"
+   }
+  ],
+  "speaker": null
+ },
+ "S22": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_00.png",
+    "x": 124,
+    "y": 1420,
+    "w": 66,
+    "h": 84,
+    "page": 0,
+    "word": "दो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_01.png",
+    "x": 181,
+    "y": 1420,
+    "w": 112,
+    "h": 84,
+    "page": 0,
+    "word": "साल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_02.png",
+    "x": 283,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "की"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_03.png",
+    "x": 353,
+    "y": 1420,
+    "w": 195,
+    "h": 84,
+    "page": 0,
+    "word": "मेहनत..."
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_04.png",
+    "x": 538,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "और"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_05.png",
+    "x": 630,
+    "y": 1420,
+    "w": 95,
+    "h": 84,
+    "page": 0,
+    "word": "एक"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_06.png",
+    "x": 716,
+    "y": 1420,
+    "w": 91,
+    "h": 84,
+    "page": 0,
+    "word": "पल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_07.png",
+    "x": 797,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi00_08.png",
+    "x": 844,
+    "y": 1420,
+    "w": 111,
+    "h": 84,
+    "page": 0,
+    "word": "चली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S22_hi01_00.png",
+    "x": 487,
+    "y": 1504,
+    "w": 106,
+    "h": 84,
+    "page": 0,
+    "word": "गई?"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S22_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S23": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_00.png",
+    "x": 198,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "वह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_01.png",
+    "x": 273,
+    "y": 1420,
+    "w": 73,
+    "h": 84,
+    "page": 0,
+    "word": "देर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_02.png",
+    "x": 337,
+    "y": 1420,
+    "w": 96,
+    "h": 84,
+    "page": 0,
+    "word": "तक"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_03.png",
+    "x": 423,
+    "y": 1420,
+    "w": 133,
+    "h": 84,
+    "page": 0,
+    "word": "खाली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_04.png",
+    "x": 547,
+    "y": 1420,
+    "w": 96,
+    "h": 84,
+    "page": 0,
+    "word": "मेज़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_05.png",
+    "x": 634,
+    "y": 1420,
+    "w": 141,
+    "h": 84,
+    "page": 0,
+    "word": "देखता"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S23_hi00_06.png",
+    "x": 766,
+    "y": 1420,
+    "w": 116,
+    "h": 84,
+    "page": 0,
+    "word": "रहा।"
+   }
+  ],
+  "speaker": null
+ },
+ "S24": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_00.png",
+    "x": 86,
+    "y": 1420,
+    "w": 195,
+    "h": 84,
+    "page": 0,
+    "word": "अफ़सोस"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_01.png",
+    "x": 272,
+    "y": 1420,
+    "w": 87,
+    "h": 84,
+    "page": 0,
+    "word": "मत"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_02.png",
+    "x": 350,
+    "y": 1420,
+    "w": 212,
+    "h": 84,
+    "page": 0,
+    "word": "कीजिए..."
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_03.png",
+    "x": 552,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "वह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_04.png",
+    "x": 627,
+    "y": 1420,
+    "w": 69,
+    "h": 84,
+    "page": 0,
+    "word": "तो"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_05.png",
+    "x": 686,
+    "y": 1420,
+    "w": 93,
+    "h": 84,
+    "page": 0,
+    "word": "बस"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_06.png",
+    "x": 770,
+    "y": 1420,
+    "w": 133,
+    "h": 84,
+    "page": 0,
+    "word": "नमूना"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S24_hi00_07.png",
+    "x": 893,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S24_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S25": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_00.png",
+    "x": 135,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "वह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_01.png",
+    "x": 210,
+    "y": 1420,
+    "w": 91,
+    "h": 84,
+    "page": 0,
+    "word": "लैंप"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_02.png",
+    "x": 292,
+    "y": 1420,
+    "w": 123,
+    "h": 84,
+    "page": 0,
+    "word": "लेकर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_03.png",
+    "x": 405,
+    "y": 1420,
+    "w": 123,
+    "h": 84,
+    "page": 0,
+    "word": "अँधेरे"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_04.png",
+    "x": 518,
+    "y": 1420,
+    "w": 174,
+    "h": 84,
+    "page": 0,
+    "word": "गलियारे"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_05.png",
+    "x": 682,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_06.png",
+    "x": 729,
+    "y": 1420,
+    "w": 97,
+    "h": 84,
+    "page": 0,
+    "word": "चल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S25_hi00_07.png",
+    "x": 817,
+    "y": 1420,
+    "w": 127,
+    "h": 84,
+    "page": 0,
+    "word": "पड़ा।"
+   }
+  ],
+  "speaker": null
+ },
+ "S26": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_00.png",
+    "x": 118,
+    "y": 1420,
+    "w": 174,
+    "h": 84,
+    "page": 0,
+    "word": "गलियारे"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_01.png",
+    "x": 282,
+    "y": 1420,
+    "w": 65,
+    "h": 84,
+    "page": 0,
+    "word": "के"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_02.png",
+    "x": 338,
+    "y": 1420,
+    "w": 160,
+    "h": 84,
+    "page": 0,
+    "word": "आख़िर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_03.png",
+    "x": 488,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_04.png",
+    "x": 535,
+    "y": 1420,
+    "w": 95,
+    "h": 84,
+    "page": 0,
+    "word": "एक"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_05.png",
+    "x": 621,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "बंद"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_06.png",
+    "x": 696,
+    "y": 1420,
+    "w": 174,
+    "h": 84,
+    "page": 0,
+    "word": "दरवाज़ा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S26_hi00_07.png",
+    "x": 860,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "था।"
+   }
+  ],
+  "speaker": null
+ },
+ "S28": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_00.png",
+    "x": 81,
+    "y": 1420,
+    "w": 132,
+    "h": 84,
+    "page": 0,
+    "word": "अंदर,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_01.png",
+    "x": 203,
+    "y": 1420,
+    "w": 124,
+    "h": 84,
+    "page": 0,
+    "word": "चादर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_02.png",
+    "x": 318,
+    "y": 1420,
+    "w": 65,
+    "h": 84,
+    "page": 0,
+    "word": "के"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_03.png",
+    "x": 373,
+    "y": 1420,
+    "w": 121,
+    "h": 84,
+    "page": 0,
+    "word": "नीचे,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_04.png",
+    "x": 485,
+    "y": 1420,
+    "w": 108,
+    "h": 84,
+    "page": 0,
+    "word": "कोई"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_05.png",
+    "x": 583,
+    "y": 1420,
+    "w": 116,
+    "h": 84,
+    "page": 0,
+    "word": "बहुत"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_06.png",
+    "x": 689,
+    "y": 1420,
+    "w": 102,
+    "h": 84,
+    "page": 0,
+    "word": "बड़ी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_07.png",
+    "x": 781,
+    "y": 1420,
+    "w": 114,
+    "h": 84,
+    "page": 0,
+    "word": "चीज़"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi00_08.png",
+    "x": 886,
+    "y": 1420,
+    "w": 113,
+    "h": 84,
+    "page": 0,
+    "word": "खड़ी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S28_hi01_00.png",
+    "x": 489,
+    "y": 1504,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   }
+  ],
+  "speaker": null
+ },
+ "S29": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S29_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S29_hi00_00.png",
+    "x": 252,
+    "y": 1420,
+    "w": 181,
+    "h": 84,
+    "page": 0,
+    "word": "दोस्तो..."
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S29_hi00_01.png",
+    "x": 424,
+    "y": 1420,
+    "w": 84,
+    "h": 84,
+    "page": 0,
+    "word": "यह"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S29_hi00_02.png",
+    "x": 498,
+    "y": 1420,
+    "w": 52,
+    "h": 84,
+    "page": 0,
+    "word": "है"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S29_hi00_03.png",
+    "x": 541,
+    "y": 1420,
+    "w": 129,
+    "h": 84,
+    "page": 0,
+    "word": "टाइम"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S29_hi00_04.png",
+    "x": 660,
+    "y": 1420,
+    "w": 168,
+    "h": 84,
+    "page": 0,
+    "word": "मशीन।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S29_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S30": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi00_00.png",
+    "x": 126,
+    "y": 1420,
+    "w": 152,
+    "h": 84,
+    "page": 0,
+    "word": "पीतल,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi00_01.png",
+    "x": 268,
+    "y": 1420,
+    "w": 206,
+    "h": 84,
+    "page": 0,
+    "word": "हाथीदाँत,"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi00_02.png",
+    "x": 465,
+    "y": 1420,
+    "w": 214,
+    "h": 84,
+    "page": 0,
+    "word": "क्रिस्टल..."
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi00_03.png",
+    "x": 670,
+    "y": 1420,
+    "w": 105,
+    "h": 84,
+    "page": 0,
+    "word": "उसी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi00_04.png",
+    "x": 766,
+    "y": 1420,
+    "w": 118,
+    "h": 84,
+    "page": 0,
+    "word": "नमूने"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi00_05.png",
+    "x": 874,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "का"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi01_00.png",
+    "x": 407,
+    "y": 1504,
+    "w": 160,
+    "h": 84,
+    "page": 0,
+    "word": "विशाल"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S30_hi01_01.png",
+    "x": 557,
+    "y": 1504,
+    "w": 116,
+    "h": 84,
+    "page": 0,
+    "word": "रूप।"
+   }
+  ],
+  "speaker": null
+ },
+ "S31": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_hi00_00.png",
+    "x": 237,
+    "y": 1420,
+    "w": 99,
+    "h": 84,
+    "page": 0,
+    "word": "ज़रा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_hi00_01.png",
+    "x": 326,
+    "y": 1420,
+    "w": 126,
+    "h": 84,
+    "page": 0,
+    "word": "रुको!"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_hi00_02.png",
+    "x": 442,
+    "y": 1420,
+    "w": 89,
+    "h": 84,
+    "page": 0,
+    "word": "इस"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_hi00_03.png",
+    "x": 522,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_hi00_04.png",
+    "x": 587,
+    "y": 1420,
+    "w": 133,
+    "h": 84,
+    "page": 0,
+    "word": "बैठेगा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S31_hi00_05.png",
+    "x": 711,
+    "y": 1420,
+    "w": 132,
+    "h": 84,
+    "page": 0,
+    "word": "कौन?"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S31_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S32": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S32_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S32_hi00_00.png",
+    "x": 497,
+    "y": 1420,
+    "w": 85,
+    "h": 84,
+    "page": 0,
+    "word": "मैं।"
+   }
+  ],
+  "speaker": {
+   "path": "projects/abundance_future_ep03/assets/text/S32_who.png",
+   "y": 1350,
+   "h": 66
+  }
+ },
+ "S33": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_00.png",
+    "x": 113,
+    "y": 1420,
+    "w": 91,
+    "h": 84,
+    "page": 0,
+    "word": "उस"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_01.png",
+    "x": 194,
+    "y": 1420,
+    "w": 90,
+    "h": 84,
+    "page": 0,
+    "word": "रात"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_02.png",
+    "x": 275,
+    "y": 1420,
+    "w": 130,
+    "h": 84,
+    "page": 0,
+    "word": "किसी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_03.png",
+    "x": 395,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "को"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_04.png",
+    "x": 465,
+    "y": 1420,
+    "w": 89,
+    "h": 84,
+    "page": 0,
+    "word": "पूरा"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_05.png",
+    "x": 545,
+    "y": 1420,
+    "w": 141,
+    "h": 84,
+    "page": 0,
+    "word": "यक़ीन"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_06.png",
+    "x": 677,
+    "y": 1420,
+    "w": 97,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_07.png",
+    "x": 765,
+    "y": 1420,
+    "w": 137,
+    "h": 84,
+    "page": 0,
+    "word": "हुआ।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi00_08.png",
+    "x": 892,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi01_00.png",
+    "x": 302,
+    "y": 1504,
+    "w": 108,
+    "h": 84,
+    "page": 0,
+    "word": "कोई"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi01_01.png",
+    "x": 401,
+    "y": 1504,
+    "w": 89,
+    "h": 84,
+    "page": 0,
+    "word": "हँस"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi01_02.png",
+    "x": 480,
+    "y": 1504,
+    "w": 77,
+    "h": 84,
+    "page": 0,
+    "word": "भी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi01_03.png",
+    "x": 547,
+    "y": 1504,
+    "w": 97,
+    "h": 84,
+    "page": 0,
+    "word": "नहीं"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S33_hi01_04.png",
+    "x": 635,
+    "y": 1504,
+    "w": 142,
+    "h": 84,
+    "page": 0,
+    "word": "पाया।"
+   }
+  ],
+  "speaker": null
+ },
+ "S34": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_line01.png",
+    "y": 1504,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_00.png",
+    "x": 81,
+    "y": 1420,
+    "w": 95,
+    "h": 84,
+    "page": 0,
+    "word": "एक"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_01.png",
+    "x": 167,
+    "y": 1420,
+    "w": 113,
+    "h": 84,
+    "page": 0,
+    "word": "हफ़्ते"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_02.png",
+    "x": 270,
+    "y": 1420,
+    "w": 99,
+    "h": 84,
+    "page": 0,
+    "word": "बाद"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_03.png",
+    "x": 360,
+    "y": 1420,
+    "w": 119,
+    "h": 84,
+    "page": 0,
+    "word": "दोस्त"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_04.png",
+    "x": 469,
+    "y": 1420,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "फिर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_05.png",
+    "x": 560,
+    "y": 1420,
+    "w": 138,
+    "h": 84,
+    "page": 0,
+    "word": "आए।"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_06.png",
+    "x": 689,
+    "y": 1420,
+    "w": 75,
+    "h": 84,
+    "page": 0,
+    "word": "पर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_07.png",
+    "x": 755,
+    "y": 1420,
+    "w": 174,
+    "h": 84,
+    "page": 0,
+    "word": "मेज़बान"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi00_08.png",
+    "x": 919,
+    "y": 1420,
+    "w": 79,
+    "h": 84,
+    "page": 0,
+    "word": "की"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi01_00.png",
+    "x": 374,
+    "y": 1504,
+    "w": 116,
+    "h": 84,
+    "page": 0,
+    "word": "कुर्सी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi01_01.png",
+    "x": 480,
+    "y": 1504,
+    "w": 133,
+    "h": 84,
+    "page": 0,
+    "word": "खाली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S34_hi01_02.png",
+    "x": 604,
+    "y": 1504,
+    "w": 101,
+    "h": 84,
+    "page": 0,
+    "word": "थी।"
+   }
+  ],
+  "speaker": null
+ },
+ "S35": {
+  "lines": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_line00.png",
+    "y": 1420,
+    "h": 84,
+    "page": 0
+   }
+  ],
+  "words": [
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_00.png",
+    "x": 125,
+    "y": 1420,
+    "w": 149,
+    "h": 84,
+    "page": 0,
+    "word": "अगली"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_01.png",
+    "x": 264,
+    "y": 1420,
+    "w": 110,
+    "h": 84,
+    "page": 0,
+    "word": "कड़ी"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_02.png",
+    "x": 365,
+    "y": 1420,
+    "w": 57,
+    "h": 84,
+    "page": 0,
+    "word": "में"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_03.png",
+    "x": 412,
+    "y": 1420,
+    "w": 78,
+    "h": 84,
+    "page": 0,
+    "word": "—"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_04.png",
+    "x": 480,
+    "y": 1420,
+    "w": 129,
+    "h": 84,
+    "page": 0,
+    "word": "टाइम"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_05.png",
+    "x": 599,
+    "y": 1420,
+    "w": 143,
+    "h": 84,
+    "page": 0,
+    "word": "ट्रैवलर"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_06.png",
+    "x": 733,
+    "y": 1420,
+    "w": 108,
+    "h": 84,
+    "page": 0,
+    "word": "कहाँ"
+   },
+   {
+    "path": "projects/abundance_future_ep03/assets/text/S35_hi00_07.png",
+    "x": 832,
+    "y": 1420,
+    "w": 123,
+    "h": 84,
+    "page": 0,
+    "word": "गया?"
+   }
+  ],
+  "speaker": null
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "narration": [
+  {
+   "shot": "A01",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "मेज़ खाली थी।",
+   "start": 0.35,
+   "track": "narration"
+  },
+  {
+   "shot": "A02",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "पल भर पहले, यहीं एक मशीन थी।",
+   "start": 2.087,
+   "track": "narration"
+  },
+  {
+   "shot": "S01",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "टाइम ट्रैवलर ने वह नन्ही मशीन मेज़ पर रखी थी।",
+   "start": 8.32,
+   "track": "narration"
+  },
+  {
+   "shot": "S02",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "पीतल का ढाँचा और दो नन्हे लीवर।",
+   "start": 11.82,
+   "track": "narration"
+  },
+  {
+   "shot": "S03",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "सिर्फ़ देखिए मत। गवाह बनिए।",
+   "start": 14.52,
+   "track": "narration"
+  },
+  {
+   "shot": "S04",
+   "speaker": "डॉक्टर",
+   "voice": "M4",
+   "text": "कहीं कोई चाल तो नहीं?",
+   "start": 16.687,
+   "track": "narration"
+  },
+  {
+   "shot": "S05",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "शौक़ से। लीवर भी आप ही दबाइए।",
+   "start": 18.853,
+   "track": "narration"
+  },
+  {
+   "shot": "S06",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "डॉक्टर की उँगली लीवर पर थी। साँसें थम गईं।",
+   "start": 21.553,
+   "track": "narration"
+  },
+  {
+   "shot": "S08",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "एक झोंका आया। लौ काँप उठी।",
+   "start": 25.687,
+   "track": "narration"
+  },
+  {
+   "shot": "S09",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "मशीन धुँधली हुई... घूमती परछाईं बनी... और गायब!",
+   "start": 28.12,
+   "track": "narration"
+  },
+  {
+   "shot": "S10",
+   "speaker": "फ़िल्बी",
+   "voice": "M3",
+   "text": "भाई वाह! यह तो पूरा जादू है!",
+   "start": 31.287,
+   "track": "narration"
+  },
+  {
+   "shot": "S11",
+   "speaker": "डॉक्टर",
+   "voice": "M4",
+   "text": "जादू नहीं। पर गई कहाँ?",
+   "start": 34.087,
+   "track": "narration"
+  },
+  {
+   "shot": "S12",
+   "speaker": "डॉक्टर",
+   "voice": "M4",
+   "text": "अतीत में जाती, तो पहले से यहीं दिखती।",
+   "start": 36.453,
+   "track": "narration"
+  },
+  {
+   "shot": "S13",
+   "speaker": "फ़िल्बी",
+   "voice": "M3",
+   "text": "तो फिर भविष्य में गई होगी!",
+   "start": 39.52,
+   "track": "narration"
+  },
+  {
+   "shot": "S14",
+   "speaker": "डॉक्टर",
+   "voice": "M4",
+   "text": "तब भी यहीं होती। भविष्य का रास्ता इसी पल से गुज़रता है।",
+   "start": 41.953,
+   "track": "narration"
+  },
+  {
+   "shot": "S15",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "बिलकुल सही। वह यहीं है।",
+   "start": 46.153,
+   "track": "narration"
+  },
+  {
+   "shot": "S16",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "फ़िल्बी ने झट से खाली जगह पर हाथ फेरा।",
+   "start": 48.553,
+   "track": "narration"
+  },
+  {
+   "shot": "S17",
+   "speaker": "फ़िल्बी",
+   "voice": "M3",
+   "text": "तो मेरा हाथ टकराया क्यों नहीं?",
+   "start": 51.787,
+   "track": "narration"
+  },
+  {
+   "shot": "S18",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "रुके हुए पहिये की हर तीली दिखती है, है न?",
+   "start": 54.22,
+   "track": "narration"
+  },
+  {
+   "shot": "S19",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "तेज़ घूमे, तो तीलियाँ ओझल हो जाती हैं।",
+   "start": 57.72,
+   "track": "narration"
+  },
+  {
+   "shot": "S20",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "मशीन भी समय में इतनी तेज़ है कि दिखती नहीं।",
+   "start": 60.787,
+   "track": "narration"
+  },
+  {
+   "shot": "S21",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "यह साबित नहीं था, पर झुठलाना भी आसान नहीं था।",
+   "start": 64.42,
+   "track": "narration"
+  },
+  {
+   "shot": "S22",
+   "speaker": "डॉक्टर",
+   "voice": "M4",
+   "text": "दो साल की मेहनत... और एक पल में चली गई?",
+   "start": 68.153,
+   "track": "narration"
+  },
+  {
+   "shot": "S23",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "वह देर तक खाली मेज़ देखता रहा।",
+   "start": 71.753,
+   "track": "narration"
+  },
+  {
+   "shot": "S24",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "अफ़सोस मत कीजिए... वह तो बस नमूना थी।",
+   "start": 74.753,
+   "track": "narration"
+  },
+  {
+   "shot": "S25",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "वह लैंप लेकर अँधेरे गलियारे में चल पड़ा।",
+   "start": 77.92,
+   "track": "narration"
+  },
+  {
+   "shot": "S26",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "गलियारे के आख़िर में एक बंद दरवाज़ा था।",
+   "start": 80.887,
+   "track": "narration"
+  },
+  {
+   "shot": "S28",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "अंदर, चादर के नीचे, कोई बहुत बड़ी चीज़ खड़ी थी।",
+   "start": 84.887,
+   "track": "narration"
+  },
+  {
+   "shot": "S29",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "दोस्तो... यह है टाइम मशीन।",
+   "start": 88.587,
+   "track": "narration"
+  },
+  {
+   "shot": "S30",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "पीतल, हाथीदाँत, क्रिस्टल... उसी नमूने का विशाल रूप।",
+   "start": 91.053,
+   "track": "narration"
+  },
+  {
+   "shot": "S31",
+   "speaker": "फ़िल्बी",
+   "voice": "M3",
+   "text": "ज़रा रुको! इस पर बैठेगा कौन?",
+   "start": 94.12,
+   "track": "narration"
+  },
+  {
+   "shot": "S32",
+   "speaker": "टाइम ट्रैवलर",
+   "voice": "M5",
+   "text": "मैं।",
+   "start": 96.687,
+   "track": "narration"
+  },
+  {
+   "shot": "S33",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "उस रात किसी को पूरा यक़ीन नहीं हुआ। पर कोई हँस भी नहीं पाया।",
+   "start": 98.287,
+   "track": "narration"
+  },
+  {
+   "shot": "S34",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "एक हफ़्ते बाद दोस्त फिर आए। पर मेज़बान की कुर्सी खाली थी।",
+   "start": 103.187,
+   "track": "narration"
+  },
+  {
+   "shot": "S35",
+   "speaker": "सूत्रधार",
+   "voice": "F5",
+   "text": "अगली कड़ी में — टाइम ट्रैवलर कहाँ गया?",
+   "start": 107.553,
+   "track": "narration"
+  }
+ ],
+ "sfx": [
+  {
+   "shot": "A01",
+   "cue": "swell",
+   "at": 0.0,
+   "track": "sfx"
+  },
+  {
+   "shot": "A02",
+   "cue": "ping",
+   "at": 2.167,
+   "track": "sfx"
+  },
+  {
+   "shot": "B00",
+   "cue": "page",
+   "at": 4.8,
+   "track": "sfx"
+  },
+  {
+   "shot": "B01",
+   "cue": "swell",
+   "at": 6.6,
+   "track": "sfx"
+  },
+  {
+   "shot": "S02",
+   "cue": "tick",
+   "at": 12.0,
+   "track": "sfx"
+  },
+  {
+   "shot": "S02",
+   "cue": "tick",
+   "at": 13.1,
+   "track": "sfx"
+  },
+  {
+   "shot": "S06",
+   "cue": "heart",
+   "at": 21.833,
+   "track": "sfx"
+  },
+  {
+   "shot": "S06",
+   "cue": "heart",
+   "at": 22.733,
+   "track": "sfx"
+  },
+  {
+   "shot": "S06",
+   "cue": "heart",
+   "at": 23.633,
+   "track": "sfx"
+  },
+  {
+   "shot": "S07",
+   "cue": "click",
+   "at": 25.217,
+   "track": "sfx"
+  },
+  {
+   "shot": "S08",
+   "cue": "gust",
+   "at": 25.567,
+   "track": "sfx"
+  },
+  {
+   "shot": "S09",
+   "cue": "vanish",
+   "at": 28.3,
+   "track": "sfx"
+  },
+  {
+   "shot": "S11",
+   "cue": "ping",
+   "at": 34.967,
+   "track": "sfx"
+  },
+  {
+   "shot": "S12",
+   "cue": "pencil",
+   "at": 36.633,
+   "track": "sfx"
+  },
+  {
+   "shot": "S14",
+   "cue": "pencil",
+   "at": 42.133,
+   "track": "sfx"
+  },
+  {
+   "shot": "S15",
+   "cue": "swell",
+   "at": 47.033,
+   "track": "sfx"
+  },
+  {
+   "shot": "S16",
+   "cue": "whoosh",
+   "at": 49.033,
+   "track": "sfx"
+  },
+  {
+   "shot": "S19",
+   "cue": "spin",
+   "at": 57.6,
+   "track": "sfx"
+  },
+  {
+   "shot": "S20",
+   "cue": "shimmer",
+   "at": 60.867,
+   "track": "sfx"
+  },
+  {
+   "shot": "S25",
+   "cue": "steps",
+   "at": 78.0,
+   "track": "sfx"
+  },
+  {
+   "shot": "S26",
+   "cue": "steps",
+   "at": 80.767,
+   "track": "sfx"
+  },
+  {
+   "shot": "S27",
+   "cue": "creak",
+   "at": 83.867,
+   "track": "sfx"
+  },
+  {
+   "shot": "S29",
+   "cue": "cloth",
+   "at": 88.467,
+   "track": "sfx"
+  },
+  {
+   "shot": "S29",
+   "cue": "hum",
+   "at": 88.867,
+   "track": "sfx"
+  },
+  {
+   "shot": "S30",
+   "cue": "shimmer",
+   "at": 90.933,
+   "track": "sfx"
+  },
+  {
+   "shot": "S32",
+   "cue": "heart",
+   "at": 96.767,
+   "track": "sfx"
+  },
+  {
+   "shot": "S32",
+   "cue": "heart",
+   "at": 97.667,
+   "track": "sfx"
+  },
+  {
+   "shot": "S34",
+   "cue": "ping",
+   "at": 105.267,
+   "track": "sfx"
+  },
+  {
+   "shot": "S35",
+   "cue": "swell",
+   "at": 107.433,
+   "track": "sfx"
+  }
+ ]
+}

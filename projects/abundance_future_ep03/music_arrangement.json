@@ -1,0 +1,90 @@
+{
+ "tracks": {
+  "narration": "audio/narration/<shot>.wav",
+  "music": "audio/music.wav",
+  "ambience": "audio/ambience.wav",
+  "sfx": "audio/sfx.wav"
+ },
+ "gains": {
+  "music": 0.45,
+  "ambience": 0.4,
+  "sfx": 0.8,
+  "duck": 0.32
+ },
+ "master": {
+  "integrated_lufs": -14,
+  "true_peak_dbtp": -1.0
+ },
+ "sections": [
+  {
+   "scene": "hook",
+   "chord_hz": [
+    73.4,
+    110.0,
+    155.6
+   ],
+   "pulse": false,
+   "start": 0.0
+  },
+  {
+   "scene": "intro",
+   "chord_hz": [
+    98.0,
+    146.8,
+    196.0
+   ],
+   "pulse": false,
+   "start": 4.8
+  },
+  {
+   "scene": "experiment",
+   "chord_hz": [
+    98.0,
+    116.5,
+    146.8
+   ],
+   "pulse": true,
+   "start": 8.2
+  },
+  {
+   "scene": "mystery",
+   "chord_hz": [
+    110.0,
+    130.8,
+    164.8
+   ],
+   "pulse": true,
+   "start": 36.3333
+  },
+  {
+   "scene": "loss",
+   "chord_hz": [
+    87.3,
+    130.8,
+    174.6
+   ],
+   "pulse": true,
+   "start": 68.0333
+  },
+  {
+   "scene": "laboratory",
+   "chord_hz": [
+    73.4,
+    146.8,
+    220.0
+   ],
+   "pulse": true,
+   "start": 77.8
+  },
+  {
+   "scene": "ending",
+   "chord_hz": [
+    98.0,
+    123.5,
+    146.8
+   ],
+   "pulse": true,
+   "start": 98.1667
+  }
+ ]
+}
