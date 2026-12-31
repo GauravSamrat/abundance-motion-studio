@@ -1,0 +1,78 @@
+{
+  "contact_sheet": "EP04_STEP3_batch1_contact_sheet.png",
+  "batch": "1",
+  "size": [
+    1920,
+    2200
+  ],
+  "plates_3d": [
+    {
+      "shot_id": "S03_01",
+      "file": "S03_01.png",
+      "title": "Wide establishing - five guests, mantel fire, host's chair empty (front right)",
+      "cast": [
+        "filby",
+        "psychologist",
+        "narrator",
+        "editor",
+        "medical_man"
+      ]
+    },
+    {
+      "shot_id": "S03_03",
+      "file": "S03_03.png",
+      "title": "Medium two-shot - Filby (spoon lifted in right hand) and Psychologist",
+      "cast": [
+        "filby",
+        "psychologist"
+      ]
+    },
+    {
+      "shot_id": "S03_04",
+      "file": "S03_04.png",
+      "title": "Over-the-shoulder from Filby to Editor - sceptical Editor, fork laid down",
+      "cast": [
+        "filby",
+        "editor"
+      ]
+    },
+    {
+      "shot_id": "S03_06",
+      "file": "S03_06.png",
+      "title": "Reverse medium - Filby raises a glass to the host's empty chair",
+      "cast": [
+        "filby"
+      ]
+    },
+    {
+      "shot_id": "S03_07",
+      "file": "S03_07.png",
+      "title": "Close-up - Narrator, not laughing, looking off toward the dark passage (screen-left)",
+      "cast": [
+        "narrator"
+      ]
+    }
+  ],
+  "original_2d_references": [
+    {
+      "shot_id": "S03_01",
+      "file": "S03_01.png"
+    },
+    {
+      "shot_id": "S03_03",
+      "file": "S03_03.png"
+    },
+    {
+      "shot_id": "S03_04",
+      "file": "S03_04.png"
+    },
+    {
+      "shot_id": "S03_06",
+      "file": "S03_06.png"
+    },
+    {
+      "shot_id": "S03_07",
+      "file": "S03_07.png"
+    }
+  ]
+}

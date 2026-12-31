@@ -1,0 +1,39 @@
+{
+  "duration_s": 7.0,
+  "fps": 30,
+  "background": "#1E1B17",
+  "logo": "assets/brand/logo_gold.png (unchanged, 520x520, alpha mask reveal left-to-right along infinity path)",
+  "timeline": [
+    {
+      "t0": 0.0,
+      "t1": 2.5,
+      "layer": "brand_logo.png",
+      "motion": "wipe-reveal left to right (mask x 0->full), scale 0.96->1.00"
+    },
+    {
+      "t0": 2.5,
+      "t1": 4.5,
+      "layer": "brand_line1_studio.png",
+      "motion": "fade in + tracking settle"
+    },
+    {
+      "t0": 4.5,
+      "t1": 7.0,
+      "layer": "brand_line3_series.png",
+      "motion": "fade in; one gold sheen at 4.5 s"
+    },
+    {
+      "t0": 5.0,
+      "t1": 7.0,
+      "layer": "brand_line4_episode.png + brand_line4_title_right.png",
+      "motion": "fade in; title 'आठ दिन'"
+    },
+    {
+      "t0": 6.6,
+      "t1": 7.0,
+      "layer": "brand_logo.png",
+      "motion": "sheen wipe into fireplace flame of S03 (transition)"
+    }
+  ],
+  "sound": "three rising felt-piano notes (brand motif) + shimmer, resolved by 6.0 s"
+}

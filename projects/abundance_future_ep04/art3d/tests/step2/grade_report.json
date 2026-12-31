@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "grade": {
+    "exposure": 1.03,
+    "contrast": 1.085,
+    "sat": 1.06,
+    "warm": 0.08,
+    "cool": 0.1,
+    "bloom": 0.24,
+    "bloom_thr": 0.82,
+    "vignette": 0.45,
+    "grain": 0.018,
+    "pivot": 0.4
+  },
+  "source": "Ep01 post_plates.py:grade() defaults at 16:9 (no dim mask / fx)",
+  "files": {
+    "T1_wide_all_six.png": {
+      "size": [
+        1600,
+        900
+      ],
+      "raw_bytes": 545553,
+      "graded_bytes": 1738268
+    },
+    "T2_tt_medium_closeup.png": {
+      "size": [
+        1600,
+        900
+      ],
+      "raw_bytes": 278174,
+      "graded_bytes": 1533903
+    },
+    "T3_twoshot_filby_psychologist.png": {
+      "size": [
+        1600,
+        900
+      ],
+      "raw_bytes": 427861,
+      "graded_bytes": 1987862
+    }
+  }
+}

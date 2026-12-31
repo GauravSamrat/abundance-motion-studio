@@ -1,0 +1,362 @@
+{
+  "S01_02_L1": {
+    "file": "art/text/cap_S01_02_L1.png",
+    "text": "दरवाज़ा धीरे-धीरे खुला।",
+    "speaker": "narrator_vo"
+  },
+  "S01_03_L1": {
+    "file": "art/text/cap_S01_03_L1.png",
+    "text": "हमारा मेज़बान सामने था… पर पहचान में नहीं आता था।",
+    "speaker": "narrator_vo"
+  },
+  "S01_04_L1": {
+    "file": "art/text/cap_S01_04_L1.png",
+    "text": "अरे! आपको क्या हो गया?",
+    "speaker": "medical_man"
+  },
+  "S01_05_L1": {
+    "file": "art/text/cap_S01_05_L1.png",
+    "text": "आज सुबह दस बजे से… मैं आठ दिन जी चुका हूँ।",
+    "speaker": "time_traveller"
+  },
+  "S03_01_L1": {
+    "file": "art/text/cap_S03_01_L1.png",
+    "text": "एक हफ़्ता बीत चुका था। गुरुवार की शाम हम फिर उसी कमरे में थे।",
+    "speaker": "narrator_vo"
+  },
+  "S03_01_L2": {
+    "file": "art/text/cap_S03_01_L2.png",
+    "text": "बस एक कुर्सी ख़ाली थी… हमारे मेज़बान की।",
+    "speaker": "narrator_vo"
+  },
+  "S03_02_L1": {
+    "file": "art/text/cap_S03_02_L1.png",
+    "text": "लिखा है: “देर हो जाए, तो सात बजे खाना शुरू कर दीजिए।”",
+    "speaker": "medical_man"
+  },
+  "S03_03_L1": {
+    "file": "art/text/cap_S03_03_L1.png",
+    "text": "लीजिए! मशीन भी ग़ायब, और आविष्कारक भी।",
+    "speaker": "filby"
+  },
+  "S03_03_L2": {
+    "file": "art/text/cap_S03_03_L2.png",
+    "text": "मैंने वह मॉडल अपनी आँखों से ग़ायब होते देखा था।",
+    "speaker": "psychologist"
+  },
+  "S03_03_L3": {
+    "file": "art/text/cap_S03_03_L3.png",
+    "text": "आपने लीवर दबाया था। उसने जादू दिखाया था।",
+    "speaker": "filby"
+  },
+  "S03_04_L1": {
+    "file": "art/text/cap_S03_04_L1.png",
+    "text": "ज़रा रुकिए। कौन-सी मशीन? क्या ग़ायब हुआ?",
+    "speaker": "editor"
+  },
+  "S03_04_L2": {
+    "file": "art/text/cap_S03_04_L2.png",
+    "text": "एक छोटा-सा मॉडल। उनका कहना था कि वह समय में चला गया।",
+    "speaker": "medical_man"
+  },
+  "S03_04_L3": {
+    "file": "art/text/cap_S03_04_L3.png",
+    "text": "समय में? तो कल का अख़बार आज ही मँगवा लें!",
+    "speaker": "editor"
+  },
+  "S03_05_L1": {
+    "file": "art/text/cap_S03_05_L1.png",
+    "text": "उन्होंने कहा था, लंबाई, चौड़ाई, ऊँचाई… और चौथा आयाम है समय।",
+    "speaker": "medical_man"
+  },
+  "S03_05_L2": {
+    "file": "art/text/cap_S03_05_L2.png",
+    "text": "और हम सब उस चौथे में बह रहे हैं?",
+    "speaker": "editor"
+  },
+  "S03_05_L3": {
+    "file": "art/text/cap_S03_05_L3.png",
+    "text": "बह रहे हैं। पर वे कहते हैं, उसमें चला भी जा सकता है।",
+    "speaker": "psychologist"
+  },
+  "S03_06_L1": {
+    "file": "art/text/cap_S03_06_L1.png",
+    "text": "और घोड़े की दौड़ का नतीजा भी!",
+    "speaker": "filby"
+  },
+  "S03_07_L1": {
+    "file": "art/text/cap_S03_07_L1.png",
+    "text": "सब हँस रहे थे। पर मुझे उस प्रयोगशाला का दरवाज़ा याद आ रहा था।",
+    "speaker": "narrator_vo"
+  },
+  "S04_01_L1": {
+    "file": "art/text/cap_S04_01_L1.png",
+    "text": "भले आदमी, यह क्या हालत बना रखी है?",
+    "speaker": "editor"
+  },
+  "S04_02_L1": {
+    "file": "art/text/cap_S04_02_L1.png",
+    "text": "आह… इसकी ज़रूरत थी।",
+    "speaker": "time_traveller"
+  },
+  "S04_02_L2": {
+    "file": "art/text/cap_S04_02_L2.png",
+    "text": "मैं हाथ-मुँह धोकर आता हूँ। और मेरे लिए थोड़ा मटन बचा रखना।",
+    "speaker": "time_traveller"
+  },
+  "S04_03_L1": {
+    "file": "art/text/cap_S04_03_L1.png",
+    "text": "उसके पैर देखे? जूते तक नहीं हैं।",
+    "speaker": "medical_man"
+  },
+  "S04_04_L1": {
+    "file": "art/text/cap_S04_04_L1.png",
+    "text": "कल की सुर्ख़ी: “वैज्ञानिक का अजीब बर्ताव!”",
+    "speaker": "editor"
+  },
+  "S04_04_L2": {
+    "file": "art/text/cap_S04_04_L2.png",
+    "text": "नीचे लिखिए: “मटन के लिए भविष्य से लौटे।”",
+    "speaker": "filby"
+  },
+  "S04_05_L1": {
+    "file": "art/text/cap_S04_05_L1.png",
+    "text": "नमक इधर देना।",
+    "speaker": "time_traveller"
+  },
+  "S04_05_L2": {
+    "file": "art/text/cap_S04_05_L2.png",
+    "text": "पहले बताइए, आप समय में गए थे या नहीं?",
+    "speaker": "editor"
+  },
+  "S04_05_L3": {
+    "file": "art/text/cap_S04_05_L3.png",
+    "text": "गया था।",
+    "speaker": "time_traveller"
+  },
+  "S05_01_L1": {
+    "file": "art/text/cap_S05_01_L1.png",
+    "text": "अच्छा तमाशा है। धूल, फटे मोज़े… पूरी तैयारी के साथ आए हैं!",
+    "speaker": "filby"
+  },
+  "S05_01_L2": {
+    "file": "art/text/cap_S05_01_L2.png",
+    "text": "तमाशा होता, तो मैं इतना थका हुआ न होता।",
+    "speaker": "time_traveller"
+  },
+  "S05_02_L1": {
+    "file": "art/text/cap_S05_02_L1.png",
+    "text": "नब्ज़ बहुत तेज़ है। यह थकान अभिनय नहीं है।",
+    "speaker": "medical_man"
+  },
+  "S05_03_L1": {
+    "file": "art/text/cap_S05_03_L1.png",
+    "text": "तो आप आज सुबह गए, आठ दिन रहे, और शाम के खाने पर लौट आए?",
+    "speaker": "editor"
+  },
+  "S05_03_L2": {
+    "file": "art/text/cap_S05_03_L2.png",
+    "text": "हाँ।",
+    "speaker": "time_traveller"
+  },
+  "S05_04_L1": {
+    "file": "art/text/cap_S05_04_L1.png",
+    "text": "यह घड़ी आठ दिन से चल रही थी। आज रास्ते में रुक गई।",
+    "speaker": "time_traveller"
+  },
+  "S05_04_L2": {
+    "file": "art/text/cap_S05_04_L2.png",
+    "text": "और यह पत्ता… मैं इसे नहीं पहचानता।",
+    "speaker": "medical_man"
+  },
+  "S05_05_L1": {
+    "file": "art/text/cap_S05_05_L1.png",
+    "text": "मैं पूरी बात बताऊँगा। पर एक शर्त है।",
+    "speaker": "time_traveller"
+  },
+  "S05_05_L2": {
+    "file": "art/text/cap_S05_05_L2.png",
+    "text": "बीच में कोई नहीं टोकेगा। बहस बाद में।",
+    "speaker": "time_traveller"
+  },
+  "S05_06_L1": {
+    "file": "art/text/cap_S05_06_L1.png",
+    "text": "ठीक है। सुनाइए अपनी कहानी।",
+    "speaker": "filby"
+  },
+  "S05_06_L2": {
+    "file": "art/text/cap_S05_06_L2.png",
+    "text": "और उसने कहानी शुरू की।",
+    "speaker": "narrator_vo"
+  },
+  "S06_01_L1": {
+    "file": "art/text/cap_S06_01_L1.png",
+    "text": "आज सुबह दस बजे, दुनिया की पहली टाइम मशीन तैयार हुई।",
+    "speaker": "time_traveller"
+  },
+  "S06_02_L1": {
+    "file": "art/text/cap_S06_02_L1.png",
+    "text": "मैंने आख़िरी पेंच कसा। एक बूँद तेल डाला।",
+    "speaker": "time_traveller"
+  },
+  "S06_03_L1": {
+    "file": "art/text/cap_S06_03_L1.png",
+    "text": "दिल ऐसे धड़क रहा था, जैसे कोई ऊँचाई से कूदने वाला हो।",
+    "speaker": "time_traveller"
+  },
+  "S06_04_L1": {
+    "file": "art/text/cap_S06_04_L1.png",
+    "text": "मैंने बस ज़रा-सा लीवर दबाया… और तुरंत रोक दिया।",
+    "speaker": "time_traveller"
+  },
+  "S06_05_L1": {
+    "file": "art/text/cap_S06_05_L1.png",
+    "text": "घड़ी में साढ़े तीन बज रहे थे!",
+    "speaker": "time_traveller"
+  },
+  "S06_06_L1": {
+    "file": "art/text/cap_S06_06_L1.png",
+    "text": "मेरी नौकरानी कमरे से गुज़री… जैसे कोई तीर छूटा हो।",
+    "speaker": "time_traveller"
+  },
+  "S07_01_L1": {
+    "file": "art/text/cap_S07_01_L1.png",
+    "text": "मैंने लीवर पूरा दबा दिया। रात ऐसे आई, जैसे किसी ने बत्ती बुझा दी हो।",
+    "speaker": "time_traveller"
+  },
+  "S07_02_L1": {
+    "file": "art/text/cap_S07_02_L1.png",
+    "text": "सूरज आग की एक लकीर बन गया। चाँद पल में घटता, पल में बढ़ता।",
+    "speaker": "time_traveller"
+  },
+  "S07_03_L1": {
+    "file": "art/text/cap_S07_03_L1.png",
+    "text": "उस एहसास को बताना मुश्किल है। जैसे पहाड़ से सिर के बल गिर रहे हों।",
+    "speaker": "time_traveller"
+  },
+  "S07_03_L2": {
+    "file": "art/text/cap_S07_03_L2.png",
+    "text": "हर पल लगता था… अभी टकराया, अभी टूटा।",
+    "speaker": "time_traveller"
+  },
+  "S07_04_L1": {
+    "file": "art/text/cap_S07_04_L1.png",
+    "text": "मैंने इमारतों को धुएँ की तरह उठते और मिटते देखा।",
+    "speaker": "time_traveller"
+  },
+  "S07_04_L2": {
+    "file": "art/text/cap_S07_04_L2.png",
+    "text": "पेड़ भाप के बादल जैसे बढ़ते, पीले पड़ते, और ग़ायब हो जाते।",
+    "speaker": "time_traveller"
+  },
+  "S07_05_L1": {
+    "file": "art/text/cap_S07_05_L1.png",
+    "text": "सालों के काँटे इतनी तेज़ी से घूम रहे थे कि पढ़े नहीं जाते थे।",
+    "speaker": "time_traveller"
+  },
+  "S07_07_L1": {
+    "file": "art/text/cap_S07_07_L1.png",
+    "text": "दुनिया हरी होती जा रही थी… और सर्दियाँ जैसे आना ही भूल गई थीं।",
+    "speaker": "time_traveller"
+  },
+  "S08_01_L1": {
+    "file": "art/text/cap_S08_01_L1.png",
+    "text": "तभी एक डरावना ख़याल आया।",
+    "speaker": "time_traveller"
+  },
+  "S08_02_L1": {
+    "file": "art/text/cap_S08_02_L1.png",
+    "text": "जहाँ मैं रुकूँगा, अगर ठीक वहीं कोई पत्थर की दीवार हुई तो?",
+    "speaker": "time_traveller"
+  },
+  "S08_02_L2": {
+    "file": "art/text/cap_S08_02_L2.png",
+    "text": "मेरे शरीर और उस पत्थर को एक ही जगह चाहिए होगी।",
+    "speaker": "time_traveller"
+  },
+  "S08_03_L1": {
+    "file": "art/text/cap_S08_03_L1.png",
+    "text": "रुकूँ… या चलता रहूँ?",
+    "speaker": "time_traveller"
+  },
+  "S08_04_L1": {
+    "file": "art/text/cap_S08_04_L1.png",
+    "text": "और मैंने झुँझलाकर लीवर खींच लिया!",
+    "speaker": "time_traveller"
+  },
+  "S09_01_L1": {
+    "file": "art/text/cap_S09_01_L1.png",
+    "text": "ओले बरस रहे थे। और मैं घास पर औंधा पड़ा था।",
+    "speaker": "time_traveller"
+  },
+  "S09_02_L1": {
+    "file": "art/text/cap_S09_02_L1.png",
+    "text": "फिर धुंध के पीछे से एक आकृति उभरी।",
+    "speaker": "time_traveller"
+  },
+  "S09_02_L2": {
+    "file": "art/text/cap_S09_02_L2.png",
+    "text": "संगमरमर का एक विशाल स्फ़िंक्स… पंख फैलाए हुए।",
+    "speaker": "time_traveller"
+  },
+  "S09_03_L1": {
+    "file": "art/text/cap_S09_03_L1.png",
+    "text": "उसकी पथराई आँखें जैसे सीधे मुझे देख रही थीं।",
+    "speaker": "time_traveller"
+  },
+  "S09_04_L1": {
+    "file": "art/text/cap_S09_04_L1.png",
+    "text": "काँटे बता रहे थे… साल आठ लाख, दो हज़ार, सात सौ एक।",
+    "speaker": "time_traveller"
+  },
+  "S09_05_L1": {
+    "file": "art/text/cap_S09_05_L1.png",
+    "text": "मैंने मशीन सीधी की। मन हुआ, इसी पल वापस भाग जाऊँ।",
+    "speaker": "time_traveller"
+  },
+  "S09_06_L1": {
+    "file": "art/text/cap_S09_06_L1.png",
+    "text": "पर इतनी दूर आकर, बिना देखे लौट जाता… तो ज़िंदगी भर पछताता।",
+    "speaker": "time_traveller"
+  },
+  "S09_07_L1": {
+    "file": "art/text/cap_S09_07_L1.png",
+    "text": "आठ लाख साल। मेरी दुनिया का एक भी निशान नहीं।",
+    "speaker": "time_traveller"
+  },
+  "S10_01_L1": {
+    "file": "art/text/cap_S10_01_L1.png",
+    "text": "कमरे में कोई नहीं हिला। फ़िल्बी भी नहीं।",
+    "speaker": "narrator_vo"
+  },
+  "S10_02_L1": {
+    "file": "art/text/cap_S10_02_L1.png",
+    "text": "शायद आज के लिए इतना काफ़ी है। आप यक़ीन तो करेंगे नहीं।",
+    "speaker": "time_traveller"
+  },
+  "S10_03_L1": {
+    "file": "art/text/cap_S10_03_L1.png",
+    "text": "यक़ीन का पता नहीं… पर अधूरी कहानी छोड़कर मत जाइए।",
+    "speaker": "filby"
+  },
+  "S10_04_L1": {
+    "file": "art/text/cap_S10_04_L1.png",
+    "text": "तो सुनिए। क्योंकि मैं वहाँ अकेला नहीं था।",
+    "speaker": "time_traveller"
+  },
+  "S10_05_L1": {
+    "file": "art/text/cap_S10_05_L1.png",
+    "text": "उसकी जेब से एक सफ़ेद फूल गिरा था। ऐसा फूल मैंने पहले कभी नहीं देखा था।",
+    "speaker": "narrator_vo"
+  },
+  "S11_01_L1": {
+    "file": "art/text/cap_S11_01_L1.png",
+    "text": "तभी झाड़ियों में कुछ हिला।",
+    "speaker": "time_traveller"
+  },
+  "S11_03_L1": {
+    "file": "art/text/cap_S11_03_L1.png",
+    "text": "कोई मुझे देख रहा था… और वह हँस रहा था।",
+    "speaker": "time_traveller"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "contact_sheet": "EP04_STEP2_contact_sheet.png",
+  "size": [
+    1800,
+    4002
+  ],
+  "cast": [
+    [
+      "time_traveller",
+      "Time Traveller",
+      "TT"
+    ],
+    [
+      "shorter_adult_male",
+      "Filby",
+      "Filby"
+    ],
+    [
+      "thin_adult_male",
+      "Psychologist",
+      "Psychologist"
+    ],
+    [
+      "master_human",
+      "Narrator",
+      "Narrator"
+    ],
+    [
+      "heart_face_inventor",
+      "Editor",
+      "Editor"
+    ],
+    [
+      "heavy_adult_male",
+      "Medical Man",
+      "Medical Man"
+    ]
+  ],
+  "shots": [
+    {
+      "file": "T1_wide_all_six.png",
+      "label": "T1 - Wide: all six seated in the drawing room (ref Ep04 S05_06 / S10_01)"
+    },
+    {
+      "file": "T2_tt_medium_closeup.png",
+      "label": "T2 - Medium close-up: Time Traveller - natural shoulders, glass + open hand, coat/waistcoat detail"
+    },
+    {
+      "file": "T3_twoshot_filby_psychologist.png",
+      "label": "T3 - Medium two-shot: Filby (flat cap restored) & Psychologist (spectacles, tweed suit)"
+    }
+  ],
+  "references_ep01_ep02": [
+    {
+      "file": "refs/ref1_ep01_n07_afterdinner.png",
+      "source": "projects/magic_of_words_ep01_dialogue/art/gen/n07_afterdinner.png",
+      "crop_px": [
+        0,
+        790,
+        1080,
+        1398
+      ]
+    },
+    {
+      "file": "refs/ref2_ep01_d07_filby.png",
+      "source": "projects/magic_of_words_ep01_dialogue/art/gen/d07_filby.png",
+      "crop_px": [
+        0,
+        560,
+        1080,
+        1168
+      ]
+    },
+    {
+      "file": "refs/ref3_ep01_d08_doctor.png",
+      "source": "projects/magic_of_words_ep01_dialogue/art/gen/d08_doctor.png",
+      "crop_px": [
+        0,
+        540,
+        1080,
+        1148
+      ]
+    }
+  ],
+  "note": "Ep02 config/asset_manifest.json maps the established cast to these Ep01 art/gen plates directly."
+}

@@ -1,0 +1,2506 @@
+{
+  "schema": "ams_ep04_timeline/1",
+  "episode": 4,
+  "title": "आठ दिन",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "draft": {
+    "width": 960,
+    "height": 540
+  },
+  "pix_fmt": "yuv420p",
+  "audio": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "lufs": -14,
+    "true_peak_db": -1
+  },
+  "total_frames": 13441,
+  "total_s": 448.033333,
+  "line_count": 72,
+  "shot_count": 58,
+  "scene_count": 12,
+  "extra_hold_per_shot_s": 0.0,
+  "timing_notes": [
+    "seconds from measured 48 kHz WAVs (tail rule applied in M2)",
+    "line lead-in 0.30 s; shot durations rounded up to the 30 fps frame grid",
+    "shot end >= line end + max(pause_after, 0.35 s, any required hold)"
+  ],
+  "required_speech_silences": {
+    "S01_05_L1": {
+      "extra_before": 0.6,
+      "why": "before 'आठ दिन' at least 0.6 s"
+    },
+    "S04_05_L3": {
+      "min_after": 1.5,
+      "no_music": true,
+      "why": "after 'गया था।' 1.5 s with no music"
+    },
+    "S08_04_L1": {
+      "pre_impact_silence": 0.8,
+      "why": "0.8 s total silence before impact"
+    },
+    "S10_03_L1": {
+      "min_after": 1.2,
+      "why": "after Filby's plea at least 1.2 s"
+    }
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "title": "आठ दिन (cold open)",
+      "purpose": "Hook: the host returns wrecked and says something impossible.",
+      "story": "Flash-forward to the moment the door opens on the second Thursday. It stops just before the explanation.",
+      "cast": "TT, Narrator (VO), guests",
+      "location": "Drawing room, door on screen-left",
+      "audience": "A full warm dinner table, then a dusty, limping man where the elegant host should be.",
+      "actions": "Guests freeze mid-gesture. TT holds the door frame, walks two uneven steps, takes a glass with a shaking hand.",
+      "emotion": "Shock, unease. TT: exhausted but burning to speak.",
+      "light": "Warm fire from centre; cold blue spill from the doorway behind TT.",
+      "music": "No music until the last line; then one low sustained cello note.",
+      "transition": "Hard cut to black on the last word plus 0.8 s, then brand intro.",
+      "start_s": 0.0,
+      "duration_s": 22.0,
+      "start_frame": 0,
+      "frames": 660,
+      "shot_ids": [
+        "S01_01",
+        "S01_02",
+        "S01_03",
+        "S01_04",
+        "S01_05"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Brand introduction",
+      "purpose": "Series identity, reusable from Episode 04 onward.",
+      "story": "Seven-second ident.",
+      "cast": "none",
+      "location": "Espresso background",
+      "audience": "Gold mark draws itself; studio name; series name.",
+      "actions": "Mark reveals left to right along the infinity path; leaf sprig opens last.",
+      "emotion": "Calm, premium.",
+      "light": "Soft gold sheen crossing the mark once.",
+      "music": "Brand sting: three rising felt-piano notes plus soft shimmer, resolved by 6.0 s.",
+      "transition": "Gold sheen wipes into the fireplace flame of S03.",
+      "start_s": 22.0,
+      "duration_s": 7.0,
+      "start_frame": 660,
+      "frames": 210,
+      "shot_ids": [
+        "S02_01"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "फिर वही गुरुवार",
+      "purpose": "Recap and setup; make the absence felt.",
+      "story": "One week after the demonstration. The host is missing and has left a note: start dinner without him.",
+      "cast": "Narrator, Filby, Doctor, Editor, Psychologist",
+      "location": "Same drawing room, dinner laid",
+      "audience": "Five guests, one empty chair front right (the host's).",
+      "actions": "Doctor holds the note. Filby performs the 'vanishing' with a spoon. Editor, new to the circle, needs it explained. Psychologist defends what he saw.",
+      "emotion": "Comfort, teasing, slight curiosity.",
+      "light": "Warm, stable; the brightest, safest look of the episode.",
+      "music": "Light pizzicato and clarinet, dry and playful.",
+      "transition": "Filby's laugh is cut off by the door creak heard in S01.",
+      "start_s": 29.0,
+      "duration_s": 63.033333,
+      "start_frame": 870,
+      "frames": 1891,
+      "shot_ids": [
+        "S03_01",
+        "S03_02",
+        "S03_03",
+        "S03_04",
+        "S03_05",
+        "S03_06",
+        "S03_07"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "पहले मटन",
+      "purpose": "Reconnect to the cold open, deflate tension with humour, deepen the puzzle.",
+      "story": "TT enters, refuses to explain until he has eaten.",
+      "cast": "TT and all guests",
+      "location": "Drawing room, doorway to table",
+      "audience": "The cold-open moment from a new angle, then a starving man attacking his food.",
+      "actions": "TT crosses to the table with a limp, drinks two glasses, excuses himself to wash, returns, eats fast.",
+      "emotion": "Alarm turning into comic impatience.",
+      "light": "Door closes and the blue spill disappears.",
+      "music": "Music out on entry. A wry bassoon figure returns on 'मटन'.",
+      "transition": "Cut on the sound of his knife and fork being set down.",
+      "start_s": 92.033333,
+      "duration_s": 40.0,
+      "start_frame": 2761,
+      "frames": 1200,
+      "shot_ids": [
+        "S04_01",
+        "S04_02",
+        "S04_03",
+        "S04_04",
+        "S04_05"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "शर्त",
+      "purpose": "Conflict: proof versus belief. Set the rule for the telling.",
+      "story": "Guests challenge him; the physical evidence does not fit a prank.",
+      "cast": "TT, Filby, Doctor, Editor, Narrator",
+      "location": "Around the fire after dinner",
+      "audience": "Evidence close-ups and a confrontation between TT and Filby.",
+      "actions": "Doctor takes TT's wrist. Filby leans forward. TT shows the cut and a green stain, then looks at the mantel clock.",
+      "emotion": "Filby: mocking, then irritated. TT: calm, hurt, firm.",
+      "light": "Lamps dimmer; fire becomes key light.",
+      "music": "Sparse low strings, one pulse per 2 s.",
+      "transition": "Match cut: mantel clock face to laboratory clock face.",
+      "start_s": 132.033333,
+      "duration_s": 49.0,
+      "start_frame": 3961,
+      "frames": 1470,
+      "shot_ids": [
+        "S05_01",
+        "S05_02",
+        "S05_03",
+        "S05_04",
+        "S05_05",
+        "S05_06"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "सुबह दस बजे",
+      "purpose": "Flashback: the departure; show what 'moving in time' looks like.",
+      "story": "He finishes the machine and tries a tiny push of the levers. Hours vanish.",
+      "cast": "TT, housekeeper as a fast blur",
+      "location": "Laboratory, morning",
+      "audience": "First full view of the big machine: brass, nickel, ivory, a crystal bar, a saddle and two white levers.",
+      "actions": "Tightens a screw, adds oil, climbs into the saddle, pushes lever, stops, checks the clock.",
+      "emotion": "Nervous excitement, then awe.",
+      "light": "Cool morning daylight from high window, screen-right. Clearly different from the drawing room.",
+      "music": "Ticking motif on woodblock and celesta, slowly adding layers.",
+      "transition": "The blur of the housekeeper smears across frame into S07.",
+      "start_s": 181.033333,
+      "duration_s": 39.0,
+      "start_frame": 5431,
+      "frames": 1170,
+      "shot_ids": [
+        "S06_01",
+        "S06_02",
+        "S06_03",
+        "S06_04",
+        "S06_05",
+        "S06_06"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "दिन, रात, सदियाँ",
+      "purpose": "Spectacle and wonder; the visual showpiece.",
+      "story": "Full speed: days flicker, the laboratory dissolves, civilisations rise and fade.",
+      "cast": "TT on machine",
+      "location": "The time stream",
+      "audience": "The machine stays still in frame while the whole world changes around it.",
+      "actions": "TT grips the frame, looks up, around, down at the dials.",
+      "emotion": "Vertigo, exhilaration.",
+      "light": "Alternating warm day and blue night, flicker slowing into a smooth band. Keep below 3 flashes per second.",
+      "music": "Ticking motif accelerates, then opens into a wide choir-like pad.",
+      "transition": "The pad cuts to a single high tone as his face changes.",
+      "start_s": 220.033333,
+      "duration_s": 64.0,
+      "start_frame": 6601,
+      "frames": 1920,
+      "shot_ids": [
+        "S07_01",
+        "S07_02",
+        "S07_03",
+        "S07_04",
+        "S07_05",
+        "S07_06",
+        "S07_07"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "रुकूँ या नहीं?",
+      "purpose": "Climax: the real danger and the decision.",
+      "story": "Stopping might put his body where a solid object already stands. Fear and curiosity fight; he yanks the lever.",
+      "cast": "TT",
+      "location": "Time stream to impact",
+      "audience": "His hand hovering, imagined collision, then a violent stop.",
+      "actions": "Reaches, withdraws, grits teeth, pulls hard. Machine overturns; he is thrown.",
+      "emotion": "Dread, recklessness, impact.",
+      "light": "Colour drains to grey; a white flash of under 0.3 s once at impact.",
+      "music": "High tone plus accelerating low drum; total silence for 0.8 s before impact.",
+      "transition": "Silence, then the first hailstone.",
+      "start_s": 284.033333,
+      "duration_s": 30.0,
+      "start_frame": 8521,
+      "frames": 900,
+      "shot_ids": [
+        "S08_01",
+        "S08_02",
+        "S08_03",
+        "S08_04",
+        "S08_05"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "सफ़ेद स्फ़िंक्स",
+      "purpose": "Arrival: the discovery that pays off the journey.",
+      "story": "Hail on a small lawn. Through it, a colossal white winged sphinx on a bronze pedestal. The dial reads 8,02,701.",
+      "cast": "TT",
+      "location": "Lawn ringed by flowering bushes",
+      "audience": "Scale: a tiny man beneath an enormous statue.",
+      "actions": "Lifts himself on his elbows, rights the machine, walks toward the statue, looks up.",
+      "emotion": "Disorientation, awe, creeping unease.",
+      "light": "Grey hail clearing to hard golden sun; sphinx shadow falls toward him.",
+      "music": "Silence with hail; then a solo bansuri-like line, unresolved.",
+      "transition": "Cut from the sphinx's blank eyes to TT's eyes in the drawing room.",
+      "start_s": 314.033333,
+      "duration_s": 63.0,
+      "start_frame": 9421,
+      "frames": 1890,
+      "shot_ids": [
+        "S09_01",
+        "S09_02",
+        "S09_03",
+        "S09_04",
+        "S09_05",
+        "S09_06",
+        "S09_07"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "सुनेंगे?",
+      "purpose": "Resolution: the room moves from mockery to listening.",
+      "story": "Back at the fire. Filby is silent. TT offers to stop; they ask him to continue.",
+      "cast": "TT, all guests",
+      "location": "Drawing room, late night",
+      "audience": "Changed faces around a low fire.",
+      "actions": "TT looks drained and starts to rise; Filby puts out a hand to stop him; something white drops from TT's pocket and the narrator picks it up.",
+      "emotion": "Trust, tenderness, wonder. This is the episode's satisfying close.",
+      "light": "Low amber fire, deep shadows.",
+      "music": "Warm strings resolving the brand's three notes.",
+      "transition": "The white flower dissolves into a field of the same flowers.",
+      "start_s": 377.033333,
+      "duration_s": 37.0,
+      "start_frame": 11311,
+      "frames": 1110,
+      "shot_ids": [
+        "S10_01",
+        "S10_02",
+        "S10_03",
+        "S10_04",
+        "S10_05"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "अगली कड़ी",
+      "purpose": "Teaser: one question, who is there?",
+      "story": "At the sphinx's feet, the bushes move.",
+      "cast": "TT, one unseen small figure",
+      "location": "Sphinx lawn, dusk",
+      "audience": "Movement, a small hand, a laugh, a silhouette with a garland. No full face.",
+      "actions": "TT turns sharply; leaves part; hand places the same white flower on the machine's lever.",
+      "emotion": "Suspense with gentleness, not horror.",
+      "light": "Long dusk, rim light on leaves.",
+      "music": "Bansuri motif answered by a second, higher voice.",
+      "transition": "Cut to black on the laugh, then end card.",
+      "start_s": 414.033333,
+      "duration_s": 18.0,
+      "start_frame": 12421,
+      "frames": 540,
+      "shot_ids": [
+        "S11_01",
+        "S11_02",
+        "S11_03"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "End card",
+      "purpose": "Name the next episode; YouTube end screen.",
+      "story": "Card over dimmed sphinx.",
+      "cast": "none",
+      "location": "Dimmed sphinx plate",
+      "audience": "Title on the left third; right side kept empty for end-screen elements.",
+      "actions": "Text fades in.",
+      "emotion": "Anticipation.",
+      "light": "Dark, one gold accent.",
+      "music": "Brand three notes, last one left unresolved.",
+      "transition": "Fade to black.",
+      "start_s": 432.033333,
+      "duration_s": 16.0,
+      "start_frame": 12961,
+      "frames": 480,
+      "shot_ids": [
+        "S12_01"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01_01",
+      "scene": "S01",
+      "order": 1,
+      "start_s": 0.0,
+      "duration_s": 2.5,
+      "start_frame": 0,
+      "frames": 75,
+      "end_frame": 75,
+      "framing": "Extreme close-up: wine glass",
+      "camera": "static, tiny push",
+      "action": "Surface of the drink trembles twice.",
+      "sfx": "distant uneven footsteps",
+      "line_ids": [],
+      "lines": [],
+      "spec_min_s": 2.5,
+      "spec_est_duration_s": 2.5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S01_02",
+      "scene": "S01",
+      "order": 2,
+      "start_s": 2.5,
+      "duration_s": 4.0,
+      "start_frame": 75,
+      "frames": 120,
+      "end_frame": 195,
+      "framing": "Wide, table left two-thirds, door right of left edge",
+      "camera": "slow push 1.00-1.06",
+      "action": "Door swings open. All heads turn together.",
+      "sfx": "door creak; room chatter stops dead",
+      "line_ids": [
+        "S01_02_L1"
+      ],
+      "lines": [
+        {
+          "id": "S01_02_L1",
+          "speaker": "narrator_vo",
+          "text": "दरवाज़ा धीरे-धीरे खुला।",
+          "delivery": "low, unhurried",
+          "start_s": 2.8,
+          "end_s": 4.8559,
+          "duration_s": 2.0559,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 4.0,
+      "spec_est_duration_s": 4,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S01_03",
+      "scene": "S01",
+      "order": 3,
+      "start_s": 6.5,
+      "duration_s": 6.0,
+      "start_frame": 195,
+      "frames": 180,
+      "end_frame": 375,
+      "framing": "Medium on TT in doorway",
+      "camera": "tilt up from feet to face",
+      "action": "Socks torn and stained, coat grey with dust and green smears, cut on chin, hair greyer. Eyes unfocused.",
+      "sfx": "one dragging step",
+      "line_ids": [
+        "S01_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S01_03_L1",
+          "speaker": "narrator_vo",
+          "text": "हमारा मेज़बान सामने था… पर पहचान में नहीं आता था।",
+          "delivery": "shaken",
+          "start_s": 6.8,
+          "end_s": 10.5834,
+          "duration_s": 3.7834,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S01_04",
+      "scene": "S01",
+      "order": 4,
+      "start_s": 12.5,
+      "duration_s": 3.5,
+      "start_frame": 375,
+      "frames": 105,
+      "end_frame": 480,
+      "framing": "Close-up: Doctor, then Filby in same frame",
+      "camera": "rack between the two by crossfade",
+      "action": "Doctor half rises. Filby's smile drops.",
+      "sfx": "chair scrape",
+      "line_ids": [
+        "S01_04_L1"
+      ],
+      "lines": [
+        {
+          "id": "S01_04_L1",
+          "speaker": "medical_man",
+          "text": "अरे! आपको क्या हो गया?",
+          "delivery": "urgent, not loud",
+          "start_s": 12.8,
+          "end_s": 14.6564,
+          "duration_s": 1.8564,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 3.5,
+      "spec_est_duration_s": 3.7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S01_05",
+      "scene": "S01",
+      "order": 5,
+      "start_s": 16.0,
+      "duration_s": 6.0,
+      "start_frame": 480,
+      "frames": 180,
+      "end_frame": 660,
+      "framing": "Close-up TT, face fills right half",
+      "camera": "very slow push",
+      "action": "He drinks, breathes, looks straight past the camera.",
+      "sfx": "glass set down; clock tick stops",
+      "line_ids": [
+        "S01_05_L1"
+      ],
+      "lines": [
+        {
+          "id": "S01_05_L1",
+          "speaker": "time_traveller",
+          "text": "आज सुबह दस बजे से… मैं आठ दिन जी चुका हूँ।",
+          "delivery": "hoarse, each word placed, long breath before आठ",
+          "start_s": 16.9,
+          "end_s": 20.4611,
+          "duration_s": 3.5611,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {
+            "extra_before": 0.6,
+            "why": "before 'आठ दिन' at least 0.6 s"
+          }
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6.6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S02_01",
+      "scene": "S02",
+      "order": 6,
+      "start_s": 22.0,
+      "duration_s": 7.0,
+      "start_frame": 660,
+      "frames": 210,
+      "end_frame": 870,
+      "framing": "Centred brand card",
+      "camera": "mark scales 0.96-1.00",
+      "action": "0.0-2.5 mark reveal; 2.5-4.5 'ABUNDANCE INDIA STUDIO'; 4.5-7.0 'Abundance Future' and episode title 'आठ दिन'.",
+      "sfx": "brand sting",
+      "line_ids": [],
+      "lines": [],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7.0,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S03_01",
+      "scene": "S03",
+      "order": 7,
+      "start_s": 29.0,
+      "duration_s": 9.833333,
+      "start_frame": 870,
+      "frames": 295,
+      "end_frame": 1165,
+      "framing": "Wide establishing, 16:9",
+      "camera": "slow pan left to right",
+      "action": "Fire, lamps, five guests, the empty chair last.",
+      "sfx": "fire, cutlery",
+      "line_ids": [
+        "S03_01_L1",
+        "S03_01_L2"
+      ],
+      "lines": [
+        {
+          "id": "S03_01_L1",
+          "speaker": "narrator_vo",
+          "text": "एक हफ़्ता बीत चुका था। गुरुवार की शाम हम फिर उसी कमरे में थे।",
+          "delivery": "warm storyteller",
+          "start_s": 29.3,
+          "end_s": 33.9159,
+          "duration_s": 4.6159,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S03_01_L2",
+          "speaker": "narrator_vo",
+          "text": "बस एक कुर्सी ख़ाली थी… हमारे मेज़बान की।",
+          "delivery": "slower",
+          "start_s": 34.4159,
+          "end_s": 37.9131,
+          "duration_s": 3.4972,
+          "pause_after_s": 0.9,
+          "min_after_s": 0.9,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 12.2,
+      "hold_added_s": 0.0202
+    },
+    {
+      "id": "S03_02",
+      "scene": "S03",
+      "order": 8,
+      "start_s": 38.833333,
+      "duration_s": 6.0,
+      "start_frame": 1165,
+      "frames": 180,
+      "end_frame": 1345,
+      "framing": "Insert: note in Doctor's hand",
+      "camera": "gentle push",
+      "action": "Folded note, three handwritten Devanagari lines.",
+      "sfx": "paper",
+      "line_ids": [
+        "S03_02_L1"
+      ],
+      "lines": [
+        {
+          "id": "S03_02_L1",
+          "speaker": "medical_man",
+          "text": "लिखा है: “देर हो जाए, तो सात बजे खाना शुरू कर दीजिए।”",
+          "delivery": "reading, dry",
+          "start_s": 39.1333,
+          "end_s": 43.2131,
+          "duration_s": 4.0797,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6.9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S03_03",
+      "scene": "S03",
+      "order": 9,
+      "start_s": 44.833333,
+      "duration_s": 11.066667,
+      "start_frame": 1345,
+      "frames": 332,
+      "end_frame": 1677,
+      "framing": "Medium: Filby and Psychologist",
+      "camera": "static",
+      "action": "Filby lifts a spoon, then hides it in his sleeve.",
+      "sfx": "spoon clink",
+      "line_ids": [
+        "S03_03_L1",
+        "S03_03_L2",
+        "S03_03_L3"
+      ],
+      "lines": [
+        {
+          "id": "S03_03_L1",
+          "speaker": "filby",
+          "text": "लीजिए! मशीन भी ग़ायब, और आविष्कारक भी।",
+          "delivery": "gleeful",
+          "start_s": 45.1333,
+          "end_s": 48.4273,
+          "duration_s": 3.294,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S03_03_L2",
+          "speaker": "psychologist",
+          "text": "मैंने वह मॉडल अपनी आँखों से ग़ायब होते देखा था।",
+          "delivery": "precise, slightly hurt",
+          "start_s": 48.9273,
+          "end_s": 52.0263,
+          "duration_s": 3.099,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S03_03_L3",
+          "speaker": "filby",
+          "text": "आपने लीवर दबाया था। उसने जादू दिखाया था।",
+          "delivery": "teasing",
+          "start_s": 52.5263,
+          "end_s": 55.2936,
+          "duration_s": 2.7673,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 10.0,
+      "spec_est_duration_s": 13.8,
+      "hold_added_s": 0.0064
+    },
+    {
+      "id": "S03_04",
+      "scene": "S03",
+      "order": 10,
+      "start_s": 55.9,
+      "duration_s": 11.633333,
+      "start_frame": 1677,
+      "frames": 349,
+      "end_frame": 2026,
+      "framing": "Over-the-shoulder from Filby to Editor",
+      "camera": "small push",
+      "action": "Editor lays down his fork, sceptical and interested.",
+      "sfx": "",
+      "line_ids": [
+        "S03_04_L1",
+        "S03_04_L2",
+        "S03_04_L3"
+      ],
+      "lines": [
+        {
+          "id": "S03_04_L1",
+          "speaker": "editor",
+          "text": "ज़रा रुकिए। कौन-सी मशीन? क्या ग़ायब हुआ?",
+          "delivery": "brisk newsman",
+          "start_s": 56.2,
+          "end_s": 59.5602,
+          "duration_s": 3.3602,
+          "pause_after_s": 0.4,
+          "min_after_s": 0.4,
+          "special": {}
+        },
+        {
+          "id": "S03_04_L2",
+          "speaker": "medical_man",
+          "text": "एक छोटा-सा मॉडल। उनका कहना था कि वह समय में चला गया।",
+          "delivery": "measured",
+          "start_s": 59.9602,
+          "end_s": 63.5703,
+          "duration_s": 3.6101,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S03_04_L3",
+          "speaker": "editor",
+          "text": "समय में? तो कल का अख़बार आज ही मँगवा लें!",
+          "delivery": "dry joke",
+          "start_s": 64.0703,
+          "end_s": 66.9136,
+          "duration_s": 2.8433,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 11.0,
+      "spec_est_duration_s": 15.5,
+      "hold_added_s": 0.0198
+    },
+    {
+      "id": "S03_05",
+      "scene": "S03",
+      "order": 11,
+      "start_s": 67.533333,
+      "duration_s": 14.0,
+      "start_frame": 2026,
+      "frames": 420,
+      "end_frame": 2446,
+      "framing": "Medium two-shot: Doctor and Editor",
+      "camera": "slow pan between them",
+      "action": "Doctor draws three lines in the air, then a fourth with his watch chain.",
+      "sfx": "one soft clock tick",
+      "line_ids": [
+        "S03_05_L1",
+        "S03_05_L2",
+        "S03_05_L3"
+      ],
+      "lines": [
+        {
+          "id": "S03_05_L1",
+          "speaker": "medical_man",
+          "text": "उन्होंने कहा था, लंबाई, चौड़ाई, ऊँचाई… और चौथा आयाम है समय।",
+          "delivery": "explaining, patient",
+          "start_s": 67.8333,
+          "end_s": 71.9104,
+          "duration_s": 4.077,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        },
+        {
+          "id": "S03_05_L2",
+          "speaker": "editor",
+          "text": "और हम सब उस चौथे में बह रहे हैं?",
+          "delivery": "half convinced",
+          "start_s": 72.5104,
+          "end_s": 74.6603,
+          "duration_s": 2.15,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S03_05_L3",
+          "speaker": "psychologist",
+          "text": "बह रहे हैं। पर वे कहते हैं, उसमें चला भी जा सकता है।",
+          "delivery": "thoughtful",
+          "start_s": 75.1603,
+          "end_s": 78.7048,
+          "duration_s": 3.5445,
+          "pause_after_s": 0.9,
+          "min_after_s": 0.9,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 14.0,
+      "spec_est_duration_s": 17.7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S03_06",
+      "scene": "S03",
+      "order": 12,
+      "start_s": 81.533333,
+      "duration_s": 3.5,
+      "start_frame": 2446,
+      "frames": 105,
+      "end_frame": 2551,
+      "framing": "Reverse medium: Filby",
+      "camera": "static",
+      "action": "Filby raises his glass to the empty chair.",
+      "sfx": "laughter",
+      "line_ids": [
+        "S03_06_L1"
+      ],
+      "lines": [
+        {
+          "id": "S03_06_L1",
+          "speaker": "filby",
+          "text": "और घोड़े की दौड़ का नतीजा भी!",
+          "delivery": "laughing",
+          "start_s": 81.8333,
+          "end_s": 83.8334,
+          "duration_s": 2.0,
+          "pause_after_s": 0.3,
+          "min_after_s": 0.35,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 3.5,
+      "spec_est_duration_s": 4.4,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S03_07",
+      "scene": "S03",
+      "order": 13,
+      "start_s": 85.033333,
+      "duration_s": 7.0,
+      "start_frame": 2551,
+      "frames": 210,
+      "end_frame": 2761,
+      "framing": "Close-up: narrator, not laughing",
+      "camera": "slow push",
+      "action": "He looks toward the dark passage to the laboratory.",
+      "sfx": "laughter fades under a faint metallic ring",
+      "line_ids": [
+        "S03_07_L1"
+      ],
+      "lines": [
+        {
+          "id": "S03_07_L1",
+          "speaker": "narrator_vo",
+          "text": "सब हँस रहे थे। पर मुझे उस प्रयोगशाला का दरवाज़ा याद आ रहा था।",
+          "delivery": "inward, quiet",
+          "start_s": 85.3333,
+          "end_s": 89.6048,
+          "duration_s": 4.2714,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7.9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S04_01",
+      "scene": "S04",
+      "order": 14,
+      "start_s": 92.033333,
+      "duration_s": 7.0,
+      "start_frame": 2761,
+      "frames": 210,
+      "end_frame": 2971,
+      "framing": "Wide from behind the Editor",
+      "camera": "hold, then 1.00-1.04",
+      "action": "TT limps from door to his chair. Nobody speaks for two seconds.",
+      "sfx": "door shuts; uneven steps",
+      "line_ids": [
+        "S04_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S04_01_L1",
+          "speaker": "editor",
+          "text": "भले आदमी, यह क्या हालत बना रखी है?",
+          "delivery": "astonished",
+          "start_s": 92.3333,
+          "end_s": 94.7596,
+          "duration_s": 2.4263,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S04_02",
+      "scene": "S04",
+      "order": 15,
+      "start_s": 99.033333,
+      "duration_s": 9.0,
+      "start_frame": 2971,
+      "frames": 270,
+      "end_frame": 3241,
+      "framing": "Medium TT seated",
+      "camera": "static",
+      "action": "Glass refilled; colour returns to his face.",
+      "sfx": "pour, swallow",
+      "line_ids": [
+        "S04_02_L1",
+        "S04_02_L2"
+      ],
+      "lines": [
+        {
+          "id": "S04_02_L1",
+          "speaker": "time_traveller",
+          "text": "आह… इसकी ज़रूरत थी।",
+          "delivery": "relief",
+          "start_s": 99.3333,
+          "end_s": 101.5886,
+          "duration_s": 2.2552,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        },
+        {
+          "id": "S04_02_L2",
+          "speaker": "time_traveller",
+          "text": "मैं हाथ-मुँह धोकर आता हूँ। और मेरे लिए थोड़ा मटन बचा रखना।",
+          "delivery": "tired, matter-of-fact",
+          "start_s": 102.1886,
+          "end_s": 106.1301,
+          "duration_s": 3.9415,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9.4,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S04_03",
+      "scene": "S04",
+      "order": 16,
+      "start_s": 108.033333,
+      "duration_s": 6.0,
+      "start_frame": 3241,
+      "frames": 180,
+      "end_frame": 3421,
+      "framing": "Wide: TT leaves screen-left",
+      "camera": "static",
+      "action": "His footprints leave faint dust on the rug. Doctor watches the feet.",
+      "sfx": "soft padding steps",
+      "line_ids": [
+        "S04_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S04_03_L1",
+          "speaker": "medical_man",
+          "text": "उसके पैर देखे? जूते तक नहीं हैं।",
+          "delivery": "low, to the narrator",
+          "start_s": 108.3333,
+          "end_s": 110.9667,
+          "duration_s": 2.6334,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S04_04",
+      "scene": "S04",
+      "order": 17,
+      "start_s": 114.033333,
+      "duration_s": 9.0,
+      "start_frame": 3421,
+      "frames": 270,
+      "end_frame": 3691,
+      "framing": "Medium: Editor and Filby heads together",
+      "camera": "slow push",
+      "action": "Editor mimes a headline in the air.",
+      "sfx": "low laughter",
+      "line_ids": [
+        "S04_04_L1",
+        "S04_04_L2"
+      ],
+      "lines": [
+        {
+          "id": "S04_04_L1",
+          "speaker": "editor",
+          "text": "कल की सुर्ख़ी: “वैज्ञानिक का अजीब बर्ताव!”",
+          "delivery": "theatrical",
+          "start_s": 114.3333,
+          "end_s": 118.4517,
+          "duration_s": 4.1184,
+          "pause_after_s": 0.4,
+          "min_after_s": 0.4,
+          "special": {}
+        },
+        {
+          "id": "S04_04_L2",
+          "speaker": "filby",
+          "text": "नीचे लिखिए: “मटन के लिए भविष्य से लौटे।”",
+          "delivery": "delighted",
+          "start_s": 118.8517,
+          "end_s": 121.438,
+          "duration_s": 2.5863,
+          "pause_after_s": 0.7,
+          "min_after_s": 0.7,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S04_05",
+      "scene": "S04",
+      "order": 18,
+      "start_s": 123.033333,
+      "duration_s": 9.0,
+      "start_frame": 3691,
+      "frames": 270,
+      "end_frame": 3961,
+      "framing": "Close-up: plate, then tilt to TT's face",
+      "camera": "tilt up",
+      "action": "Washed, still pale, eating hungrily.",
+      "sfx": "cutlery, then total stop",
+      "line_ids": [
+        "S04_05_L1",
+        "S04_05_L2",
+        "S04_05_L3"
+      ],
+      "lines": [
+        {
+          "id": "S04_05_L1",
+          "speaker": "time_traveller",
+          "text": "नमक इधर देना।",
+          "delivery": "mouth half full",
+          "start_s": 123.3333,
+          "end_s": 124.8332,
+          "duration_s": 1.4999,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S04_05_L2",
+          "speaker": "editor",
+          "text": "पहले बताइए, आप समय में गए थे या नहीं?",
+          "delivery": "pressing",
+          "start_s": 125.3332,
+          "end_s": 127.704,
+          "duration_s": 2.3708,
+          "pause_after_s": 0.3,
+          "min_after_s": 0.35,
+          "special": {}
+        },
+        {
+          "id": "S04_05_L3",
+          "speaker": "time_traveller",
+          "text": "गया था।",
+          "delivery": "flat, without looking up",
+          "start_s": 128.054,
+          "end_s": 129.1011,
+          "duration_s": 1.0471,
+          "pause_after_s": 1.5,
+          "min_after_s": 1.5,
+          "special": {
+            "min_after": 1.5,
+            "no_music": true,
+            "why": "after 'गया था।' 1.5 s with no music"
+          }
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9.7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S05_01",
+      "scene": "S05",
+      "order": 19,
+      "start_s": 132.033333,
+      "duration_s": 9.0,
+      "start_frame": 3961,
+      "frames": 270,
+      "end_frame": 4231,
+      "framing": "Two-shot TT / Filby profile, facing",
+      "camera": "static",
+      "action": "They face each other across the fire.",
+      "sfx": "",
+      "line_ids": [
+        "S05_01_L1",
+        "S05_01_L2"
+      ],
+      "lines": [
+        {
+          "id": "S05_01_L1",
+          "speaker": "filby",
+          "text": "अच्छा तमाशा है। धूल, फटे मोज़े… पूरी तैयारी के साथ आए हैं!",
+          "delivery": "mocking",
+          "start_s": 132.3333,
+          "end_s": 136.1824,
+          "duration_s": 3.8491,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S05_01_L2",
+          "speaker": "time_traveller",
+          "text": "तमाशा होता, तो मैं इतना थका हुआ न होता।",
+          "delivery": "quiet",
+          "start_s": 136.6824,
+          "end_s": 139.5639,
+          "duration_s": 2.8815,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 11.6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S05_02",
+      "scene": "S05",
+      "order": 20,
+      "start_s": 141.033333,
+      "duration_s": 6.0,
+      "start_frame": 4231,
+      "frames": 180,
+      "end_frame": 4411,
+      "framing": "Insert: Doctor's fingers on wrist",
+      "camera": "push",
+      "action": "Pulse; cut on chin soft in background.",
+      "sfx": "heartbeat, very low",
+      "line_ids": [
+        "S05_02_L1"
+      ],
+      "lines": [
+        {
+          "id": "S05_02_L1",
+          "speaker": "medical_man",
+          "text": "नब्ज़ बहुत तेज़ है। यह थकान अभिनय नहीं है।",
+          "delivery": "clinical",
+          "start_s": 141.3333,
+          "end_s": 144.1887,
+          "duration_s": 2.8554,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S05_03",
+      "scene": "S05",
+      "order": 21,
+      "start_s": 147.033333,
+      "duration_s": 7.0,
+      "start_frame": 4411,
+      "frames": 210,
+      "end_frame": 4621,
+      "framing": "Medium: Editor",
+      "camera": "static",
+      "action": "He folds his arms.",
+      "sfx": "",
+      "line_ids": [
+        "S05_03_L1",
+        "S05_03_L2"
+      ],
+      "lines": [
+        {
+          "id": "S05_03_L1",
+          "speaker": "editor",
+          "text": "तो आप आज सुबह गए, आठ दिन रहे, और शाम के खाने पर लौट आए?",
+          "delivery": "cross-examining",
+          "start_s": 147.3333,
+          "end_s": 151.4371,
+          "duration_s": 4.1038,
+          "pause_after_s": 0.5,
+          "min_after_s": 0.5,
+          "special": {}
+        },
+        {
+          "id": "S05_03_L2",
+          "speaker": "time_traveller",
+          "text": "हाँ।",
+          "delivery": "simple",
+          "start_s": 151.9371,
+          "end_s": 152.8088,
+          "duration_s": 0.8717,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 9.7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S05_04",
+      "scene": "S05",
+      "order": 22,
+      "start_s": 154.033333,
+      "duration_s": 11.0,
+      "start_frame": 4621,
+      "frames": 330,
+      "end_frame": 4951,
+      "framing": "Insert: pocket watch, then green stain on sleeve",
+      "camera": "push, then tilt",
+      "action": "TT sets his watch on the table; it has stopped. He plucks a strange leaf fragment from his sleeve.",
+      "sfx": "watch lid click",
+      "line_ids": [
+        "S05_04_L1",
+        "S05_04_L2"
+      ],
+      "lines": [
+        {
+          "id": "S05_04_L1",
+          "speaker": "time_traveller",
+          "text": "यह घड़ी आठ दिन से चल रही थी। आज रास्ते में रुक गई।",
+          "delivery": "controlled",
+          "start_s": 154.3333,
+          "end_s": 158.1792,
+          "duration_s": 3.8459,
+          "pause_after_s": 0.7,
+          "min_after_s": 0.7,
+          "special": {}
+        },
+        {
+          "id": "S05_04_L2",
+          "speaker": "medical_man",
+          "text": "और यह पत्ता… मैं इसे नहीं पहचानता।",
+          "delivery": "puzzled",
+          "start_s": 158.8792,
+          "end_s": 161.4693,
+          "duration_s": 2.5901,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 11.0,
+      "spec_est_duration_s": 11.6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S05_05",
+      "scene": "S05",
+      "order": 23,
+      "start_s": 165.033333,
+      "duration_s": 8.0,
+      "start_frame": 4951,
+      "frames": 240,
+      "end_frame": 5191,
+      "framing": "Close-up TT",
+      "camera": "slow push",
+      "action": "He looks from face to face.",
+      "sfx": "",
+      "line_ids": [
+        "S05_05_L1",
+        "S05_05_L2"
+      ],
+      "lines": [
+        {
+          "id": "S05_05_L1",
+          "speaker": "time_traveller",
+          "text": "मैं पूरी बात बताऊँगा। पर एक शर्त है।",
+          "delivery": "serious",
+          "start_s": 165.3333,
+          "end_s": 167.9259,
+          "duration_s": 2.5925,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        },
+        {
+          "id": "S05_05_L2",
+          "speaker": "time_traveller",
+          "text": "बीच में कोई नहीं टोकेगा। बहस बाद में।",
+          "delivery": "firm",
+          "start_s": 168.5259,
+          "end_s": 171.048,
+          "duration_s": 2.5221,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 9.6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S05_06",
+      "scene": "S05",
+      "order": 24,
+      "start_s": 173.033333,
+      "duration_s": 8.0,
+      "start_frame": 5191,
+      "frames": 240,
+      "end_frame": 5431,
+      "framing": "Wide, all lean in; Filby last",
+      "camera": "pull back 1.08-1.00",
+      "action": "One by one they settle. Filby sighs and sits back.",
+      "sfx": "chairs creak; fire settles",
+      "line_ids": [
+        "S05_06_L1",
+        "S05_06_L2"
+      ],
+      "lines": [
+        {
+          "id": "S05_06_L1",
+          "speaker": "filby",
+          "text": "ठीक है। सुनाइए अपनी कहानी।",
+          "delivery": "grudging",
+          "start_s": 173.3333,
+          "end_s": 175.2836,
+          "duration_s": 1.9502,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        },
+        {
+          "id": "S05_06_L2",
+          "speaker": "narrator_vo",
+          "text": "और उसने कहानी शुरू की।",
+          "delivery": "hushed",
+          "start_s": 175.8836,
+          "end_s": 177.7398,
+          "duration_s": 1.8563,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 8,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S06_01",
+      "scene": "S06",
+      "order": 25,
+      "start_s": 181.033333,
+      "duration_s": 7.0,
+      "start_frame": 5431,
+      "frames": 210,
+      "end_frame": 5641,
+      "framing": "Wide establishing laboratory",
+      "camera": "slow push",
+      "action": "Machine centre-right, TT small beside it, workbench foreground.",
+      "sfx": "birds, workshop room tone",
+      "line_ids": [
+        "S06_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S06_01_L1",
+          "speaker": "time_traveller",
+          "text": "आज सुबह दस बजे, दुनिया की पहली टाइम मशीन तैयार हुई।",
+          "delivery": "narrating, steadier now",
+          "start_s": 181.3333,
+          "end_s": 185.4125,
+          "duration_s": 4.0791,
+          "pause_after_s": 0.7,
+          "min_after_s": 0.7,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S06_02",
+      "scene": "S06",
+      "order": 26,
+      "start_s": 188.033333,
+      "duration_s": 6.0,
+      "start_frame": 5641,
+      "frames": 180,
+      "end_frame": 5821,
+      "framing": "Insert: hands, screw, oil can",
+      "camera": "static",
+      "action": "Last adjustment.",
+      "sfx": "ratchet, oil drop",
+      "line_ids": [
+        "S06_02_L1"
+      ],
+      "lines": [
+        {
+          "id": "S06_02_L1",
+          "speaker": "time_traveller",
+          "text": "मैंने आख़िरी पेंच कसा। एक बूँद तेल डाला।",
+          "delivery": "intimate",
+          "start_s": 188.3333,
+          "end_s": 191.0601,
+          "duration_s": 2.7267,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S06_03",
+      "scene": "S06",
+      "order": 27,
+      "start_s": 194.033333,
+      "duration_s": 7.0,
+      "start_frame": 5821,
+      "frames": 210,
+      "end_frame": 6031,
+      "framing": "Low-angle medium: TT in saddle",
+      "camera": "rise slightly",
+      "action": "One hand on each lever. He swallows.",
+      "sfx": "heartbeat",
+      "line_ids": [
+        "S06_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S06_03_L1",
+          "speaker": "time_traveller",
+          "text": "दिल ऐसे धड़क रहा था, जैसे कोई ऊँचाई से कूदने वाला हो।",
+          "delivery": "confessing",
+          "start_s": 194.3333,
+          "end_s": 198.1772,
+          "duration_s": 3.8438,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7.1,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S06_04",
+      "scene": "S06",
+      "order": 28,
+      "start_s": 201.033333,
+      "duration_s": 7.0,
+      "start_frame": 6031,
+      "frames": 210,
+      "end_frame": 6241,
+      "framing": "Close-up: lever pushed, then pulled",
+      "camera": "static",
+      "action": "A small push, then at once the stop lever.",
+      "sfx": "lever clunk, whoomp, clunk",
+      "line_ids": [
+        "S06_04_L1"
+      ],
+      "lines": [
+        {
+          "id": "S06_04_L1",
+          "speaker": "time_traveller",
+          "text": "मैंने बस ज़रा-सा लीवर दबाया… और तुरंत रोक दिया।",
+          "delivery": "quick then slow",
+          "start_s": 201.3333,
+          "end_s": 205.4706,
+          "duration_s": 4.1373,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S06_05",
+      "scene": "S06",
+      "order": 29,
+      "start_s": 208.033333,
+      "duration_s": 5.0,
+      "start_frame": 6241,
+      "frames": 150,
+      "end_frame": 6391,
+      "framing": "Insert: laboratory clock",
+      "camera": "push",
+      "action": "Hands read 10:01, dissolve to 3:30.",
+      "sfx": "one deep clock strike",
+      "line_ids": [
+        "S06_05_L1"
+      ],
+      "lines": [
+        {
+          "id": "S06_05_L1",
+          "speaker": "time_traveller",
+          "text": "घड़ी में साढ़े तीन बज रहे थे!",
+          "delivery": "amazed",
+          "start_s": 208.3333,
+          "end_s": 210.4899,
+          "duration_s": 2.1565,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 5.0,
+      "spec_est_duration_s": 5.1,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S06_06",
+      "scene": "S06",
+      "order": 30,
+      "start_s": 213.033333,
+      "duration_s": 7.0,
+      "start_frame": 6391,
+      "frames": 210,
+      "end_frame": 6601,
+      "framing": "Wide",
+      "camera": "static",
+      "action": "Second push: the housekeeper shoots across the room like an arrow and is gone.",
+      "sfx": "rising whoosh",
+      "line_ids": [
+        "S06_06_L1"
+      ],
+      "lines": [
+        {
+          "id": "S06_06_L1",
+          "speaker": "time_traveller",
+          "text": "मेरी नौकरानी कमरे से गुज़री… जैसे कोई तीर छूटा हो।",
+          "delivery": "half laughing",
+          "start_s": 213.3333,
+          "end_s": 217.7455,
+          "duration_s": 4.4121,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_01",
+      "scene": "S07",
+      "order": 31,
+      "start_s": 220.033333,
+      "duration_s": 9.0,
+      "start_frame": 6601,
+      "frames": 270,
+      "end_frame": 6871,
+      "framing": "Medium TT on machine, background layer separate",
+      "camera": "slow rotation 0 to -2 degrees",
+      "action": "Window light cycles day/night.",
+      "sfx": "wind build",
+      "line_ids": [
+        "S07_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S07_01_L1",
+          "speaker": "time_traveller",
+          "text": "मैंने लीवर पूरा दबा दिया। रात ऐसे आई, जैसे किसी ने बत्ती बुझा दी हो।",
+          "delivery": "urgent wonder",
+          "start_s": 220.3333,
+          "end_s": 225.5915,
+          "duration_s": 5.2582,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_02",
+      "scene": "S07",
+      "order": 32,
+      "start_s": 229.033333,
+      "duration_s": 10.0,
+      "start_frame": 6871,
+      "frames": 300,
+      "end_frame": 7171,
+      "framing": "Wide: sky, sun as a glowing arc, moon",
+      "camera": "tilt up",
+      "action": "Laboratory walls fade away.",
+      "sfx": "",
+      "line_ids": [
+        "S07_02_L1"
+      ],
+      "lines": [
+        {
+          "id": "S07_02_L1",
+          "speaker": "time_traveller",
+          "text": "सूरज आग की एक लकीर बन गया। चाँद पल में घटता, पल में बढ़ता।",
+          "delivery": "awed",
+          "start_s": 229.3333,
+          "end_s": 233.5683,
+          "duration_s": 4.2349,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 10.0,
+      "spec_est_duration_s": 10,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_03",
+      "scene": "S07",
+      "order": 33,
+      "start_s": 239.033333,
+      "duration_s": 11.0,
+      "start_frame": 7171,
+      "frames": 330,
+      "end_frame": 7501,
+      "framing": "Extreme close-up: TT's knuckles, then face",
+      "camera": "shake, then settle",
+      "action": "Body lurches; he fights nausea.",
+      "sfx": "low rumble",
+      "line_ids": [
+        "S07_03_L1",
+        "S07_03_L2"
+      ],
+      "lines": [
+        {
+          "id": "S07_03_L1",
+          "speaker": "time_traveller",
+          "text": "उस एहसास को बताना मुश्किल है। जैसे पहाड़ से सिर के बल गिर रहे हों।",
+          "delivery": "strained",
+          "start_s": 239.3333,
+          "end_s": 244.2674,
+          "duration_s": 4.934,
+          "pause_after_s": 0.7,
+          "min_after_s": 0.7,
+          "special": {}
+        },
+        {
+          "id": "S07_03_L2",
+          "speaker": "time_traveller",
+          "text": "हर पल लगता था… अभी टकराया, अभी टूटा।",
+          "delivery": "breathless",
+          "start_s": 244.9674,
+          "end_s": 248.2597,
+          "duration_s": 3.2923,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 11.0,
+      "spec_est_duration_s": 12.7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_04",
+      "scene": "S07",
+      "order": 34,
+      "start_s": 250.033333,
+      "duration_s": 14.0,
+      "start_frame": 7501,
+      "frames": 420,
+      "end_frame": 7921,
+      "framing": "Wide parallax: skyline",
+      "camera": "lateral pan",
+      "action": "Buildings rise, grow tall, turn to mist; hills change shape.",
+      "sfx": "layered whooshes",
+      "line_ids": [
+        "S07_04_L1",
+        "S07_04_L2"
+      ],
+      "lines": [
+        {
+          "id": "S07_04_L1",
+          "speaker": "time_traveller",
+          "text": "मैंने इमारतों को धुएँ की तरह उठते और मिटते देखा।",
+          "delivery": "awed",
+          "start_s": 250.3333,
+          "end_s": 253.4566,
+          "duration_s": 3.1233,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        },
+        {
+          "id": "S07_04_L2",
+          "speaker": "time_traveller",
+          "text": "पेड़ भाप के बादल जैसे बढ़ते, पीले पड़ते, और ग़ायब हो जाते।",
+          "delivery": "flowing",
+          "start_s": 254.0566,
+          "end_s": 258.4009,
+          "duration_s": 4.3443,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 14.0,
+      "spec_est_duration_s": 14,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_05",
+      "scene": "S07",
+      "order": 35,
+      "start_s": 264.033333,
+      "duration_s": 7.0,
+      "start_frame": 7921,
+      "frames": 210,
+      "end_frame": 8131,
+      "framing": "Insert: four year dials",
+      "camera": "static",
+      "action": "Numbers race.",
+      "sfx": "fast ratchet",
+      "line_ids": [
+        "S07_05_L1"
+      ],
+      "lines": [
+        {
+          "id": "S07_05_L1",
+          "speaker": "time_traveller",
+          "text": "सालों के काँटे इतनी तेज़ी से घूम रहे थे कि पढ़े नहीं जाते थे।",
+          "delivery": "breathless",
+          "start_s": 264.3333,
+          "end_s": 268.3764,
+          "duration_s": 4.0431,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7.7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_06",
+      "scene": "S07",
+      "order": 36,
+      "start_s": 271.033333,
+      "duration_s": 4.0,
+      "start_frame": 8131,
+      "frames": 120,
+      "end_frame": 8251,
+      "framing": "Close-up TT, streaks behind",
+      "camera": "push",
+      "action": "Exhilaration on his face, no words for three seconds.",
+      "sfx": "music swell",
+      "line_ids": [],
+      "lines": [],
+      "spec_min_s": 4.0,
+      "spec_est_duration_s": 4,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S07_07",
+      "scene": "S07",
+      "order": 37,
+      "start_s": 275.033333,
+      "duration_s": 9.0,
+      "start_frame": 8251,
+      "frames": 270,
+      "end_frame": 8521,
+      "framing": "Very wide: tiny machine in vast green future",
+      "camera": "pull back",
+      "action": "Huge strange buildings far off; endless green.",
+      "sfx": "pad alone",
+      "line_ids": [
+        "S07_07_L1"
+      ],
+      "lines": [
+        {
+          "id": "S07_07_L1",
+          "speaker": "time_traveller",
+          "text": "दुनिया हरी होती जा रही थी… और सर्दियाँ जैसे आना ही भूल गई थीं।",
+          "delivery": "quiet wonder",
+          "start_s": 275.3333,
+          "end_s": 280.0775,
+          "duration_s": 4.7441,
+          "pause_after_s": 1.2,
+          "min_after_s": 1.2,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S08_01",
+      "scene": "S08",
+      "order": 38,
+      "start_s": 284.033333,
+      "duration_s": 5.0,
+      "start_frame": 8521,
+      "frames": 150,
+      "end_frame": 8671,
+      "framing": "Close-up TT eyes",
+      "camera": "slow push",
+      "action": "Doubt replaces joy.",
+      "sfx": "high tone",
+      "line_ids": [
+        "S08_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S08_01_L1",
+          "speaker": "time_traveller",
+          "text": "तभी एक डरावना ख़याल आया।",
+          "delivery": "lower",
+          "start_s": 284.3333,
+          "end_s": 286.3121,
+          "duration_s": 1.9788,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 5.0,
+      "spec_est_duration_s": 5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S08_02",
+      "scene": "S08",
+      "order": 39,
+      "start_s": 289.033333,
+      "duration_s": 11.0,
+      "start_frame": 8671,
+      "frames": 330,
+      "end_frame": 9001,
+      "framing": "Insert: silhouette overlapping a ghost stone wall",
+      "camera": "dissolve between",
+      "action": "Imagined: machine and a wall occupying one place.",
+      "sfx": "deep rumble",
+      "line_ids": [
+        "S08_02_L1",
+        "S08_02_L2"
+      ],
+      "lines": [
+        {
+          "id": "S08_02_L1",
+          "speaker": "time_traveller",
+          "text": "जहाँ मैं रुकूँगा, अगर ठीक वहीं कोई पत्थर की दीवार हुई तो?",
+          "delivery": "tense",
+          "start_s": 289.3333,
+          "end_s": 293.0412,
+          "duration_s": 3.7078,
+          "pause_after_s": 0.6,
+          "min_after_s": 0.6,
+          "special": {}
+        },
+        {
+          "id": "S08_02_L2",
+          "speaker": "time_traveller",
+          "text": "मेरे शरीर और उस पत्थर को एक ही जगह चाहिए होगी।",
+          "delivery": "precise, afraid",
+          "start_s": 293.6412,
+          "end_s": 297.4975,
+          "duration_s": 3.8563,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 11.0,
+      "spec_est_duration_s": 12.6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S08_03",
+      "scene": "S08",
+      "order": 40,
+      "start_s": 300.033333,
+      "duration_s": 5.5,
+      "start_frame": 9001,
+      "frames": 165,
+      "end_frame": 9166,
+      "framing": "Medium: hand above lever",
+      "camera": "alternate two push-ins",
+      "action": "Hand reaches, pulls back, reaches.",
+      "sfx": "drum accelerating",
+      "line_ids": [
+        "S08_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S08_03_L1",
+          "speaker": "time_traveller",
+          "text": "रुकूँ… या चलता रहूँ?",
+          "delivery": "whisper",
+          "start_s": 300.3333,
+          "end_s": 302.0118,
+          "duration_s": 1.6784,
+          "pause_after_s": 1.2,
+          "min_after_s": 1.2,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 5.5,
+      "spec_est_duration_s": 5.5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S08_04",
+      "scene": "S08",
+      "order": 41,
+      "start_s": 305.533333,
+      "duration_s": 5.0,
+      "start_frame": 9166,
+      "frames": 150,
+      "end_frame": 9316,
+      "framing": "Close-up: hand yanks lever",
+      "camera": "snap push 1.00-1.15",
+      "action": "Then 0.8 s of frozen silent frame.",
+      "sfx": "lever slam, silence",
+      "line_ids": [
+        "S08_04_L1"
+      ],
+      "lines": [
+        {
+          "id": "S08_04_L1",
+          "speaker": "time_traveller",
+          "text": "और मैंने झुँझलाकर लीवर खींच लिया!",
+          "delivery": "burst",
+          "start_s": 305.8333,
+          "end_s": 308.0568,
+          "duration_s": 2.2235,
+          "pause_after_s": 0.4,
+          "min_after_s": 0.4,
+          "special": {
+            "pre_impact_silence": 0.8,
+            "why": "0.8 s total silence before impact"
+          }
+        }
+      ],
+      "spec_min_s": 5.0,
+      "spec_est_duration_s": 5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S08_05",
+      "scene": "S08",
+      "order": 42,
+      "start_s": 310.533333,
+      "duration_s": 3.5,
+      "start_frame": 9316,
+      "frames": 105,
+      "end_frame": 9421,
+      "framing": "Wide impact",
+      "camera": "canted 8 degrees, settle",
+      "action": "Machine tips over; TT tumbles onto turf.",
+      "sfx": "thunderclap, metal crash",
+      "line_ids": [],
+      "lines": [],
+      "spec_min_s": 3.5,
+      "spec_est_duration_s": 3.5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_01",
+      "scene": "S09",
+      "order": 43,
+      "start_s": 314.033333,
+      "duration_s": 7.0,
+      "start_frame": 9421,
+      "frames": 210,
+      "end_frame": 9631,
+      "framing": "Ground-level close: hailstones, hand",
+      "camera": "static",
+      "action": "His hand lands among hailstones and crushed flowers.",
+      "sfx": "hail",
+      "line_ids": [
+        "S09_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S09_01_L1",
+          "speaker": "time_traveller",
+          "text": "ओले बरस रहे थे। और मैं घास पर औंधा पड़ा था।",
+          "delivery": "dazed",
+          "start_s": 314.3333,
+          "end_s": 317.5075,
+          "duration_s": 3.1742,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_02",
+      "scene": "S09",
+      "order": 44,
+      "start_s": 321.033333,
+      "duration_s": 13.0,
+      "start_frame": 9631,
+      "frames": 390,
+      "end_frame": 10021,
+      "framing": "Wide, hail veil thinning",
+      "camera": "slow tilt up",
+      "action": "Shape emerges: paws, pedestal, wings, face.",
+      "sfx": "hail eases, wind",
+      "line_ids": [
+        "S09_02_L1",
+        "S09_02_L2"
+      ],
+      "lines": [
+        {
+          "id": "S09_02_L1",
+          "speaker": "time_traveller",
+          "text": "फिर धुंध के पीछे से एक आकृति उभरी।",
+          "delivery": "slow",
+          "start_s": 321.3333,
+          "end_s": 324.147,
+          "duration_s": 2.8137,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        },
+        {
+          "id": "S09_02_L2",
+          "speaker": "time_traveller",
+          "text": "संगमरमर का एक विशाल स्फ़िंक्स… पंख फैलाए हुए।",
+          "delivery": "awed",
+          "start_s": 325.147,
+          "end_s": 329.1696,
+          "duration_s": 4.0226,
+          "pause_after_s": 1.5,
+          "min_after_s": 1.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 13.0,
+      "spec_est_duration_s": 13,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_03",
+      "scene": "S09",
+      "order": 45,
+      "start_s": 334.033333,
+      "duration_s": 8.0,
+      "start_frame": 10021,
+      "frames": 240,
+      "end_frame": 10261,
+      "framing": "Low angle: face of sphinx",
+      "camera": "very slow push",
+      "action": "Weathered face, faint half smile.",
+      "sfx": "",
+      "line_ids": [
+        "S09_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S09_03_L1",
+          "speaker": "time_traveller",
+          "text": "उसकी पथराई आँखें जैसे सीधे मुझे देख रही थीं।",
+          "delivery": "uneasy",
+          "start_s": 334.3333,
+          "end_s": 337.4909,
+          "duration_s": 3.1576,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 8,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_04",
+      "scene": "S09",
+      "order": 46,
+      "start_s": 342.033333,
+      "duration_s": 9.0,
+      "start_frame": 10261,
+      "frames": 270,
+      "end_frame": 10531,
+      "framing": "Insert: year dials",
+      "camera": "push",
+      "action": "Dials settle: 8,02,701.",
+      "sfx": "final ratchet click",
+      "line_ids": [
+        "S09_04_L1"
+      ],
+      "lines": [
+        {
+          "id": "S09_04_L1",
+          "speaker": "time_traveller",
+          "text": "काँटे बता रहे थे… साल आठ लाख, दो हज़ार, सात सौ एक।",
+          "delivery": "each group separate",
+          "start_s": 342.3333,
+          "end_s": 346.4902,
+          "duration_s": 4.1569,
+          "pause_after_s": 1.5,
+          "min_after_s": 1.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_05",
+      "scene": "S09",
+      "order": 47,
+      "start_s": 351.033333,
+      "duration_s": 8.0,
+      "start_frame": 10531,
+      "frames": 240,
+      "end_frame": 10771,
+      "framing": "Medium: TT rights the machine",
+      "camera": "static, then slow push",
+      "action": "He heaves the machine upright, climbs half into the saddle, hands shaking on the levers.",
+      "sfx": "metal creak",
+      "line_ids": [
+        "S09_05_L1"
+      ],
+      "lines": [
+        {
+          "id": "S09_05_L1",
+          "speaker": "time_traveller",
+          "text": "मैंने मशीन सीधी की। मन हुआ, इसी पल वापस भाग जाऊँ।",
+          "delivery": "ashamed honesty",
+          "start_s": 351.3333,
+          "end_s": 355.0979,
+          "duration_s": 3.7645,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 8,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_06",
+      "scene": "S09",
+      "order": 48,
+      "start_s": 359.033333,
+      "duration_s": 9.0,
+      "start_frame": 10771,
+      "frames": 270,
+      "end_frame": 11041,
+      "framing": "Close-up: hands leave the levers",
+      "camera": "tilt up to face",
+      "action": "He looks at the statue again and steps down.",
+      "sfx": "music gains one warm note",
+      "line_ids": [
+        "S09_06_L1"
+      ],
+      "lines": [
+        {
+          "id": "S09_06_L1",
+          "speaker": "time_traveller",
+          "text": "पर इतनी दूर आकर, बिना देखे लौट जाता… तो ज़िंदगी भर पछताता।",
+          "delivery": "resolve returning",
+          "start_s": 359.3333,
+          "end_s": 364.1982,
+          "duration_s": 4.8649,
+          "pause_after_s": 1.2,
+          "min_after_s": 1.2,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S09_07",
+      "scene": "S09",
+      "order": 49,
+      "start_s": 368.033333,
+      "duration_s": 9.0,
+      "start_frame": 11041,
+      "frames": 270,
+      "end_frame": 11311,
+      "framing": "Very wide: tiny TT, huge statue",
+      "camera": "pull back",
+      "action": "Silence. He is completely alone, or seems to be.",
+      "sfx": "distant wind",
+      "line_ids": [
+        "S09_07_L1"
+      ],
+      "lines": [
+        {
+          "id": "S09_07_L1",
+          "speaker": "time_traveller",
+          "text": "आठ लाख साल। मेरी दुनिया का एक भी निशान नहीं।",
+          "delivery": "hollow",
+          "start_s": 368.3333,
+          "end_s": 371.7384,
+          "duration_s": 3.4051,
+          "pause_after_s": 1.5,
+          "min_after_s": 1.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S10_01",
+      "scene": "S10",
+      "order": 50,
+      "start_s": 377.033333,
+      "duration_s": 6.0,
+      "start_frame": 11311,
+      "frames": 180,
+      "end_frame": 11491,
+      "framing": "Wide, everyone motionless",
+      "camera": "very slow push",
+      "action": "Untouched drinks, low fire.",
+      "sfx": "fire crackle only",
+      "line_ids": [
+        "S10_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S10_01_L1",
+          "speaker": "narrator_vo",
+          "text": "कमरे में कोई नहीं हिला। फ़िल्बी भी नहीं।",
+          "delivery": "soft",
+          "start_s": 377.3333,
+          "end_s": 379.9081,
+          "duration_s": 2.5748,
+          "pause_after_s": 1.2,
+          "min_after_s": 1.2,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 6.0,
+      "spec_est_duration_s": 6,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S10_02",
+      "scene": "S10",
+      "order": 51,
+      "start_s": 383.033333,
+      "duration_s": 7.0,
+      "start_frame": 11491,
+      "frames": 210,
+      "end_frame": 11701,
+      "framing": "Medium TT rising",
+      "camera": "static",
+      "action": "He rubs his eyes and begins to stand.",
+      "sfx": "chair creak",
+      "line_ids": [
+        "S10_02_L1"
+      ],
+      "lines": [
+        {
+          "id": "S10_02_L1",
+          "speaker": "time_traveller",
+          "text": "शायद आज के लिए इतना काफ़ी है। आप यक़ीन तो करेंगे नहीं।",
+          "delivery": "defeated",
+          "start_s": 383.3333,
+          "end_s": 387.1615,
+          "duration_s": 3.8282,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7.1,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S10_03",
+      "scene": "S10",
+      "order": 52,
+      "start_s": 390.033333,
+      "duration_s": 8.0,
+      "start_frame": 11701,
+      "frames": 240,
+      "end_frame": 11941,
+      "framing": "Two-shot: Filby's hand on TT's sleeve",
+      "camera": "small push",
+      "action": "Filby, serious for the first time.",
+      "sfx": "",
+      "line_ids": [
+        "S10_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S10_03_L1",
+          "speaker": "filby",
+          "text": "यक़ीन का पता नहीं… पर अधूरी कहानी छोड़कर मत जाइए।",
+          "delivery": "sincere, no joke",
+          "start_s": 390.3333,
+          "end_s": 393.7693,
+          "duration_s": 3.4359,
+          "pause_after_s": 1.2,
+          "min_after_s": 1.2,
+          "special": {
+            "min_after": 1.2,
+            "why": "after Filby's plea at least 1.2 s"
+          }
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 8,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S10_04",
+      "scene": "S10",
+      "order": 53,
+      "start_s": 398.033333,
+      "duration_s": 7.0,
+      "start_frame": 11941,
+      "frames": 210,
+      "end_frame": 12151,
+      "framing": "Close-up TT",
+      "camera": "push",
+      "action": "Small tired smile; he sits again.",
+      "sfx": "",
+      "line_ids": [
+        "S10_04_L1"
+      ],
+      "lines": [
+        {
+          "id": "S10_04_L1",
+          "speaker": "time_traveller",
+          "text": "तो सुनिए। क्योंकि मैं वहाँ अकेला नहीं था।",
+          "delivery": "quiet, deliberate",
+          "start_s": 398.3333,
+          "end_s": 401.1574,
+          "duration_s": 2.8241,
+          "pause_after_s": 1.5,
+          "min_after_s": 1.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 7.0,
+      "spec_est_duration_s": 7,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S10_05",
+      "scene": "S10",
+      "order": 54,
+      "start_s": 405.033333,
+      "duration_s": 9.0,
+      "start_frame": 12151,
+      "frames": 270,
+      "end_frame": 12421,
+      "framing": "Insert: white flower on rug, narrator's hand",
+      "camera": "tilt with the hand",
+      "action": "A wilted white flower unlike any known one.",
+      "sfx": "single soft chime",
+      "line_ids": [
+        "S10_05_L1"
+      ],
+      "lines": [
+        {
+          "id": "S10_05_L1",
+          "speaker": "narrator_vo",
+          "text": "उसकी जेब से एक सफ़ेद फूल गिरा था। ऐसा फूल मैंने पहले कभी नहीं देखा था।",
+          "delivery": "wondering",
+          "start_s": 405.3333,
+          "end_s": 410.1385,
+          "duration_s": 4.8051,
+          "pause_after_s": 1.0,
+          "min_after_s": 1.0,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 9.0,
+      "spec_est_duration_s": 9.0,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S11_01",
+      "scene": "S11",
+      "order": 55,
+      "start_s": 414.033333,
+      "duration_s": 5.0,
+      "start_frame": 12421,
+      "frames": 150,
+      "end_frame": 12571,
+      "framing": "Medium TT, bushes behind",
+      "camera": "slow push",
+      "action": "Leaves shiver. He turns.",
+      "sfx": "rustle",
+      "line_ids": [
+        "S11_01_L1"
+      ],
+      "lines": [
+        {
+          "id": "S11_01_L1",
+          "speaker": "time_traveller",
+          "text": "तभी झाड़ियों में कुछ हिला।",
+          "delivery": "hushed",
+          "start_s": 414.3333,
+          "end_s": 416.0826,
+          "duration_s": 1.7493,
+          "pause_after_s": 0.8,
+          "min_after_s": 0.8,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 5.0,
+      "spec_est_duration_s": 5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S11_02",
+      "scene": "S11",
+      "order": 56,
+      "start_s": 419.033333,
+      "duration_s": 5.0,
+      "start_frame": 12571,
+      "frames": 150,
+      "end_frame": 12721,
+      "framing": "Close-up: lever with small pale hand",
+      "camera": "static",
+      "action": "Small hand lays a white flower on it and withdraws.",
+      "sfx": "tiny laugh, child-like and light",
+      "line_ids": [],
+      "lines": [],
+      "spec_min_s": 5.0,
+      "spec_est_duration_s": 5,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S11_03",
+      "scene": "S11",
+      "order": 57,
+      "start_s": 424.033333,
+      "duration_s": 8.0,
+      "start_frame": 12721,
+      "frames": 240,
+      "end_frame": 12961,
+      "framing": "Silhouette between leaves",
+      "camera": "slow push, hold",
+      "action": "Small figure, large eyes catching light once.",
+      "sfx": "laugh, second voice joins",
+      "line_ids": [
+        "S11_03_L1"
+      ],
+      "lines": [
+        {
+          "id": "S11_03_L1",
+          "speaker": "time_traveller",
+          "text": "कोई मुझे देख रहा था… और वह हँस रहा था।",
+          "delivery": "barely above breath",
+          "start_s": 424.3333,
+          "end_s": 427.3389,
+          "duration_s": 3.0055,
+          "pause_after_s": 1.5,
+          "min_after_s": 1.5,
+          "special": {}
+        }
+      ],
+      "spec_min_s": 8.0,
+      "spec_est_duration_s": 8,
+      "hold_added_s": 0.0
+    },
+    {
+      "id": "S12_01",
+      "scene": "S12",
+      "order": 58,
+      "start_s": 432.033333,
+      "duration_s": 16.0,
+      "start_frame": 12961,
+      "frames": 480,
+      "end_frame": 13441,
+      "framing": "End card",
+      "camera": "slow push 1.00-1.02",
+      "action": "Left third: 'अगली कड़ी: वे कौन थे?' and 'जारी रहेगा…'. Right 55% clear for 16 s.",
+      "sfx": "brand tail",
+      "line_ids": [],
+      "lines": [],
+      "spec_min_s": 16.0,
+      "spec_est_duration_s": 16,
+      "hold_added_s": 0.0
+    }
+  ]
+}

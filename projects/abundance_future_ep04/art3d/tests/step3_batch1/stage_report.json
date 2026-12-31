@@ -1,0 +1,779 @@
+{
+  "schema": 1,
+  "step": "Ep04 Step 3 - local 3D shot plates",
+  "batch": "1",
+  "status": "rendered_for_review",
+  "blender": "4.2.18 LTS",
+  "character_assets_source": "projects/abundance_future_ep04/art3d/characters (Step 2 approved assets from generator_ep04 fork)",
+  "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 20,
+    "denoise": false,
+    "use_freestyle": true,
+    "view_transform": "Standard",
+    "seconds": {
+      "S03_01": 21.19,
+      "S03_03": 20.44,
+      "S03_04": 20.28,
+      "S03_06": 18.69,
+      "S03_07": 19.56
+    }
+  },
+  "character_assets": {
+    "time_traveller": {
+      "role": "time_traveller",
+      "preset": "time_traveller",
+      "asset_blend": "projects/abundance_future_ep04/art3d/characters/time_traveller/time_traveller.blend",
+      "asset_build_info": "projects/abundance_future_ep04/art3d/characters/time_traveller/build_info.json",
+      "top_z_m": 1.8076,
+      "total_verts": 6738,
+      "object_count": 23,
+      "shape_key_total": 65,
+      "root_location_m": [
+        1.2631,
+        0.9974,
+        -0.3628
+      ],
+      "root_yaw_deg": -56.0,
+      "head_world_m": [
+        1.1321,
+        0.9172,
+        1.3238
+      ],
+      "boot_min_z_m": 0.02,
+      "boot_min_minus_rug_top_m": 0.0,
+      "variant": "host_leaning_in_open_hand"
+    },
+    "filby": {
+      "role": "filby",
+      "preset": "shorter_adult_male",
+      "asset_blend": "projects/abundance_future_ep04/art3d/characters/shorter_adult_male/shorter_adult_male.blend",
+      "asset_build_info": "projects/abundance_future_ep04/art3d/characters/shorter_adult_male/build_info.json",
+      "top_z_m": 1.634,
+      "total_verts": 8131,
+      "object_count": 24,
+      "shape_key_total": 65,
+      "root_location_m": [
+        -1.2899,
+        1.0183,
+        -0.3145
+      ],
+      "root_yaw_deg": 58.0,
+      "head_world_m": [
+        -1.3381,
+        1.0383,
+        1.2199
+      ],
+      "boot_min_z_m": 0.02,
+      "boot_min_minus_rug_top_m": 0.0,
+      "variant": "sceptic_leaning_back_armrest"
+    },
+    "psychologist": {
+      "role": "psychologist",
+      "preset": "thin_adult_male",
+      "asset_blend": "projects/abundance_future_ep04/art3d/characters/thin_adult_male/thin_adult_male.blend",
+      "asset_build_info": "projects/abundance_future_ep04/art3d/characters/thin_adult_male/build_info.json",
+      "top_z_m": 1.8581,
+      "total_verts": 7151,
+      "object_count": 22,
+      "shape_key_total": 65,
+      "root_location_m": [
+        -0.52,
+        2.0326,
+        -0.4147
+      ],
+      "root_yaw_deg": 18.0,
+      "head_world_m": [
+        -0.4675,
+        1.8985,
+        1.3167
+      ],
+      "boot_min_z_m": 0.02,
+      "boot_min_minus_rug_top_m": 0.0,
+      "variant": "eager_leaning_forward_stem_low"
+    },
+    "narrator": {
+      "role": "narrator",
+      "preset": "master_human",
+      "asset_blend": "projects/abundance_future_ep04/art3d/characters/master_human/master_human.blend",
+      "asset_build_info": "projects/abundance_future_ep04/art3d/characters/master_human/build_info.json",
+      "top_z_m": 1.7816,
+      "total_verts": 6310,
+      "object_count": 20,
+      "shape_key_total": 65,
+      "root_location_m": [
+        0.5282,
+        2.0656,
+        -0.3763
+      ],
+      "root_yaw_deg": -9.0,
+      "head_world_m": [
+        0.5399,
+        2.0894,
+        1.3058
+      ],
+      "boot_min_z_m": 0.02,
+      "boot_min_minus_rug_top_m": 0.0,
+      "variant": "observer_relaxed_base_cradle"
+    },
+    "editor": {
+      "role": "editor",
+      "preset": "heart_face_inventor",
+      "asset_blend": "projects/abundance_future_ep04/art3d/characters/heart_face_inventor/heart_face_inventor.blend",
+      "asset_build_info": "projects/abundance_future_ep04/art3d/characters/heart_face_inventor/build_info.json",
+      "top_z_m": 1.7463,
+      "total_verts": 7542,
+      "object_count": 25,
+      "shape_key_total": 65,
+      "root_location_m": [
+        -1.1407,
+        2.7512,
+        -0.3608
+      ],
+      "root_yaw_deg": 26.0,
+      "head_world_m": [
+        -1.0575,
+        2.6051,
+        1.2624
+      ],
+      "boot_min_z_m": 0.02,
+      "boot_min_minus_rug_top_m": 0.0,
+      "variant": "elder_peering_bowl_side_low_tilted"
+    },
+    "medical_man": {
+      "role": "medical_man",
+      "preset": "heavy_adult_male",
+      "asset_blend": "projects/abundance_future_ep04/art3d/characters/heavy_adult_male/heavy_adult_male.blend",
+      "asset_build_info": "projects/abundance_future_ep04/art3d/characters/heavy_adult_male/build_info.json",
+      "top_z_m": 1.7749,
+      "total_verts": 7192,
+      "object_count": 23,
+      "shape_key_total": 65,
+      "root_location_m": [
+        1.1424,
+        2.7781,
+        -0.3548
+      ],
+      "root_yaw_deg": -27.0,
+      "head_world_m": [
+        1.1433,
+        2.7696,
+        1.3184
+      ],
+      "boot_min_z_m": 0.02,
+      "boot_min_minus_rug_top_m": 0.0,
+      "variant": "stout_upright_stem_high"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S03_01",
+      "file": "S03_01.png",
+      "title": "Wide establishing - five guests, mantel fire, host's chair empty (front right)",
+      "cast": [
+        "filby",
+        "psychologist",
+        "narrator",
+        "editor",
+        "medical_man"
+      ],
+      "hidden_cast": [
+        "time_traveller"
+      ],
+      "props": {},
+      "glass_hand": {},
+      "glass_hidden": [],
+      "pose_deltas_deg": {},
+      "camera": {
+        "pos": [
+          0.0,
+          -3.45,
+          1.55
+        ],
+        "target": [
+          0.0,
+          2.25,
+          0.94
+        ],
+        "lens_mm": 26.5,
+        "sensor_fit": "HORIZONTAL",
+        "sensor_width_mm": 36.0
+      },
+      "measurements": {
+        "filby": {
+          "head_world_m": [
+            -1.338,
+            1.038,
+            1.22
+          ],
+          "palm_R_world_m": [
+            -0.979,
+            1.064,
+            0.981
+          ],
+          "palm_L_world_m": [
+            -1.087,
+            0.755,
+            0.61
+          ],
+          "glass_R_world_m": [
+            -0.951,
+            1.061,
+            0.859
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "psychologist": {
+          "head_world_m": [
+            -0.468,
+            1.899,
+            1.317
+          ],
+          "palm_R_world_m": [
+            -0.309,
+            1.633,
+            0.778
+          ],
+          "palm_L_world_m": [
+            -0.466,
+            1.598,
+            0.679
+          ],
+          "glass_R_world_m": [
+            -0.309,
+            1.633,
+            0.723
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "narrator": {
+          "head_world_m": [
+            0.54,
+            2.089,
+            1.306
+          ],
+          "palm_R_world_m": [
+            0.563,
+            1.665,
+            0.874
+          ],
+          "palm_L_world_m": [
+            0.388,
+            1.724,
+            0.635
+          ],
+          "glass_R_world_m": [
+            0.563,
+            1.665,
+            0.868
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "editor": {
+          "head_world_m": [
+            -1.057,
+            2.605,
+            1.262
+          ],
+          "palm_R_world_m": [
+            -0.83,
+            2.47,
+            0.897
+          ],
+          "palm_L_world_m": [
+            -1.061,
+            2.313,
+            0.715
+          ],
+          "glass_R_world_m": [
+            -0.804,
+            2.471,
+            0.781
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "medical_man": {
+          "head_world_m": [
+            1.143,
+            2.77,
+            1.318
+          ],
+          "palm_R_world_m": [
+            1.206,
+            2.428,
+            1.055
+          ],
+          "palm_L_world_m": [
+            0.826,
+            2.513,
+            0.696
+          ],
+          "glass_R_world_m": [
+            1.206,
+            2.428,
+            1.0
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "raw_file": "projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_01.png",
+      "render_seconds": 21.19,
+      "raw_bytes": 724274
+    },
+    {
+      "shot_id": "S03_03",
+      "file": "S03_03.png",
+      "title": "Medium two-shot - Filby (spoon lifted in right hand) and Psychologist",
+      "cast": [
+        "filby",
+        "psychologist"
+      ],
+      "hidden_cast": [
+        "time_traveller",
+        "narrator",
+        "editor",
+        "medical_man"
+      ],
+      "props": {
+        "filby": "spoon"
+      },
+      "glass_hand": {},
+      "glass_hidden": [],
+      "pose_deltas_deg": {
+        "filby": {
+          "neck": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "head": [
+            1.0,
+            -8.0,
+            0.0
+          ],
+          "upper_arm.R": [
+            -2.0,
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "camera": {
+        "pos": [
+          -0.35,
+          -1.45,
+          1.55
+        ],
+        "target": [
+          -0.82,
+          1.45,
+          1.3
+        ],
+        "lens_mm": 42.0,
+        "sensor_fit": "HORIZONTAL",
+        "sensor_width_mm": 36.0
+      },
+      "measurements": {
+        "filby": {
+          "head_world_m": [
+            -1.336,
+            1.039,
+            1.22
+          ],
+          "palm_R_world_m": [
+            -0.977,
+            1.069,
+            0.989
+          ],
+          "palm_L_world_m": [
+            -1.087,
+            0.755,
+            0.61
+          ],
+          "glass_R_world_m": [
+            -0.948,
+            1.062,
+            0.868
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "psychologist": {
+          "head_world_m": [
+            -0.468,
+            1.899,
+            1.317
+          ],
+          "palm_R_world_m": [
+            -0.309,
+            1.633,
+            0.778
+          ],
+          "palm_L_world_m": [
+            -0.466,
+            1.598,
+            0.679
+          ],
+          "glass_R_world_m": [
+            -0.309,
+            1.633,
+            0.723
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "raw_file": "projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_03.png",
+      "render_seconds": 20.44,
+      "raw_bytes": 509644
+    },
+    {
+      "shot_id": "S03_04",
+      "file": "S03_04.png",
+      "title": "Over-the-shoulder from Filby to Editor - sceptical Editor, fork laid down",
+      "cast": [
+        "filby",
+        "editor"
+      ],
+      "hidden_cast": [
+        "time_traveller",
+        "psychologist",
+        "narrator",
+        "medical_man"
+      ],
+      "props": {},
+      "glass_hand": {},
+      "glass_hidden": [],
+      "pose_deltas_deg": {
+        "filby": {
+          "spine": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "head": [
+            2.0,
+            -8.0,
+            0.0
+          ]
+        },
+        "editor": {
+          "spine": [
+            2.0,
+            0.0,
+            0.0
+          ],
+          "head": [
+            1.0,
+            -4.0,
+            0.0
+          ]
+        }
+      },
+      "camera": {
+        "pos": [
+          -1.0,
+          0.05,
+          1.58
+        ],
+        "target": [
+          -1.08,
+          2.42,
+          1.27
+        ],
+        "lens_mm": 42.0,
+        "sensor_fit": "HORIZONTAL",
+        "sensor_width_mm": 36.0
+      },
+      "measurements": {
+        "filby": {
+          "head_world_m": [
+            -1.314,
+            1.026,
+            1.221
+          ],
+          "palm_R_world_m": [
+            -0.966,
+            1.056,
+            0.972
+          ],
+          "palm_L_world_m": [
+            -1.085,
+            0.755,
+            0.599
+          ],
+          "glass_R_world_m": [
+            -0.942,
+            1.056,
+            0.849
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "editor": {
+          "head_world_m": [
+            -1.047,
+            2.584,
+            1.255
+          ],
+          "palm_R_world_m": [
+            -0.826,
+            2.462,
+            0.883
+          ],
+          "palm_L_world_m": [
+            -1.059,
+            2.31,
+            0.7
+          ],
+          "glass_R_world_m": [
+            -0.802,
+            2.466,
+            0.767
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "raw_file": "projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_04.png",
+      "render_seconds": 20.28,
+      "raw_bytes": 400162
+    },
+    {
+      "shot_id": "S03_06",
+      "file": "S03_06.png",
+      "title": "Reverse medium - Filby raises a glass to the host's empty chair",
+      "cast": [
+        "filby"
+      ],
+      "hidden_cast": [
+        "time_traveller",
+        "psychologist",
+        "narrator",
+        "editor",
+        "medical_man"
+      ],
+      "props": {},
+      "glass_hand": {
+        "filby": "L"
+      },
+      "glass_hidden": [],
+      "pose_deltas_deg": {
+        "filby": {
+          "upper_arm.L": [
+            -48.0,
+            0.0,
+            -10.0
+          ],
+          "forearm.L": [
+            6.0,
+            0.0,
+            0.0
+          ],
+          "hand.L": [
+            -4.0,
+            0.0,
+            0.0
+          ],
+          "spine": [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "head": [
+            -2.0,
+            12.0,
+            2.0
+          ]
+        }
+      },
+      "camera": {
+        "pos": [
+          0.0,
+          -1.25,
+          1.52
+        ],
+        "target": [
+          -0.95,
+          1.1,
+          1.18
+        ],
+        "lens_mm": 40.0,
+        "sensor_fit": "HORIZONTAL",
+        "sensor_width_mm": 36.0
+      },
+      "measurements": {
+        "filby": {
+          "head_world_m": [
+            -1.362,
+            1.043,
+            1.217
+          ],
+          "palm_R_world_m": [
+            -0.991,
+            1.071,
+            0.989
+          ],
+          "palm_L_world_m": [
+            -1.003,
+            0.642,
+            0.973
+          ],
+          "glass_R_world_m": [
+            -0.96,
+            1.067,
+            0.868
+          ],
+          "glass_L_world_m": [
+            -1.03,
+            0.639,
+            0.852
+          ]
+        }
+      },
+      "raw_file": "projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_06.png",
+      "render_seconds": 18.69,
+      "raw_bytes": 454864
+    },
+    {
+      "shot_id": "S03_07",
+      "file": "S03_07.png",
+      "title": "Close-up - Narrator, not laughing, looking off toward the dark passage (screen-left)",
+      "cast": [
+        "narrator"
+      ],
+      "hidden_cast": [
+        "time_traveller",
+        "filby",
+        "psychologist",
+        "editor",
+        "medical_man"
+      ],
+      "props": {},
+      "glass_hand": {},
+      "glass_hidden": [
+        "narrator"
+      ],
+      "pose_deltas_deg": {
+        "narrator": {
+          "spine": [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          "chest": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "neck": [
+            0.0,
+            -20.0,
+            0.0
+          ],
+          "head": [
+            0.0,
+            -34.0,
+            -2.0
+          ]
+        }
+      },
+      "camera": {
+        "pos": [
+          -0.35,
+          0.35,
+          1.42
+        ],
+        "target": [
+          0.28,
+          2.02,
+          1.33
+        ],
+        "lens_mm": 60.0,
+        "sensor_fit": "HORIZONTAL",
+        "sensor_width_mm": 36.0
+      },
+      "measurements": {
+        "narrator": {
+          "head_world_m": [
+            0.544,
+            2.118,
+            1.304
+          ],
+          "palm_R_world_m": [
+            0.565,
+            1.674,
+            0.894
+          ],
+          "palm_L_world_m": [
+            0.388,
+            1.721,
+            0.654
+          ],
+          "glass_R_world_m": [
+            0.565,
+            1.674,
+            0.888
+          ],
+          "glass_L_world_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "raw_file": "projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_07.png",
+      "render_seconds": 19.56,
+      "raw_bytes": 270496
+    }
+  ],
+  "input_hashes": {
+    "time_machine_ch1_files": 46,
+    "time_machine_ch1_unchanged": true,
+    "ep04_art_plates_files": 58,
+    "ep04_art_plates_unchanged": true
+  },
+  "wall_seconds": 112.08
+}

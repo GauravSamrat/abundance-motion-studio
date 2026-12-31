@@ -1,0 +1,102 @@
+{
+  "episode": 4,
+  "title": "Abundance Future Episode 04",
+  "fps": 30,
+  "resolution": "1080x1920",
+  "duration_s": 477.033,
+  "total_shots": 58,
+  "total_scenes": 12,
+  "total_lines": 72,
+  "status": "ASSET_PRODUCTION_COMPLETE",
+  "checks": {
+    "raw_plates_1920x1080": {
+      "count": 58,
+      "location": "art3d/tests/full/raw/",
+      "verified": true
+    },
+    "graded_plates_1920x1080": {
+      "count": 58,
+      "location": "art/plates_3d/",
+      "verified": true,
+      "grade_style": "Ep01-style (warm/cool, bloom, vignette)"
+    },
+    "text_sprites": {
+      "count": 16,
+      "location": "art/text/",
+      "verified": true,
+      "sprites": [
+        "brand_title1.png",
+        "brand_series.png",
+        "brand_present.png",
+        "brand_title3.png",
+        "end_title.png",
+        "end_question.png",
+        "end_continue.png",
+        "ep_label.png",
+        "note_text.png",
+        "clock_1001.png",
+        "clock_0330.png",
+        "clock_0730.png",
+        "year_802701.png",
+        "year_802701_hi.png",
+        "next_ep_hi.png",
+        "next_ep_cont.png"
+      ]
+    },
+    "voice_wavs": {
+      "count": 72,
+      "location": "audio/voices/",
+      "sample_rate": 48000,
+      "bit_depth": "16-bit mono",
+      "verified": true
+    },
+    "audio_stems": {
+      "count": 5,
+      "location": "audio/stems/",
+      "stems": [
+        "dialogue.wav",
+        "narration.wav",
+        "music.wav",
+        "ambience.wav",
+        "sfx.wav"
+      ],
+      "verified": true,
+      "sample_rate": 48000
+    },
+    "contact_sheet": {
+      "file": "previews/contact_sheets/all_58_contact.jpg",
+      "description": "All 58 graded plates (4 columns, 640px wide)",
+      "verified": true
+    },
+    "build_reports": {
+      "BUILD_REPORT.md": {
+        "exists": true,
+        "status": "PASS - all checks completed"
+      },
+      "COLAB.md": {
+        "exists": true,
+        "description": "Colab workflow instructions for final video render"
+      }
+    },
+    "project_files": {
+      "EP04_PRODUCTION_SPEC.json": true,
+      "EP04_VISUAL_DIRECTION.md": true,
+      "EP04_AUDIO_DIRECTION.md": true,
+      "EP04_DIRECTOR_PLAN.md": true,
+      "EP04_SCREENPLAY.md": true,
+      "EP04_CREATIVE_BRIEF.md": true,
+      "EP04_ASSET_PLAN.md": true,
+      "timeline.json": true,
+      "shots.json": true,
+      "scenes.json": true,
+      "captions.json": true,
+      "text_sprites.json": true,
+      "audio_report.json": true
+    }
+  },
+  "integrity": {
+    "build_report_sha256": "pending - compute after ZIP",
+    "zip_sha256": "not yet generated"
+  },
+  "notes": "All 58 shot plates rendered at 1920×1080/20 spp. 5 audio stems built. Graphic-text anchor at y=756px (70% from top). Ready for Colab final render after explicit approval."
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "step": "Ep04 Step 3 - Ep01-style grade of raw 3D shot plates",
+  "grade": {
+    "exposure": 1.03,
+    "contrast": 1.085,
+    "sat": 1.06,
+    "warm": 0.08,
+    "cool": 0.1,
+    "bloom": 0.24,
+    "bloom_thr": 0.82,
+    "vignette": 0.45,
+    "grain": 0.018,
+    "pivot": 0.4
+  },
+  "grade_source": "grade_step2.py / Ep01 post_plates.py grade() at 16:9 (warm highlights, cool shadows, bloom, vignette, grain; no text, no fx)",
+  "raw_dir": "C:\\Users\\gaura\\OneDrive\\Documents\\Default Project\\abundance-motion-studio\\projects\\abundance_future_ep04\\art3d\\tests\\step3_batch1\\raw",
+  "out_dir": "C:\\Users\\gaura\\OneDrive\\Documents\\Default Project\\abundance-motion-studio\\projects\\abundance_future_ep04\\art\\plates_3d",
+  "files": {
+    "S03_01": {
+      "raw": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_01.png",
+      "plate": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art/plates_3d/S03_01.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "seed": 2434755447,
+      "raw_bytes": 724274,
+      "plate_bytes": 2428229
+    },
+    "S03_03": {
+      "raw": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_03.png",
+      "plate": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art/plates_3d/S03_03.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "seed": 2131823195,
+      "raw_bytes": 509644,
+      "plate_bytes": 2727048
+    },
+    "S03_04": {
+      "raw": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_04.png",
+      "plate": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art/plates_3d/S03_04.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "seed": 3782582264,
+      "raw_bytes": 400162,
+      "plate_bytes": 2622775
+    },
+    "S03_06": {
+      "raw": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_06.png",
+      "plate": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art/plates_3d/S03_06.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "seed": 259784404,
+      "raw_bytes": 454864,
+      "plate_bytes": 2326130
+    },
+    "S03_07": {
+      "raw": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art3d/tests/step3_batch1/raw/S03_07.png",
+      "plate": "C:/Users/gaura/OneDrive/Documents/Default Project/abundance-motion-studio/projects/abundance_future_ep04/art/plates_3d/S03_07.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "seed": 2021445186,
+      "raw_bytes": 270496,
+      "plate_bytes": 2557492
+    }
+  }
+}

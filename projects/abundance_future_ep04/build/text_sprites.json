@@ -1,0 +1,18 @@
+{
+  "brand_title1": "art/text/brand_title1.png",
+  "brand_series": "art/text/brand_series.png",
+  "brand_present": "art/text/brand_present.png",
+  "brand_title3": "art/text/brand_title3.png",
+  "end_title": "art/text/end_title.png",
+  "end_question": "art/text/end_question.png",
+  "end_continue": "art/text/end_continue.png",
+  "ep_label": "art/text/ep_label.png",
+  "note": "art/text/note_text.png",
+  "clock_1001": "art/text/clock_1001.png",
+  "clock_0330": "art/text/clock_0330.png",
+  "clock_0730": "art/text/clock_0730.png",
+  "year_802701": "art/text/year_802701.png",
+  "year_802701_hi": "art/text/year_802701_hi.png",
+  "next_ep_hi": "art/text/next_ep_hi.png",
+  "next_ep_cont": "art/text/next_ep_cont.png"
+}
